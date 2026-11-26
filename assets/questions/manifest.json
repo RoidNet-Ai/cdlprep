@@ -1,0 +1,13 @@
+{
+  "categories": [
+    {"id": "general", "title": "General Knowledge", "subtitle": "Required for every CDL class", "icon": "school", "endorsement": false},
+    {"id": "airbrakes", "title": "Air Brakes", "subtitle": "Removes the air-brake restriction", "icon": "air", "endorsement": true},
+    {"id": "combination", "title": "Combination Vehicles", "subtitle": "Required for Class A", "icon": "link", "endorsement": false},
+    {"id": "pretrip", "title": "Pre-Trip Inspection", "subtitle": "Vehicle inspection basics", "icon": "checklist", "endorsement": false},
+    {"id": "hazmat", "title": "HazMat (H)", "subtitle": "Hazardous materials endorsement", "icon": "warning", "endorsement": true},
+    {"id": "tanker", "title": "Tanker (N)", "subtitle": "Liquid bulk loads", "icon": "oil_barrel", "endorsement": true},
+    {"id": "doubles", "title": "Doubles / Triples (T)", "subtitle": "Multiple trailers", "icon": "alt_route", "endorsement": true},
+    {"id": "passenger", "title": "Passenger (P)", "subtitle": "16+ people including the driver", "icon": "airline_seat_recline_normal", "endorsement": true},
+    {"id": "schoolbus", "title": "School Bus (S)", "subtitle": "School bus endorsement", "icon": "directions_bus", "endorsement": true}
+  ]
+}
