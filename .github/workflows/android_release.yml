@@ -92,7 +92,14 @@ jobs:
         run: |
           # Create key.properties dynamically
           echo "storePassword=${{ secrets.KEYSTORE_STORE_PASSWORD }}" > android/key.properties
-          echo "keyPassword=${{ secrets.KEYSTORE_KEY_PASSWORD }}" >> android/key.properties
+          # PKCS12 keystores ignore a separate key password; if KEY_PASSWORD
+          # is unset/empty, fall back to the store password so signing works
+          # for both JKS (distinct passwords) and PKCS12 (single password).
+          KEY_PASS="${{ secrets.KEYSTORE_KEY_PASSWORD }}"
+          if [ -z "$KEY_PASS" ]; then
+            KEY_PASS="${{ secrets.KEYSTORE_STORE_PASSWORD }}"
+          fi
+          echo "keyPassword=$KEY_PASS" >> android/key.properties
           echo "keyAlias=${{ secrets.KEYSTORE_KEY_ALIAS }}" >> android/key.properties
           echo "storeFile=upload-key.jks" >> android/key.properties
           
