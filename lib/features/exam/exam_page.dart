@@ -108,13 +108,15 @@ class _ExamTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final countStr = context.tr('examQuestions', {'n': '$count'});
+    final minStr =
+        context.tr('examMinutes', {'n': '${(timeSec / 60).round()}'});
     return Card(
       child: ListTile(
         leading:
             Icon(icon, color: Theme.of(context).colorScheme.primary),
         title: Text(title),
-        subtitle: Text(
-            '${context.tr('examQuestions', {'n': '$count'})}  ·  ${context.tr('examMinutes', {'n': '${(timeSec / 60).round()'})}'),
+        subtitle: Text('$countStr  ·  $minStr'),
         trailing: const Icon(Icons.chevron_right),
         onTap: onTap,
       ),

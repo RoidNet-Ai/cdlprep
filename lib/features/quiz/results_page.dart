@@ -57,7 +57,7 @@ class ResultsPage extends ConsumerWidget {
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
                   const SizedBox(height: 4),
-                  Text(context.tr('resultsTime', {'time': _fmt(outcome.secondsUsed))}),
+                  Text(context.tr('resultsTime', {'time': _fmt(outcome.secondsUsed)})),
                   const SizedBox(height: 12),
                   LinearProgressIndicator(
                     value: total == 0 ? 0 : correct / total,

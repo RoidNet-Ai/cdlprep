@@ -37,9 +37,6 @@ class QuestionRepository {
           .toList();
       _cache[categoryId] = list;
       return list;
-    } on FlutterError {
-      _cache[categoryId] = const [];
-      return const [];
     } on Exception {
       _cache[categoryId] = const [];
       return const [];
