@@ -85,8 +85,8 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.share_outlined),
                   title: Text(context.tr('settingsShare')),
-                  onTap: () =>
-                      Share.share(AppConfig.playStoreUrl),
+                  onTap: () => SharePlus.instance
+                      .share(ShareParams(text: AppConfig.playStoreUrl)),
                 ),
                 ListTile(
                   leading: const Icon(Icons.star_outline),

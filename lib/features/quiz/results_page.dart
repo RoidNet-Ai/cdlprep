@@ -50,10 +50,7 @@ class ResultsPage extends ConsumerWidget {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    context.tr('resultsPct', {'pct': '$pct'}) +
-                        '  ·  ' +
-                        context.tr('resultsScore',
-                            {'correct': '$correct', 'total': '$total'}),
+                    '${context.tr('resultsPct', {'pct': '$pct'})}  ·  ${context.tr('resultsScore', {'correct': '$correct', 'total': '$total'})}',
                     style: Theme.of(context).textTheme.titleMedium,
                   ),
                   const SizedBox(height: 4),

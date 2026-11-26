@@ -46,20 +46,26 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
             Text(context.tr('onboardingClass'),
                 style: Theme.of(context).textTheme.titleMedium),
             const SizedBox(height: 8),
-            for (final (code, title, desc) in [
-              ('A', context.tr('classA'), context.tr('classADesc')),
-              ('B', context.tr('classB'), context.tr('classBDesc')),
-              ('C', context.tr('classC'), context.tr('classCDesc')),
-            ])
-              Card(
-                child: RadioListTile<String>(
-                  value: code,
-                  groupValue: _klass,
-                  onChanged: (v) => setState(() => _klass = v ?? 'A'),
-                  title: Text(title),
-                  subtitle: Text(desc),
-                ),
+            RadioGroup<String>(
+              groupValue: _klass,
+              onChanged: (v) => setState(() => _klass = v ?? 'A'),
+              child: Column(
+                children: [
+                  for (final (code, title, desc) in [
+                    ('A', context.tr('classA'), context.tr('classADesc')),
+                    ('B', context.tr('classB'), context.tr('classBDesc')),
+                    ('C', context.tr('classC'), context.tr('classCDesc')),
+                  ])
+                    Card(
+                      child: RadioListTile<String>(
+                        value: code,
+                        title: Text(title),
+                        subtitle: Text(desc),
+                      ),
+                    ),
+                ],
               ),
+            ),
             const SizedBox(height: 24),
             Text(context.tr('onboardingEndorsements'),
                 style: Theme.of(context).textTheme.titleMedium),
