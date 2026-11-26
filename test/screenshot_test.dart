@@ -6,9 +6,11 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:cdlprep/features/exam/exam_page.dart';
 import 'package:cdlprep/features/home/home_page.dart';
 import 'package:cdlprep/features/quiz/quiz_page.dart';
 import 'package:cdlprep/features/quiz/session.dart';
+import 'package:cdlprep/features/stats/stats_page.dart';
 import 'package:cdlprep/core/data/question_repository.dart';
 import 'package:cdlprep/core/state/app_state.dart';
 import 'package:cdlprep/core/theme/app_theme.dart';
@@ -34,11 +36,10 @@ Future<void> _loadFonts() async {
   }
 }
 
-Future<void> _snap(
+Future<void> _pumpScreen(
   WidgetTester tester,
   Widget child,
   SharedPreferences prefs,
-  String name,
 ) async {
   tester.view.physicalSize = const Size(1080, 1920);
   tester.view.devicePixelRatio = 1.0;
@@ -54,6 +55,15 @@ Future<void> _snap(
     ),
   );
   await tester.pumpAndSettle();
+}
+
+Future<void> _snap(
+  WidgetTester tester,
+  Widget child,
+  SharedPreferences prefs,
+  String name,
+) async {
+  await _pumpScreen(tester, child, prefs);
   await expectLater(
     find.byType(MaterialApp),
     matchesGoldenFile('screenshots/$name.png'),
@@ -83,7 +93,16 @@ void main() {
         'correct': demoCorrect,
         'missedStreak': {'gk-020': 0, 'gk-021': 0},
         'bookmarks': <String>[],
-        'exams': <dynamic>[],
+        'exams': <dynamic>[
+          {
+            'categoryId': 'mixed',
+            'correct': 42,
+            'total': 50,
+            'passed': true,
+            'secondsUsed': 1500,
+            'dateIso': today,
+          },
+        ],
         'daily': {today: 14},
         'themeCode': 'system',
         'dailyGoal': 20,
@@ -100,12 +119,36 @@ void main() {
 
     final repo = QuestionRepository();
     final general = await repo.questionsFor('general');
+    final qs = general.take(5).toList();
     final quiz = QuizConfig(
       title: 'General Knowledge',
-      questions: general.take(5).toList(),
+      questions: qs,
       mode: QuizMode.practice,
       categoryId: 'general',
     );
-    await _snap(tester, QuizPage(config: quiz), prefs, '02_quiz');
+
+    // Answered state: pick a wrong choice, check, green/red + explanation.
+    await _pumpScreen(tester, QuizPage(config: quiz), prefs);
+    final q = qs.first;
+    final wrong = (q.answerIndex + 1) % q.choices.length;
+    await tester.tap(find.text(q.choices[wrong]));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(FilledButton));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('screenshots/02_quiz_answered.png'),
+    );
+
+    // Scroll the body so the explanation card and source chip lead the frame.
+    await tester.drag(find.byType(ListView).first, const Offset(0, -560));
+    await tester.pumpAndSettle();
+    await expectLater(
+      find.byType(MaterialApp),
+      matchesGoldenFile('screenshots/03_explanation.png'),
+    );
+
+    await _snap(tester, const ExamPage(), prefs, '04_exam');
+    await _snap(tester, const StatsPage(), prefs, '05_stats');
   });
 }
