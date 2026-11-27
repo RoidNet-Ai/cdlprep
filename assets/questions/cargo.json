@@ -1,0 +1,537 @@
+{
+ "questions": [
+  {
+   "id": "cg-001",
+   "q": "Cargo tiedowns and securement devices must withstand which forward deceleration without exceeding their breaking strength?",
+   "choices": [
+    "0.435 g",
+    "0.5 g",
+    "0.8 g",
+    "1.0 g"
+   ],
+   "answer": 2,
+   "explanation": "The breaking-strength criterion is 0.8 g deceleration forward, applied separately from the rearward and lateral criteria.",
+   "source": "49 CFR §393.102(a)(1)(i)"
+  },
+  {
+   "id": "cg-002",
+   "q": "For working load limit (WLL) purposes, tiedowns must handle how much forward deceleration?",
+   "choices": [
+    "0.25 g",
+    "0.435 g",
+    "0.5 g",
+    "0.8 g"
+   ],
+   "answer": 1,
+   "explanation": "The WLL criteria are 0.435 g forward, 0.5 g rearward and 0.25 g lateral.",
+   "source": "49 CFR §393.102(a)(2)(i)"
+  },
+  {
+   "id": "cg-003",
+   "q": "For working load limit purposes, what lateral (sideways) acceleration must tiedowns withstand?",
+   "choices": [
+    "0.10 g",
+    "0.25 g",
+    "0.5 g",
+    "0.8 g"
+   ],
+   "answer": 1,
+   "explanation": "The lateral WLL criterion is 0.25 g. The breaking-strength criterion for lateral is 0.5 g.",
+   "source": "49 CFR §393.102(a)(2)(iii)"
+  },
+  {
+   "id": "cg-004",
+   "q": "If an article is not fully contained within the vehicle's structure, the securement system must provide a downward force of at least what share of the article's weight?",
+   "choices": [
+    "5 percent",
+    "10 percent",
+    "20 percent",
+    "50 percent"
+   ],
+   "answer": 2,
+   "explanation": "The rule requires a downward force equal to at least 20 percent of the article's weight to prevent vertical movement.",
+   "source": "49 CFR §393.102(b)"
+  },
+  {
+   "id": "cg-005",
+   "q": "Which statement about tiedowns is correct under the cargo securement rules?",
+   "choices": [
+    "Knots are fine if the tiedown is pulled tight",
+    "Tiedowns and securing devices must not contain knots",
+    "Knots are allowed only on synthetic rope",
+    "Knots are allowed on chains"
+   ],
+   "answer": 1,
+   "explanation": "Tiedowns and securing devices must not contain knots, because a knot weakens the line.",
+   "source": "49 CFR §393.104(f)(1)"
+  },
+  {
+   "id": "cg-006",
+   "q": "When must edge protection be used with a tiedown?",
+   "choices": [
+    "Only with chains",
+    "Whenever the tiedown would be subject to abrasion or cutting where it touches the cargo",
+    "Only on flatbed trailers",
+    "Never, if the tiedown is new"
+   ],
+   "answer": 1,
+   "explanation": "Edge protection must resist abrasion, cutting and crushing wherever a tiedown could be abraded or cut by the cargo.",
+   "source": "49 CFR §393.104(f)(4)"
+  },
+  {
+   "id": "cg-041",
+   "q": "A webbing tiedown has a cut that reduces its working load limit. May it be used to secure cargo?",
+   "choices": [
+    "Yes, if you add a second one",
+    "Yes, for light cargo",
+    "No, damaged or weakened tiedowns must not be used",
+    "Yes, if the cut is under one inch"
+   ],
+   "answer": 2,
+   "explanation": "Tiedowns must be in proper working order, with no cracks or cuts that adversely affect performance or reduce the working load limit.",
+   "source": "49 CFR §393.104(b)"
+  },
+  {
+   "id": "cg-007",
+   "q": "Steel strapping that is not marked with a working load limit is treated as having a WLL equal to what?",
+   "choices": [
+    "One-fourth of the breaking strength listed in the standard",
+    "One-half of the breaking strength",
+    "The full breaking strength",
+    "Zero"
+   ],
+   "answer": 0,
+   "explanation": "Unmarked steel strapping is rated at one-fourth of the breaking strength listed in ASTM D3953-97.",
+   "source": "49 CFR §393.104(e), note 1"
+  },
+  {
+   "id": "cg-008",
+   "q": "Wire rope with no manufacturer marking for its working load limit is treated as having a WLL equal to what?",
+   "choices": [
+    "Its full nominal strength",
+    "One-half of nominal strength",
+    "One-fourth of nominal strength",
+    "One-tenth of nominal strength"
+   ],
+   "answer": 2,
+   "explanation": "Unmarked wire rope is rated at one-fourth of the nominal strength listed in the Wire Rope Users Manual.",
+   "source": "49 CFR §393.108(e)(1)"
+  },
+  {
+   "id": "cg-009",
+   "q": "Welded steel chain with no marking that identifies its grade is treated as which grade?",
+   "choices": [
+    "Grade 70 transport",
+    "Grade 43 high test",
+    "Grade 30 proof coil",
+    "Grade 100 alloy"
+   ],
+   "answer": 2,
+   "explanation": "Unmarked welded steel chain is considered to have the WLL of grade 30 proof coil chain, the lowest of the listed grades.",
+   "source": "49 CFR §393.108(d)"
+  },
+  {
+   "id": "cg-010",
+   "q": "A friction mat with no manufacturer rating is treated as resisting horizontal movement equal to what?",
+   "choices": [
+    "10 percent of the weight on the mat",
+    "25 percent",
+    "50 percent",
+    "100 percent"
+   ],
+   "answer": 2,
+   "explanation": "Unrated friction mats are credited with resistance equal to 50 percent of the weight placed on them.",
+   "source": "49 CFR §393.108(g)"
+  },
+  {
+   "id": "cg-011",
+   "q": "What is the working load limit of a tiedown assembly?",
+   "choices": [
+    "The highest WLL of any component",
+    "The average of its components",
+    "The lowest WLL of any component or of the anchor points, whichever is less",
+    "The WLL of the strap only"
+   ],
+   "answer": 2,
+   "explanation": "A tiedown is only as strong as its weakest part, including the tensioner, connectors and the anchor points.",
+   "source": "49 CFR §393.108(a)"
+  },
+  {
+   "id": "cg-012",
+   "q": "Synthetic webbing 3 inches wide with no marked WLL is treated as having what working load limit?",
+   "choices": [
+    "1,750 lb",
+    "2,000 lb",
+    "3,000 lb",
+    "4,000 lb"
+   ],
+   "answer": 2,
+   "explanation": "The table lists 3,000 lb (1,360 kg) for 75 mm (3 inch) webbing when it is not marked by the manufacturer.",
+   "source": "49 CFR §393.108, table (synthetic webbing)"
+  },
+  {
+   "id": "cg-013",
+   "q": "Unmarked synthetic cordage (nylon, polypropylene, polyester) is treated as having the working load limit of which rope?",
+   "choices": [
+    "Nylon rope",
+    "Polyester fiber rope",
+    "Polypropylene fiber rope",
+    "Manila rope"
+   ],
+   "answer": 2,
+   "explanation": "If the material cannot be identified, the lowest comparable synthetic value, polypropylene, applies.",
+   "source": "49 CFR §393.108(c)"
+  },
+  {
+   "id": "cg-014",
+   "q": "An article 5 feet or less long and 1,100 lb or less, not blocked from forward movement, needs at least how many tiedowns?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Small, light articles need at least one tiedown when nothing blocks them from moving forward.",
+   "source": "49 CFR §393.110(b)(1)"
+  },
+  {
+   "id": "cg-015",
+   "q": "An unblocked article 8 feet long, of any weight, needs at least how many tiedowns?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": "An article longer than 5 feet but not more than 10 feet needs at least two tiedowns, whatever its weight.",
+   "source": "49 CFR §393.110(b)(2)(ii)"
+  },
+  {
+   "id": "cg-016",
+   "q": "What is the minimum number of tiedowns for an unblocked 25-foot article?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "Five"
+   ],
+   "answer": 2,
+   "explanation": "Two tiedowns for the first 10 feet, plus one more for every 10 feet or fraction beyond that: 15 extra feet adds two, for a total of four.",
+   "source": "49 CFR §393.110(b)(3)"
+  },
+  {
+   "id": "cg-017",
+   "q": "An article is blocked against forward movement by a headerboard. The minimum number of tiedowns is based on what?",
+   "choices": [
+    "One tiedown for every 10 feet of article length or fraction",
+    "Always four tiedowns",
+    "Its color",
+    "No tiedowns are needed"
+   ],
+   "answer": 0,
+   "explanation": "A blocked article needs at least one tiedown for every 10 feet of length, or fraction of 10 feet.",
+   "source": "49 CFR §393.110(c)"
+  },
+  {
+   "id": "cg-018",
+   "q": "The driver of an in-transit CMV must be able to do what with each tiedown, except steel strapping?",
+   "choices": [
+    "Replace it",
+    "Tighten it",
+    "Cut it",
+    "Weigh it"
+   ],
+   "answer": 1,
+   "explanation": "Tiedowns and their connectors must be designed so the driver can tighten them while the vehicle is in transit.",
+   "source": "49 CFR §393.112"
+  },
+  {
+   "id": "cg-019",
+   "q": "A front end structure used for cargo securement must extend to what height?",
+   "choices": [
+    "2 feet above the floor",
+    "4 feet above the floor or the height that blocks the cargo, whichever is lower",
+    "8 feet",
+    "The height of the cab roof"
+   ],
+   "answer": 1,
+   "explanation": "The headerboard must reach 4 feet above the floor or the height that blocks forward movement of the load, whichever is lower.",
+   "source": "49 CFR §393.114(b)(1)"
+  },
+  {
+   "id": "cg-020",
+   "q": "A front end structure 6 feet or higher must withstand a horizontal forward static load of what fraction of the cargo weight?",
+   "choices": [
+    "0.1",
+    "0.4",
+    "0.5",
+    "1.0"
+   ],
+   "answer": 1,
+   "explanation": "Structures under 6 feet must handle 0.5 of the cargo weight, and 6 feet or higher must handle 0.4.",
+   "source": "49 CFR §393.114(c)(2)"
+  },
+  {
+   "id": "cg-021",
+   "q": "Securement devices for an intermodal container on a container chassis must keep the container from moving more than how far vertically?",
+   "choices": [
+    "1/2 inch",
+    "1 inch",
+    "3 inches",
+    "6 inches"
+   ],
+   "answer": 1,
+   "explanation": "Movement limits are 1/2 inch forward, aft or sideways, and 1 inch vertically.",
+   "source": "49 CFR §393.126(b)(2)"
+  },
+  {
+   "id": "cg-022",
+   "q": "On a container chassis, how must the front and rear of an intermodal container be secured?",
+   "choices": [
+    "Together with one device",
+    "Independently of each other",
+    "Only at the rear",
+    "By the driver's weight"
+   ],
+   "answer": 1,
+   "explanation": "The front and the rear of the container must each have their own securement.",
+   "source": "49 CFR §393.126(b)(3)"
+  },
+  {
+   "id": "cg-023",
+   "q": "An empty intermodal container carried on a non-chassis vehicle may overhang the trailer by no more than how much?",
+   "choices": [
+    "1 foot",
+    "3 feet",
+    "5 feet",
+    "10 feet"
+   ],
+   "answer": 2,
+   "explanation": "Overhang cannot exceed 5 feet at the front or rear, and the container must be balanced and secured against shifting.",
+   "source": "49 CFR §393.126(d)(2)"
+  },
+  {
+   "id": "cg-024",
+   "q": "Automobiles, light trucks and vans of 10,000 lb or less must be restrained at both the front and rear using at least how many tiedowns?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 1,
+   "explanation": "The rule requires a minimum of two tiedowns, restraining lateral, forward, rearward and vertical movement.",
+   "source": "49 CFR §393.128(b)(1)"
+  },
+  {
+   "id": "cg-025",
+   "q": "Heavy equipment on wheels or tracks weighing 10,000 lb or more must be restrained with at least how many tiedowns?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer": 2,
+   "explanation": "At least four tiedowns are required, affixed as close as practicable to the front and rear of the equipment.",
+   "source": "49 CFR §393.130(c)(1)"
+  },
+  {
+   "id": "cg-026",
+   "q": "Before hauling a hydraulic shovel, what must be done with its accessory equipment?",
+   "choices": [
+    "Left raised for balance",
+    "Completely lowered and secured to the vehicle",
+    "Removed and left behind",
+    "Covered with a tarp only"
+   ],
+   "answer": 1,
+   "explanation": "Accessory equipment must be fully lowered and secured, and articulated machines must be restrained from articulating.",
+   "source": "49 CFR §393.130(b)(1)"
+  },
+  {
+   "id": "cg-027",
+   "q": "Which tiedown material is prohibited for securing flattened or crushed vehicles, except to connect chain or wire rope to anchor points?",
+   "choices": [
+    "Chain",
+    "Wire rope",
+    "Synthetic webbing",
+    "Steel strapping"
+   ],
+   "answer": 2,
+   "explanation": "Synthetic webbing must not touch the flattened cars, and can only link chain or wire rope to the vehicle's anchor points.",
+   "source": "49 CFR §393.132(b)"
+  },
+  {
+   "id": "cg-028",
+   "q": "A flattened car stack has no containment walls. What is the minimum number of tiedowns for each vehicle stack?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 3,
+   "explanation": "With no containment walls, at least four tiedowns are needed per stack. Three walls need two, and two walls need three.",
+   "source": "49 CFR §393.132(c)(4)"
+  },
+  {
+   "id": "cg-029",
+   "q": "A roll-on/roll-off container's rear securement must be installed within what distance of the container's rear?",
+   "choices": [
+    "1 meter",
+    "2 meters (6 ft 7 in)",
+    "5 meters",
+    "No limit"
+   ],
+   "answer": 1,
+   "explanation": "The rear securement mechanisms must be no more than two meters (6 ft 7 in) from the rear of the container.",
+   "source": "49 CFR §393.134(b)(4)"
+  },
+  {
+   "id": "cg-030",
+   "q": "Bundles of dressed lumber longer than 5 feet in more than one tier on spacers need at least how many tiedowns over the top tier?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Five"
+   ],
+   "answer": 1,
+   "explanation": "A minimum of two tiedowns must go over the top tier for bundles longer than 1.52 m (5 ft).",
+   "source": "49 CFR §393.118(d)(3)(iv)(A)"
+  },
+  {
+   "id": "cg-031",
+   "q": "What must be true of spacers used between bundles of dressed lumber?",
+   "choices": [
+    "The width must be equal to or greater than the height",
+    "They must be round",
+    "They must be made of steel",
+    "They must be shorter than the bundles' bottom row"
+   ],
+   "answer": 0,
+   "explanation": "Spacer width must be at least its height, and spacers must support every piece in the bottom row of the bundle.",
+   "source": "49 CFR §393.118(d)(3)(ii)"
+  },
+  {
+   "id": "cg-032",
+   "q": "Cargo that is likely to roll must be restrained by what?",
+   "choices": [
+    "Chocks, wedges, a cradle or an equivalent means",
+    "A single tiedown",
+    "Its own weight",
+    "A sign"
+   ],
+   "answer": 0,
+   "explanation": "The means of preventing rolling must not be able to come loose by itself while the vehicle is moving.",
+   "source": "49 CFR §393.106(c)(1)"
+  },
+  {
+   "id": "cg-033",
+   "q": "Articles placed side by side and secured with transverse tiedowns must do what?",
+   "choices": [
+    "Touch each other, or be prevented from shifting toward each other",
+    "Be at least a foot apart",
+    "Be of different weights",
+    "Be covered"
+   ],
+   "answer": 0,
+   "explanation": "Items must be in direct contact or blocked so they cannot slide together while in transit.",
+   "source": "49 CFR §393.106(c)(2)"
+  },
+  {
+   "id": "cg-034",
+   "q": "A tiedown from a vehicle anchor point, over the cargo, to an anchor point on the opposite side of the vehicle counts how much toward the aggregate working load limit?",
+   "choices": [
+    "One-fourth of its WLL",
+    "One-half of its WLL",
+    "Its full WLL",
+    "Nothing"
+   ],
+   "answer": 2,
+   "explanation": "A tiedown that crosses the cargo to the other side counts at full WLL. A tiedown attached directly to the cargo counts at half.",
+   "source": "49 CFR §393.106(d)(3)"
+  },
+  {
+   "id": "cg-035",
+   "q": "The cargo securement rules in §393.106 do NOT apply to which kind of load?",
+   "choices": [
+    "Boxes on a flatbed",
+    "Bulk liquids, grain or sand carried in a tank or hopper that is part of the vehicle structure",
+    "Pipes",
+    "Machinery"
+   ],
+   "answer": 1,
+   "explanation": "Commodities in bulk that lack fixed shape, carried in a tank, hopper or similar part of the vehicle, are outside that section.",
+   "source": "49 CFR §393.106(a)"
+  },
+  {
+   "id": "cg-036",
+   "q": "Cargo is considered adequately secured if it is carried in what kind of vehicle?",
+   "choices": [
+    "Any open truck",
+    "A sided vehicle with strong enough walls that each article cannot shift or tip enough to affect stability",
+    "A vehicle with no cargo area",
+    "A vehicle at night"
+   ],
+   "answer": 1,
+   "explanation": "Each article must touch, or be close enough to, a wall or other article so it cannot shift or tip enough to affect handling.",
+   "source": "49 CFR §393.102(c)(2)"
+  },
+  {
+   "id": "cg-037",
+   "q": "A tiedown must be attached and secured so that it cannot do what while the vehicle is in transit?",
+   "choices": [
+    "Become loose, unfasten, open or release",
+    "Be seen",
+    "Get wet",
+    "Be adjusted"
+   ],
+   "answer": 0,
+   "explanation": "Tiedowns must stay fastened. The driver must check them, since vibration can loosen them.",
+   "source": "49 CFR §393.104(f)(3)"
+  },
+  {
+   "id": "cg-038",
+   "q": "If a tiedown is repaired, how must the repair be made?",
+   "choices": [
+    "With any available tape",
+    "According to the applicable standards or the manufacturer's instructions",
+    "By tying a knot",
+    "It cannot be repaired by anyone"
+   ],
+   "answer": 1,
+   "explanation": "Repairs must follow the standard for the material or the manufacturer's instructions.",
+   "source": "49 CFR §393.104(f)(2)"
+  },
+  {
+   "id": "cg-039",
+   "q": "Steel strapping 1 inch or wider needs how many pairs of crimps in each seal?",
+   "choices": [
+    "One",
+    "At least two",
+    "Four",
+    "None"
+   ],
+   "answer": 1,
+   "explanation": "Wide steel strapping needs at least two pairs of crimps per seal, and an end-over-end lap joint needs at least two seals.",
+   "source": "49 CFR §393.104(e), note 2"
+  },
+  {
+   "id": "cg-040",
+   "q": "The aggregate working load limit of the tiedowns holding an article must be at least what?",
+   "choices": [
+    "The weight of the article",
+    "One-half times the weight of the article",
+    "Twice the weight",
+    "One-tenth of the weight"
+   ],
+   "answer": 1,
+   "explanation": "Add the credited WLL of every tiedown. The total must reach at least half the weight of the load.",
+   "source": "49 CFR §393.106(d)"
+  }
+ ]
+}

@@ -10,6 +10,7 @@ class QuizConfig {
     required this.mode,
     this.categoryId = '',
     this.timeLimitSec,
+    this.proOnly = false,
   });
 
   final String title;
@@ -19,6 +20,9 @@ class QuizConfig {
 
   /// Null for untimed practice.
   final int? timeLimitSec;
+
+  /// Weak-area drills: free users see the paywall instead.
+  final bool proOnly;
 }
 
 class QuizOutcome {

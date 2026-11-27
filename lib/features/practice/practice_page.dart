@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/ads/banner_ad_bar.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -18,6 +19,7 @@ class PracticePage extends ConsumerWidget {
     final cats = ref.watch(categoriesProvider).value ?? const <QuizCategory>[];
     return Scaffold(
       appBar: AppBar(title: Text(context.tr('practiceTitle'))),
+      bottomNavigationBar: const BannerAdBar(),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -45,7 +47,7 @@ class _PracticeTile extends ConsumerWidget {
     context.push(
       '/quiz',
       extra: QuizConfig(
-        title: '${category.title}$suffix',
+        title: '${context.cat(category.id, context.cat(category.id, category.title))}$suffix',
         questions: List.of(pool)..shuffle(),
         mode: QuizMode.practice,
         categoryId: category.id,
@@ -61,7 +63,7 @@ class _PracticeTile extends ConsumerWidget {
     if (questions.isEmpty) {
       return Card(
         child: ListTile(
-          title: Text(category.title),
+          title: Text(context.cat(category.id, category.title)),
           subtitle: Text(context.tr('comingSoon')),
           enabled: false,
         ),
@@ -76,7 +78,7 @@ class _PracticeTile extends ConsumerWidget {
 
     return Card(
       child: ExpansionTile(
-        title: Text(category.title),
+        title: Text(context.cat(category.id, category.title)),
         subtitle: Text(
             '${questions.length}  ·  $answered/${questions.length} done  ·  ${missed.length} missed'),
         childrenPadding:
@@ -105,14 +107,14 @@ class _PracticeTile extends ConsumerWidget {
               OutlinedButton(
                 onPressed: unseen.isEmpty
                     ? null
-                    : () => _start(context, ref, unseen, ' · new'),
+                    : () => _start(context, ref, unseen, ' · ${context.tr('suffixNew')}'),
                 child: Text(
                     '${context.tr('practiceUnseen')} (${unseen.length})'),
               ),
               OutlinedButton(
                 onPressed: missed.isEmpty
                     ? null
-                    : () => _start(context, ref, missed, ' · missed'),
+                    : () => _start(context, ref, missed, ' · ${context.tr('suffixMissed')}'),
                 child: Text(
                     '${context.tr('practiceMissed')} (${missed.length})'),
               ),
@@ -130,7 +132,9 @@ class _SmartModes extends ConsumerWidget {
   const _SmartModes();
 
   void _go(BuildContext context, String title, List<Question> pool,
-      {QuizMode mode = QuizMode.practice, int? timeLimitSec}) {
+      {QuizMode mode = QuizMode.practice,
+      int? timeLimitSec,
+      bool proOnly = false}) {
     if (pool.isEmpty) {
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(context.tr('smartEmpty'))));
@@ -144,6 +148,7 @@ class _SmartModes extends ConsumerWidget {
         mode: mode,
         categoryId: 'mixed',
         timeLimitSec: timeLimitSec,
+        proOnly: proOnly,
       ),
     );
   }
@@ -197,7 +202,8 @@ class _SmartModes extends ConsumerWidget {
         const SizedBox(height: 8),
         tile(Icons.whatshot_outlined, context.tr('smartHard'),
             context.tr('smartHardSub'),
-            () => _go(context, context.tr('smartHard'), hard())),
+            () => _go(context, context.tr('smartHard'), hard(),
+                proOnly: true)),
         const SizedBox(height: 8),
         tile(
             Icons.bookmark_outline,

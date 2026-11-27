@@ -61,6 +61,11 @@ class ProgressData {
     this.endorsements = const {},
     this.disclaimerAccepted = false,
     this.lastCategory = '',
+    this.localeCode = 'system',
+    this.testWindow = '',
+    this.firstPaywallShown = false,
+    this.resultPaywallShown = false,
+    this.welcomeShown = false,
   });
 
   /// questionId -> attempts
@@ -85,6 +90,16 @@ class ProgressData {
   final Set<String> endorsements;
   final bool disclaimerAccepted;
   final String lastCategory;
+
+  /// 'system', 'en', 'es' or 'ar'.
+  final String localeCode;
+
+  /// Planned test date window: '' (not asked), 'soon' (within 2 weeks),
+  /// 'month' (within a month), 'later', 'none'.
+  final String testWindow;
+  final bool firstPaywallShown;
+  final bool resultPaywallShown;
+  final bool welcomeShown;
 
   Set<String> get missed => missedStreak.keys.toSet();
 
@@ -114,6 +129,12 @@ class ProgressData {
     return '${d.year.toString().padLeft(4, '0')}-'
         '${d.month.toString().padLeft(2, '0')}-'
         '${d.day.toString().padLeft(2, '0')}';
+  }
+
+  /// Finished mock exams today (local date).
+  int get examsToday {
+    final t = _today();
+    return exams.where((e) => e.dateIso.startsWith(t)).length;
   }
 
   int get todayCount => daily[_today()] ?? 0;
@@ -152,6 +173,11 @@ class ProgressData {
     Set<String>? endorsements,
     bool? disclaimerAccepted,
     String? lastCategory,
+    String? localeCode,
+    String? testWindow,
+    bool? firstPaywallShown,
+    bool? resultPaywallShown,
+    bool? welcomeShown,
   }) {
     return ProgressData(
       attempts: attempts ?? this.attempts,
@@ -167,6 +193,11 @@ class ProgressData {
       endorsements: endorsements ?? this.endorsements,
       disclaimerAccepted: disclaimerAccepted ?? this.disclaimerAccepted,
       lastCategory: lastCategory ?? this.lastCategory,
+      localeCode: localeCode ?? this.localeCode,
+      testWindow: testWindow ?? this.testWindow,
+      firstPaywallShown: firstPaywallShown ?? this.firstPaywallShown,
+      resultPaywallShown: resultPaywallShown ?? this.resultPaywallShown,
+      welcomeShown: welcomeShown ?? this.welcomeShown,
     );
   }
 }
@@ -203,6 +234,11 @@ class ProgressNotifier extends Notifier<ProgressData> {
             ((j['endorsements'] as List<dynamic>?) ?? []).cast<String>().toSet(),
         disclaimerAccepted: j['disclaimerAccepted'] as bool? ?? false,
         lastCategory: j['lastCategory'] as String? ?? '',
+        localeCode: j['localeCode'] as String? ?? 'system',
+        testWindow: j['testWindow'] as String? ?? '',
+        firstPaywallShown: j['firstPaywallShown'] as bool? ?? false,
+        resultPaywallShown: j['resultPaywallShown'] as bool? ?? false,
+        welcomeShown: j['welcomeShown'] as bool? ?? false,
       );
     } on Exception {
       return const ProgressData();
@@ -228,6 +264,11 @@ class ProgressNotifier extends Notifier<ProgressData> {
         'endorsements': s.endorsements.toList(),
         'disclaimerAccepted': s.disclaimerAccepted,
         'lastCategory': s.lastCategory,
+        'localeCode': s.localeCode,
+        'testWindow': s.testWindow,
+        'firstPaywallShown': s.firstPaywallShown,
+        'resultPaywallShown': s.resultPaywallShown,
+        'welcomeShown': s.welcomeShown,
       }),
     );
   }
@@ -279,6 +320,25 @@ class ProgressNotifier extends Notifier<ProgressData> {
 
   Future<void> setTheme(String code) async {
     state = state.copyWith(themeCode: code);
+    await _save();
+  }
+
+  Future<void> setLocale(String code) async {
+    state = state.copyWith(localeCode: code);
+    await _save();
+  }
+
+  Future<void> setTestWindow(String w) async {
+    state = state.copyWith(testWindow: w);
+    await _save();
+  }
+
+  Future<void> markPaywall({bool? first, bool? result, bool? welcome}) async {
+    state = state.copyWith(
+      firstPaywallShown: first,
+      resultPaywallShown: result,
+      welcomeShown: welcome,
+    );
     await _save();
   }
 

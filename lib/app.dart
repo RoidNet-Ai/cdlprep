@@ -10,6 +10,8 @@ import 'features/about/disclaimer_page.dart';
 import 'features/exam/exam_page.dart';
 import 'features/home/home_page.dart';
 import 'features/onboarding/onboarding_page.dart';
+import 'features/paywall/paywall_page.dart';
+import 'core/billing/billing.dart';
 import 'features/practice/practice_page.dart';
 import 'features/quiz/quiz_page.dart';
 import 'features/quiz/results_page.dart';
@@ -55,6 +57,11 @@ final _router = GoRouter(
       builder: (_, _) => const OnboardingPage(),
     ),
     GoRoute(
+      path: '/paywall',
+      builder: (_, state) => PaywallPage(
+          args: state.extra as PaywallArgs? ?? const PaywallArgs()),
+    ),
+    GoRoute(
       path: '/disclaimer',
       builder: (_, _) => const DisclaimerPage(),
     ),
@@ -75,6 +82,7 @@ class CdlPrepApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final progress = ref.watch(progressProvider);
+    ref.watch(billingProvider); // starts billing; ads and limits follow it
     final mode = switch (progress.themeCode) {
       'light' => ThemeMode.light,
       'dark' => ThemeMode.dark,
@@ -87,7 +95,10 @@ class CdlPrepApp extends ConsumerWidget {
       theme: AppTheme.build(Brightness.light),
       darkTheme: AppTheme.build(Brightness.dark),
       themeMode: mode,
-      supportedLocales: const [Locale('en')],
+      locale: progress.localeCode == 'system'
+          ? null
+          : Locale(progress.localeCode),
+      supportedLocales: const [Locale('en'), Locale('es'), Locale('ar')],
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
       builder: (context, child) => _FirstRunGate(child: child!),
     );

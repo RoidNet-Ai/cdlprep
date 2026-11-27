@@ -1,96 +1,577 @@
 {
-  "category": "airbrakes",
-  "questions": [
-    {
-      "id": "ab-001",
-      "q": "A CMV with air brakes must have a continuous warning signal whenever service-reservoir pressure is at or below:",
-      "choices": [
-        "30 psi",
-        "45 psi",
-        "55 psi",
-        "80 psi"
-      ],
-      "answer": 2,
-      "explanation": "The warning must run at 55 psi and below (or half the governor cutout, whichever is less). Newer trucks are built to warn below 60 psi.",
-      "source": "49 CFR §393.51(c)(2); §571.121 S5.1.5"
-    },
-    {
-      "id": "ab-004",
-      "q": "The air compressor governor cut-in pressure on a truck must be at least:",
-      "choices": [
-        "40 psi",
-        "70 psi",
-        "100 psi",
-        "150 psi"
-      ],
-      "answer": 2,
-      "explanation": "For trucks the governor cut-in pressure must be 100 psi or greater (85 psi or greater for buses).",
-      "source": "49 CFR §571.121 S5.1.1.1"
-    },
-    {
-      "id": "ab-005",
-      "q": "Why must air tanks be drained regularly?",
-      "choices": [
-        "To add more air",
-        "To remove water and oil that can damage the system and freeze",
-        "To lower tire pressure",
-        "To test the horn"
-      ],
-      "answer": 1,
-      "explanation": "Air reservoirs must have a manually operated condensate drain valve. Draining removes the water and oil that collect in the tanks.",
-      "source": "49 CFR §571.121 S5.1.2.4 (the reason is general practice)"
-    },
-    {
-      "id": "ab-006",
-      "q": "An air-braked CMV must have a pressure gauge that:",
-      "choices": [
-        "Shows fuel level",
-        "Is visible to the driver and shows the air pressure available for braking",
-        "Is only on the trailer",
-        "Is optional"
-      ],
-      "answer": 1,
-      "explanation": "Air-braked vehicles need a gauge visible to the driver in the normal seat position showing the pressure available for braking.",
-      "source": "49 CFR §393.51(c)(1)"
-    },
-    {
-      "id": "ab-008",
-      "q": "A tractor that tows an air-braked trailer must have a system that:",
-      "choices": [
-        "Locks the fifth wheel",
-        "Protects the tractor air pressure if the trailer loses air or breaks away",
-        "Doubles tank size",
-        "Turns the compressor off"
-      ],
-      "answer": 1,
-      "explanation": "The towing vehicle protection system keeps the tractor service brakes able to stop it if the trailer breaks away.",
-      "source": "49 CFR §393.43(a); §571.121 S5.1.3"
-    },
-    {
-      "id": "ab-014",
-      "q": "Which of these must be fitted with an antilock brake system (ABS) that controls at least one front and one rear axle?",
-      "choices": [
-        "Truck tractors built on or after March 1, 1997",
-        "Only buses",
-        "Only trailers",
-        "No vehicles"
-      ],
-      "answer": 0,
-      "explanation": "Air-braked truck tractors built on or after March 1, 1997 must have ABS and an indicator lamp for the driver.",
-      "source": "49 CFR §571.121 S5.1.6.1(b), S5.1.6.2"
-    },
-    {
-      "id": "ab-027",
-      "q": "Federal rules require a CMV to have brakes that act on:",
-      "choices": [
-        "Only the rear wheels",
-        "All wheels, with a few listed exceptions",
-        "Only the drive axle",
-        "Only the front wheels"
-      ],
-      "answer": 1,
-      "explanation": "Every CMV must have brakes acting on all wheels, with limited exceptions such as some older trucks and small trailers.",
-      "source": "49 CFR §393.42(a)-(b)"
-    }
-  ]
+ "category": "airbrakes",
+ "questions": [
+  {
+   "id": "ab-001",
+   "q": "A CMV with air brakes must have a continuous warning signal whenever service-reservoir pressure is at or below:",
+   "choices": [
+    "30 psi",
+    "45 psi",
+    "55 psi",
+    "80 psi"
+   ],
+   "answer": 2,
+   "explanation": "The warning must run at 55 psi and below (or half the governor cutout, whichever is less). Newer trucks are built to warn below 60 psi.",
+   "source": "49 CFR §393.51(c)(2); §571.121 S5.1.5"
+  },
+  {
+   "id": "ab-004",
+   "q": "The air compressor governor cut-in pressure on a truck must be at least:",
+   "choices": [
+    "40 psi",
+    "70 psi",
+    "100 psi",
+    "150 psi"
+   ],
+   "answer": 2,
+   "explanation": "For trucks the governor cut-in pressure must be 100 psi or greater (85 psi or greater for buses).",
+   "source": "49 CFR §571.121 S5.1.1.1"
+  },
+  {
+   "id": "ab-005",
+   "q": "Why must air tanks be drained regularly?",
+   "choices": [
+    "To add more air",
+    "To remove water and oil that can damage the system and freeze",
+    "To lower tire pressure",
+    "To test the horn"
+   ],
+   "answer": 1,
+   "explanation": "Air reservoirs must have a manually operated condensate drain valve. Draining removes the water and oil that collect in the tanks.",
+   "source": "49 CFR §571.121 S5.1.2.4 (the reason is general practice)"
+  },
+  {
+   "id": "ab-006",
+   "q": "An air-braked CMV must have a pressure gauge that:",
+   "choices": [
+    "Shows fuel level",
+    "Is visible to the driver and shows the air pressure available for braking",
+    "Is only on the trailer",
+    "Is optional"
+   ],
+   "answer": 1,
+   "explanation": "Air-braked vehicles need a gauge visible to the driver in the normal seat position showing the pressure available for braking.",
+   "source": "49 CFR §393.51(c)(1)"
+  },
+  {
+   "id": "ab-008",
+   "q": "A tractor that tows an air-braked trailer must have a system that:",
+   "choices": [
+    "Locks the fifth wheel",
+    "Protects the tractor air pressure if the trailer loses air or breaks away",
+    "Doubles tank size",
+    "Turns the compressor off"
+   ],
+   "answer": 1,
+   "explanation": "The towing vehicle protection system keeps the tractor service brakes able to stop it if the trailer breaks away.",
+   "source": "49 CFR §393.43(a); §571.121 S5.1.3"
+  },
+  {
+   "id": "ab-014",
+   "q": "Which of these must be fitted with an antilock brake system (ABS) that controls at least one front and one rear axle?",
+   "choices": [
+    "Truck tractors built on or after March 1, 1997",
+    "Only buses",
+    "Only trailers",
+    "No vehicles"
+   ],
+   "answer": 0,
+   "explanation": "Air-braked truck tractors built on or after March 1, 1997 must have ABS and an indicator lamp for the driver.",
+   "source": "49 CFR §571.121 S5.1.6.1(b), S5.1.6.2"
+  },
+  {
+   "id": "ab-027",
+   "q": "Federal rules require a CMV to have brakes that act on:",
+   "choices": [
+    "Only the rear wheels",
+    "All wheels, with a few listed exceptions",
+    "Only the drive axle",
+    "Only the front wheels"
+   ],
+   "answer": 1,
+   "explanation": "Every CMV must have brakes acting on all wheels, with limited exceptions such as some older trucks and small trailers.",
+   "source": "49 CFR §393.42(a)-(b)"
+  },
+  {
+   "id": "ab-101",
+   "q": "How many general areas of air brake knowledge must a driver of an air-braked CMV have under the CDL knowledge rule?",
+   "choices": [
+    "3",
+    "5",
+    "7",
+    "10"
+   ],
+   "answer": 2,
+   "explanation": "The rule lists 7 areas, from air brake nomenclature and contaminated air to inspections and general operating practices.",
+   "source": "49 CFR §383.111(b)"
+  },
+  {
+   "id": "ab-102",
+   "q": "Which of these is one of the air brake knowledge areas a CDL applicant must know?",
+   "choices": [
+    "Tire retreading methods",
+    "The dangers of a contaminated air supply (dirt, moisture and oil)",
+    "How to rebuild a compressor",
+    "Fuel tax rules"
+   ],
+   "answer": 1,
+   "explanation": "Dirt, water and oil in the air supply can damage valves and cause brake failure, so drivers must know the dangers.",
+   "source": "49 CFR §383.111(b)(2)"
+  },
+  {
+   "id": "ab-103",
+   "q": "Which air brake inspection tests must a driver know how to perform for en route and post-trip checks?",
+   "choices": [
+    "Tests of the air loss rate with and without the engine running, and the pressures at which the low-pressure warning and tractor protection valve activate",
+    "Only a visual check of the paint",
+    "Tests of the radio",
+    "A test of the horn only"
+   ],
+   "answer": 0,
+   "explanation": "The rule names air-loss tests and checks of the pressure levels where the warning device and tractor protection valve act.",
+   "source": "49 CFR §383.111(b)(6)"
+  },
+  {
+   "id": "ab-104",
+   "q": "Which brake controls may be combined into one control on a vehicle with emergency brakes?",
+   "choices": [
+    "The emergency control may be combined with the service or the parking control, but not all three",
+    "All three may be combined",
+    "Only the service and parking controls",
+    "No controls may ever be combined"
+   ],
+   "answer": 0,
+   "explanation": "The driver must be able to reach the emergency control from the seat, belted. All three controls cannot be one.",
+   "source": "49 CFR §393.40(e)(2)"
+  },
+  {
+   "id": "ab-105",
+   "q": "Service brakes on buses, trucks and truck-tractors with air brakes built on or after March 1, 1975 must at a minimum meet which federal standard?",
+   "choices": [
+    "FMVSS No. 105",
+    "FMVSS No. 106",
+    "FMVSS No. 121",
+    "FMVSS No. 222"
+   ],
+   "answer": 2,
+   "explanation": "FMVSS No. 121 is the air brake systems standard. FMVSS No. 105 covers hydraulic brakes.",
+   "source": "49 CFR §393.40(b)(2)"
+  },
+  {
+   "id": "ab-106",
+   "q": "Hydraulic brake systems on vehicles built on or after September 2, 1983 must meet which federal standard?",
+   "choices": [
+    "FMVSS No. 105",
+    "FMVSS No. 121",
+    "FMVSS No. 106",
+    "FMVSS No. 217"
+   ],
+   "answer": 0,
+   "explanation": "FMVSS No. 105 sets the hydraulic brake system requirements in effect on the date of manufacture.",
+   "source": "49 CFR §393.40(b)(1)"
+  },
+  {
+   "id": "ab-107",
+   "q": "Trucks or truck-tractors with three or more axles built before which date are not required to have brakes on the front wheels?",
+   "choices": [
+    "July 25, 1980",
+    "January 1, 1990",
+    "March 1, 1997",
+    "January 1, 2000"
+   ],
+   "answer": 0,
+   "explanation": "This is a limited exception for older vehicles. They must still meet the brake performance rule.",
+   "source": "49 CFR §393.42(b)(1)"
+  },
+  {
+   "id": "ab-108",
+   "q": "A semitrailer with a gross weight of 3,000 lb or less may be without brakes only if its axle weight does not exceed what share of the towing vehicle's axle weights?",
+   "choices": [
+    "10 percent",
+    "25 percent",
+    "40 percent",
+    "75 percent"
+   ],
+   "answer": 2,
+   "explanation": "The towed axle weight must not exceed 40 percent of the sum of the towing vehicle's axle weights.",
+   "source": "49 CFR §393.42(b)(3)"
+  },
+  {
+   "id": "ab-109",
+   "q": "A truck-tractor with air brakes that tows an air-braked trailer needs two means of activating the trailer's emergency brakes. What must one of them do?",
+   "choices": [
+    "Work automatically when the tractor's air supply drops to a fixed pressure between 20 and 45 psi",
+    "Work only when the driver steps out",
+    "Work only at 100 psi",
+    "Work only with the engine off"
+   ],
+   "answer": 0,
+   "explanation": "The automatic means acts when supply pressure falls to a fixed value of not less than 20 psi and not more than 45 psi. The other is a manual control the driver can reach from the seat.",
+   "source": "49 CFR §393.43(b)"
+  },
+  {
+   "id": "ab-110",
+   "q": "After a trailer breakaway, how long must the trailer's brakes remain applied?",
+   "choices": [
+    "At least 15 minutes",
+    "At least 1 minute",
+    "Until the driver returns",
+    "At least 24 hours"
+   ],
+   "answer": 0,
+   "explanation": "Trailer brakes must apply automatically and immediately on breakaway and stay applied for at least 15 minutes.",
+   "source": "49 CFR §393.43(d)"
+  },
+  {
+   "id": "ab-111",
+   "q": "On an air-braked bus, what must happen if a brake line to a front wheel breaks?",
+   "choices": [
+    "All brakes fail",
+    "The driver can still apply the rear wheel brakes",
+    "The bus must be abandoned",
+    "The parking brake releases"
+   ],
+   "answer": 1,
+   "explanation": "The system must be built so the driver can still apply the brakes on the rear wheels despite the broken line.",
+   "source": "49 CFR §393.44"
+  },
+  {
+   "id": "ab-112",
+   "q": "Brake tubing and hoses must be installed so they do what?",
+   "choices": [
+    "Touch the exhaust for warmth",
+    "Are secured against chafing and kinking and kept away from the exhaust and other heat",
+    "Hang loose",
+    "Are painted"
+   ],
+   "answer": 1,
+   "explanation": "Brake lines must be flexible enough for normal motion, secured against damage and kept away from high temperatures.",
+   "source": "49 CFR §393.45(b)"
+  },
+  {
+   "id": "ab-113",
+   "q": "Coiled nonmetallic brake tubing between a tractor and trailer needs a straight segment at each end of at least how long?",
+   "choices": [
+    "2 inches",
+    "10 inches",
+    "1 foot",
+    "6 inches"
+   ],
+   "answer": 0,
+   "explanation": "Each end needs a pigtail of at least 2 inches (51 mm), in a spring guard that stops kinking at the fitting.",
+   "source": "49 CFR §393.45(c)(1)"
+  },
+  {
+   "id": "ab-114",
+   "q": "What must be true of the brake chambers on each end of an axle?",
+   "choices": [
+    "They must be the same size",
+    "They must differ in size",
+    "They must be painted red",
+    "They must be removed"
+   ],
+   "answer": 0,
+   "explanation": "Service brake chambers and spring brake chambers on each end of an axle must match in size. Slack adjusters on each end must have the same effective length.",
+   "source": "49 CFR §393.47(b)"
+  },
+  {
+   "id": "ab-115",
+   "q": "On a truck steering axle with air drum brakes and a continuous strip of lining, lining thickness must not be less than what at the shoe center?",
+   "choices": [
+    "1/16 inch",
+    "3/16 inch",
+    "1/2 inch",
+    "1 inch"
+   ],
+   "answer": 1,
+   "explanation": "Steering axle lining must be at least 3/16 inch (4.8 mm) for a continuous strip, or 1/4 inch for a shoe with two pads, or worn only to the wear indicator.",
+   "source": "49 CFR §393.47(d)(1)"
+  },
+  {
+   "id": "ab-116",
+   "q": "An air-braked CMV must not be operated on non-steering drum axles with brake lining thinner than what, or worn past the wear indicator?",
+   "choices": [
+    "1/16 inch",
+    "1/8 inch",
+    "1/4 inch",
+    "1/2 inch"
+   ],
+   "answer": 2,
+   "explanation": "The minimum is 1/4 inch (6.4 mm) for air drum brakes, measured at the shoe center. For disc brakes it is 1/8 inch.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-117",
+   "q": "What is the minimum lining or pad thickness for air disc brakes on a non-steering axle?",
+   "choices": [
+    "1/16 inch",
+    "1/8 inch",
+    "1/4 inch",
+    "3/8 inch"
+   ],
+   "answer": 1,
+   "explanation": "Air disc brake pads must be at least 3.2 mm (1/8 inch) thick.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-118",
+   "q": "For a clamp-type type 30 brake chamber with a standard stroke, the brake readjustment limit (pushrod stroke) is what?",
+   "choices": [
+    "1 1/4 inches",
+    "1 3/4 inches",
+    "2 inches",
+    "2 1/2 inches"
+   ],
+   "answer": 2,
+   "explanation": "The table gives 2 inches (50.8 mm) for a type 30 standard-stroke clamp chamber. A longer stroke means the brake needs adjustment.",
+   "source": "49 CFR §393.47(e)(1)"
+  },
+  {
+   "id": "ab-119",
+   "q": "For a clamp-type type 20 brake chamber with a standard stroke, the readjustment limit is what?",
+   "choices": [
+    "1 1/4 inches",
+    "1 3/8 inches",
+    "1 3/4 inches",
+    "2 1/2 inches"
+   ],
+   "answer": 2,
+   "explanation": "Type 20 standard-stroke chambers have a limit of 1 3/4 inches (44.5 mm).",
+   "source": "49 CFR §393.47(e)(1)"
+  },
+  {
+   "id": "ab-120",
+   "q": "A manual device that reduces front-wheel braking effort may be used only under what conditions?",
+   "choices": [
+    "Always",
+    "Only on vehicles built before March 1, 1975, and only in adverse conditions such as wet, snowy or icy roads",
+    "On any new truck",
+    "When the vehicle is empty"
+   ],
+   "answer": 1,
+   "explanation": "Manual front-brake limiting valves are allowed only on older vehicles and only in poor traction conditions.",
+   "source": "49 CFR §393.48(b)(1)"
+  },
+  {
+   "id": "ab-121",
+   "q": "Brakes on a lift axle must be capable of operating when?",
+   "choices": [
+    "Never",
+    "Whenever the lift axle is lowered and its tires contact the road",
+    "Only when raised",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "Lift axle brakes need not work while the axle is raised, but they must apply whenever it is lowered onto the road.",
+   "source": "49 CFR §393.48(c)(6)"
+  },
+  {
+   "id": "ab-122",
+   "q": "Surge brakes are allowed on a trailer with a GVWR of 12,000 lb or less when its GVWR does not exceed what multiple of the towing vehicle's GVWR?",
+   "choices": [
+    "1.0 times",
+    "1.25 times",
+    "1.75 times",
+    "3 times"
+   ],
+   "answer": 2,
+   "explanation": "For trailers over 12,000 lb but under 20,001 lb the limit is 1.25 times the towing vehicle's GVWR.",
+   "source": "49 CFR §393.48(d)(1)(i)"
+  },
+  {
+   "id": "ab-123",
+   "q": "With a power-braked vehicle, how must the service brakes be arranged?",
+   "choices": [
+    "One application valve must operate all service brakes of the vehicle or combination",
+    "Each axle has its own pedal",
+    "Only the front brakes work",
+    "The driver must pump each wheel"
+   ],
+   "answer": 0,
+   "explanation": "A single application valve must cause all service brakes on the vehicle or combination to operate.",
+   "source": "49 CFR §393.49(a)"
+  },
+  {
+   "id": "ab-124",
+   "q": "An air or vacuum braked vehicle not subject to FMVSS No. 121 must have enough reserve to make a full service brake application with the engine stopped without dropping pressure below what share of the gauge reading?",
+   "choices": [
+    "10 percent",
+    "30 percent",
+    "70 percent",
+    "100 percent"
+   ],
+   "answer": 2,
+   "explanation": "A full application means pressing the pedal or treadle valve to the limit of its travel. Pressure must stay at 70 percent or more of the reading before the application.",
+   "source": "49 CFR §393.50(b)"
+  },
+  {
+   "id": "ab-125",
+   "q": "What protects a service reservoir system from losing air if there is a leak between the reservoir and the air source?",
+   "choices": [
+    "Check valves or equivalent devices",
+    "A longer hose",
+    "A larger gauge",
+    "The driver's seat belt"
+   ],
+   "answer": 0,
+   "explanation": "Check valves must be able to be tested without disconnecting any air line or fitting.",
+   "source": "49 CFR §393.50(c)"
+  },
+  {
+   "id": "ab-126",
+   "q": "May an air-braked vehicle use automatic condensate drain valves?",
+   "choices": [
+    "No, they are forbidden",
+    "Yes, if they can be operated manually or a manual drain is kept",
+    "Yes, but only on trailers",
+    "Only on buses"
+   ],
+   "answer": 1,
+   "explanation": "Each reservoir must have a drain valve that can be operated manually. Automatic valves are allowed if manual draining remains possible.",
+   "source": "49 CFR §393.50(d)"
+  },
+  {
+   "id": "ab-127",
+   "q": "A vacuum brake system must warn the driver continuously when the vacuum in the supply reservoir falls below what?",
+   "choices": [
+    "1 inch of mercury",
+    "8 inches of mercury",
+    "20 inches of mercury",
+    "50 psi"
+   ],
+   "answer": 1,
+   "explanation": "The signal must be visible or audible from the normal driving position, below 203 mm (8 inches) of mercury.",
+   "source": "49 CFR §393.51(d)(2)"
+  },
+  {
+   "id": "ab-128",
+   "q": "On an air-braked CMV with an external automatic adjuster and an exposed pushrod, a brake adjustment indicator is required on vehicles built on or after what date?",
+   "choices": [
+    "October 20, 1994",
+    "March 1, 1975",
+    "January 1, 1960",
+    "March 1, 1999"
+   ],
+   "answer": 0,
+   "explanation": "The indicator shows under-adjustment of the service brake at a glance.",
+   "source": "49 CFR §393.53(c)"
+  },
+  {
+   "id": "ab-129",
+   "q": "Air-braked CMVs built on or after which date must have automatic brake adjusters?",
+   "choices": [
+    "March 1, 1975",
+    "October 20, 1994",
+    "January 1, 1990",
+    "March 1, 2001"
+   ],
+   "answer": 1,
+   "explanation": "Automatic adjusters on air-braked vehicles are required from October 20, 1994.",
+   "source": "49 CFR §393.53(b)"
+  },
+  {
+   "id": "ab-130",
+   "q": "Air-braked CMVs other than truck tractors, built on or after March 1, 1998, must have what?",
+   "choices": [
+    "An antilock brake system",
+    "A manual slack adjuster only",
+    "A vacuum booster",
+    "A second steering wheel"
+   ],
+   "answer": 0,
+   "explanation": "Truck tractors needed ABS from March 1, 1997, and other air-braked CMVs from March 1, 1998.",
+   "source": "49 CFR §393.55(c)(2)"
+  },
+  {
+   "id": "ab-131",
+   "q": "Hydraulic-braked trucks and buses built on or after March 1, 1999 must have what?",
+   "choices": [
+    "An antilock brake system",
+    "A tractor protection valve",
+    "A pressure gauge only",
+    "A spring brake only"
+   ],
+   "answer": 0,
+   "explanation": "Hydraulic-braked trucks and buses need ABS and an ABS malfunction indicator.",
+   "source": "49 CFR §393.55(a)"
+  },
+  {
+   "id": "ab-132",
+   "q": "Trailers built on or after March 1, 1998 and required to have ABS must also have what?",
+   "choices": [
+    "An exterior ABS malfunction indicator lamp",
+    "A sleeper berth",
+    "A radio",
+    "A fire extinguisher"
+   ],
+   "answer": 0,
+   "explanation": "The lamp lets inspectors and drivers see an ABS fault from outside the trailer.",
+   "source": "49 CFR §393.55(e)"
+  },
+  {
+   "id": "ab-133",
+   "q": "A tractor-trailer must be able to stop from 20 mph with its service brakes within what distance, measured from when the brake control starts to move?",
+   "choices": [
+    "20 feet",
+    "40 feet",
+    "90 feet",
+    "150 feet"
+   ],
+   "answer": 1,
+   "explanation": "For property-carrying combinations the service brake limit is 40 feet from 20 mph. The emergency brake limit is 90 feet.",
+   "source": "49 CFR §393.52(d)"
+  },
+  {
+   "id": "ab-134",
+   "q": "A tractor-trailer using only its emergency brake system must stop from 20 mph within what distance?",
+   "choices": [
+    "40 feet",
+    "66 feet",
+    "90 feet",
+    "200 feet"
+   ],
+   "answer": 2,
+   "explanation": "The table allows 90 feet for combinations of property-carrying vehicles on the emergency system.",
+   "source": "49 CFR §393.52(d)"
+  },
+  {
+   "id": "ab-135",
+   "q": "Under the brake performance table, service brakes on most heavy property-carrying vehicles must decelerate at no less than what rate?",
+   "choices": [
+    "14 feet per second per second",
+    "5 feet per second per second",
+    "40 feet per second per second",
+    "100 feet per second per second"
+   ],
+   "answer": 0,
+   "explanation": "The table gives 14 ft/s², which equals 43.5 percent of gravity (14 divided by 32.2).",
+   "source": "49 CFR §393.52(d)"
+  },
+  {
+   "id": "ab-136",
+   "q": "The brake stopping tests in the federal rule are done on what kind of surface and in what kind of lane?",
+   "choices": [
+    "A hard, level, dry, smooth surface, in a 12-foot lane",
+    "Wet gravel, in a 6-foot lane",
+    "Snow, in a 20-foot lane",
+    "Any road at any speed"
+   ],
+   "answer": 0,
+   "explanation": "The vehicle must be centered in a 12-foot lane and not leave it during the test.",
+   "source": "49 CFR §393.52(c)"
+  },
+  {
+   "id": "ab-137",
+   "q": "Every CMV must be equipped with brakes adequate to do what?",
+   "choices": [
+    "Stop and hold the vehicle or combination",
+    "Stop only in dry weather",
+    "Stop only when empty",
+    "Hold only on flat roads"
+   ],
+   "answer": 0,
+   "explanation": "The basic rule is that brakes must be adequate to stop and hold the vehicle or combination.",
+   "source": "49 CFR §393.40(a)"
+  }
+ ]
 }

@@ -4,7 +4,9 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/l10n/explanation_text.dart';
 import '../../core/theme/app_theme.dart';
+import '../paywall/paywall_page.dart';
 import 'session.dart';
 
 class ResultsPage extends ConsumerWidget {
@@ -29,6 +31,7 @@ class ResultsPage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          const FirstResultPaywallTrigger(),
           Card(
             child: Padding(
               padding: const EdgeInsets.all(20),
@@ -90,7 +93,7 @@ class ResultsPage extends ConsumerWidget {
                         style: TextStyle(color: AppColors.correct(context)),
                       ),
                       const SizedBox(height: 6),
-                      Text(outcome.config.questions[i].explanation,
+                      ExplanationText(outcome.config.questions[i],
                           style: Theme.of(context).textTheme.bodySmall),
                       const SizedBox(height: 6),
                       Text(

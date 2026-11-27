@@ -7,7 +7,9 @@ import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/config/app_config.dart';
+import '../../core/billing/billing.dart';
 import '../../core/l10n/strings.dart';
+import '../paywall/paywall_page.dart';
 import '../../core/state/app_state.dart';
 
 class SettingsPage extends ConsumerWidget {
@@ -52,6 +54,26 @@ class SettingsPage extends ConsumerWidget {
                     onSelectionChanged: (s) => ref
                         .read(progressProvider.notifier)
                         .setTheme(s.first),
+                  ),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.language),
+                  title: Text(context.tr('settingsLanguage')),
+                  trailing: DropdownButton<String>(
+                    value: progress.localeCode,
+                    underline: const SizedBox.shrink(),
+                    items: [
+                      DropdownMenuItem(
+                          value: 'system', child: Text(context.tr('langSystem'))),
+                      const DropdownMenuItem(value: 'en', child: Text('English')),
+                      const DropdownMenuItem(value: 'es', child: Text('Español')),
+                      const DropdownMenuItem(value: 'ar', child: Text('العربية')),
+                    ],
+                    onChanged: (v) {
+                      if (v != null) {
+                        ref.read(progressProvider.notifier).setLocale(v);
+                      }
+                    },
                   ),
                 ),
                 ListTile(
@@ -105,6 +127,30 @@ class SettingsPage extends ConsumerWidget {
                     }
                   },
                 ),
+                if (ref.watch(billingProvider).configured) ...[
+                  ListTile(
+                    leading: const Icon(Icons.workspace_premium_outlined),
+                    title: Text(ref.watch(billingProvider).pro
+                        ? context.tr('proActive')
+                        : context.tr('proUpgrade')),
+                    onTap: ref.watch(billingProvider).pro
+                        ? null
+                        : () => context.push('/paywall',
+                            extra: const PaywallArgs()),
+                  ),
+                  ListTile(
+                    leading: const Icon(Icons.restore),
+                    title: Text(context.tr('restorePurchases')),
+                    onTap: () async {
+                      final ok =
+                          await ref.read(billingProvider.notifier).restore();
+                      if (!context.mounted) return;
+                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
+                          content: Text(context.tr(
+                              ok ? 'restoreOk' : 'restoreNone'))));
+                    },
+                  ),
+                ],
                 ListTile(
                   leading: const Icon(Icons.verified_user_outlined),
                   title: Text(context.tr('settingsAbout')),

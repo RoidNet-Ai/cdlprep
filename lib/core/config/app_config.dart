@@ -7,12 +7,14 @@ class AppConfig {
   static const String packageName = 'com.roidnet.cdlprep';
   static const String packageSuffix = 'cdlprep';
   static const String appName = 'CDL Prep';
-  static const String storeTitle = 'CDL Prep: Practice Test 2026';
+  static const String storeTitle = 'CDL Prep: Practice Test 2027';
   static const String developerName = 'RoidNet';
 
-  // Monetization: intentionally off until the owner wires real keys.
-  // Extension points: AdSlots (home/practice/results) and PaywallGate.
-  static const bool adsEnabled = false;
+  // Monetization: AdMob banner on Home and Practice. IAP stays off.
+  /// Free tier: full mock exams per day. Applies only when billing is
+  /// configured (RevenueCat keys passed at build time).
+  static const int freeMocksPerDay = 1;
+  static const bool adsEnabled = true; // banner only; IDs in core/ads/ad_config.dart
   static const bool iapEnabled = false;
 
   // Links (all external links carry UTM tracking).

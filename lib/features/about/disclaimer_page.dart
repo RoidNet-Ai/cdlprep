@@ -1,4 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../../core/billing/billing.dart';
+import '../paywall/paywall_page.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -25,10 +27,18 @@ class DisclaimerPage extends ConsumerWidget {
           if (!accepted)
             FilledButton(
               onPressed: () async {
-                await ref
-                    .read(progressProvider.notifier)
-                    .acceptDisclaimer();
-                if (context.mounted) context.go('/home');
+                final router = GoRouter.of(context);
+                final notifier = ref.read(progressProvider.notifier);
+                final billing = ref.read(billingProvider);
+                final firstShown = ref.read(progressProvider).firstPaywallShown;
+                await notifier.acceptDisclaimer();
+                router.go('/home');
+                if (billing.gating && !firstShown) {
+                  await notifier.markPaywall(first: true);
+                  router.push('/paywall',
+                      extra: const PaywallArgs(
+                          source: PaywallSource.onboarding));
+                }
               },
               child: Text(context.tr('disclaimerAccept')),
             ),

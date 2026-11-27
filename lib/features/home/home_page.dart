@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/ads/banner_ad_bar.dart';
 import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
@@ -48,6 +49,7 @@ class HomePage extends ConsumerWidget {
           ),
         ],
       ),
+      bottomNavigationBar: const BannerAdBar(),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -184,7 +186,7 @@ class _CategoryTile extends ConsumerWidget {
                 : Theme.of(context).colorScheme.primary),
         title: Row(
           children: [
-            Flexible(child: Text(category.title)),
+            Flexible(child: Text(context.cat(category.id, category.title))),
             if (allSample) ...[
               const SizedBox(width: 6),
               Chip(
@@ -211,7 +213,7 @@ class _CategoryTile extends ConsumerWidget {
                 context.push(
                   '/quiz',
                   extra: QuizConfig(
-                    title: category.title,
+                    title: context.cat(category.id, category.title),
                     questions: List.of(questions)..shuffle(),
                     mode: QuizMode.practice,
                     categoryId: category.id,

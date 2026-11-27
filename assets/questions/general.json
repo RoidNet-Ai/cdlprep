@@ -1,720 +1,1565 @@
 {
-  "category": "general",
-  "questions": [
-    {
-      "id": "gk-001",
-      "q": "A combination vehicle has a gross combination weight rating of 26,001 pounds or more, and the towed unit is over 10,000 pounds. Which CDL class does the driver need?",
-      "choices": [
-        "Class A",
-        "Class B",
-        "Class C",
-        "No CDL is needed"
-      ],
-      "answer": 0,
-      "explanation": "Class A covers combination vehicles with a GCWR of 26,001 lbs or more when the towed vehicle exceeds 10,000 lbs GVWR.",
-      "source": "49 CFR §383.91(a)(1)"
-    },
-    {
-      "id": "gk-002",
-      "q": "You drive a single straight truck with a GVWR of 26,001 pounds and tow nothing heavier than 10,000 pounds. What is the minimum CDL class?",
-      "choices": [
-        "Class A",
-        "Class B",
-        "Class C",
-        "Class D"
-      ],
-      "answer": 1,
-      "explanation": "A single vehicle at 26,001 lbs GVWR or more (towing 10,000 lbs or less) requires a Class B CDL.",
-      "source": "49 CFR §383.91(a)(2)"
-    },
-    {
-      "id": "gk-003",
-      "q": "Which vehicle can be driven with a Class C CDL?",
-      "choices": [
-        "A tractor-trailer over 26,001 lbs GCWR",
-        "A vehicle under 26,001 lbs designed to carry 16 or more passengers including the driver",
-        "Any single vehicle over 26,001 lbs",
-        "Any vehicle with air brakes"
-      ],
-      "answer": 1,
-      "explanation": "Class C covers vehicles under the Class A/B weight thresholds that carry 16+ passengers (driver included) or placarded hazardous materials.",
-      "source": "49 CFR §383.91(a)(3)"
-    },
-    {
-      "id": "gk-004",
-      "q": "What is the illegal blood alcohol concentration (BAC) threshold for operating a commercial motor vehicle?",
-      "choices": [
-        "0.02%",
-        "0.04%",
-        "0.08%",
-        "0.10%"
-      ],
-      "answer": 1,
-      "explanation": "For CMV operation the federal limit is 0.04% BAC, half the common passenger-vehicle limit. Any detectable alcohol also puts you out of service for 24 hours.",
-      "source": "49 CFR §382.201; §383.51(b)"
-    },
-    {
-      "id": "gk-005",
-      "q": "A first conviction for driving a CMV under the influence of alcohol brings a CDL disqualification of at least:",
-      "choices": [
-        "60 days",
-        "120 days",
-        "1 year",
-        "3 years"
-      ],
-      "answer": 2,
-      "explanation": "A first DUI offense in a CMV disqualifies the CDL for 1 year (3 years if hauling hazmat; a second offense means life).",
-      "source": "49 CFR §383.51(b)"
-    },
-    {
-      "id": "gk-006",
-      "q": "If a CMV driver has any detectable amount of alcohol in their system but is under 0.04% BAC, what happens?",
-      "choices": [
-        "Nothing; under 0.04% is legal",
-        "The driver is placed out of service for 24 hours",
-        "The driver is disqualified for 1 year",
-        "The driver must retake the CDL exam"
-      ],
-      "answer": 1,
-      "explanation": "Any detectable alcohol means a 24-hour out-of-service order, even below the 0.04% illegal limit.",
-      "source": "49 CFR §392.5(a)(2), (c)"
-    },
-    {
-      "id": "gk-007",
-      "q": "Leaving the scene of an accident while operating a CMV is:",
-      "choices": [
-        "A traffic infraction only",
-        "A major offense that disqualifies your CDL for at least 1 year",
-        "Only a problem if someone was hurt",
-        "Grounds for a warning letter"
-      ],
-      "answer": 1,
-      "explanation": "Leaving the scene of an accident is a major disqualifying offense: at least 1 year for a first offense, life for a second.",
-      "source": "49 CFR §383.51(b)"
-    },
-    {
-      "id": "gk-008",
-      "q": "To drive a commercial motor vehicle in interstate commerce, a driver must be at least:",
-      "choices": [
-        "18 years old",
-        "19 years old",
-        "21 years old",
-        "25 years old"
-      ],
-      "answer": 2,
-      "explanation": "Federal rules set 21 as the minimum age for interstate CMV driving. Some states allow intrastate CDLs at 18.",
-      "source": "49 CFR §391.11(b)(1)"
-    },
-    {
-      "id": "gk-009",
-      "q": "A driver may not operate a CMV in interstate commerce unless the driver is:",
-      "choices": [
-        "Medically certified as physically qualified",
-        "A member of a union",
-        "Over 40 years old",
-        "Certified as a mechanic"
-      ],
-      "answer": 0,
-      "explanation": "Drivers subject to the rule must be medically certified as physically qualified to drive a CMV.",
-      "source": "49 CFR §391.41(a)(1)"
-    },
-    {
-      "id": "gk-011",
-      "q": "Texting while driving a commercial motor vehicle is:",
-      "choices": [
-        "Allowed at red lights",
-        "Allowed under 15 mph",
-        "Prohibited by federal law",
-        "Allowed with one hand on the wheel"
-      ],
-      "answer": 2,
-      "explanation": "Federal law bans texting while operating a CMV in interstate commerce, with serious fines for drivers and carriers.",
-      "source": "49 CFR §392.80"
-    },
-    {
-      "id": "gk-012",
-      "q": "Using a hand-held mobile phone while driving a CMV is:",
-      "choices": [
-        "Permitted if you use speakerphone",
-        "Prohibited by federal law",
-        "Permitted for calls under one minute",
-        "Only banned in school zones"
-      ],
-      "answer": 1,
-      "explanation": "A driver may not use a hand-held mobile phone while driving a CMV, except to contact law enforcement or emergency services.",
-      "source": "49 CFR §392.82(a)"
-    },
-    {
-      "id": "gk-013",
-      "q": "Who must wear a seat belt in a CMV?",
-      "choices": [
-        "Only the driver",
-        "Only passengers",
-        "The driver, and the driver must make sure passengers use restraints where required",
-        "Nobody on short trips"
-      ],
-      "answer": 2,
-      "explanation": "Federal rules require CMV drivers to wear seat belts; passengers must also use restraint systems as required.",
-      "source": "49 CFR §392.16"
-    },
-    {
-      "id": "gk-014",
-      "q": "After how many hours of driving must a property-carrying driver take a 30-minute break?",
-      "choices": [
-        "4 hours",
-        "6 hours",
-        "8 hours",
-        "11 hours"
-      ],
-      "answer": 2,
-      "explanation": "A 30-minute break is required after 8 cumulative hours of driving time.",
-      "source": "49 CFR §395.3(a)(3)(ii)"
-    },
-    {
-      "id": "gk-015",
-      "q": "Under the 11-hour rule, a property-carrying driver may drive at most:",
-      "choices": [
-        "10 hours after 8 hours off duty",
-        "11 hours after 10 consecutive hours off duty",
-        "14 hours after 10 hours off duty",
-        "12 hours after 8 hours off duty"
-      ],
-      "answer": 1,
-      "explanation": "A driver may drive a maximum of 11 hours after 10 consecutive hours off duty.",
-      "source": "49 CFR §395.3(a)(1), (a)(3)(i)"
-    },
-    {
-      "id": "gk-016",
-      "q": "The 14-hour rule means a property-carrying driver may not drive beyond:",
-      "choices": [
-        "The 14th hour after coming on duty, even with breaks",
-        "14 total driving hours in a day",
-        "14 hours without sleep",
-        "14:00 (2 PM) local time"
-      ],
-      "answer": 0,
-      "explanation": "Driving is not allowed after the end of the 14th consecutive hour from the start of the duty period, regardless of breaks.",
-      "source": "49 CFR §395.3(a)(2)"
-    },
-    {
-      "id": "gk-017",
-      "q": "Over 8 consecutive days, a property-carrying driver may not drive after being on duty more than:",
-      "choices": [
-        "60 hours",
-        "70 hours",
-        "80 hours",
-        "100 hours"
-      ],
-      "answer": 1,
-      "explanation": "The limit is 70 hours on duty in 8 consecutive days (60 hours in 7 days if the carrier does not operate every day).",
-      "source": "49 CFR §395.3(b)(2)"
-    },
-    {
-      "id": "gk-018",
-      "q": "A driver can reset their 60/70-hour weekly clock by taking:",
-      "choices": [
-        "10 hours off duty",
-        "A 24-hour rest",
-        "34 or more consecutive hours off duty",
-        "Two nights of sleep at home"
-      ],
-      "answer": 2,
-      "explanation": "At least 34 consecutive hours off duty restarts the 7/8-day period.",
-      "source": "49 CFR §395.3(c)"
-    },
-    {
-      "id": "gk-019",
-      "q": "How soon after starting a trip must a driver re-check their cargo and securement devices?",
-      "choices": [
-        "Within the first 25 miles",
-        "Within the first 50 miles",
-        "Within the first 100 miles",
-        "At the first rest area, whenever that is"
-      ],
-      "answer": 1,
-      "explanation": "Cargo and securement must be inspected within the first 50 miles, then at every change of duty status, every 3 hours, or every 150 miles, whichever comes first.",
-      "source": "49 CFR §392.9(b)(2)"
-    },
-    {
-      "id": "gk-020",
-      "q": "The minimum tread groove depth for a tire on the front wheels of a truck or truck tractor is:",
-      "choices": [
-        "1/32 inch",
-        "2/32 inch",
-        "4/32 inch",
-        "6/32 inch"
-      ],
-      "answer": 2,
-      "explanation": "Steer tires need at least 4/32 inch of tread; all other positions need 2/32 inch.",
-      "source": "49 CFR §393.75(b)"
-    },
-    {
-      "id": "gk-021",
-      "q": "A CMV that is not carrying hazardous materials must carry a fire extinguisher rated at least:",
-      "choices": [
-        "2 B:C",
-        "5 B:C",
-        "10 B:C",
-        "20 B:C"
-      ],
-      "answer": 1,
-      "explanation": "Non-hazmat CMVs need an extinguisher rated 5 B:C or more (two extinguishers adding up to that also count); hazmat loads require 10 B:C.",
-      "source": "49 CFR §393.95(a)(1)"
-    },
-    {
-      "id": "gk-022",
-      "q": "When stopped on the shoulder of a divided highway, warning triangles must be placed within 10 minutes at:",
-      "choices": [
-        "10, 100, and 200 feet behind the vehicle",
-        "50 feet in front and behind",
-        "100 feet in front only",
-        "Three points all in front of the vehicle"
-      ],
-      "answer": 0,
-      "explanation": "On a one-way or divided highway: one triangle about 10 feet behind, one about 100 feet behind, and one about 200 feet behind the stopped vehicle.",
-      "source": "49 CFR §392.22(b)(2)(v)"
-    },
-    {
-      "id": "gk-023",
-      "q": "On a two-lane road with traffic in both directions, where do warning triangles go?",
-      "choices": [
-        "All three behind the vehicle",
-        "100 feet ahead, and 10 and 100 feet behind",
-        "Only on the roof",
-        "In the oncoming lane"
-      ],
-      "answer": 1,
-      "explanation": "On an undivided road, place one about 100 feet in front and one about 10 feet and one about 100 feet behind the vehicle, so both directions are warned.",
-      "source": "49 CFR §392.22(b)(1)"
-    },
-    {
-      "id": "gk-024",
-      "q": "At a railroad crossing that requires a stop, the driver must stop no closer than ___ and no farther than ___ from the nearest rail.",
-      "choices": [
-        "5 feet / 25 feet",
-        "10 feet / 40 feet",
-        "15 feet / 50 feet",
-        "20 feet / 60 feet"
-      ],
-      "answer": 2,
-      "explanation": "Required stops must be made within 50 feet of, and no closer than 15 feet to, the nearest rail.",
-      "source": "49 CFR §392.10(a)"
-    },
-    {
-      "id": "gk-025",
-      "q": "While crossing railroad tracks, a CMV driver should never:",
-      "choices": [
-        "Look both ways",
-        "Shift gears",
-        "Turn on four-way flashers",
-        "Open the driver window"
-      ],
-      "answer": 1,
-      "explanation": "Never shift gears while crossing tracks; a missed shift can leave you stopped on the rails.",
-      "source": "49 CFR §392.10(a)"
-    },
-    {
-      "id": "gk-026",
-      "q": "What is the federal gross vehicle weight limit on interstate highways without a special permit?",
-      "choices": [
-        "60,000 pounds",
-        "70,000 pounds",
-        "80,000 pounds",
-        "100,000 pounds"
-      ],
-      "answer": 2,
-      "explanation": "The federal cap is 80,000 lbs gross weight, subject to axle and bridge-formula limits.",
-      "source": "23 CFR §658.17(b)"
-    },
-    {
-      "id": "gk-027",
-      "q": "Without a special permit, federal law limits a single axle to ___ and a tandem axle to ___.",
-      "choices": [
-        "12,000 / 24,000 lbs",
-        "20,000 / 34,000 lbs",
-        "22,000 / 36,000 lbs",
-        "18,000 / 30,000 lbs"
-      ],
-      "answer": 1,
-      "explanation": "Federal limits: 20,000 lbs on a single axle and 34,000 lbs on a tandem axle, plus the bridge formula.",
-      "source": "23 CFR §658.17(c)-(d)"
-    },
-    {
-      "id": "gk-033",
-      "q": "When rain, snow, ice, fog or smoke reduce visibility or traction, the rules require you to:",
-      "choices": [
-        "Keep your normal speed",
-        "Use extreme caution and reduce speed",
-        "Use cruise control",
-        "Follow closer to see better"
-      ],
-      "answer": 1,
-      "explanation": "Extreme caution must be used when hazardous conditions affect visibility or traction, and speed must be reduced.",
-      "source": "49 CFR §392.14"
-    },
-    {
-      "id": "gk-036",
-      "q": "Before backing a large vehicle, the safest practice is to:",
-      "choices": [
-        "Sound the horn twice",
-        "Get out and look (GOAL)",
-        "Back fast to finish quickly",
-        "Rely only on the mirrors"
-      ],
-      "answer": 1,
-      "explanation": "Get out and look at the area before and during backing whenever possible; use a helper when you can.",
-      "source": "General safe-driving practice (backing is a topic in 49 CFR Part 380, App. A). Not a regulation."
-    },
-    {
-      "id": "gk-038",
-      "q": "If your vehicle starts to skid, the first thing to do is:",
-      "choices": [
-        "Brake as hard as possible",
-        "Stop braking and steering inputs that caused the skid, then steer where you want to go",
-        "Accelerate out of it",
-        "Turn off the engine"
-      ],
-      "answer": 1,
-      "explanation": "Release the cause (braking or acceleration) and steer in the direction you want the vehicle to go.",
-      "source": "General safe-driving practice (skid control is a topic in 49 CFR Part 380, App. A). Not a regulation."
-    },
-    {
-      "id": "gk-039",
-      "q": "A driver completes a driver's vehicle inspection report (DVIR):",
-      "choices": [
-        "Only after a breakdown",
-        "At the end of each day's work on the vehicle",
-        "Once a week",
-        "Only when told by a mechanic"
-      ],
-      "answer": 1,
-      "explanation": "Drivers must prepare a written report on the vehicle's condition at the completion of each day's work.",
-      "source": "49 CFR §396.11(a)(1)"
-    },
-    {
-      "id": "gk-051",
-      "q": "A driver who takes medicine that causes drowsiness should:",
-      "choices": [
-        "Drive only at night",
-        "Check the label and ask a doctor; do not drive if it impairs you",
-        "Double the caffeine",
-        "Ignore it if prescribed"
-      ],
-      "answer": 1,
-      "explanation": "Many prescription and over-the-counter drugs impair driving; a driver must not drive while using a substance that harms alertness.",
-      "source": "49 CFR §392.4(a)"
-    },
-    {
-      "id": "gk-052",
-      "q": "After an accident involving a CMV, alcohol testing is required when:",
-      "choices": [
-        "There is a fatality, or certain citations with injury or tow-away damage",
-        "Only at the driver's request",
-        "Never; testing is voluntary",
-        "Only for hazmat carriers"
-      ],
-      "answer": 0,
-      "explanation": "Federal rules require post-accident testing after a fatality, or when a citation is issued together with injury or disabling damage.",
-      "source": "49 CFR §382.303(a)"
-    },
-    {
-      "id": "gk-053",
-      "q": "Refusing a required alcohol or drug test as a CDL driver is treated as:",
-      "choices": [
-        "A private choice with no penalty",
-        "The same as a positive test, with disqualification",
-        "A small fine only",
-        "Grounds for a warning"
-      ],
-      "answer": 1,
-      "explanation": "Refusing a required test equals a positive result under the rules, with the same consequences.",
-      "source": "49 CFR §382.211; §383.51(b)"
-    },
-    {
-      "id": "gk-054",
-      "q": "A pre-trip inspection should be done:",
-      "choices": [
-        "Once a month",
-        "Every time before driving, and you review the last inspection report",
-        "Only mechanics do it",
-        "Only after repairs"
-      ],
-      "answer": 1,
-      "explanation": "Before driving, the driver must be satisfied the vehicle is safe and review the last driver vehicle inspection report.",
-      "source": "49 CFR §396.13"
-    },
-    {
-      "id": "gk-055",
-      "q": "During a roadside inspection, an out-of-service order means:",
-      "choices": [
-        "Drive home slowly",
-        "The vehicle or driver may not operate until the problem is fixed",
-        "A 10-minute stop",
-        "A fine only"
-      ],
-      "answer": 1,
-      "explanation": "Out-of-service means no driving until the cited condition is corrected; violating it brings heavy penalties.",
-      "source": "49 CFR §395.13"
-    },
-    {
-      "id": "gk-059",
-      "q": "If a driver is convicted of two serious traffic violations in 3 years in a CMV, the CDL disqualification is at least:",
-      "choices": [
-        "30 days",
-        "60 days",
-        "120 days",
-        "1 year"
-      ],
-      "answer": 1,
-      "explanation": "Two serious violations in 3 years bring at least a 60-day disqualification; three bring at least 120 days.",
-      "source": "49 CFR §383.51(c)"
-    },
-    {
-      "id": "gk-060",
-      "q": "Which of these is a 'serious traffic violation' for CDL purposes?",
-      "choices": [
-        "A broken tail light",
-        "Excessive speeding (15 mph or more over the limit)",
-        "An expired parking meter",
-        "A cracked windshield"
-      ],
-      "answer": 1,
-      "explanation": "Serious violations include excessive speeding, reckless driving, improper lane changes, following too closely, and texting or hand-held phone use.",
-      "source": "49 CFR §383.51(c)"
-    },
-    {
-      "id": "gk-061",
-      "q": "How many consecutive hours off duty must a property-carrying driver take before driving a new shift?",
-      "choices": [
-        "6 hours",
-        "8 hours",
-        "10 hours",
-        "12 hours"
-      ],
-      "answer": 2,
-      "explanation": "A driver may not drive without first taking 10 consecutive hours off duty.",
-      "source": "49 CFR §395.3(a)(1)"
-    },
-    {
-      "id": "gk-062",
-      "q": "A property-carrying driver may not drive after having been on duty 70 hours in a period of:",
-      "choices": [
-        "5 consecutive days",
-        "8 consecutive days",
-        "14 consecutive days",
-        "30 consecutive days"
-      ],
-      "answer": 1,
-      "explanation": "The weekly limit is 60 hours in 7 days, or 70 hours in 8 days if the carrier operates every day of the week.",
-      "source": "49 CFR §395.3(b)"
-    },
-    {
-      "id": "gk-063",
-      "q": "A CDL holder convicted of a traffic law violation (other than parking) must tell their employer within:",
-      "choices": [
-        "10 days",
-        "30 days",
-        "60 days",
-        "90 days"
-      ],
-      "answer": 1,
-      "explanation": "The employer must be notified in writing within 30 days of the conviction.",
-      "source": "49 CFR §383.31(a)"
-    },
-    {
-      "id": "gk-064",
-      "q": "When a CMV is stopped on the road for a reason other than a traffic stop, how many reflective triangles or fusees must be placed?",
-      "choices": [
-        "One",
-        "Two",
-        "Three",
-        "Four"
-      ],
-      "answer": 2,
-      "explanation": "Three bidirectional reflective triangles (or three lighted fusees) are placed as the rule specifies.",
-      "source": "49 CFR §392.22(b)"
-    },
-    {
-      "id": "gk-065",
-      "q": "After a CMV stops on the road in an emergency, the warning devices must be placed within:",
-      "choices": [
-        "2 minutes",
-        "10 minutes",
-        "20 minutes",
-        "30 minutes"
-      ],
-      "answer": 1,
-      "explanation": "Place them as soon as possible, and in any event within 10 minutes. Turn on the hazard flashers right away.",
-      "source": "49 CFR §392.22(a)-(b)"
-    },
-    {
-      "id": "gk-066",
-      "q": "The tiedowns that secure cargo must have an aggregate working load limit of at least:",
-      "choices": [
-        "One-tenth of the cargo weight",
-        "One-quarter of the cargo weight",
-        "One-half of the cargo weight",
-        "Twice the cargo weight"
-      ],
-      "answer": 2,
-      "explanation": "The aggregate working load limit must be at least one-half times the weight of the cargo.",
-      "source": "49 CFR §393.106(d)"
-    },
-    {
-      "id": "gk-067",
-      "q": "A motor carrier must keep a driver vehicle inspection report and its repair certification for:",
-      "choices": [
-        "1 week",
-        "1 month",
-        "3 months",
-        "1 year"
-      ],
-      "answer": 2,
-      "explanation": "Reports and repair certifications are kept for three months from the date the report was prepared.",
-      "source": "49 CFR §396.11(a)(4)"
-    },
-    {
-      "id": "gk-068",
-      "q": "The CDL skills test covers which three areas?",
-      "choices": [
-        "Written, hearing and vision",
-        "Pre-trip inspection, basic vehicle control and on-road driving",
-        "Weighing, loading and fueling",
-        "Backing, parking and fueling"
-      ],
-      "answer": 1,
-      "explanation": "Applicants must show pre-trip inspection skills, basic vehicle control skills and safe on-road driving skills.",
-      "source": "49 CFR §383.113"
-    },
-    {
-      "id": "gk-069",
-      "q": "A commercial learner's permit holder may not take the CDL skills test during the first ___ after the permit is issued.",
-      "choices": [
-        "24 hours",
-        "7 days",
-        "14 days",
-        "30 days"
-      ],
-      "answer": 2,
-      "explanation": "The CLP holder is not eligible for the skills test in the first 14 days after initial issuance.",
-      "source": "49 CFR §383.25(e)"
-    },
-    {
-      "id": "gk-070",
-      "q": "To drive a CMV, a driver must be able to read and speak English well enough to:",
-      "choices": [
-        "Order a meal",
-        "Talk with the public, read highway signs and signals, answer official questions and fill in reports",
-        "Write long essays",
-        "Translate for others"
-      ],
-      "answer": 1,
-      "explanation": "The driver qualification rule sets these English requirements.",
-      "source": "49 CFR §391.11(b)(2)"
-    },
-    {
-      "id": "gk-071",
-      "q": "Which of these is a major offense for a CDL holder?",
-      "choices": [
-        "Parking in a no-parking zone",
-        "Using a CMV to commit a felony",
-        "Forgetting a daily wash",
-        "Burned-out dome light"
-      ],
-      "answer": 1,
-      "explanation": "Using the vehicle to commit a felony is on the list of major offenses, with a minimum 1-year disqualification for a first conviction.",
-      "source": "49 CFR §383.51(b)"
-    },
-    {
-      "id": "gk-072",
-      "q": "Driving a CMV while your CDL is suspended because of earlier CMV violations is:",
-      "choices": [
-        "A major offense",
-        "A parking violation",
-        "Not an offense",
-        "A paperwork error"
-      ],
-      "answer": 0,
-      "explanation": "It appears among the major offenses, with a minimum 1-year disqualification on a first conviction.",
-      "source": "49 CFR §383.51(b)"
-    },
-    {
-      "id": "gk-073",
-      "q": "Driving a CMV without your CDL in your possession is listed as:",
-      "choices": [
-        "A serious traffic violation",
-        "A major offense",
-        "No offense",
-        "A parking violation"
-      ],
-      "answer": 0,
-      "explanation": "It is one of the serious traffic violations in the disqualification table. A driver who proves within 30 days that they held a valid CDL may avoid disqualification.",
-      "source": "49 CFR §383.51(c)"
-    },
-    {
-      "id": "gk-074",
-      "q": "How many driver's licenses may a person who operates a CMV hold at one time?",
-      "choices": [
-        "One",
-        "Two",
-        "Three",
-        "No limit"
-      ],
-      "answer": 0,
-      "explanation": "No person who operates a CMV may have more than one driver's license at any time.",
-      "source": "49 CFR §383.21"
-    },
-    {
-      "id": "gk-075",
-      "q": "A CDL driver who fails to stop at a crossing where a stop is always required faces a first-offense disqualification of at least:",
-      "choices": [
-        "10 days",
-        "60 days",
-        "6 months",
-        "3 years"
-      ],
-      "answer": 1,
-      "explanation": "Railroad-highway crossing offenses carry a minimum 60-day disqualification for a first offense.",
-      "source": "49 CFR §383.51(d)"
-    },
-    {
-      "id": "gk-076",
-      "q": "The manufacturer's rated loaded weight of a single vehicle is called its:",
-      "choices": [
-        "GVWR",
-        "GCWR",
-        "Tare weight",
-        "Axle weight"
-      ],
-      "answer": 0,
-      "explanation": "GVWR is the value specified by the manufacturer as the loaded weight of a single vehicle.",
-      "source": "49 CFR §383.5"
-    },
-    {
-      "id": "gk-077",
-      "q": "Driving while ability or alertness is impaired by illness or fatigue is:",
-      "choices": [
-        "Allowed if you feel fine",
-        "Prohibited when it makes driving unsafe",
-        "Allowed on short trips",
-        "Allowed with the radio on"
-      ],
-      "answer": 1,
-      "explanation": "No driver may drive when ability or alertness is so impaired through fatigue, illness or any other cause as to make driving unsafe.",
-      "source": "49 CFR §392.3"
-    },
-    {
-      "id": "gk-078",
-      "q": "Which endorsements are the only ones allowed on a commercial learner's permit (CLP)?",
-      "choices": [
-        "Hazmat, tank and doubles",
-        "Passenger, school bus and tank vehicle",
-        "Doubles and triples only",
-        "All endorsements"
-      ],
-      "answer": 1,
-      "explanation": "A CLP may carry only the passenger (P), school bus (S) and tank vehicle (N) endorsements.",
-      "source": "49 CFR §383.93(a)(2)"
-    }
-  ]
+ "category": "general",
+ "questions": [
+  {
+   "id": "gk-001",
+   "q": "A combination vehicle has a gross combination weight rating of 26,001 pounds or more, and the towed unit is over 10,000 pounds. Which CDL class does the driver need?",
+   "choices": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "No CDL is needed"
+   ],
+   "answer": 0,
+   "explanation": "Class A covers combination vehicles with a GCWR of 26,001 lbs or more when the towed vehicle exceeds 10,000 lbs GVWR.",
+   "source": "49 CFR §383.91(a)(1)"
+  },
+  {
+   "id": "gk-002",
+   "q": "You drive a single straight truck with a GVWR of 26,001 pounds and tow nothing heavier than 10,000 pounds. What is the minimum CDL class?",
+   "choices": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Class D"
+   ],
+   "answer": 1,
+   "explanation": "A single vehicle at 26,001 lbs GVWR or more (towing 10,000 lbs or less) requires a Class B CDL.",
+   "source": "49 CFR §383.91(a)(2)"
+  },
+  {
+   "id": "gk-003",
+   "q": "Which vehicle can be driven with a Class C CDL?",
+   "choices": [
+    "A tractor-trailer over 26,001 lbs GCWR",
+    "A vehicle under 26,001 lbs designed to carry 16 or more passengers including the driver",
+    "Any single vehicle over 26,001 lbs",
+    "Any vehicle with air brakes"
+   ],
+   "answer": 1,
+   "explanation": "Class C covers vehicles under the Class A/B weight thresholds that carry 16+ passengers (driver included) or placarded hazardous materials.",
+   "source": "49 CFR §383.91(a)(3)"
+  },
+  {
+   "id": "gk-004",
+   "q": "What is the illegal blood alcohol concentration (BAC) threshold for operating a commercial motor vehicle?",
+   "choices": [
+    "0.02%",
+    "0.04%",
+    "0.08%",
+    "0.10%"
+   ],
+   "answer": 1,
+   "explanation": "For CMV operation the federal limit is 0.04% BAC, half the common passenger-vehicle limit. Any detectable alcohol also puts you out of service for 24 hours.",
+   "source": "49 CFR §382.201; §383.51(b)"
+  },
+  {
+   "id": "gk-005",
+   "q": "A first conviction for driving a CMV under the influence of alcohol brings a CDL disqualification of at least:",
+   "choices": [
+    "60 days",
+    "120 days",
+    "1 year",
+    "3 years"
+   ],
+   "answer": 2,
+   "explanation": "A first DUI offense in a CMV disqualifies the CDL for 1 year (3 years if hauling hazmat; a second offense means life).",
+   "source": "49 CFR §383.51(b)"
+  },
+  {
+   "id": "gk-006",
+   "q": "If a CMV driver has any detectable amount of alcohol in their system but is under 0.04% BAC, what happens?",
+   "choices": [
+    "Nothing; under 0.04% is legal",
+    "The driver is placed out of service for 24 hours",
+    "The driver is disqualified for 1 year",
+    "The driver must retake the CDL exam"
+   ],
+   "answer": 1,
+   "explanation": "Any detectable alcohol means a 24-hour out-of-service order, even below the 0.04% illegal limit.",
+   "source": "49 CFR §392.5(a)(2), (c)"
+  },
+  {
+   "id": "gk-007",
+   "q": "Leaving the scene of an accident while operating a CMV is:",
+   "choices": [
+    "A traffic infraction only",
+    "A major offense that disqualifies your CDL for at least 1 year",
+    "Only a problem if someone was hurt",
+    "Grounds for a warning letter"
+   ],
+   "answer": 1,
+   "explanation": "Leaving the scene of an accident is a major disqualifying offense: at least 1 year for a first offense, life for a second.",
+   "source": "49 CFR §383.51(b)"
+  },
+  {
+   "id": "gk-008",
+   "q": "To drive a commercial motor vehicle in interstate commerce, a driver must be at least:",
+   "choices": [
+    "18 years old",
+    "19 years old",
+    "21 years old",
+    "25 years old"
+   ],
+   "answer": 2,
+   "explanation": "Federal rules set 21 as the minimum age for interstate CMV driving. Some states allow intrastate CDLs at 18.",
+   "source": "49 CFR §391.11(b)(1)"
+  },
+  {
+   "id": "gk-009",
+   "q": "A driver may not operate a CMV in interstate commerce unless the driver is:",
+   "choices": [
+    "Medically certified as physically qualified",
+    "A member of a union",
+    "Over 40 years old",
+    "Certified as a mechanic"
+   ],
+   "answer": 0,
+   "explanation": "Drivers subject to the rule must be medically certified as physically qualified to drive a CMV.",
+   "source": "49 CFR §391.41(a)(1)"
+  },
+  {
+   "id": "gk-011",
+   "q": "Texting while driving a commercial motor vehicle is:",
+   "choices": [
+    "Allowed at red lights",
+    "Allowed under 15 mph",
+    "Prohibited by federal law",
+    "Allowed with one hand on the wheel"
+   ],
+   "answer": 2,
+   "explanation": "Federal law bans texting while operating a CMV in interstate commerce, with serious fines for drivers and carriers.",
+   "source": "49 CFR §392.80"
+  },
+  {
+   "id": "gk-012",
+   "q": "Using a hand-held mobile phone while driving a CMV is:",
+   "choices": [
+    "Permitted if you use speakerphone",
+    "Prohibited by federal law",
+    "Permitted for calls under one minute",
+    "Only banned in school zones"
+   ],
+   "answer": 1,
+   "explanation": "A driver may not use a hand-held mobile phone while driving a CMV, except to contact law enforcement or emergency services.",
+   "source": "49 CFR §392.82(a)"
+  },
+  {
+   "id": "gk-013",
+   "q": "Who must wear a seat belt in a CMV?",
+   "choices": [
+    "Only the driver",
+    "Only passengers",
+    "The driver, and the driver must make sure passengers use restraints where required",
+    "Nobody on short trips"
+   ],
+   "answer": 2,
+   "explanation": "Federal rules require CMV drivers to wear seat belts; passengers must also use restraint systems as required.",
+   "source": "49 CFR §392.16"
+  },
+  {
+   "id": "gk-014",
+   "q": "After how many hours of driving must a property-carrying driver take a 30-minute break?",
+   "choices": [
+    "4 hours",
+    "6 hours",
+    "8 hours",
+    "11 hours"
+   ],
+   "answer": 2,
+   "explanation": "A 30-minute break is required after 8 cumulative hours of driving time.",
+   "source": "49 CFR §395.3(a)(3)(ii)"
+  },
+  {
+   "id": "gk-015",
+   "q": "Under the 11-hour rule, a property-carrying driver may drive at most:",
+   "choices": [
+    "10 hours after 8 hours off duty",
+    "11 hours after 10 consecutive hours off duty",
+    "14 hours after 10 hours off duty",
+    "12 hours after 8 hours off duty"
+   ],
+   "answer": 1,
+   "explanation": "A driver may drive a maximum of 11 hours after 10 consecutive hours off duty.",
+   "source": "49 CFR §395.3(a)(1), (a)(3)(i)"
+  },
+  {
+   "id": "gk-016",
+   "q": "The 14-hour rule means a property-carrying driver may not drive beyond:",
+   "choices": [
+    "The 14th hour after coming on duty, even with breaks",
+    "14 total driving hours in a day",
+    "14 hours without sleep",
+    "14:00 (2 PM) local time"
+   ],
+   "answer": 0,
+   "explanation": "Driving is not allowed after the end of the 14th consecutive hour from the start of the duty period, regardless of breaks.",
+   "source": "49 CFR §395.3(a)(2)"
+  },
+  {
+   "id": "gk-017",
+   "q": "Over 8 consecutive days, a property-carrying driver may not drive after being on duty more than:",
+   "choices": [
+    "60 hours",
+    "70 hours",
+    "80 hours",
+    "100 hours"
+   ],
+   "answer": 1,
+   "explanation": "The limit is 70 hours on duty in 8 consecutive days (60 hours in 7 days if the carrier does not operate every day).",
+   "source": "49 CFR §395.3(b)(2)"
+  },
+  {
+   "id": "gk-018",
+   "q": "A driver can reset their 60/70-hour weekly clock by taking:",
+   "choices": [
+    "10 hours off duty",
+    "A 24-hour rest",
+    "34 or more consecutive hours off duty",
+    "Two nights of sleep at home"
+   ],
+   "answer": 2,
+   "explanation": "At least 34 consecutive hours off duty restarts the 7/8-day period.",
+   "source": "49 CFR §395.3(c)"
+  },
+  {
+   "id": "gk-019",
+   "q": "How soon after starting a trip must a driver re-check their cargo and securement devices?",
+   "choices": [
+    "Within the first 25 miles",
+    "Within the first 50 miles",
+    "Within the first 100 miles",
+    "At the first rest area, whenever that is"
+   ],
+   "answer": 1,
+   "explanation": "Cargo and securement must be inspected within the first 50 miles, then at every change of duty status, every 3 hours, or every 150 miles, whichever comes first.",
+   "source": "49 CFR §392.9(b)(2)"
+  },
+  {
+   "id": "gk-020",
+   "q": "The minimum tread groove depth for a tire on the front wheels of a truck or truck tractor is:",
+   "choices": [
+    "1/32 inch",
+    "2/32 inch",
+    "4/32 inch",
+    "6/32 inch"
+   ],
+   "answer": 2,
+   "explanation": "Steer tires need at least 4/32 inch of tread; all other positions need 2/32 inch.",
+   "source": "49 CFR §393.75(b)"
+  },
+  {
+   "id": "gk-021",
+   "q": "A CMV that is not carrying hazardous materials must carry a fire extinguisher rated at least:",
+   "choices": [
+    "2 B:C",
+    "5 B:C",
+    "10 B:C",
+    "20 B:C"
+   ],
+   "answer": 1,
+   "explanation": "Non-hazmat CMVs need an extinguisher rated 5 B:C or more (two extinguishers adding up to that also count); hazmat loads require 10 B:C.",
+   "source": "49 CFR §393.95(a)(1)"
+  },
+  {
+   "id": "gk-022",
+   "q": "When stopped on the shoulder of a divided highway, warning triangles must be placed within 10 minutes at:",
+   "choices": [
+    "10, 100, and 200 feet behind the vehicle",
+    "50 feet in front and behind",
+    "100 feet in front only",
+    "Three points all in front of the vehicle"
+   ],
+   "answer": 0,
+   "explanation": "On a one-way or divided highway: one triangle about 10 feet behind, one about 100 feet behind, and one about 200 feet behind the stopped vehicle.",
+   "source": "49 CFR §392.22(b)(2)(v)"
+  },
+  {
+   "id": "gk-023",
+   "q": "On a two-lane road with traffic in both directions, where do warning triangles go?",
+   "choices": [
+    "All three behind the vehicle",
+    "100 feet ahead, and 10 and 100 feet behind",
+    "Only on the roof",
+    "In the oncoming lane"
+   ],
+   "answer": 1,
+   "explanation": "On an undivided road, place one about 100 feet in front and one about 10 feet and one about 100 feet behind the vehicle, so both directions are warned.",
+   "source": "49 CFR §392.22(b)(1)"
+  },
+  {
+   "id": "gk-024",
+   "q": "At a railroad crossing that requires a stop, the driver must stop no closer than ___ and no farther than ___ from the nearest rail.",
+   "choices": [
+    "5 feet / 25 feet",
+    "10 feet / 40 feet",
+    "15 feet / 50 feet",
+    "20 feet / 60 feet"
+   ],
+   "answer": 2,
+   "explanation": "Required stops must be made within 50 feet of, and no closer than 15 feet to, the nearest rail.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "gk-025",
+   "q": "While crossing railroad tracks, a CMV driver should never:",
+   "choices": [
+    "Look both ways",
+    "Shift gears",
+    "Turn on four-way flashers",
+    "Open the driver window"
+   ],
+   "answer": 1,
+   "explanation": "Never shift gears while crossing tracks; a missed shift can leave you stopped on the rails.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "gk-026",
+   "q": "What is the federal gross vehicle weight limit on interstate highways without a special permit?",
+   "choices": [
+    "60,000 pounds",
+    "70,000 pounds",
+    "80,000 pounds",
+    "100,000 pounds"
+   ],
+   "answer": 2,
+   "explanation": "The federal cap is 80,000 lbs gross weight, subject to axle and bridge-formula limits.",
+   "source": "23 CFR §658.17(b)"
+  },
+  {
+   "id": "gk-027",
+   "q": "Without a special permit, federal law limits a single axle to ___ and a tandem axle to ___.",
+   "choices": [
+    "12,000 / 24,000 lbs",
+    "20,000 / 34,000 lbs",
+    "22,000 / 36,000 lbs",
+    "18,000 / 30,000 lbs"
+   ],
+   "answer": 1,
+   "explanation": "Federal limits: 20,000 lbs on a single axle and 34,000 lbs on a tandem axle, plus the bridge formula.",
+   "source": "23 CFR §658.17(c)-(d)"
+  },
+  {
+   "id": "gk-033",
+   "q": "When rain, snow, ice, fog or smoke reduce visibility or traction, the rules require you to:",
+   "choices": [
+    "Keep your normal speed",
+    "Use extreme caution and reduce speed",
+    "Use cruise control",
+    "Follow closer to see better"
+   ],
+   "answer": 1,
+   "explanation": "Extreme caution must be used when hazardous conditions affect visibility or traction, and speed must be reduced.",
+   "source": "49 CFR §392.14"
+  },
+  {
+   "id": "gk-036",
+   "q": "Before backing a large vehicle, the safest practice is to:",
+   "choices": [
+    "Sound the horn twice",
+    "Get out and look (GOAL)",
+    "Back fast to finish quickly",
+    "Rely only on the mirrors"
+   ],
+   "answer": 1,
+   "explanation": "Get out and look at the area before and during backing whenever possible; use a helper when you can.",
+   "source": "General safe-driving practice (backing is a topic in 49 CFR Part 380, App. A). Not a regulation."
+  },
+  {
+   "id": "gk-038",
+   "q": "If your vehicle starts to skid, the first thing to do is:",
+   "choices": [
+    "Brake as hard as possible",
+    "Stop braking and steering inputs that caused the skid, then steer where you want to go",
+    "Accelerate out of it",
+    "Turn off the engine"
+   ],
+   "answer": 1,
+   "explanation": "Release the cause (braking or acceleration) and steer in the direction you want the vehicle to go.",
+   "source": "General safe-driving practice (skid control is a topic in 49 CFR Part 380, App. A). Not a regulation."
+  },
+  {
+   "id": "gk-039",
+   "q": "A driver completes a driver's vehicle inspection report (DVIR):",
+   "choices": [
+    "Only after a breakdown",
+    "At the end of each day's work on the vehicle",
+    "Once a week",
+    "Only when told by a mechanic"
+   ],
+   "answer": 1,
+   "explanation": "Drivers must prepare a written report on the vehicle's condition at the completion of each day's work.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "gk-051",
+   "q": "A driver who takes medicine that causes drowsiness should:",
+   "choices": [
+    "Drive only at night",
+    "Check the label and ask a doctor; do not drive if it impairs you",
+    "Double the caffeine",
+    "Ignore it if prescribed"
+   ],
+   "answer": 1,
+   "explanation": "Many prescription and over-the-counter drugs impair driving; a driver must not drive while using a substance that harms alertness.",
+   "source": "49 CFR §392.4(a)"
+  },
+  {
+   "id": "gk-052",
+   "q": "After an accident involving a CMV, alcohol testing is required when:",
+   "choices": [
+    "There is a fatality, or certain citations with injury or tow-away damage",
+    "Only at the driver's request",
+    "Never; testing is voluntary",
+    "Only for hazmat carriers"
+   ],
+   "answer": 0,
+   "explanation": "Federal rules require post-accident testing after a fatality, or when a citation is issued together with injury or disabling damage.",
+   "source": "49 CFR §382.303(a)"
+  },
+  {
+   "id": "gk-053",
+   "q": "Refusing a required alcohol or drug test as a CDL driver is treated as:",
+   "choices": [
+    "A private choice with no penalty",
+    "The same as a positive test, with disqualification",
+    "A small fine only",
+    "Grounds for a warning"
+   ],
+   "answer": 1,
+   "explanation": "Refusing a required test equals a positive result under the rules, with the same consequences.",
+   "source": "49 CFR §382.211; §383.51(b)"
+  },
+  {
+   "id": "gk-054",
+   "q": "A pre-trip inspection should be done:",
+   "choices": [
+    "Once a month",
+    "Every time before driving, and you review the last inspection report",
+    "Only mechanics do it",
+    "Only after repairs"
+   ],
+   "answer": 1,
+   "explanation": "Before driving, the driver must be satisfied the vehicle is safe and review the last driver vehicle inspection report.",
+   "source": "49 CFR §396.13"
+  },
+  {
+   "id": "gk-055",
+   "q": "During a roadside inspection, an out-of-service order means:",
+   "choices": [
+    "Drive home slowly",
+    "The vehicle or driver may not operate until the problem is fixed",
+    "A 10-minute stop",
+    "A fine only"
+   ],
+   "answer": 1,
+   "explanation": "Out-of-service means no driving until the cited condition is corrected; violating it brings heavy penalties.",
+   "source": "49 CFR §395.13"
+  },
+  {
+   "id": "gk-059",
+   "q": "If a driver is convicted of two serious traffic violations in 3 years in a CMV, the CDL disqualification is at least:",
+   "choices": [
+    "30 days",
+    "60 days",
+    "120 days",
+    "1 year"
+   ],
+   "answer": 1,
+   "explanation": "Two serious violations in 3 years bring at least a 60-day disqualification; three bring at least 120 days.",
+   "source": "49 CFR §383.51(c)"
+  },
+  {
+   "id": "gk-060",
+   "q": "Which of these is a 'serious traffic violation' for CDL purposes?",
+   "choices": [
+    "A broken tail light",
+    "Excessive speeding (15 mph or more over the limit)",
+    "An expired parking meter",
+    "A cracked windshield"
+   ],
+   "answer": 1,
+   "explanation": "Serious violations include excessive speeding, reckless driving, improper lane changes, following too closely, and texting or hand-held phone use.",
+   "source": "49 CFR §383.51(c)"
+  },
+  {
+   "id": "gk-061",
+   "q": "How many consecutive hours off duty must a property-carrying driver take before driving a new shift?",
+   "choices": [
+    "6 hours",
+    "8 hours",
+    "10 hours",
+    "12 hours"
+   ],
+   "answer": 2,
+   "explanation": "A driver may not drive without first taking 10 consecutive hours off duty.",
+   "source": "49 CFR §395.3(a)(1)"
+  },
+  {
+   "id": "gk-062",
+   "q": "A property-carrying driver may not drive after having been on duty 70 hours in a period of:",
+   "choices": [
+    "5 consecutive days",
+    "8 consecutive days",
+    "14 consecutive days",
+    "30 consecutive days"
+   ],
+   "answer": 1,
+   "explanation": "The weekly limit is 60 hours in 7 days, or 70 hours in 8 days if the carrier operates every day of the week.",
+   "source": "49 CFR §395.3(b)"
+  },
+  {
+   "id": "gk-063",
+   "q": "A CDL holder convicted of a traffic law violation (other than parking) must tell their employer within:",
+   "choices": [
+    "10 days",
+    "30 days",
+    "60 days",
+    "90 days"
+   ],
+   "answer": 1,
+   "explanation": "The employer must be notified in writing within 30 days of the conviction.",
+   "source": "49 CFR §383.31(a)"
+  },
+  {
+   "id": "gk-064",
+   "q": "When a CMV is stopped on the road for a reason other than a traffic stop, how many reflective triangles or fusees must be placed?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 2,
+   "explanation": "Three bidirectional reflective triangles (or three lighted fusees) are placed as the rule specifies.",
+   "source": "49 CFR §392.22(b)"
+  },
+  {
+   "id": "gk-065",
+   "q": "After a CMV stops on the road in an emergency, the warning devices must be placed within:",
+   "choices": [
+    "2 minutes",
+    "10 minutes",
+    "20 minutes",
+    "30 minutes"
+   ],
+   "answer": 1,
+   "explanation": "Place them as soon as possible, and in any event within 10 minutes. Turn on the hazard flashers right away.",
+   "source": "49 CFR §392.22(a)-(b)"
+  },
+  {
+   "id": "gk-066",
+   "q": "The tiedowns that secure cargo must have an aggregate working load limit of at least:",
+   "choices": [
+    "One-tenth of the cargo weight",
+    "One-quarter of the cargo weight",
+    "One-half of the cargo weight",
+    "Twice the cargo weight"
+   ],
+   "answer": 2,
+   "explanation": "The aggregate working load limit must be at least one-half times the weight of the cargo.",
+   "source": "49 CFR §393.106(d)"
+  },
+  {
+   "id": "gk-067",
+   "q": "A motor carrier must keep a driver vehicle inspection report and its repair certification for:",
+   "choices": [
+    "1 week",
+    "1 month",
+    "3 months",
+    "1 year"
+   ],
+   "answer": 2,
+   "explanation": "Reports and repair certifications are kept for three months from the date the report was prepared.",
+   "source": "49 CFR §396.11(a)(4)"
+  },
+  {
+   "id": "gk-068",
+   "q": "The CDL skills test covers which three areas?",
+   "choices": [
+    "Written, hearing and vision",
+    "Pre-trip inspection, basic vehicle control and on-road driving",
+    "Weighing, loading and fueling",
+    "Backing, parking and fueling"
+   ],
+   "answer": 1,
+   "explanation": "Applicants must show pre-trip inspection skills, basic vehicle control skills and safe on-road driving skills.",
+   "source": "49 CFR §383.113"
+  },
+  {
+   "id": "gk-069",
+   "q": "A commercial learner's permit holder may not take the CDL skills test during the first ___ after the permit is issued.",
+   "choices": [
+    "24 hours",
+    "7 days",
+    "14 days",
+    "30 days"
+   ],
+   "answer": 2,
+   "explanation": "The CLP holder is not eligible for the skills test in the first 14 days after initial issuance.",
+   "source": "49 CFR §383.25(e)"
+  },
+  {
+   "id": "gk-070",
+   "q": "To drive a CMV, a driver must be able to read and speak English well enough to:",
+   "choices": [
+    "Order a meal",
+    "Talk with the public, read highway signs and signals, answer official questions and fill in reports",
+    "Write long essays",
+    "Translate for others"
+   ],
+   "answer": 1,
+   "explanation": "The driver qualification rule sets these English requirements.",
+   "source": "49 CFR §391.11(b)(2)"
+  },
+  {
+   "id": "gk-071",
+   "q": "Which of these is a major offense for a CDL holder?",
+   "choices": [
+    "Parking in a no-parking zone",
+    "Using a CMV to commit a felony",
+    "Forgetting a daily wash",
+    "Burned-out dome light"
+   ],
+   "answer": 1,
+   "explanation": "Using the vehicle to commit a felony is on the list of major offenses, with a minimum 1-year disqualification for a first conviction.",
+   "source": "49 CFR §383.51(b)"
+  },
+  {
+   "id": "gk-072",
+   "q": "Driving a CMV while your CDL is suspended because of earlier CMV violations is:",
+   "choices": [
+    "A major offense",
+    "A parking violation",
+    "Not an offense",
+    "A paperwork error"
+   ],
+   "answer": 0,
+   "explanation": "It appears among the major offenses, with a minimum 1-year disqualification on a first conviction.",
+   "source": "49 CFR §383.51(b)"
+  },
+  {
+   "id": "gk-073",
+   "q": "Driving a CMV without your CDL in your possession is listed as:",
+   "choices": [
+    "A serious traffic violation",
+    "A major offense",
+    "No offense",
+    "A parking violation"
+   ],
+   "answer": 0,
+   "explanation": "It is one of the serious traffic violations in the disqualification table. A driver who proves within 30 days that they held a valid CDL may avoid disqualification.",
+   "source": "49 CFR §383.51(c)"
+  },
+  {
+   "id": "gk-074",
+   "q": "How many driver's licenses may a person who operates a CMV hold at one time?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "No limit"
+   ],
+   "answer": 0,
+   "explanation": "No person who operates a CMV may have more than one driver's license at any time.",
+   "source": "49 CFR §383.21"
+  },
+  {
+   "id": "gk-075",
+   "q": "A CDL driver who fails to stop at a crossing where a stop is always required faces a first-offense disqualification of at least:",
+   "choices": [
+    "10 days",
+    "60 days",
+    "6 months",
+    "3 years"
+   ],
+   "answer": 1,
+   "explanation": "Railroad-highway crossing offenses carry a minimum 60-day disqualification for a first offense.",
+   "source": "49 CFR §383.51(d)"
+  },
+  {
+   "id": "gk-076",
+   "q": "The manufacturer's rated loaded weight of a single vehicle is called its:",
+   "choices": [
+    "GVWR",
+    "GCWR",
+    "Tare weight",
+    "Axle weight"
+   ],
+   "answer": 0,
+   "explanation": "GVWR is the value specified by the manufacturer as the loaded weight of a single vehicle.",
+   "source": "49 CFR §383.5"
+  },
+  {
+   "id": "gk-077",
+   "q": "Driving while ability or alertness is impaired by illness or fatigue is:",
+   "choices": [
+    "Allowed if you feel fine",
+    "Prohibited when it makes driving unsafe",
+    "Allowed on short trips",
+    "Allowed with the radio on"
+   ],
+   "answer": 1,
+   "explanation": "No driver may drive when ability or alertness is so impaired through fatigue, illness or any other cause as to make driving unsafe.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-078",
+   "q": "Which endorsements are the only ones allowed on a commercial learner's permit (CLP)?",
+   "choices": [
+    "Hazmat, tank and doubles",
+    "Passenger, school bus and tank vehicle",
+    "Doubles and triples only",
+    "All endorsements"
+   ],
+   "answer": 1,
+   "explanation": "A CLP may carry only the passenger (P), school bus (S) and tank vehicle (N) endorsements.",
+   "source": "49 CFR §383.93(a)(2)"
+  },
+  {
+   "id": "gk-130",
+   "q": "Within how many hours before going on duty or operating a CMV is a driver forbidden to use alcohol?",
+   "choices": [
+    "2 hours",
+    "4 hours",
+    "8 hours",
+    "12 hours"
+   ],
+   "answer": 1,
+   "explanation": "No driver may use alcohol, or be under the influence, within 4 hours before going on duty or operating or having physical control of a CMV.",
+   "source": "49 CFR §392.5(a)(1)"
+  },
+  {
+   "id": "gk-131",
+   "q": "A driver is on duty. Which of these is prohibited under the alcohol rule?",
+   "choices": [
+    "Possessing beer that is not part of a shipment",
+    "Having a cup of coffee",
+    "Carrying a first aid kit",
+    "Carrying a spare tire"
+   ],
+   "answer": 0,
+   "explanation": "A driver may not possess beer, wine of 0.5 percent alcohol or more, or distilled spirits while on duty, unless manifested as part of a shipment or possessed by bus passengers.",
+   "source": "49 CFR §392.5(a)(3)"
+  },
+  {
+   "id": "gk-132",
+   "q": "A driver is found to be in violation of the alcohol prohibition in §392.5. For how long is the driver placed out of service?",
+   "choices": [
+    "1 hour",
+    "8 hours",
+    "24 hours",
+    "7 days"
+   ],
+   "answer": 2,
+   "explanation": "A driver in violation is placed out of service immediately for 24 hours.",
+   "source": "49 CFR §392.5(c)"
+  },
+  {
+   "id": "gk-133",
+   "q": "Which statement about using alcohol while performing safety-sensitive functions is correct?",
+   "choices": [
+    "No driver shall use alcohol while performing safety-sensitive functions",
+    "One drink is allowed",
+    "It is allowed on breaks",
+    "It is allowed if the load is empty"
+   ],
+   "answer": 0,
+   "explanation": "On-duty alcohol use is prohibited, and an employer who knows must not let the driver continue.",
+   "source": "49 CFR §382.205"
+  },
+  {
+   "id": "gk-134",
+   "q": "A driver is tested and has an alcohol concentration of 0.02 to less than 0.04. What must happen?",
+   "choices": [
+    "The driver continues as normal",
+    "The driver may not perform safety-sensitive functions until the next regularly scheduled duty period, but not less than 24 hours after the test",
+    "The driver is disqualified for life",
+    "The driver loses the CDL for one year"
+   ],
+   "answer": 1,
+   "explanation": "An alcohol level of 0.02 to 0.039 removes the driver from duty for at least 24 hours after the test, though the employer may not take further action under this part based solely on that result.",
+   "source": "49 CFR §382.505(a)"
+  },
+  {
+   "id": "gk-135",
+   "q": "Which drugs are a driver never allowed to use on duty, even with no medical prescription?",
+   "choices": [
+    "Any Schedule I substance, such as heroin",
+    "Cough drops",
+    "Vitamins",
+    "Caffeine"
+   ],
+   "answer": 0,
+   "explanation": "Schedule I substances in 21 CFR 1308.11 are always prohibited for drivers who perform safety-sensitive functions.",
+   "source": "49 CFR §382.213(a)"
+  },
+  {
+   "id": "gk-136",
+   "q": "A driver may use a non-Schedule I controlled substance only when what is true?",
+   "choices": [
+    "It is prescribed by a licensed medical practitioner who knows the driver's history and advised that it will not adversely affect safe driving",
+    "A friend recommended it",
+    "It was bought online without a prescription",
+    "The driver feels fine"
+   ],
+   "answer": 0,
+   "explanation": "The practitioner must be familiar with the driver's medical history and have advised the driver that the substance will not adversely affect the ability to operate a CMV safely.",
+   "source": "49 CFR §382.213(b)"
+  },
+  {
+   "id": "gk-137",
+   "q": "Under the drug rule for drivers, which substances are prohibited when a driver is on duty?",
+   "choices": [
+    "Schedule I drugs, amphetamines, narcotics, and any other substance that makes the driver incapable of driving safely",
+    "Only illegal street drugs",
+    "Only alcohol",
+    "Only energy drinks"
+   ],
+   "answer": 0,
+   "explanation": "Possession, influence or use of these substances is banned. Medical use under instructions of a practitioner who advised it will not affect driving is an exception for items 2 to 4.",
+   "source": "49 CFR §392.4(a)"
+  },
+  {
+   "id": "gk-138",
+   "q": "An employer may require a driver to do what regarding prescribed medicines?",
+   "choices": [
+    "Inform the employer of any therapeutic drug use",
+    "Pay for them",
+    "Stop all medication",
+    "Stop driving for a year"
+   ],
+   "answer": 0,
+   "explanation": "The rule allows an employer to require drivers to report therapeutic drug use.",
+   "source": "49 CFR §382.213(d)"
+  },
+  {
+   "id": "gk-139",
+   "q": "When must a driver take a controlled substances test before first performing safety-sensitive functions for an employer?",
+   "choices": [
+    "Before the driver is first used, as a condition of being used (pre-employment test)",
+    "After 6 months",
+    "Only after an accident",
+    "Only if suspected"
+   ],
+   "answer": 0,
+   "explanation": "The employer must receive a verified negative test result before the driver first performs safety-sensitive work, unless an exception applies.",
+   "source": "49 CFR §382.301(a)"
+  },
+  {
+   "id": "gk-140",
+   "q": "On what must a reasonable suspicion test for alcohol or drugs be based?",
+   "choices": [
+    "Specific, contemporaneous, articulable observations of the driver's appearance, behavior, speech or body odor",
+    "A rumor",
+    "A coworker's guess",
+    "A random coin toss"
+   ],
+   "answer": 0,
+   "explanation": "The observations must be specific and made at the time, by a supervisor or company official trained in the signs of misuse.",
+   "source": "49 CFR §382.307(a)"
+  },
+  {
+   "id": "gk-141",
+   "q": "Who may NOT conduct the alcohol test for a reasonable suspicion determination?",
+   "choices": [
+    "The person who determined that reasonable suspicion existed",
+    "A trained technician",
+    "A qualified breath alcohol technician",
+    "A certified collector"
+   ],
+   "answer": 0,
+   "explanation": "The supervisor who made the reasonable suspicion determination must not administer the alcohol test.",
+   "source": "49 CFR §382.307(c)"
+  },
+  {
+   "id": "gk-142",
+   "q": "A written record of the observations leading to a reasonable suspicion test must be made within how long of the observed behavior, or before test results are released, whichever is earlier?",
+   "choices": [
+    "1 hour",
+    "24 hours",
+    "7 days",
+    "30 days"
+   ],
+   "answer": 1,
+   "explanation": "The record must be signed by the supervisor or company official who made the observations.",
+   "source": "49 CFR §382.307(f)"
+  },
+  {
+   "id": "gk-143",
+   "q": "If a reasonable suspicion alcohol test is not given within how many hours, must the employer keep a record of why?",
+   "choices": [
+    "2 hours",
+    "8 hours",
+    "12 hours",
+    "24 hours"
+   ],
+   "answer": 0,
+   "explanation": "If not tested within 2 hours the employer records the reason. After 8 hours the employer stops attempting the test.",
+   "source": "49 CFR §382.307(e)(1)"
+  },
+  {
+   "id": "gk-144",
+   "q": "A driver is suspected of alcohol impairment but no test is done. When may the driver return to duty?",
+   "choices": [
+    "After the driver tests below 0.02, or after 24 hours have passed",
+    "After one hour",
+    "After one cup of coffee",
+    "Immediately"
+   ],
+   "answer": 0,
+   "explanation": "An impaired driver cannot perform safety-sensitive functions until a test shows less than 0.02 or 24 hours have elapsed.",
+   "source": "49 CFR §382.307(e)(2)"
+  },
+  {
+   "id": "gk-145",
+   "q": "After a CMV accident, an employer must test the driver for alcohol if the driver gets a citation for a moving violation within how many hours?",
+   "choices": [
+    "2 hours",
+    "8 hours",
+    "24 hours",
+    "32 hours"
+   ],
+   "answer": 1,
+   "explanation": "For alcohol, the citation must come within 8 hours. For controlled substances the window is 32 hours.",
+   "source": "49 CFR §382.303(a)(2)"
+  },
+  {
+   "id": "gk-146",
+   "q": "After a CMV accident with injury or disabling damage, a controlled substances test is required if the driver is cited within how many hours?",
+   "choices": [
+    "8 hours",
+    "16 hours",
+    "32 hours",
+    "48 hours"
+   ],
+   "answer": 2,
+   "explanation": "The controlled substances citation window is 32 hours, longer than the 8 hours for alcohol.",
+   "source": "49 CFR §382.303(b)(2)"
+  },
+  {
+   "id": "gk-147",
+   "q": "What is the minimum annual random testing rate for controlled substances stated in the federal rule?",
+   "choices": [
+    "10 percent of driver positions",
+    "25 percent",
+    "50 percent of the average number of driver positions",
+    "100 percent"
+   ],
+   "answer": 2,
+   "explanation": "The rule sets a minimum of 50 percent for drugs and 10 percent for alcohol, and the FMCSA Administrator may change them based on industry violation rates.",
+   "source": "49 CFR §382.305(b)(2)"
+  },
+  {
+   "id": "gk-148",
+   "q": "A driver tests positive, or adulterates or substitutes a specimen, in a controlled substances test. What follows?",
+   "choices": [
+    "The driver may not report for duty or perform safety-sensitive functions",
+    "Nothing happens",
+    "A warning only",
+    "The driver switches routes"
+   ],
+   "answer": 0,
+   "explanation": "A positive, adulterated or substituted result bars the driver from safety-sensitive functions, and the employer must not permit them.",
+   "source": "49 CFR §382.215"
+  },
+  {
+   "id": "gk-149",
+   "q": "Which refusals count as a refusal to test under the rule?",
+   "choices": [
+    "Refusing pre-employment, post-accident, random, reasonable suspicion, return-to-duty or follow-up tests",
+    "Only random tests",
+    "Only post-accident tests",
+    "Only follow-up tests"
+   ],
+   "answer": 0,
+   "explanation": "The rule lists all of these test types. A driver who refuses may not perform safety-sensitive functions.",
+   "source": "49 CFR §382.211"
+  },
+  {
+   "id": "gk-150",
+   "q": "In general, a driver must have been medically examined and certified within the preceding how many months?",
+   "choices": [
+    "6 months",
+    "12 months",
+    "24 months",
+    "60 months"
+   ],
+   "answer": 2,
+   "explanation": "The standard medical certificate period is up to 24 months. Shorter periods apply to some conditions.",
+   "source": "49 CFR §391.45(b)"
+  },
+  {
+   "id": "gk-151",
+   "q": "A driver with insulin-treated diabetes who has a medical examiner's certificate under the §391.46 standards must be examined and certified within how many months?",
+   "choices": [
+    "3 months",
+    "12 months",
+    "24 months",
+    "36 months"
+   ],
+   "answer": 1,
+   "explanation": "The rule requires a medical examination within the preceding 12 months for such drivers.",
+   "source": "49 CFR §391.45(e)"
+  },
+  {
+   "id": "gk-152",
+   "q": "What is the minimum distant visual acuity required of a CMV driver, with or without corrective lenses, in each eye?",
+   "choices": [
+    "20/20",
+    "20/30",
+    "20/40",
+    "20/100"
+   ],
+   "answer": 2,
+   "explanation": "The standard is at least 20/40 Snellen in each eye and in both eyes together, with or without correction.",
+   "source": "49 CFR §391.41(b)(10)(i)"
+  },
+  {
+   "id": "gk-153",
+   "q": "What horizontal field of vision, in each eye, is required for a CMV driver?",
+   "choices": [
+    "At least 70 degrees",
+    "At least 20 degrees",
+    "At least 180 degrees",
+    "No requirement"
+   ],
+   "answer": 0,
+   "explanation": "The rule requires at least 70 degrees in the horizontal meridian in each eye, and the ability to recognize red, green and amber.",
+   "source": "49 CFR §391.41(b)(10)(i)"
+  },
+  {
+   "id": "gk-154",
+   "q": "To meet the hearing standard, a driver must first perceive a forced whispered voice in the better ear at not less than what distance, with or without a hearing aid?",
+   "choices": [
+    "1 foot",
+    "5 feet",
+    "20 feet",
+    "50 feet"
+   ],
+   "answer": 1,
+   "explanation": "If tested with an audiometer, the average loss in the better ear must not exceed 40 dB at 500, 1,000 and 2,000 Hz.",
+   "source": "49 CFR §391.41(b)(11)"
+  },
+  {
+   "id": "gk-155",
+   "q": "Which condition does the medical standard say a driver must NOT have?",
+   "choices": [
+    "A current clinical diagnosis of alcoholism",
+    "A cold",
+    "A broken fingernail",
+    "A sunburn"
+   ],
+   "answer": 0,
+   "explanation": "The standard also excludes epilepsy or any condition likely to cause loss of consciousness or loss of ability to control a CMV.",
+   "source": "49 CFR §391.41(b)(13)"
+  },
+  {
+   "id": "gk-156",
+   "q": "Which of these is covered by the medical standard for a CMV driver, if it is likely to interfere with safe driving?",
+   "choices": [
+    "High blood pressure, respiratory dysfunction or a psychiatric disorder",
+    "Preferred music",
+    "Eye color",
+    "A favorite seat"
+   ],
+   "answer": 0,
+   "explanation": "The standard lists conditions that interfere with driving ability, including cardiovascular, respiratory, blood pressure and mental conditions.",
+   "source": "49 CFR §391.41(b)(5), (6), (9)"
+  },
+  {
+   "id": "gk-157",
+   "q": "If a federal rule and a state or local law on CMV operation conflict, which applies when the federal rule sets a higher standard of care?",
+   "choices": [
+    "The federal FMCSA regulation",
+    "The local law",
+    "Whichever is cheaper",
+    "Neither"
+   ],
+   "answer": 0,
+   "explanation": "CMVs must follow the laws of the jurisdiction they operate in, but an FMCSA regulation with a higher standard of care prevails.",
+   "source": "49 CFR §392.2"
+  },
+  {
+   "id": "gk-158",
+   "q": "May a motor carrier schedule a run that requires driving faster than the posted speed limits?",
+   "choices": [
+    "No, schedules must not require speeds above the limits",
+    "Yes, if the load is urgent",
+    "Yes, at night",
+    "Yes, on interstates"
+   ],
+   "answer": 0,
+   "explanation": "No carrier may schedule a run, or permit or require operation, that would need speeds greater than those prescribed.",
+   "source": "49 CFR §392.6"
+  },
+  {
+   "id": "gk-159",
+   "q": "Before driving, the driver must be satisfied that which of these are in good working order?",
+   "choices": [
+    "Service brakes, parking brake, steering, lights, tires, horn, wipers, mirrors and coupling devices",
+    "Only the radio",
+    "Only the paint",
+    "Only the seat cover"
+   ],
+   "answer": 0,
+   "explanation": "The list also includes reflectors, so every required safety part must be checked.",
+   "source": "49 CFR §392.7(a)"
+  },
+  {
+   "id": "gk-160",
+   "q": "Which cargo condition is NOT allowed when operating a CMV?",
+   "choices": [
+    "Cargo that obscures the driver's view ahead or to the sides",
+    "Cargo properly distributed",
+    "Doors secured",
+    "Tarps secured"
+   ],
+   "answer": 0,
+   "explanation": "Cargo must not obscure the view, interfere with arms or legs, block access to emergency equipment, or block exits.",
+   "source": "49 CFR §392.9(a)(3)"
+  },
+  {
+   "id": "gk-161",
+   "q": "On a property-carrying CMV with seat belts installed for other occupants, what must the driver ensure?",
+   "choices": [
+    "All other occupants are properly restrained",
+    "Passengers may ride in the cargo area",
+    "Passengers may stand",
+    "No one rides"
+   ],
+   "answer": 0,
+   "explanation": "Drivers must not operate such a vehicle unless every other occupant uses the installed seat belts.",
+   "source": "49 CFR §392.16(b)"
+  },
+  {
+   "id": "gk-162",
+   "q": "When a CMV is stopped on the road or shoulder for any cause other than a necessary traffic stop, what is the first action?",
+   "choices": [
+    "Activate the hazard warning flashers immediately",
+    "Sound the horn",
+    "Leave the vehicle",
+    "Call dispatch"
+   ],
+   "answer": 0,
+   "explanation": "The driver must immediately turn on the hazard flashers and keep them on until the warning devices are in place.",
+   "source": "49 CFR §392.22(a)"
+  },
+  {
+   "id": "gk-163",
+   "q": "If a CMV stops within 500 feet of a curve, hill crest or other obstruction to view, where is the warning device placed in the direction of the obstruction?",
+   "choices": [
+    "10 feet from the vehicle",
+    "100 to 500 feet from the vehicle",
+    "1,000 feet from the vehicle",
+    "At the next exit"
+   ],
+   "answer": 1,
+   "explanation": "The warning is set so oncoming drivers see it in time, 100 to 500 feet away toward the obstruction.",
+   "source": "49 CFR §392.22(b)(2)(iv)"
+  },
+  {
+   "id": "gk-164",
+   "q": "Warning devices are NOT required when stopped within a business or residential district of a municipality except when?",
+   "choices": [
+    "Lighted lamps are required and street lighting is insufficient to make the CMV clearly visible at 500 feet",
+    "The vehicle is empty",
+    "It is Sunday",
+    "The driver is tired"
+   ],
+   "answer": 0,
+   "explanation": "Within a city district the devices are generally not needed, unless it is dark enough that lamps are required and lighting is too weak.",
+   "source": "49 CFR §392.22(b)(2)(iii)"
+  },
+  {
+   "id": "gk-165",
+   "q": "When may a driver fuel a CMV with the engine running?",
+   "choices": [
+    "Only when it is necessary to run the engine to fuel the vehicle",
+    "Always",
+    "Never in any case",
+    "Only at night"
+   ],
+   "answer": 0,
+   "explanation": "The engine must normally be off during fueling. The nozzle must stay in contact with the fuel intake the entire time.",
+   "source": "49 CFR §392.50(a)"
+  },
+  {
+   "id": "gk-166",
+   "q": "During fueling, the nozzle of the fuel hose must be doing what?",
+   "choices": [
+    "Continuously in contact with the intake pipe of the tank",
+    "Held a foot away",
+    "Set on the ground",
+    "Wrapped in cloth"
+   ],
+   "answer": 0,
+   "explanation": "Constant contact helps prevent static sparks. Smoking and open flames are not allowed near a CMV being fueled.",
+   "source": "49 CFR §392.50(c)"
+  },
+  {
+   "id": "gk-167",
+   "q": "What is the maximum aggregate gross weight of all materials of trade on a motor vehicle?",
+   "choices": [
+    "100 pounds",
+    "200 pounds",
+    "440 pounds",
+    "1,000 pounds"
+   ],
+   "answer": 2,
+   "explanation": "The limit is 200 kg (440 lb). Gasoline in materials of trade is limited to 8 gallons, and diesel packages to 119 gallons.",
+   "source": "49 CFR §392.51(a)"
+  },
+  {
+   "id": "gk-168",
+   "q": "Who may ride in a CMV other than a bus?",
+   "choices": [
+    "Only persons authorized in writing by the motor carrier, plus certain exceptions such as emergency aid",
+    "Anyone",
+    "Only children",
+    "Only friends"
+   ],
+   "answer": 0,
+   "explanation": "Exceptions include employees assigned to the vehicle, persons aided in an emergency, and a livestock attendant.",
+   "source": "49 CFR §392.60(a)"
+  },
+  {
+   "id": "gk-169",
+   "q": "Which statement about towing or pushing a bus with passengers aboard is correct?",
+   "choices": [
+    "A disabled bus with passengers aboard must not be towed or pushed, except where the hazard would be greater",
+    "It is routine",
+    "It is allowed at any speed",
+    "It is allowed on highways"
+   ],
+   "answer": 0,
+   "explanation": "The rule has a narrow exception where observing it would increase the hazard to passengers.",
+   "source": "49 CFR §392.63"
+  },
+  {
+   "id": "gk-170",
+   "q": "For the texting ban, driving includes which situation?",
+   "choices": [
+    "Being temporarily stationary because of traffic or a signal with the motor running",
+    "Only moving at highway speed",
+    "Only parked with the motor off",
+    "Only on interstates"
+   ],
+   "answer": 0,
+   "explanation": "Texting is allowed only when necessary to communicate with law enforcement or emergency services.",
+   "source": "49 CFR §392.80(c)"
+  },
+  {
+   "id": "gk-171",
+   "q": "Which standard applies to a driver who uses a hand-held phone while driving a CMV?",
+   "choices": [
+    "It is prohibited, except to communicate with law enforcement or emergency services",
+    "It is allowed on empty roads",
+    "It is allowed on speaker only",
+    "It is allowed when parked on the road"
+   ],
+   "answer": 0,
+   "explanation": "Carriers also may not allow or require drivers to use a hand-held phone while driving.",
+   "source": "49 CFR §392.82"
+  },
+  {
+   "id": "gk-172",
+   "q": "On a bus, where must all standees be?",
+   "choices": [
+    "Rearward of the standee line or other prescribed means",
+    "Anywhere",
+    "Beside the driver",
+    "On the steps"
+   ],
+   "answer": 0,
+   "explanation": "Aisle seats must also meet §393.91, and baggage must be stowed so exits stay clear.",
+   "source": "49 CFR §392.62(a)"
+  },
+  {
+   "id": "gk-173",
+   "q": "Lamps and reflective devices must not be obscured by what?",
+   "choices": [
+    "The tailboard, any part of the load or its covering, dirt or added equipment",
+    "Clean glass",
+    "The sun",
+    "Only road signs"
+   ],
+   "answer": 0,
+   "explanation": "Required lamps and reflective devices must stay visible. Only conspicuity on trailer front end protection may be covered by the load.",
+   "source": "49 CFR §392.33(a)"
+  },
+  {
+   "id": "gk-101",
+   "q": "A property-carrying driver meets adverse driving conditions that could not be known beforehand and cannot safely finish the run. How many extra hours may the driver drive beyond the normal limit?",
+   "choices": [
+    "1 hour",
+    "2 hours",
+    "4 hours",
+    "No extra time"
+   ],
+   "answer": 1,
+   "explanation": "Adverse conditions such as snow, ice, sleet, fog or unusual traffic that were not known at dispatch allow up to two additional hours to finish the run or reach a safe place.",
+   "source": "49 CFR §395.1(b)(1)"
+  },
+  {
+   "id": "gk-102",
+   "q": "Which of these counts as adverse driving conditions under the hours-of-service rule?",
+   "choices": [
+    "Snow, ice, sleet, fog or unusual road or traffic conditions not known when the driver started",
+    "A driver feeling bored",
+    "A late dispatch only",
+    "Normal rush hour that was known in advance"
+   ],
+   "answer": 0,
+   "explanation": "The conditions must not have been known, or reasonably knowable, before the duty day or driving period began.",
+   "source": "49 CFR §395.2"
+  },
+  {
+   "id": "gk-103",
+   "q": "In an emergency, a driver may complete the run without violating hours-of-service rules if what is true?",
+   "choices": [
+    "The run could reasonably have been completed absent the emergency",
+    "The driver feels fine",
+    "The load is valuable",
+    "The carrier approves by text"
+   ],
+   "answer": 0,
+   "explanation": "The emergency exception applies only to runs that could reasonably have been finished without the emergency.",
+   "source": "49 CFR §395.1(b)(2)"
+  },
+  {
+   "id": "gk-104",
+   "q": "Under the 150 air-mile radius short-haul exception, a driver is exempt from keeping a record of duty status if the driver is released from work within how many hours of coming on duty?",
+   "choices": [
+    "8 hours",
+    "10 hours",
+    "14 consecutive hours",
+    "24 hours"
+   ],
+   "answer": 2,
+   "explanation": "The driver must operate within 150 air miles of the work reporting location and be released within 14 consecutive hours, among other conditions.",
+   "source": "49 CFR §395.1(e)(1)"
+  },
+  {
+   "id": "gk-105",
+   "q": "What is the radius, in air miles, of the standard short-haul exception from keeping logs?",
+   "choices": [
+    "50 air miles",
+    "100 air miles",
+    "150 air miles",
+    "300 air miles"
+   ],
+   "answer": 2,
+   "explanation": "150 air miles equals 172.6 statute miles, measured from the normal work reporting location.",
+   "source": "49 CFR §395.1(e)(1)(i)"
+  },
+  {
+   "id": "gk-106",
+   "q": "A property-carrying driver uses the sleeper berth split. One rest period must be at least how long in the sleeper berth?",
+   "choices": [
+    "2 consecutive hours",
+    "7 consecutive hours",
+    "10 consecutive hours",
+    "4 consecutive hours"
+   ],
+   "answer": 1,
+   "explanation": "Neither period may be under 2 consecutive hours, one must be at least 7 consecutive hours in the sleeper berth, and together they must total at least 10 hours.",
+   "source": "49 CFR §395.1(g)(1)(ii)(B)"
+  },
+  {
+   "id": "gk-107",
+   "q": "In the property-carrying sleeper berth split, what is the shortest allowed length of the other rest period?",
+   "choices": [
+    "30 minutes",
+    "1 hour",
+    "2 consecutive hours",
+    "3 consecutive hours"
+   ],
+   "answer": 2,
+   "explanation": "The shorter period can be off duty or sleeper berth time, but neither period may be under 2 consecutive hours.",
+   "source": "49 CFR §395.1(g)(1)(ii)(A)"
+  },
+  {
+   "id": "gk-108",
+   "q": "Which combination can add up to 10 consecutive hours off duty for a driver of a property-carrying CMV with a sleeper berth?",
+   "choices": [
+    "At least 7 consecutive hours in the sleeper berth plus up to 3 hours in the passenger seat of the moving vehicle, immediately before or after",
+    "4 hours of sleeper berth and 6 hours driving",
+    "Any 5 hours of rest",
+    "1 hour off duty"
+   ],
+   "answer": 0,
+   "explanation": "A 7-hour sleeper berth period plus up to 3 hours in the passenger seat of the moving vehicle counts as 10 consecutive hours.",
+   "source": "49 CFR §395.1(g)(1)(i)(D)"
+  },
+  {
+   "id": "gk-109",
+   "q": "The 30-minute break required after 8 hours of driving can be met by which kind of time?",
+   "choices": [
+    "Only off-duty time",
+    "Off-duty, sleeper berth or on-duty not driving time, or a combination",
+    "Only sleeper berth time",
+    "Only time spent driving slowly"
+   ],
+   "answer": 1,
+   "explanation": "A consecutive 30-minute interruption of driving status satisfies the break, and it does not have to be off duty.",
+   "source": "49 CFR §395.3(a)(3)(ii)"
+  },
+  {
+   "id": "gk-110",
+   "q": "A passenger-carrying CMV driver may drive no more than how many hours after 8 consecutive hours off duty?",
+   "choices": [
+    "8 hours",
+    "10 hours",
+    "11 hours",
+    "14 hours"
+   ],
+   "answer": 1,
+   "explanation": "The passenger-carrying limit is 10 hours of driving after 8 consecutive hours off duty. Property-carrying drivers have 11 hours after 10 off.",
+   "source": "49 CFR §395.5(a)(1)"
+  },
+  {
+   "id": "gk-111",
+   "q": "A passenger-carrying CMV driver may not drive after having been on duty how many hours following 8 consecutive hours off duty?",
+   "choices": [
+    "10 hours",
+    "12 hours",
+    "14 hours",
+    "15 hours"
+   ],
+   "answer": 3,
+   "explanation": "Passenger carriers use a 15-hour on-duty limit after 8 hours off, with weekly 60/7 or 70/8 limits.",
+   "source": "49 CFR §395.5(a)(2)"
+  },
+  {
+   "id": "gk-112",
+   "q": "A passenger-carrying driver in a sleeper berth vehicle can accumulate an equivalent of 8 consecutive hours off duty with two rest periods, neither shorter than how long?",
+   "choices": [
+    "1 hour",
+    "2 hours",
+    "4 hours",
+    "6 hours"
+   ],
+   "answer": 1,
+   "explanation": "Each of the two sleeper berth rest periods must be at least 2 hours, and driving before and after them may not exceed 10 hours in total.",
+   "source": "49 CFR §395.1(g)(3)"
+  },
+  {
+   "id": "gk-113",
+   "q": "What does on-duty time include?",
+   "choices": [
+    "Only time spent driving",
+    "All time from beginning work or being required to be in readiness to work until relieved of all responsibility, including time inspecting or servicing the vehicle",
+    "Only loading time",
+    "Only time at a terminal"
+   ],
+   "answer": 1,
+   "explanation": "On-duty time includes waiting to be dispatched at a facility, inspecting, servicing or conditioning a CMV, and other work for the carrier.",
+   "source": "49 CFR §395.2"
+  },
+  {
+   "id": "gk-114",
+   "q": "What does driving time mean in the hours-of-service rules?",
+   "choices": [
+    "All time spent at the driving controls of a CMV in operation",
+    "Only time at highway speed",
+    "Time spent loading",
+    "Time in the sleeper berth"
+   ],
+   "answer": 0,
+   "explanation": "Driving time is all time at the controls of a CMV in operation, including traffic delays.",
+   "source": "49 CFR §395.2"
+  },
+  {
+   "id": "gk-115",
+   "q": "What does an electronic logging device (ELD) do?",
+   "choices": [
+    "Automatically records a driver's driving time and facilitates accurate recording of hours of service",
+    "Plays music",
+    "Measures tire tread",
+    "Controls the engine speed limiter only"
+   ],
+   "answer": 0,
+   "explanation": "An ELD is meant to record driving time automatically, so records are accurate.",
+   "source": "49 CFR §395.2"
+  },
+  {
+   "id": "gk-116",
+   "q": "May a driver or motor carrier tamper with an ELD so it does not accurately record data?",
+   "choices": [
+    "Yes, if the carrier approves",
+    "Yes, on short trips",
+    "No, it is prohibited",
+    "Yes, if the weather is bad"
+   ],
+   "answer": 2,
+   "explanation": "No driver or carrier may disable, jam, reprogram or otherwise tamper with an ELD, and no one may require another person to do so.",
+   "source": "49 CFR §395.8"
+  },
+  {
+   "id": "gk-117",
+   "q": "A driver must submit each record of duty status to the motor carrier within how many days of the 24-hour period it covers?",
+   "choices": [
+    "3 days",
+    "7 days",
+    "13 days",
+    "30 days"
+   ],
+   "answer": 2,
+   "explanation": "The submission deadline is 13 days after the 24-hour period to which the record pertains.",
+   "source": "49 CFR §395.8(a)(2)(ii)"
+  },
+  {
+   "id": "gk-118",
+   "q": "Under the 150 air-mile short-haul exception, how long must the motor carrier keep the driver's time records?",
+   "choices": [
+    "1 month",
+    "6 months",
+    "5 years",
+    "They need not keep them"
+   ],
+   "answer": 1,
+   "explanation": "The carrier must keep accurate time records for 6 months showing when the driver reports, total on-duty hours and when the driver is released.",
+   "source": "49 CFR §395.1(e)(1)(iv)"
+  },
+  {
+   "id": "gk-119",
+   "q": "How is the 8-consecutive-day period defined in the hours-of-service rules?",
+   "choices": [
+    "It starts on any day at the time the motor carrier designates for a 24-hour period",
+    "It always starts on Monday",
+    "It always starts at midnight",
+    "It starts when the driver wakes"
+   ],
+   "answer": 0,
+   "explanation": "The 7- and 8-day periods begin on any day at the time the carrier designates for a 24-hour period.",
+   "source": "49 CFR §395.2"
+  },
+  {
+   "id": "gk-120",
+   "q": "While traveling as a passenger on a trip for the carrier, a passenger-carrying CMV driver's travel time counts as on duty unless what happens?",
+   "choices": [
+    "It is never counted",
+    "The driver is given at least 8 consecutive hours off duty on arrival at the destination",
+    "The driver sleeps in transit",
+    "The trip is under 100 miles"
+   ],
+   "answer": 1,
+   "explanation": "If at least 8 consecutive hours off duty follow arrival, the whole period is treated as off duty.",
+   "source": "49 CFR §395.1(j)(2)"
+  },
+  {
+   "id": "gk-121",
+   "q": "A sleeper berth must conform to which federal section?",
+   "choices": [
+    "49 CFR §393.76",
+    "49 CFR §383.5",
+    "49 CFR §392.2",
+    "49 CFR §397.5"
+   ],
+   "answer": 0,
+   "explanation": "The hours-of-service rules define a sleeper berth as one that meets §393.76.",
+   "source": "49 CFR §395.2"
+  }
+ ]
 }

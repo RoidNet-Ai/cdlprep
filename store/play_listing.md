@@ -6,14 +6,14 @@ Arabic: the tool returned no volume data for the Arabic queries tried; Arabic te
 "Free" variants not used in the text (monetization planned). No "no ads" claim anywhere.
 
 ## 1. Title EN (28/30)
-CDL Prep: Practice Test 2026
+CDL Prep: Practice Test 2027
 
 ## 2. Short description EN (78/80)
 CDL practice test for Class A & B, air brakes, hazmat. Prep for your CDL exam.
 
 ## 3. Full description EN (3221/4000)
 
-🚛 CDL Prep: Practice Test 2026 - CDL Practice Test for Class A and Class B
+🚛 CDL Prep: Practice Test 2027 - CDL Practice Test for Class A and Class B
 
 Ready to pass your CDL exam? CDL Prep is a CDL practice test app with 100+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
 
@@ -49,7 +49,7 @@ Missed questions come back until you answer them correctly twice, so weak spots 
 ✅ Daily goal and streak for steady CDL practice test habits
 ✅ Search and bookmarks across the whole CDL study guide
 ✅ Light and dark themes, high-contrast text for easy reading in the cab or at home
-✅ Works offline, no account needed
+✅ Questions and progress work offline, no account needed
 
 🔍 Why Drivers Choose CDL Prep
 
@@ -85,7 +85,7 @@ None yet (extension points only).
 # النسخة العربية
 
 ## العنوان (AR)
-اختبار CDL: تحضير 2026
+اختبار CDL: تحضير 2027
 
 ## الوصف القصير (AR)
 اختبار CDL تدريبي للفئة A وB والفرامل الهوائية والمواد الخطرة مع مصدر لكل إجابة
@@ -141,3 +141,9 @@ None yet (extension points only).
 ✅ دراسة CDL للفئة A والفئة B حسب الفئة
 ✅ تدريب الفرامل الهوائية والمواد الخطرة
 ⭐ إذا أعجبك CDL Prep، تقييمك يدعمنا!
+
+## Apple App Store (EN, US) - approved fields
+- Name (27/30): CDL Practice Test Prep 2027 (the Play name stays "CDL Prep: Practice Test 2027"; Apple rejected it as taken)
+- Subtitle (30/30): Class A, B, Air Brakes, Hazmat
+- Keywords (95/100): exam,permit,endorsement,study,guide,driver,license,trucking,commercial,tanker,school bus,manual
+- Promotional text and description: reuse the Play full description honest-note paragraph; no "no ads" claims.

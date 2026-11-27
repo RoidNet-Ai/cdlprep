@@ -9,6 +9,9 @@ import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/billing/billing.dart';
+import '../../core/l10n/explanation_text.dart';
+import '../paywall/paywall_page.dart';
 import 'session.dart';
 
 class QuizPage extends ConsumerStatefulWidget {
@@ -31,6 +34,12 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   @override
   void initState() {
     super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted && _limitHit()) {
+        context.pushReplacement('/paywall',
+            extra: const PaywallArgs(source: PaywallSource.limit));
+      }
+    });
     _watch = Stopwatch()..start();
     final limit = widget.config.timeLimitSec;
     if (limit != null) {
@@ -69,6 +78,14 @@ class _QuizPageState extends ConsumerState<QuizPage> {
     await ref
         .read(progressProvider.notifier)
         .recordAnswer(q.id, _picked == q.answerIndex);
+  }
+
+  /// Free tier: weak-area drills are Pro, and one full mock exam per day.
+  bool _limitHit() {
+    if (!ref.read(billingProvider).gating) return false;
+    if (config.proOnly) return true;
+    return config.mode == QuizMode.exam &&
+        ref.read(progressProvider).examsToday >= AppConfig.freeMocksPerDay;
   }
 
   void _next() {
@@ -191,7 +208,14 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                   ),
                   const SizedBox(height: 8),
                   Text(q.question,
-                      style: Theme.of(context).textTheme.titleLarge),
+                      style: Theme.of(context).textTheme.titleLarge,
+                      textDirection: TextDirection.ltr),
+                  if (Localizations.localeOf(context).languageCode != 'en')
+                    Padding(
+                      padding: const EdgeInsets.only(top: 4),
+                      child: Text(context.tr('questionsEnglishNote'),
+                          style: Theme.of(context).textTheme.bodySmall),
+                    ),
                   const SizedBox(height: 16),
                   for (var i = 0; i < q.choices.length; i++)
                     _ChoiceTile(
@@ -303,7 +327,7 @@ class _ChoiceTile extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Expanded(child: Text(text)),
+                Expanded(child: Text(text, textDirection: TextDirection.ltr)),
                 if (icon != null) ...[
                   const SizedBox(width: 8),
                   Icon(icon,
@@ -353,7 +377,7 @@ class _ExplanationCard extends StatelessWidget {
             Text(context.tr('explanation'),
                 style: Theme.of(context).textTheme.labelLarge),
             const SizedBox(height: 4),
-            Text(question.explanation),
+            ExplanationText(question),
             const SizedBox(height: 10),
             Chip(
               avatar: const Icon(Icons.menu_book_outlined, size: 16),
