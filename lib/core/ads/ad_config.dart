@@ -1,10 +1,9 @@
 import 'package:flutter/foundation.dart';
 
-/// AdMob IDs. Real IDs are used in release builds only; debug and profile
-/// builds always use Google's official test IDs so development never counts
-/// as real impressions. Only the Banner format is used by the app today.
-/// Interstitial, rewarded, native and app-open IDs were supplied by the owner
-/// but are intentionally not wired, because no screen uses those formats.
+/// AdMob IDs. The committed code carries only Google's public test IDs.
+/// Real banner unit IDs are supplied at build time with
+/// `--dart-define=ADMOB_BANNER_ANDROID=...` and `--dart-define=ADMOB_BANNER_IOS=...`.
+/// Without them every build shows test ads. Only the Banner format is used.
 class AdConfig {
   AdConfig._();
 
@@ -13,17 +12,26 @@ class AdConfig {
       'ca-app-pub-3940256099942544/6300978111';
   static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
 
-  // Owner-supplied production banner unit IDs.
-  static const String _prodBannerAndroid =
-      'ca-app-pub-1953373847953177/1207136733';
-  static const String _prodBannerIos = 'ca-app-pub-1953373847953177/4703058806';
+  static const String _definedBannerAndroid =
+      String.fromEnvironment('ADMOB_BANNER_ANDROID');
+  static const String _definedBannerIos =
+      String.fromEnvironment('ADMOB_BANNER_IOS');
+
+  /// True on iOS when tracking permission was not granted: request
+  /// non-personalized ads only.
+  static bool nonPersonalized = false;
 
   /// Set once the consent flow allows ads and the SDK is initialised.
   static final ValueNotifier<bool> adsReady = ValueNotifier<bool>(false);
 
   static bool get _ios => defaultTargetPlatform == TargetPlatform.iOS;
 
-  static String get bannerUnitId => kReleaseMode
-      ? (_ios ? _prodBannerIos : _prodBannerAndroid)
-      : (_ios ? _testBannerIos : _testBannerAndroid);
+  static String get bannerUnitId {
+    if (_ios) {
+      return _definedBannerIos.isNotEmpty ? _definedBannerIos : _testBannerIos;
+    }
+    return _definedBannerAndroid.isNotEmpty
+        ? _definedBannerAndroid
+        : _testBannerAndroid;
+  }
 }

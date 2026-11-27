@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:flutter/foundation.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:in_app_review/in_app_review.dart';
@@ -36,6 +37,21 @@ Future<void> main() async {
       () async {
         await ConsentForm.loadAndShowConsentFormIfRequired((_) {});
         if (await ConsentInformation.instance.canRequestAds()) {
+          // iOS: ask for tracking permission before the ads SDK starts.
+          // If it is not granted, only non-personalized ads are requested.
+          if (defaultTargetPlatform == TargetPlatform.iOS) {
+            try {
+              var status =
+                  await AppTrackingTransparency.trackingAuthorizationStatus;
+              if (status == TrackingStatus.notDetermined) {
+                status =
+                    await AppTrackingTransparency.requestTrackingAuthorization();
+              }
+              AdConfig.nonPersonalized = status != TrackingStatus.authorized;
+            } catch (_) {
+              AdConfig.nonPersonalized = true;
+            }
+          }
           await MobileAds.instance.initialize();
           AdConfig.adsReady.value = true;
         }
