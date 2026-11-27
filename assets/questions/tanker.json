@@ -1,31 +1,83 @@
 {
-  "category": "tanker",
-  "questions": [
-    {
-      "id": "tk-009",
-      "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
-      "choices": [
-        "119 gallons",
-        "500 gallons",
-        "1,000 gallons",
-        "5,000 gallons"
-      ],
-      "answer": 2,
-      "explanation": "A tank vehicle has individual tanks over 119 gallons and an aggregate rated capacity of 1,000 gallons or more.",
-      "source": "49 CFR §383.5"
-    },
-    {
-      "id": "tk-010",
-      "q": "A person who operates a tank vehicle with an aggregate rated capacity of 1,000 gallons or more must also hold:",
-      "choices": [
-        "No extra credential",
-        "A State-issued tank vehicle endorsement on the CDL",
-        "A passenger endorsement",
-        "A hazmat permit from the carrier"
-      ],
-      "answer": 1,
-      "explanation": "Tank vehicles are one of the vehicle types that need a State-issued endorsement in addition to the CDL.",
-      "source": "49 CFR §383.93(b)(3)"
-    }
-  ]
+ "category": "tanker",
+ "questions": [
+  {
+   "id": "tk-009",
+   "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
+   "choices": [
+    "119 gallons",
+    "500 gallons",
+    "1,000 gallons",
+    "5,000 gallons"
+   ],
+   "answer": 2,
+   "explanation": "A tank vehicle has individual tanks over 119 gallons and an aggregate rated capacity of 1,000 gallons or more.",
+   "source": "49 CFR §383.5"
+  },
+  {
+   "id": "tk-010",
+   "q": "A person who operates a tank vehicle with an aggregate rated capacity of 1,000 gallons or more must also hold:",
+   "choices": [
+    "No extra credential",
+    "A State-issued tank vehicle endorsement on the CDL",
+    "A passenger endorsement",
+    "A hazmat permit from the carrier"
+   ],
+   "answer": 1,
+   "explanation": "Tank vehicles are one of the vehicle types that need a State-issued endorsement in addition to the CDL.",
+   "source": "49 CFR §383.93(b)(3)"
+  },
+  {
+   "id": "tk-101",
+   "q": "A cargo tank motor vehicle used to carry hazardous materials must stop at railroad crossings when?",
+   "choices": [
+    "Whether it is loaded or empty",
+    "Only when loaded",
+    "Only at night",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "Loaded or empty, a cargo tank motor vehicle used for hazardous materials must stop at the crossing.",
+   "source": "49 CFR §392.10(a)(4)"
+  },
+  {
+   "id": "tk-102",
+   "q": "A cargo tank carrying a load above its flashpoint at loading must do what at railroad crossings?",
+   "choices": [
+    "Stop, look and listen before crossing",
+    "Cross without slowing",
+    "Sound the horn only",
+    "Use low gear without stopping"
+   ],
+   "answer": 0,
+   "explanation": "A cargo tank motor vehicle transporting a commodity above its flashpoint at the time of loading must stop at crossings.",
+   "source": "49 CFR §392.10(a)(5)"
+  },
+  {
+   "id": "tk-103",
+   "q": "A crossing marked with an \"Exempt\" sign needs no stop. Who may erect such signs?",
+   "choices": [
+    "Only or with consent of the appropriate State or local authority",
+    "Any driver",
+    "Any trucking company",
+    "Any railroad worker alone"
+   ],
+   "answer": 0,
+   "explanation": "Such signs are erected only by or with the consent of the appropriate State or local authority and apply to industrial or spur line crossings.",
+   "source": "49 CFR §392.10(b)(5)"
+  },
+  {
+   "id": "tk-104",
+   "q": "Which crossing needs no stop for a cargo tank vehicle?",
+   "choices": [
+    "Railroad tracks used only for industrial switching within a business district",
+    "Any main line",
+    "Any crossing with a gate",
+    "Any rural crossing"
+   ],
+   "answer": 0,
+   "explanation": "Streetcar crossings and tracks used exclusively for industrial switching within a business district are exempt.",
+   "source": "49 CFR §392.10(b)(1)"
+  }
+ ]
 }

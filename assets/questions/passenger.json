@@ -156,6 +156,110 @@
    "answer": 0,
    "explanation": "Buses must meet emergency exit requirements of FMVSS No. 217 depending on the manufacture date, as stated in §393.62.",
    "source": "49 CFR §396.3(a)(2)"
+  },
+  {
+   "id": "ps-107",
+   "q": "Before crossing railroad tracks, a bus carrying passengers must stop within what distance of the tracks?",
+   "choices": [
+    "Within 50 feet of, and not closer than 15 feet to, the tracks",
+    "Within 100 feet and not closer than 50 feet",
+    "Within 15 feet and not closer than 5 feet",
+    "Right on the tracks"
+   ],
+   "answer": 0,
+   "explanation": "The driver stops within 50 feet of, and not closer than 15 feet to, the tracks, then listens and looks in each direction for a train.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "ps-108",
+   "q": "Which of these must stop, look and listen at a railroad grade crossing (unless an exception applies)?",
+   "choices": [
+    "Every bus transporting passengers",
+    "Only school buses",
+    "Only empty buses",
+    "No bus"
+   ],
+   "answer": 0,
+   "explanation": "Every bus transporting passengers must stop at railroad grade crossings unless a listed exception applies.",
+   "source": "49 CFR §392.10(a)(1)"
+  },
+  {
+   "id": "ps-109",
+   "q": "While crossing railroad tracks after the required stop, a bus driver must not do what?",
+   "choices": [
+    "Shift gears",
+    "Look ahead",
+    "Keep both hands on the wheel",
+    "Use the horn"
+   ],
+   "answer": 0,
+   "explanation": "The driver crosses in a gear that lets the vehicle complete the crossing without a gear change, and must not shift gears on the tracks.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "ps-110",
+   "q": "At which railroad crossing is a stop NOT required?",
+   "choices": [
+    "One where a police officer or crossing flagman directs traffic to proceed",
+    "Any crossing in a rural area",
+    "Any crossing with no gates",
+    "Any crossing at night"
+   ],
+   "answer": 0,
+   "explanation": "A stop is not required when a police officer or crossing flagman directs traffic to proceed.",
+   "source": "49 CFR §392.10(b)(2)"
+  },
+  {
+   "id": "ps-111",
+   "q": "A stop at a railroad crossing is not required when the crossing is controlled by what?",
+   "choices": [
+    "A functioning highway traffic signal showing green that permits crossing without slowing or stopping",
+    "Any flashing light",
+    "A yield sign",
+    "A warning sign alone"
+   ],
+   "answer": 0,
+   "explanation": "The exception applies to a crossing controlled by a functioning highway traffic signal transmitting a green indication that, under local law, permits proceeding without slowing or stopping.",
+   "source": "49 CFR §392.10(b)(3)"
+  },
+  {
+   "id": "ps-112",
+   "q": "A stop is not required at an abandoned railroad crossing if it is marked how?",
+   "choices": [
+    "With a sign indicating the rail line is abandoned",
+    "With a yellow stripe",
+    "With a flashing light",
+    "It is never exempt"
+   ],
+   "answer": 0,
+   "explanation": "An abandoned crossing marked with a sign indicating that the rail line is abandoned is exempt from the stop.",
+   "source": "49 CFR §392.10(b)(4)"
+  },
+  {
+   "id": "ps-113",
+   "q": "When fog, ice, rain or smoke reduces visibility or traction, what must a CMV driver do?",
+   "choices": [
+    "Use extreme caution and reduce speed, stopping operation if conditions become sufficiently dangerous",
+    "Keep the same speed",
+    "Speed up to clear the area",
+    "Turn off headlights"
+   ],
+   "answer": 0,
+   "explanation": "Speed must be reduced, and operation must stop until the vehicle can be operated safely if conditions become sufficiently dangerous.",
+   "source": "49 CFR §392.14"
+  },
+  {
+   "id": "ps-114",
+   "q": "Can a driver of a CMV other than a bus carry an unauthorized rider?",
+   "choices": [
+    "Only with written authorization from the motor carrier, with some exceptions",
+    "Yes, any friend",
+    "Yes, any child",
+    "Yes, if paid cash"
+   ],
+   "answer": 0,
+   "explanation": "Written carrier authorization is required, except for assigned employees, people helped in an accident or emergency, and an attendant for livestock.",
+   "source": "49 CFR §392.60(a)"
   }
  ]
 }
