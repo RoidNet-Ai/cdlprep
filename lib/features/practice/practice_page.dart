@@ -6,6 +6,7 @@ import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
+import '../../core/config/app_config.dart';
 import '../quiz/session.dart';
 
 /// Category list with per-category mode choice (all / unseen / missed).
