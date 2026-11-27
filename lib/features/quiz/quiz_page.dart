@@ -11,6 +11,7 @@ import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 import '../../core/billing/billing.dart';
 import '../../core/l10n/explanation_text.dart';
+import '../../core/tts/read_aloud.dart';
 import '../paywall/paywall_page.dart';
 import 'session.dart';
 
@@ -207,9 +208,22 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                     style: Theme.of(context).textTheme.labelMedium,
                   ),
                   const SizedBox(height: 8),
-                  Text(q.question,
-                      style: Theme.of(context).textTheme.titleLarge,
-                      textDirection: TextDirection.ltr),
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(
+                        child: Text(q.question,
+                            style: Theme.of(context).textTheme.titleLarge,
+                            textDirection: TextDirection.ltr),
+                      ),
+                      ReadAloudButton(
+                        text: '${q.question}. ${[
+                          for (var k = 0; k < q.choices.length; k++)
+                            '${String.fromCharCode(65 + k)}. ${q.choices[k]}'
+                        ].join('. ')}',
+                      ),
+                    ],
+                  ),
                   if (Localizations.localeOf(context).languageCode != 'en')
                     Padding(
                       padding: const EdgeInsets.only(top: 4),

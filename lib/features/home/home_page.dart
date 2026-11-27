@@ -121,6 +121,30 @@ class HomePage extends ConsumerWidget {
                   onTap: () => context.push('/review'),
                 ),
               ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: _QuickAction(
+                  icon: Icons.wb_sunny_outlined,
+                  label: context.tr('homeQuickDaily'),
+                  onTap: () {
+                    final all = allAsync.value ?? const <Question>[];
+                    if (all.isEmpty) return;
+                    // Same question all day: index from the calendar date.
+                    final now = DateTime.now();
+                    final day = DateTime(now.year, now.month, now.day)
+                            .millisecondsSinceEpoch ~/
+                        86400000;
+                    final q = all[(day * 7919) % all.length];
+                    context.push('/quiz',
+                        extra: QuizConfig(
+                          title: context.tr('homeQuickDaily'),
+                          questions: [q],
+                          mode: QuizMode.practice,
+                          categoryId: 'daily',
+                        ));
+                  },
+                ),
+              ),
             ],
           ),
           const SizedBox(height: 20),
