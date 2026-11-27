@@ -4,6 +4,7 @@
     {"id": "airbrakes", "title": "Air Brakes", "subtitle": "Removes the air-brake restriction", "icon": "air", "endorsement": true},
     {"id": "combination", "title": "Combination Vehicles", "subtitle": "Required for Class A", "icon": "link", "endorsement": false},
     {"id": "pretrip", "title": "Pre-Trip Inspection", "subtitle": "Vehicle inspection basics", "icon": "checklist", "endorsement": false},
+    {"id": "cargo", "title": "Cargo & Securement", "subtitle": "Tiedowns, load limits and securing cargo", "icon": "inventory_2", "endorsement": false},
     {"id": "hazmat", "title": "HazMat (H)", "subtitle": "Hazardous materials endorsement", "icon": "warning", "endorsement": true},
     {"id": "tanker", "title": "Tanker (N)", "subtitle": "Liquid bulk loads", "icon": "oil_barrel", "endorsement": true},
     {"id": "doubles", "title": "Doubles / Triples (T)", "subtitle": "Multiple trailers", "icon": "alt_route", "endorsement": true},

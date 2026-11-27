@@ -21,6 +21,7 @@ class HomePage extends ConsumerWidget {
     'air': Icons.air,
     'link': Icons.link,
     'checklist': Icons.checklist,
+    'inventory_2': Icons.inventory_2,
     'warning': Icons.warning_amber,
     'oil_barrel': Icons.oil_barrel,
     'alt_route': Icons.alt_route,
