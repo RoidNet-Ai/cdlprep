@@ -11,3 +11,17 @@ US Commercial Driver's License knowledge-test prep. Flutter, offline-first, Engl
   flow as soft75). Screenshots via `screenshots.yml`.
 - Monetization intentionally off (`AppConfig.adsEnabled` / `iapEnabled`);
   extension points reserved for a later paywall and ad slots.
+
+## Monetization (RevenueCat, entitlement `pro`)
+
+Products (store ids `com.roidnet.cdlprep.<id>`), chosen from what top CDL apps offer (weekly, monthly, yearly, lifetime):
+
+| Product id | Type | Price (US) |
+|---|---|---|
+| pro_weekly | auto-renewing, weekly | $4.99 |
+| pro_monthly | auto-renewing, monthly | $12.99 |
+| pro_yearly | auto-renewing, yearly (default, 3-day trial) | $39.99 |
+| pro_lifetime | one-time | $59.99 |
+| pro_lifetime_welcome | one-time, welcome offering | $34.99 |
+
+Offerings: `default` ($rc_weekly, $rc_monthly, $rc_annual, $rc_lifetime) and `welcome` (lifetime only, shown once when the first paywall is closed). Keys come from `RC_ANDROID_KEY` / `RC_IOS_KEY` via dart-define.
