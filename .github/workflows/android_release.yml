@@ -127,6 +127,9 @@ jobs:
 
       # --- Build Bundle (AAB) ---
       - name: Fetch google-services.json (not committed)
+        # Only for apps that use Firebase; skipped when the helper script
+        # or secret is absent (this app has no Firebase integration).
+        if: ${{ secrets.FIREBASE_SA_JSON != '' && hashFiles('.github/scripts/fetch_google_services.sh') != '' }}
         env:
           FIREBASE_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
         run: bash .github/scripts/fetch_google_services.sh
