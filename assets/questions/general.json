@@ -1560,6 +1560,149 @@
    "answer": 0,
    "explanation": "The hours-of-service rules define a sleeper berth as one that meets §393.76.",
    "source": "49 CFR §395.2"
+  },
+  {
+   "id": "gk-180",
+   "q": "When must a driver prepare a written vehicle inspection report (DVIR)?",
+   "choices": [
+    "At the completion of each day's work on each vehicle operated",
+    "Once a week",
+    "Only after an accident",
+    "Only when asked by police"
+   ],
+   "answer": 0,
+   "explanation": "The report is prepared at the end of each day's work for each vehicle operated. A driver who operates more than one vehicle prepares a report for each.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "gk-181",
+   "q": "What must the DVIR identify?",
+   "choices": [
+    "The vehicle and any defect or deficiency that would affect safe operation or cause a breakdown",
+    "The cargo price",
+    "The driver's salary",
+    "The fuel brand"
+   ],
+   "answer": 0,
+   "explanation": "A driver is not required to prepare a report if no defect or deficiency is discovered or reported.",
+   "source": "49 CFR §396.11(a)(2)(i)"
+  },
+  {
+   "id": "gk-182",
+   "q": "Before a vehicle with reported defects is operated again, who must certify on the DVIR that the defect was repaired or that repair is unnecessary?",
+   "choices": [
+    "The motor carrier or its agent",
+    "The next passenger",
+    "A random mechanic",
+    "The cargo owner"
+   ],
+   "answer": 0,
+   "explanation": "This certification must be made before the vehicle is operated again.",
+   "source": "49 CFR §396.11(a)(3)(ii)"
+  },
+  {
+   "id": "gk-183",
+   "q": "For how long must a motor carrier keep the DVIR, the repair certification and the driver's review certification?",
+   "choices": [
+    "3 months from the date the report was prepared",
+    "7 days",
+    "30 days",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "The retention period is three months from the date the written report was prepared.",
+   "source": "49 CFR §396.11(a)(4)"
+  },
+  {
+   "id": "gk-184",
+   "q": "Which of these must a DVIR cover at minimum?",
+   "choices": [
+    "Service brakes including trailer connections, parking brake, steering, lights and reflectors, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment",
+    "Only the radio",
+    "Only the paint",
+    "Only the seats"
+   ],
+   "answer": 0,
+   "explanation": "The list covers the parts and accessories that affect safe operation and is the minimum list; every item in it must be reported if defective.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "gk-185",
+   "q": "Before driving a motor vehicle, a driver must be satisfied of what?",
+   "choices": [
+    "That the vehicle is in safe operating condition",
+    "That the radio works",
+    "That fuel is cheap",
+    "That the cargo is insured"
+   ],
+   "answer": 0,
+   "explanation": "The driver must also review the last DVIR when one is required and sign that it was reviewed and that repairs were certified.",
+   "source": "49 CFR §396.13(a)"
+  },
+  {
+   "id": "gk-186",
+   "q": "Before driving, a driver must do what with the last DVIR when one is required?",
+   "choices": [
+    "Review it and sign to acknowledge the review and the repair certification",
+    "Throw it away",
+    "Hide it",
+    "Ignore it"
+   ],
+   "answer": 0,
+   "explanation": "Signing acknowledges that the driver has reviewed the report and that there is a certification that required repairs were done.",
+   "source": "49 CFR §396.13(b)-(c)"
+  },
+  {
+   "id": "gk-187",
+   "q": "How often must every commercial motor vehicle pass a periodic (annual) inspection?",
+   "choices": [
+    "At least once during the preceding 12 months",
+    "Every week",
+    "Every 10 years",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "The carrier must not use a CMV unless each required component passed an inspection at least once in the preceding 12 months.",
+   "source": "49 CFR §396.17(c)"
+  },
+  {
+   "id": "gk-188",
+   "q": "How often must pushout windows, emergency doors and emergency door marking lights in buses be inspected?",
+   "choices": [
+    "At least every 90 days",
+    "Every year",
+    "Every 5 years",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "This is in addition to the systematic inspection, repair and maintenance duty of the carrier.",
+   "source": "49 CFR §396.3(a)(2)"
+  },
+  {
+   "id": "gk-189",
+   "q": "What does an \"Out-of-Service\" sticker on a vehicle mean?",
+   "choices": [
+    "The vehicle must not be operated until all repairs required by the out-of-service notice are completed",
+    "It may be driven to any place",
+    "It is a discount",
+    "The vehicle is new"
+   ],
+   "answer": 0,
+   "explanation": "No one may remove the sticker before all required repairs are completed, and no carrier may require or permit operation.",
+   "source": "49 CFR §396.9(c)"
+  },
+  {
+   "id": "gk-190",
+   "q": "Authorized personnel will declare a vehicle out of service when?",
+   "choices": [
+    "Its mechanical condition or loading would likely cause an accident or a breakdown",
+    "It is dirty",
+    "It is red",
+    "The driver is hungry"
+   ],
+   "answer": 0,
+   "explanation": "The vehicle is marked with an Out-of-Service Vehicle sticker.",
+   "source": "49 CFR §396.9(c)(1)"
   }
  ]
 }
