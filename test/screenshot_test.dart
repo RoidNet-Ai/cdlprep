@@ -11,6 +11,10 @@ import 'package:cdlprep/features/home/home_page.dart';
 import 'package:cdlprep/features/quiz/quiz_page.dart';
 import 'package:cdlprep/features/quiz/session.dart';
 import 'package:cdlprep/features/stats/stats_page.dart';
+import 'package:cdlprep/features/practice/practice_page.dart';
+import 'package:cdlprep/features/search/search_page.dart';
+import 'package:cdlprep/features/settings/settings_page.dart';
+import 'package:cdlprep/core/models/question.dart';
 import 'package:cdlprep/core/data/question_repository.dart';
 import 'package:cdlprep/core/state/app_state.dart';
 import 'package:cdlprep/core/theme/app_theme.dart';
@@ -21,20 +25,31 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 Future<void> _loadFonts() async {
-  final files = {
-    'Roboto': 'test/fonts/Roboto-Regular.ttf',
-    // Bundled with the Flutter SDK so icons render in goldens.
-    'MaterialIcons':
-        '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf',
-  };
-  for (final e in files.entries) {
-    final f = File(e.value);
-    if (!f.existsSync()) continue;
-    final loader = FontLoader(e.key)
-      ..addFont(Future.value(f.readAsBytesSync().buffer.asByteData()));
-    await loader.load();
+  Future<ByteData> b(String path) =>
+      Future.value(File(path).readAsBytesSync().buffer.asByteData());
+  final roboto = FontLoader('Roboto')
+    ..addFont(b('test/fonts/Roboto-Regular.ttf'))
+    ..addFont(b('test/fonts/Roboto-Medium.ttf'))
+    ..addFont(b('test/fonts/Roboto-Bold.ttf'));
+  await roboto.load();
+  final naskh = FontLoader('NotoNaskh')
+    ..addFont(b('test/fonts/NotoNaskhArabic-Regular.ttf'))
+    ..addFont(b('test/fonts/NotoNaskhArabic-Bold.ttf'));
+  await naskh.load();
+  final icons = File(
+      '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
+  if (icons.existsSync()) {
+    final l = FontLoader('MaterialIcons')
+      ..addFont(Future.value(icons.readAsBytesSync().buffer.asByteData()));
+    await l.load();
   }
 }
+
+ThemeData _withArabic(ThemeData t) => t.copyWith(
+    textTheme: t.textTheme.apply(fontFamilyFallback: const ['NotoNaskh']));
+
+String _lang = 'en';
+Brightness _bright = Brightness.light;
 
 Future<void> _pumpScreen(
   WidgetTester tester,
@@ -51,27 +66,19 @@ Future<void> _pumpScreen(
       overrides: [prefsProvider.overrideWithValue(prefs)],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
-        theme: AppTheme.build(Brightness.light),
+        theme: _withArabic(AppTheme.build(_bright)),
+        locale: Locale(_lang),
+        supportedLocales: const [Locale('en'), Locale('es'), Locale('ar')],
+        localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: child,
       ),
     ),
   );
-  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
+  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 900)));
   await tester.pumpAndSettle();
+  await tester.pump(const Duration(milliseconds: 100));
 }
 
-Future<void> _snap(
-  WidgetTester tester,
-  Widget child,
-  SharedPreferences prefs,
-  String name,
-) async {
-  await _pumpScreen(tester, child, prefs);
-  await expectLater(
-    find.byType(MaterialApp),
-    matchesGoldenFile('screenshots/$name.png'),
-  );
-}
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -116,42 +123,78 @@ void main() {
         'lastCategory': 'general',
       }),
     });
-    final prefs = await SharedPreferences.getInstance();
-
-    await _snap(tester, const HomePage(), prefs, '01_home');
+    final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
 
     final repo = QuestionRepository();
-    final general = await repo.questionsFor('general');
-    final qs = general.take(5).toList();
-    final quiz = QuizConfig(
-      title: 'General Knowledge',
-      questions: qs,
-      mode: QuizMode.practice,
-      categoryId: 'general',
-    );
+    final general = (await tester.runAsync(() => repo.questionsFor('general')))!;
+    final hazmat = (await tester.runAsync(() => repo.questionsFor('hazmat')))!;
 
-    // Answered state: pick a wrong choice, check, green/red + explanation.
-    await _pumpScreen(tester, QuizPage(config: quiz), prefs);
-    final q = qs.first;
-    final wrong = (q.answerIndex + 1) % q.choices.length;
-    await tester.tap(find.text(q.choices[wrong]));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byType(FilledButton));
-    await tester.pumpAndSettle();
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/02_quiz_answered.png'),
-    );
+    Future<void> shot(String name) => expectLater(
+          find.byType(MaterialApp),
+          matchesGoldenFile('screenshots/$_lang/$name.png'),
+        );
 
-    // Scroll the body so the explanation card and source chip lead the frame.
-    await tester.drag(find.byType(ListView).first, const Offset(0, -560));
-    await tester.pumpAndSettle();
-    await expectLater(
-      find.byType(MaterialApp),
-      matchesGoldenFile('screenshots/03_explanation.png'),
-    );
+    Future<void> answered(List<Question> qs, String cat, bool right) async {
+      final q = qs.first;
+      final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
+      await tester.tap(find.text(q.choices[pick]));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(FilledButton));
+      await tester.pumpAndSettle();
+    }
 
-    await _snap(tester, const ExamPage(), prefs, '04_exam');
-    await _snap(tester, const StatsPage(), prefs, '05_stats');
+    for (final lang in ['en', 'ar', 'es']) {
+      _lang = lang;
+      _bright = Brightness.light;
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('01_home');
+
+      final qs = general.take(5).toList();
+      final quiz = QuizConfig(
+        title: 'General Knowledge',
+        questions: qs,
+        mode: QuizMode.practice,
+        categoryId: 'general',
+      );
+      await _pumpScreen(tester, QuizPage(config: quiz), prefs);
+      await answered(qs, 'general', false);
+      await shot('02_quiz');
+      await tester.drag(find.byType(ListView).first, const Offset(0, -560));
+      await tester.pumpAndSettle();
+      await shot('03_explanation');
+
+      await _pumpScreen(tester, const ExamPage(), prefs);
+      await shot('04_exam');
+      await _pumpScreen(tester, const StatsPage(), prefs);
+      await shot('05_stats');
+      await _pumpScreen(tester, const PracticePage(), prefs);
+      await shot('06_practice');
+
+      _bright = Brightness.dark;
+      final hq = hazmat.take(5).toList();
+      await _pumpScreen(
+          tester,
+          QuizPage(
+              config: QuizConfig(
+                  title: 'HazMat (H)',
+                  questions: hq,
+                  mode: QuizMode.practice,
+                  categoryId: 'hazmat')),
+          prefs);
+      await answered(hq, 'hazmat', true);
+      await shot('07_dark_quiz');
+      await _pumpScreen(tester, const HomePage(), prefs);
+      await shot('08_dark_home');
+
+      _bright = Brightness.light;
+      await _pumpScreen(tester, const SearchPage(), prefs);
+      await tester.enterText(find.byType(TextField), 'brake');
+      await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 400)));
+      await tester.pumpAndSettle();
+      await shot('09_search');
+      await _pumpScreen(tester, const SettingsPage(), prefs);
+      await shot('10_settings');
+    }
   });
 }

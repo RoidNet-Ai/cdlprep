@@ -224,7 +224,9 @@ class _CategoryTile extends ConsumerWidget {
         subtitle: Text(empty
             ? context.tr('comingSoon')
             : context.tr('questionsCount', {'n': '${questions.length}'}) +
-                (answered > 0 ? '  ·  $answered done' : '')),
+                (answered > 0
+                    ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
+                    : '')),
         trailing: empty
             ? null
             : _AccuracyBadge(questions: questions, progress: progress),

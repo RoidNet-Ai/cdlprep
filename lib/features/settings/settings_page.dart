@@ -1,6 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+
 import 'reminder_tile.dart';
+
 import 'package:in_app_review/in_app_review.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -39,22 +41,27 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.brightness_6_outlined),
                   title: Text(context.tr('settingsTheme')),
-                  trailing: SegmentedButton<String>(
-                    segments: [
-                      ButtonSegment(
+                  subtitle: Padding(
+                    padding: const EdgeInsets.only(top: 8),
+                    child: SegmentedButton<String>(
+                      segments: [
+                        ButtonSegment(
                           value: 'system',
-                          label: Text(context.tr('themeSystem'))),
-                      ButtonSegment(
+                          label: Text(context.tr('themeSystem')),
+                        ),
+                        ButtonSegment(
                           value: 'light',
-                          label: Text(context.tr('themeLight'))),
-                      ButtonSegment(
+                          label: Text(context.tr('themeLight')),
+                        ),
+                        ButtonSegment(
                           value: 'dark',
-                          label: Text(context.tr('themeDark'))),
-                    ],
-                    selected: {progress.themeCode},
-                    onSelectionChanged: (s) => ref
-                        .read(progressProvider.notifier)
-                        .setTheme(s.first),
+                          label: Text(context.tr('themeDark')),
+                        ),
+                      ],
+                      selected: {progress.themeCode},
+                      onSelectionChanged: (s) =>
+                          ref.read(progressProvider.notifier).setTheme(s.first),
+                    ),
                   ),
                 ),
                 ListTile(
@@ -65,10 +72,21 @@ class SettingsPage extends ConsumerWidget {
                     underline: const SizedBox.shrink(),
                     items: [
                       DropdownMenuItem(
-                          value: 'system', child: Text(context.tr('langSystem'))),
-                      const DropdownMenuItem(value: 'en', child: Text('English')),
-                      const DropdownMenuItem(value: 'es', child: Text('Español')),
-                      const DropdownMenuItem(value: 'ar', child: Text('العربية')),
+                        value: 'system',
+                        child: Text(context.tr('langSystem')),
+                      ),
+                      const DropdownMenuItem(
+                        value: 'en',
+                        child: Text('English'),
+                      ),
+                      const DropdownMenuItem(
+                        value: 'es',
+                        child: Text('Español'),
+                      ),
+                      const DropdownMenuItem(
+                        value: 'ar',
+                        child: Text('العربية'),
+                      ),
                     ],
                     onChanged: (v) {
                       if (v != null) {
@@ -80,8 +98,11 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.flag_outlined),
                   title: Text(context.tr('settingsDailyGoal')),
-                  subtitle: Text(context.tr('settingsDailyGoalSub',
-                      {'n': '${progress.dailyGoal}'})),
+                  subtitle: Text(
+                    context.tr('settingsDailyGoalSub', {
+                      'n': '${progress.dailyGoal}',
+                    }),
+                  ),
                   trailing: DropdownButton<int>(
                     value: progress.dailyGoal,
                     underline: const SizedBox.shrink(),
@@ -91,9 +112,7 @@ class SettingsPage extends ConsumerWidget {
                     ],
                     onChanged: (v) {
                       if (v != null) {
-                        ref
-                            .read(progressProvider.notifier)
-                            .setDailyGoal(v);
+                        ref.read(progressProvider.notifier).setDailyGoal(v);
                       }
                     },
                   ),
@@ -109,8 +128,9 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.share_outlined),
                   title: Text(context.tr('settingsShare')),
-                  onTap: () => SharePlus.instance
-                      .share(ShareParams(text: AppConfig.playStoreUrl)),
+                  onTap: () => SharePlus.instance.share(
+                    ShareParams(text: AppConfig.playStoreUrl),
+                  ),
                 ),
                 ListTile(
                   leading: const Icon(Icons.star_outline),
@@ -122,7 +142,9 @@ class SettingsPage extends ConsumerWidget {
                         await r.requestReview();
                       } else {
                         await r.openStoreListing(
-                            appStoreId: '', microsoftStoreId: '');
+                          appStoreId: '',
+                          microsoftStoreId: '',
+                        );
                       }
                     } catch (_) {
                       // Store not available yet.
@@ -132,24 +154,33 @@ class SettingsPage extends ConsumerWidget {
                 if (ref.watch(billingProvider).configured) ...[
                   ListTile(
                     leading: const Icon(Icons.workspace_premium_outlined),
-                    title: Text(ref.watch(billingProvider).pro
-                        ? context.tr('proActive')
-                        : context.tr('proUpgrade')),
+                    title: Text(
+                      ref.watch(billingProvider).pro
+                          ? context.tr('proActive')
+                          : context.tr('proUpgrade'),
+                    ),
                     onTap: ref.watch(billingProvider).pro
                         ? null
-                        : () => context.push('/paywall',
-                            extra: const PaywallArgs()),
+                        : () => context.push(
+                            '/paywall',
+                            extra: const PaywallArgs(),
+                          ),
                   ),
                   ListTile(
                     leading: const Icon(Icons.restore),
                     title: Text(context.tr('restorePurchases')),
                     onTap: () async {
-                      final ok =
-                          await ref.read(billingProvider.notifier).restore();
+                      final ok = await ref
+                          .read(billingProvider.notifier)
+                          .restore();
                       if (!context.mounted) return;
-                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(
-                          content: Text(context.tr(
-                              ok ? 'restoreOk' : 'restoreNone'))));
+                      ScaffoldMessenger.of(context).showSnackBar(
+                        SnackBar(
+                          content: Text(
+                            context.tr(ok ? 'restoreOk' : 'restoreNone'),
+                          ),
+                        ),
+                      );
                     },
                   ),
                 ],
@@ -168,8 +199,9 @@ class SettingsPage extends ConsumerWidget {
                       content: Text(ctx.tr('settingsPrivacyBody')),
                       actions: [
                         TextButton(
-                            onPressed: () => Navigator.pop(ctx),
-                            child: Text(ctx.tr('ok'))),
+                          onPressed: () => Navigator.pop(ctx),
+                          child: Text(ctx.tr('ok')),
+                        ),
                       ],
                     ),
                   ),
@@ -208,8 +240,10 @@ class SettingsPage extends ConsumerWidget {
           const SizedBox(height: 12),
           Card(
             child: ListTile(
-              leading: Icon(Icons.delete_forever,
-                  color: Theme.of(context).colorScheme.error),
+              leading: Icon(
+                Icons.delete_forever,
+                color: Theme.of(context).colorScheme.error,
+              ),
               title: Text(context.tr('settingsReset')),
               onTap: () async {
                 final sure = await showDialog<bool>(
@@ -219,11 +253,13 @@ class SettingsPage extends ConsumerWidget {
                     content: Text(ctx.tr('settingsResetConfirm')),
                     actions: [
                       TextButton(
-                          onPressed: () => Navigator.pop(ctx, false),
-                          child: Text(ctx.tr('cancel'))),
+                        onPressed: () => Navigator.pop(ctx, false),
+                        child: Text(ctx.tr('cancel')),
+                      ),
                       FilledButton(
-                          onPressed: () => Navigator.pop(ctx, true),
-                          child: Text(ctx.tr('settingsResetYes'))),
+                        onPressed: () => Navigator.pop(ctx, true),
+                        child: Text(ctx.tr('settingsResetYes')),
+                      ),
                     ],
                   ),
                 );
