@@ -1,4 +1,5 @@
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -14,6 +15,7 @@ class QuestionRepository {
 
   List<QuizCategory>? _categories;
   final Map<String, List<Question>> _cache = {};
+  final Random _rng = Random();
 
   Future<List<QuizCategory>> categories() async {
     if (_categories != null) return _categories!;
@@ -34,6 +36,7 @@ class QuestionRepository {
       final json = jsonDecode(raw) as Map<String, dynamic>;
       final list = (json['questions'] as List<dynamic>)
           .map((e) => Question.fromJson(categoryId, e as Map<String, dynamic>))
+          .map((q) => q.shuffled(_rng))
           .toList();
       _cache[categoryId] = list;
       return list;

@@ -15,7 +15,7 @@ CDL practice test for Class A & B, air brakes, hazmat. Prep for your CDL exam.
 
 🚛 CDL Prep: Practice Test 2026 - CDL Practice Test for Class A and Class B
 
-Ready to pass your CDL exam? CDL Prep is a CDL practice test app with 190+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
+Ready to pass your CDL exam? CDL Prep is a CDL practice test app with 250+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
 
 ✅ CDL practice test questions for CDL Class A, CDL Class B and every endorsement
 ✅ CDL permit test and CDL written test practice
@@ -55,7 +55,7 @@ Missed questions come back until you answer them correctly twice, so weak spots 
 
 Every CDL practice test question here is original, written from public federal sources such as 49 CFR and FMCSA guidance. Each answer shows where it comes from, so you learn the rule, not just the answer. Your progress is stored on your device.
 
-Honest note: these are original practice questions, not the official exam questions. Rules vary by state and change over time. Always confirm details in your state's official CDL manual before your CDL exam.
+Honest note: these are original practice questions, not the official exam questions. Rules vary by state and change over time. Always confirm details in your state's official CDL manual before your CDL exam. CDL Prep is independent and not affiliated with or endorsed by any government agency, FMCSA, AAMVA or a state DMV.
 
 📲 Start Your CDL Practice Test Today
 
@@ -71,7 +71,7 @@ Test preparation, Driver's education, Study guide, Education, Auto & vehicles, B
 
 ## 6. What's New (EN)
 🎉 Our First Release
-✅ 190+ original CDL practice test questions with sources
+✅ 250+ original CDL practice test questions with sources
 ✅ Timed CDL exam simulator, 80% pass score
 ✅ CDL Class A and Class B study by category
 ✅ Hazmat, air brakes and endorsement practice
@@ -94,7 +94,7 @@ None yet (extension points only).
 
 🚛 CDL Prep - اختبار CDL تدريبي للفئة A والفئة B
 
-تستعد لاختبار رخصة القيادة التجارية الأمريكية CDL؟ يقدم لك هذا التطبيق أكثر من 190 سؤال تدريب أصلي لاختبار CDL، مكتوبة من مصادر فيدرالية عامة، مع شرح ومصدر رسمي لكل إجابة. تحضير CDL موثق وواضح، سواء كنت تدرس للفئة A أو الفئة B.
+تستعد لاختبار رخصة القيادة التجارية الأمريكية CDL؟ يقدم لك هذا التطبيق أكثر من 250 سؤال تدريب أصلي لاختبار CDL، مكتوبة من مصادر فيدرالية عامة، مع شرح ومصدر رسمي لكل إجابة. تحضير CDL موثق وواضح، سواء كنت تدرس للفئة A أو الفئة B.
 
 ✅ أسئلة تدريب لاختبار CDL للفئة A والفئة B وكل الاختصاصات الإضافية
 ✅ تدريب على اختبار تصريح CDL والاختبار الكتابي
@@ -136,7 +136,7 @@ None yet (extension points only).
 
 ## ما الجديد (AR)
 🎉 إصدارنا الأول
-✅ أكثر من 190 سؤال تدريب أصلي لاختبار CDL مع المصادر
+✅ أكثر من 250 سؤال تدريب أصلي لاختبار CDL مع المصادر
 ✅ محاكي امتحان CDL بنسبة نجاح 80%
 ✅ دراسة CDL للفئة A والفئة B حسب الفئة
 ✅ تدريب الفرامل الهوائية والمواد الخطرة

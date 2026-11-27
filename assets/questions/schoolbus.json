@@ -1,15 +1,187 @@
 {
   "category": "schoolbus",
   "questions": [
-    {"id": "sb-001", "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:", "choices": ["Nothing extra", "A school bus knowledge test and a skills test in a school bus", "A medical degree", "A teaching license"], "answer": 1, "explanation": "The S endorsement needs both the P endorsement, a school-bus-specific knowledge test, and a skills test in a school bus.", "source": "49 CFR §383.93 / §383.123"},
-    {"id": "sb-002", "q": "The 'danger zone' around a school bus is:", "choices": ["Only behind the bus", "The area around the bus where children are hard to see, extending about 10 feet on all sides", "The inside of the bus", "The far lane of traffic"], "answer": 1, "explanation": "Children close to the bus vanish from sight; the danger zone runs roughly 10 feet around all sides and most of the risk is loading and unloading.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-003", "q": "Crossover (cross-view) mirrors are used to see:", "choices": ["Traffic behind the bus", "The danger zone in front of the bus and along the sides", "The speedometer", "The roof hatch"], "answer": 1, "explanation": "Crossover mirrors show the front bumper area and along both sides where small children disappear from the driver's view.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-004", "q": "The eight-way warning light system uses:", "choices": ["Only red lights", "Amber lights to warn the stop is coming, then red lights with the stop arm", "Green lights", "Blue lights"], "answer": 1, "explanation": "Amber flashes before the stop; red lights and the stop arm come out when the door opens for children.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-005", "q": "When the stop arm is out and red lights flash, the driver should:", "choices": ["Open the door only after checking traffic in all mirrors", "Open immediately", "Close the door quickly", "Wave children across without looking"], "answer": 0, "explanation": "Check all mirrors for approaching traffic before opening the door; children count on the driver to stop them if a car runs the stop arm.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-006", "q": "A school bus must stop at railroad crossings:", "choices": ["Only when loaded", "Every time, whether or not students are aboard", "Only in towns", "Only at marked tracks"], "answer": 1, "explanation": "School buses stop at all grade crossings loaded or empty (unless marked exempt): stop 15-50 feet from the nearest rail, open the door, look and listen.", "source": "49 CFR §392.10"},
-    {"id": "sb-007", "q": "At the railroad crossing stop, the bus driver opens the service door and driver window to:", "choices": ["Cool the bus", "Look and listen for an approaching train", "Wave to other drivers", "Check the stop arm"], "answer": 1, "explanation": "Opening the door and window lets the driver hear a train that sight alone might miss.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-008", "q": "During loading and unloading, students should be counted:", "choices": ["Never", "So the driver knows every child is safely aboard or clear of the danger zone before moving", "Only on field trips", "Only by teachers"], "answer": 1, "explanation": "Know how many children left the bus and confirm all are clear before releasing the brakes; a child in the danger zone cannot be seen.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-009", "q": "Backing a school bus near a school should be:", "choices": ["Done fast", "Avoided whenever possible; if unavoidable, done with a lookout", "Done with doors open", "Done at full speed"], "answer": 1, "explanation": "Backing around children is one of the deadliest maneuvers; plan routes to avoid it or use a responsible lookout.", "source": "FMCSA school bus guidance"},
-    {"id": "sb-010", "q": "Student management on the bus is primarily about:", "choices": ["Discipline for its own sake", "Keeping behavior from distracting the driver and blocking safe evacuation", "Quiet at all costs", "Punishing late students"], "answer": 1, "explanation": "Distraction and blocked aisles are safety problems; rules on seating and behavior protect the ride and any evacuation.", "source": "FMCSA school bus guidance"}
+    {
+      "id": "sb-001",
+      "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:",
+      "choices": [
+        "Nothing extra",
+        "A school bus knowledge test and a skills test in a school bus",
+        "A medical degree",
+        "A teaching license"
+      ],
+      "answer": 1,
+      "explanation": "The S endorsement needs both the P endorsement, a school-bus-specific knowledge test, and a skills test in a school bus.",
+      "source": "49 CFR §383.93 / §383.123"
+    },
+    {
+      "id": "sb-002",
+      "q": "The 'danger zone' around a school bus is:",
+      "choices": [
+        "Only behind the bus",
+        "The area around the bus where children are hard to see, extending about 10 feet on all sides",
+        "The inside of the bus",
+        "The far lane of traffic"
+      ],
+      "answer": 1,
+      "explanation": "Children close to the bus vanish from sight; the danger zone runs roughly 10 feet around all sides and most of the risk is loading and unloading.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-003",
+      "q": "Crossover (cross-view) mirrors are used to see:",
+      "choices": [
+        "Traffic behind the bus",
+        "The danger zone in front of the bus and along the sides",
+        "The speedometer",
+        "The roof hatch"
+      ],
+      "answer": 1,
+      "explanation": "Crossover mirrors show the front bumper area and along both sides where small children disappear from the driver's view.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-004",
+      "q": "The eight-way warning light system uses:",
+      "choices": [
+        "Only red lights",
+        "Amber lights to warn the stop is coming, then red lights with the stop arm",
+        "Green lights",
+        "Blue lights"
+      ],
+      "answer": 1,
+      "explanation": "Amber flashes before the stop; red lights and the stop arm come out when the door opens for children.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-005",
+      "q": "When the stop arm is out and red lights flash, the driver should:",
+      "choices": [
+        "Open the door only after checking traffic in all mirrors",
+        "Open immediately",
+        "Close the door quickly",
+        "Wave children across without looking"
+      ],
+      "answer": 0,
+      "explanation": "Check all mirrors for approaching traffic before opening the door; children count on the driver to stop them if a car runs the stop arm.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-006",
+      "q": "A school bus must stop at railroad crossings:",
+      "choices": [
+        "Only when loaded",
+        "Every time, whether or not students are aboard",
+        "Only in towns",
+        "Only at marked tracks"
+      ],
+      "answer": 1,
+      "explanation": "School buses stop at all grade crossings loaded or empty (unless marked exempt): stop 15-50 feet from the nearest rail, open the door, look and listen.",
+      "source": "49 CFR §392.10"
+    },
+    {
+      "id": "sb-007",
+      "q": "At the railroad crossing stop, the bus driver opens the service door and driver window to:",
+      "choices": [
+        "Cool the bus",
+        "Look and listen for an approaching train",
+        "Wave to other drivers",
+        "Check the stop arm"
+      ],
+      "answer": 1,
+      "explanation": "Opening the door and window lets the driver hear a train that sight alone might miss.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-008",
+      "q": "During loading and unloading, students should be counted:",
+      "choices": [
+        "Never",
+        "So the driver knows every child is safely aboard or clear of the danger zone before moving",
+        "Only on field trips",
+        "Only by teachers"
+      ],
+      "answer": 1,
+      "explanation": "Know how many children left the bus and confirm all are clear before releasing the brakes; a child in the danger zone cannot be seen.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-009",
+      "q": "Backing a school bus near a school should be:",
+      "choices": [
+        "Done fast",
+        "Avoided whenever possible; if unavoidable, done with a lookout",
+        "Done with doors open",
+        "Done at full speed"
+      ],
+      "answer": 1,
+      "explanation": "Backing around children is one of the deadliest maneuvers; plan routes to avoid it or use a responsible lookout.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-010",
+      "q": "Student management on the bus is primarily about:",
+      "choices": [
+        "Discipline for its own sake",
+        "Keeping behavior from distracting the driver and blocking safe evacuation",
+        "Quiet at all costs",
+        "Punishing late students"
+      ],
+      "answer": 1,
+      "explanation": "Distraction and blocked aisles are safety problems; rules on seating and behavior protect the ride and any evacuation.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-011",
+      "q": "Student safety at a school bus stop depends on:",
+      "choices": [
+        "Clear loading procedures and constant attention",
+        "Speed",
+        "Radio volume",
+        "Window tint"
+      ],
+      "answer": 0,
+      "explanation": "Follow loading steps and keep students in view.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-012",
+      "q": "The danger zone around a school bus is about:",
+      "choices": [
+        "10 feet on all sides",
+        "1 foot",
+        "50 feet",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "The danger zone extends about 10 feet around the bus.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-013",
+      "q": "Before moving after a stop, you should:",
+      "choices": [
+        "Check that all students are clear",
+        "Pull away immediately",
+        "Close the door only",
+        "Turn off lights"
+      ],
+      "answer": 0,
+      "explanation": "Verify every student is out of the danger zone.",
+      "source": "FMCSA school bus guidance"
+    },
+    {
+      "id": "sb-014",
+      "q": "Alternating red lights should be turned on:",
+      "choices": [
+        "When stopping to load or unload students",
+        "At all times",
+        "Only at night",
+        "Never"
+      ],
+      "answer": 0,
+      "explanation": "Use the red lights and stop arm during loading and unloading.",
+      "source": "FMCSA school bus guidance"
+    }
   ]
 }

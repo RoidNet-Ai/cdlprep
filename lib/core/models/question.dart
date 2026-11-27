@@ -1,3 +1,5 @@
+import 'dart:math';
+
 /// Question bank data models. The bank ships as offline JSON assets:
 /// a manifest listing categories, and one JSON file per category.
 class Question {
@@ -24,6 +26,26 @@ class Question {
 
   /// True for the small dev fixture shipped before the full bank is ready.
   final bool sample;
+
+  /// Copy with the answer choices in random order (answerIndex remapped).
+  /// Questions whose choices refer to each other ("all of the above",
+  /// "both", "none of these") keep their authored order.
+  Question shuffled(Random rnd) {
+    final linked = RegExp(r'\b(above|both|none of|all of|neither)\b',
+        caseSensitive: false);
+    if (choices.any((c) => linked.hasMatch(c))) return this;
+    final order = List<int>.generate(choices.length, (i) => i)..shuffle(rnd);
+    return Question(
+      id: id,
+      categoryId: categoryId,
+      question: question,
+      choices: [for (final i in order) choices[i]],
+      answerIndex: order.indexOf(answerIndex),
+      explanation: explanation,
+      source: source,
+      sample: sample,
+    );
+  }
 
   factory Question.fromJson(String categoryId, Map<String, dynamic> json) {
     return Question(

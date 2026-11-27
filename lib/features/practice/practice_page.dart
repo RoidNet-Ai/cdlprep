@@ -20,6 +20,8 @@ class PracticePage extends ConsumerWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
+          const _SmartModes(),
+          const SizedBox(height: 8),
           for (final c in cats) _PracticeTile(category: c),
         ],
       ),
@@ -117,6 +119,104 @@ class _PracticeTile extends ConsumerWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+
+/// Cross-category study modes: random, hard, saved, diagnostic.
+class _SmartModes extends ConsumerWidget {
+  const _SmartModes();
+
+  void _go(BuildContext context, String title, List<Question> pool,
+      {QuizMode mode = QuizMode.practice, int? timeLimitSec}) {
+    if (pool.isEmpty) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text(context.tr('smartEmpty'))));
+      return;
+    }
+    context.push(
+      '/quiz',
+      extra: QuizConfig(
+        title: title,
+        questions: pool,
+        mode: mode,
+        categoryId: 'mixed',
+        timeLimitSec: timeLimitSec,
+      ),
+    );
+  }
+
+  List<Question> _take(List<Question> pool, int n) {
+    final copy = List<Question>.of(pool)..shuffle();
+    return copy.take(n).toList();
+  }
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final all = ref.watch(allQuestionsProvider).value ?? const <Question>[];
+    final progress = ref.watch(progressProvider);
+
+    List<Question> hard() {
+      final scored = <Question>[
+        for (final q in all)
+          if ((progress.attempts[q.id] ?? 0) > 0 &&
+              (progress.correct[q.id] ?? 0) / progress.attempts[q.id]! < 0.7)
+            q,
+      ];
+      scored.sort((a, b) {
+        final ra = (progress.correct[a.id] ?? 0) / progress.attempts[a.id]!;
+        final rb = (progress.correct[b.id] ?? 0) / progress.attempts[b.id]!;
+        return ra.compareTo(rb);
+      });
+      return scored.take(20).toList()..shuffle();
+    }
+
+    Widget tile(IconData icon, String title, String sub, VoidCallback onTap) {
+      return Card(
+        child: ListTile(
+          leading: Icon(icon, color: Theme.of(context).colorScheme.primary),
+          title: Text(title),
+          subtitle: Text(sub),
+          trailing: const Icon(Icons.chevron_right),
+          onTap: onTap,
+        ),
+      );
+    }
+
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(context.tr('smartModes'),
+            style: Theme.of(context).textTheme.titleMedium),
+        const SizedBox(height: 8),
+        tile(Icons.shuffle, context.tr('smartRandom'),
+            context.tr('smartRandomSub'),
+            () => _go(context, context.tr('smartRandom'), _take(all, 20))),
+        const SizedBox(height: 8),
+        tile(Icons.whatshot_outlined, context.tr('smartHard'),
+            context.tr('smartHardSub'),
+            () => _go(context, context.tr('smartHard'), hard())),
+        const SizedBox(height: 8),
+        tile(
+            Icons.bookmark_outline,
+            context.tr('smartSaved'),
+            context.tr('smartSavedSub'),
+            () => _go(
+                context,
+                context.tr('smartSaved'),
+                (all.where((q) => progress.bookmarks.contains(q.id)).toList()
+                  ..shuffle()))),
+        const SizedBox(height: 8),
+        tile(
+            Icons.fact_check_outlined,
+            context.tr('smartDiagnostic'),
+            context.tr('smartDiagnosticSub'),
+            () => _go(context, context.tr('smartDiagnostic'), _take(all, 30),
+                mode: QuizMode.exam,
+                timeLimitSec: 30 * AppConfig.examTimePerQuestionSec)),
+        const SizedBox(height: 16),
+      ],
     );
   }
 }

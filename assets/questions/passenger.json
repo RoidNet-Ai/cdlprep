@@ -1,15 +1,200 @@
 {
   "category": "passenger",
   "questions": [
-    {"id": "ps-001", "q": "A passenger (P) endorsement is required to drive a vehicle designed to carry:", "choices": ["4 or more people", "8 or more people", "16 or more people including the driver", "Any number of friends"], "answer": 2, "explanation": "Sixteen or more persons including the driver triggers the passenger endorsement requirement.", "source": "49 CFR §383.5 / §383.93"},
-    {"id": "ps-002", "q": "Bus doors must be:", "choices": ["Kept open while moving", "Closed while the bus is moving, and operable for emergency exit", "Welded shut", "Locked from the outside"], "answer": 1, "explanation": "Doors stay closed in motion but must never be blocked or made inoperable; passengers need emergency egress.", "source": "49 CFR §392.62"},
-    {"id": "ps-003", "q": "When fueling a bus, the rule on passengers is:", "choices": ["They may stay aboard", "Do not fuel with riders aboard unless necessary, and never fuel in a closed building with riders", "They must help", "Fuel at any time"], "answer": 1, "explanation": "Avoid fueling with passengers aboard; never fuel in a closed building with riders aboard.", "source": "49 CFR §392.50"},
-    {"id": "ps-004", "q": "Buses must stop at railroad crossings:", "choices": ["Only if a train is visible", "Always, whether or not passengers are aboard", "Only when loaded", "Never"], "answer": 1, "explanation": "Buses stop at all railroad grade crossings, loaded or not, unless an exempt sign says otherwise.", "source": "49 CFR §392.10"},
-    {"id": "ps-005", "q": "At a railroad crossing stop, the bus driver should use:", "choices": ["High beams", "Four-way flashers while stopped and crossing", "The horn continuously", "No signals"], "answer": 1, "explanation": "Activate hazard flashers approaching and while stopped at the crossing so others see you.", "source": "FMCSA bus driver guidance"},
-    {"id": "ps-006", "q": "Emergency exits on a bus must be:", "choices": ["Marked, working, and never blocked by baggage or passengers", "Locked at all times", "Painted over", "Used only by staff"], "answer": 0, "explanation": "Exits (doors, windows, roof hatches) must be labeled, functional and unobstructed.", "source": "49 CFR §393.61 / FMCSA guidance"},
-    {"id": "ps-007", "q": "Baggage on a bus must be:", "choices": ["Stacked in the aisle", "Secured so it cannot shift or block exits and aisles", "Held by passengers standing", "Placed on the roof only"], "answer": 1, "explanation": "Loose baggage becomes a projectile and can block emergency egress; aisles and exits stay clear.", "source": "49 CFR §392.62 / FMCSA guidance"},
-    {"id": "ps-008", "q": "The driver must wear a seat belt:", "choices": ["Only on highways", "At all times when operating the bus", "Only with passengers", "Never; buses are exempt"], "answer": 1, "explanation": "Federal rules require CMV drivers, including bus drivers, to wear seat belts whenever driving.", "source": "49 CFR §392.16"},
-    {"id": "ps-009", "q": "Standing passengers:", "choices": ["Can stand anywhere", "Must not stand forward of the standee line", "Should stand on seats", "Are illegal in all buses"], "answer": 1, "explanation": "No one may stand ahead of the standee line, so the driver's view and the door stay clear.", "source": "49 CFR §392.62 / FMCSA guidance"},
-    {"id": "ps-010", "q": "Because a bus carries people, its driver should brake and accelerate:", "choices": ["Hard and late", "Gently and early, protecting standing and seated riders", "Only at stops", "With the parking brake"], "answer": 1, "explanation": "Smooth inputs keep riders on their feet and in their seats; passengers are not cargo.", "source": "FMCSA bus driver guidance"}
+    {
+      "id": "ps-001",
+      "q": "A passenger (P) endorsement is required to drive a vehicle designed to carry:",
+      "choices": [
+        "4 or more people",
+        "8 or more people",
+        "16 or more people including the driver",
+        "Any number of friends"
+      ],
+      "answer": 2,
+      "explanation": "Sixteen or more persons including the driver triggers the passenger endorsement requirement.",
+      "source": "49 CFR §383.5 / §383.93"
+    },
+    {
+      "id": "ps-002",
+      "q": "Bus doors must be:",
+      "choices": [
+        "Kept open while moving",
+        "Closed while the bus is moving, and operable for emergency exit",
+        "Welded shut",
+        "Locked from the outside"
+      ],
+      "answer": 1,
+      "explanation": "Doors stay closed in motion but must never be blocked or made inoperable; passengers need emergency egress.",
+      "source": "49 CFR §392.62"
+    },
+    {
+      "id": "ps-003",
+      "q": "When fueling a bus, the rule on passengers is:",
+      "choices": [
+        "They may stay aboard",
+        "Do not fuel with riders aboard unless necessary, and never fuel in a closed building with riders",
+        "They must help",
+        "Fuel at any time"
+      ],
+      "answer": 1,
+      "explanation": "Avoid fueling with passengers aboard; never fuel in a closed building with riders aboard.",
+      "source": "49 CFR §392.50"
+    },
+    {
+      "id": "ps-004",
+      "q": "Buses must stop at railroad crossings:",
+      "choices": [
+        "Only if a train is visible",
+        "Always, whether or not passengers are aboard",
+        "Only when loaded",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "Buses stop at all railroad grade crossings, loaded or not, unless an exempt sign says otherwise.",
+      "source": "49 CFR §392.10"
+    },
+    {
+      "id": "ps-005",
+      "q": "At a railroad crossing stop, the bus driver should use:",
+      "choices": [
+        "High beams",
+        "Four-way flashers while stopped and crossing",
+        "The horn continuously",
+        "No signals"
+      ],
+      "answer": 1,
+      "explanation": "Activate hazard flashers approaching and while stopped at the crossing so others see you.",
+      "source": "FMCSA bus driver guidance"
+    },
+    {
+      "id": "ps-006",
+      "q": "Emergency exits on a bus must be:",
+      "choices": [
+        "Marked, working, and never blocked by baggage or passengers",
+        "Locked at all times",
+        "Painted over",
+        "Used only by staff"
+      ],
+      "answer": 0,
+      "explanation": "Exits (doors, windows, roof hatches) must be labeled, functional and unobstructed.",
+      "source": "49 CFR §393.61 / FMCSA guidance"
+    },
+    {
+      "id": "ps-007",
+      "q": "Baggage on a bus must be:",
+      "choices": [
+        "Stacked in the aisle",
+        "Secured so it cannot shift or block exits and aisles",
+        "Held by passengers standing",
+        "Placed on the roof only"
+      ],
+      "answer": 1,
+      "explanation": "Loose baggage becomes a projectile and can block emergency egress; aisles and exits stay clear.",
+      "source": "49 CFR §392.62 / FMCSA guidance"
+    },
+    {
+      "id": "ps-008",
+      "q": "The driver must wear a seat belt:",
+      "choices": [
+        "Only on highways",
+        "At all times when operating the bus",
+        "Only with passengers",
+        "Never; buses are exempt"
+      ],
+      "answer": 1,
+      "explanation": "Federal rules require CMV drivers, including bus drivers, to wear seat belts whenever driving.",
+      "source": "49 CFR §392.16"
+    },
+    {
+      "id": "ps-009",
+      "q": "Standing passengers:",
+      "choices": [
+        "Can stand anywhere",
+        "Must not stand forward of the standee line",
+        "Should stand on seats",
+        "Are illegal in all buses"
+      ],
+      "answer": 1,
+      "explanation": "No one may stand ahead of the standee line, so the driver's view and the door stay clear.",
+      "source": "49 CFR §392.62 / FMCSA guidance"
+    },
+    {
+      "id": "ps-010",
+      "q": "Because a bus carries people, its driver should brake and accelerate:",
+      "choices": [
+        "Hard and late",
+        "Gently and early, protecting standing and seated riders",
+        "Only at stops",
+        "With the parking brake"
+      ],
+      "answer": 1,
+      "explanation": "Smooth inputs keep riders on their feet and in their seats; passengers are not cargo.",
+      "source": "FMCSA bus driver guidance"
+    },
+    {
+      "id": "ps-011",
+      "q": "When a bus is stopped at a railroad crossing, the driver should:",
+      "choices": [
+        "Open the door and listen for trains",
+        "Stay in gear",
+        "Speed up",
+        "Turn on the radio"
+      ],
+      "answer": 0,
+      "explanation": "Open the door and window and look and listen for trains.",
+      "source": "49 CFR §392.10"
+    },
+    {
+      "id": "ps-012",
+      "q": "The aisle of a bus must be:",
+      "choices": [
+        "Clear of baggage",
+        "Used for storage",
+        "Blocked by luggage",
+        "Locked"
+      ],
+      "answer": 0,
+      "explanation": "Aisles and exits must remain clear for safe evacuation.",
+      "source": "FMCSA bus driver guidance"
+    },
+    {
+      "id": "ps-013",
+      "q": "A bus driver should help prevent passenger injuries by:",
+      "choices": [
+        "Stopping gently and smoothly",
+        "Braking suddenly",
+        "Speeding",
+        "Ignoring them"
+      ],
+      "answer": 0,
+      "explanation": "Smooth driving reduces falls and injuries.",
+      "source": "FMCSA bus driver guidance"
+    },
+    {
+      "id": "ps-014",
+      "q": "If a passenger is disruptive, the driver should:",
+      "choices": [
+        "Stop in a safe place and handle it calmly",
+        "Ignore it",
+        "Speed up",
+        "Argue"
+      ],
+      "answer": 0,
+      "explanation": "Safe handling protects everyone on board.",
+      "source": "FMCSA bus driver guidance"
+    },
+    {
+      "id": "ps-015",
+      "q": "Before leaving a stop, the bus driver should:",
+      "choices": [
+        "Check mirrors and make sure it is safe to pull away",
+        "Leave quickly",
+        "Skip the check",
+        "Close the windows"
+      ],
+      "answer": 0,
+      "explanation": "Always check around the bus before moving.",
+      "source": "FMCSA bus driver guidance"
+    }
   ]
 }

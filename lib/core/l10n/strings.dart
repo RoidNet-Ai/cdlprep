@@ -59,6 +59,19 @@ class Strings {
 
       // Practice
       'practiceTitle': 'Practice',
+      'smartModes': 'Quick modes',
+      'smartRandom': 'Random 20',
+      'smartRandomSub': 'Mixed questions from every category',
+      'smartHard': 'Hard questions',
+      'smartHardSub': 'Questions you get wrong most often',
+      'smartSaved': 'Saved questions',
+      'smartSavedSub': 'Your bookmarks',
+      'smartDiagnostic': 'Diagnostic test',
+      'smartDiagnosticSub': '30 mixed questions, timed, no feedback until the end',
+      'smartEmpty': 'Nothing here yet. Answer some questions first.',
+      'homePassChance': 'Pass chance estimate',
+      'homePassChanceNeed': 'Answer 20 questions to see your pass chance',
+      'homePassChanceNote': 'Based on your accuracy and how much of the bank you covered. An estimate, not a prediction.',
       'practiceStart': 'Start practice',
       'practiceAll': 'All questions',
       'practiceUnseen': 'Unseen only',
@@ -156,7 +169,9 @@ class Strings {
           'questions, and no one outside your state licensing agency knows the exact questions on '
           'your test.\n\nRules vary by state and change over time. Always confirm details with your '
           'state\'s official CDL manual and licensing agency before relying on them.\n\n'
-          'Every question shows its source so you can verify it yourself.',
+          'Every question shows its source so you can verify it yourself.\n\n'
+          'CDL Prep is an independent app. It is not affiliated with or endorsed by any government '
+          'agency, FMCSA, AAMVA or a state DMV.',
       'disclaimerAccept': 'I understand',
 
       // Misc

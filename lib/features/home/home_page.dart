@@ -1,11 +1,15 @@
+import 'dart:math' as math;
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
+import '../../core/theme/app_theme.dart';
 import '../quiz/session.dart';
 
 class HomePage extends ConsumerWidget {
@@ -79,6 +83,8 @@ class HomePage extends ConsumerWidget {
                   const SizedBox(height: 8),
                   Text(context.tr('homeOfBank',
                       {'done': '${progress.answeredCount}', 'total': '$total'})),
+                  const SizedBox(height: 8),
+                  _PassChance(progress: progress, total: total),
                   const SizedBox(height: 8),
                   Wrap(
                     spacing: 16,
@@ -192,7 +198,9 @@ class _CategoryTile extends ConsumerWidget {
             ? context.tr('comingSoon')
             : context.tr('questionsCount', {'n': '${questions.length}'}) +
                 (answered > 0 ? '  ·  $answered done' : '')),
-        trailing: empty ? null : const Icon(Icons.chevron_right),
+        trailing: empty
+            ? null
+            : _AccuracyBadge(questions: questions, progress: progress),
         onTap: empty
             ? () => ScaffoldMessenger.of(context).showSnackBar(SnackBar(
                 content: Text(context.tr('emptyCategoryBody'))))
@@ -211,6 +219,85 @@ class _CategoryTile extends ConsumerWidget {
                 );
               },
       ),
+    );
+  }
+}
+
+/// Estimated chance of passing: logistic on accuracy around the 80% pass
+/// mark, scaled by how much of the bank was covered. Shown as an estimate.
+class _PassChance extends StatelessWidget {
+  const _PassChance({required this.progress, required this.total});
+  final ProgressData progress;
+  final int total;
+
+  @override
+  Widget build(BuildContext context) {
+    if (progress.answeredCount < 20 || total == 0) {
+      return Text(context.tr('homePassChanceNeed'),
+          style: Theme.of(context).textTheme.bodyMedium);
+    }
+    final acc = progress.accuracy;
+    final p = 1 / (1 + math.exp(-(acc - AppConfig.passScore) * 12));
+    final coverage = math.min(1.0, progress.answeredCount / (total * 0.5));
+    final pct = math.min(99, (p * coverage * 100).round());
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Row(
+          children: [
+            Expanded(
+              child: Text(context.tr('homePassChance'),
+                  style: Theme.of(context).textTheme.titleSmall),
+            ),
+            Text('$pct%', style: Theme.of(context).textTheme.titleMedium),
+          ],
+        ),
+        const SizedBox(height: 2),
+        Text(context.tr('homePassChanceNote'),
+            style: Theme.of(context).textTheme.bodySmall),
+      ],
+    );
+  }
+}
+
+/// Per-category accuracy chip: icon + percent, so colour is never the only
+/// signal. Hidden until at least one question was answered.
+class _AccuracyBadge extends StatelessWidget {
+  const _AccuracyBadge({required this.questions, required this.progress});
+  final List<Question> questions;
+  final ProgressData progress;
+
+  @override
+  Widget build(BuildContext context) {
+    var attempts = 0;
+    var correct = 0;
+    for (final q in questions) {
+      attempts += progress.attempts[q.id] ?? 0;
+      correct += progress.correct[q.id] ?? 0;
+    }
+    if (attempts == 0) return const Icon(Icons.chevron_right);
+    final pct = (correct / attempts * 100).round();
+    final Color color;
+    final IconData icon;
+    if (pct >= 90) {
+      color = AppColors.correct(context);
+      icon = Icons.check_circle;
+    } else if (pct >= 70) {
+      color = AppColors.warning(context);
+      icon = Icons.timelapse;
+    } else {
+      color = AppColors.wrong(context);
+      icon = Icons.error_outline;
+    }
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(icon, size: 18, color: color),
+        const SizedBox(width: 4),
+        Text('$pct%',
+            style: TextStyle(fontWeight: FontWeight.bold, color: color)),
+        const Icon(Icons.chevron_right),
+      ],
     );
   }
 }

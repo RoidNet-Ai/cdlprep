@@ -1,25 +1,356 @@
 {
   "category": "hazmat",
   "questions": [
-    {"id": "hz-001", "q": "To haul placarded hazardous materials, a driver needs:", "choices": ["No extra credential", "A HazMat (H) endorsement plus a TSA security threat assessment", "A pilot license", "A firefighter certificate"], "answer": 1, "explanation": "The H endorsement requires a knowledge test and a TSA background/security threat assessment.", "source": "49 CFR §383.93 / §383.141"},
-    {"id": "hz-002", "q": "Placards are required on:", "choices": ["Only the front", "All four sides of the vehicle", "The roof only", "The driver door only"], "answer": 1, "explanation": "Placards must appear on the front, rear and both sides so responders see the hazard from any direction.", "source": "49 CFR §172.504"},
-    {"id": "hz-003", "q": "Table 1 hazard classes (like Division 1.1/1.2 explosives and 2.3 poison gas) must be placarded:", "choices": ["Only over 1,001 lbs", "In any amount", "Only in bulk tanks", "Never"], "answer": 1, "explanation": "Table 1 materials are so dangerous that any quantity requires placards; Table 2 materials placard at 1,001 lbs aggregate gross weight.", "source": "49 CFR §172.504"},
-    {"id": "hz-004", "q": "Shipping papers must be kept:", "choices": ["At the home office", "Within the driver's reach while driving and visible or on the seat when the driver is away", "Locked in the trailer", "With the customer"], "answer": 1, "explanation": "Papers stay in the cab within reach with the seat belt on, or on the driver's seat/in the door pouch when parked, so responders can find them fast.", "source": "49 CFR §177.817"},
-    {"id": "hz-005", "q": "The hazard class for flammable liquids (like gasoline) is:", "choices": ["Class 1", "Class 2", "Class 3", "Class 8"], "answer": 2, "explanation": "Class 3 is flammable liquid (red placard); Class 8 is corrosive (white/black).", "source": "49 CFR §173.120 / §172.522"},
-    {"id": "hz-006", "q": "A green placard generally marks:", "choices": ["Explosives", "Non-flammable gas (Class 2)", "Radioactive material", "Poison"], "answer": 1, "explanation": "Green marks non-flammable, non-poisonous compressed gases such as oxygen or nitrogen.", "source": "49 CFR §172.519 / §172.530"},
-    {"id": "hz-007", "q": "The UN/NA four-digit identification number on a load tells responders:", "choices": ["The truck's weight", "Exactly which material is being carried", "The route number", "The carrier's insurance code"], "answer": 1, "explanation": "The ID number on placards or orange panels identifies the substance in the Emergency Response Guidebook.", "source": "49 CFR §172.336"},
-    {"id": "hz-008", "q": "The Emergency Response Guidebook (ERG) is used to:", "choices": ["Plan fuel stops", "Guide first responders on initial actions for a hazmat incident", "Set speed limits", "Calculate tolls"], "answer": 1, "explanation": "The ERG maps ID numbers to immediate fire, spill and evacuation actions; carriers must provide emergency response information.", "source": "49 CFR §172.600"},
-    {"id": "hz-009", "q": "Vehicles carrying Division 1.1 or 1.2 explosives must be attended:", "choices": ["Only at night", "At all times", "Only while moving", "Never"], "answer": 1, "explanation": "Explosives in these divisions require constant attendance; the vehicle must be watched or parked at a safe haven.", "source": "49 CFR §397.5"},
-    {"id": "hz-010", "q": "Smoking is forbidden within ___ of a vehicle carrying explosives, oxidizers or flammables.", "choices": ["5 feet", "10 feet", "25 feet", "100 feet"], "answer": 2, "explanation": "No smoking within 25 feet of vehicles carrying classes 1, 3, 4.1, 4.2, 5.1, 5.2 or similar flammables/oxidizers.", "source": "49 CFR §397.13"},
-    {"id": "hz-011", "q": "When fueling a placarded vehicle, the engine must be:", "choices": ["Running", "Off", "Idling high", "In gear"], "answer": 1, "explanation": "Shut the engine off while fueling to prevent ignition.", "source": "49 CFR §397.15"},
-    {"id": "hz-012", "q": "Vehicles placarded for certain dangerous classes must stop at railroad crossings, including:", "choices": ["Division 1.1/1.2 explosives, Division 2.3 poison gas and certain others listed in the rule", "Every placarded load without exception", "Only empty trailers", "Only Class 8 corrosives"], "answer": 0, "explanation": "49 CFR 392.10 lists the placarded categories that must stop at railroad crossings, such as 1.1/1.2 explosives and 2.3 poison gas.", "source": "49 CFR §392.10"},
-    {"id": "hz-013", "q": "Hazardous materials packages must be blocked and braced in the vehicle so that:", "choices": ["They look tidy", "They cannot shift, fall or damage each other in transit", "They load faster", "They weigh less"], "answer": 1, "explanation": "Load securement for hazmat must prevent any movement that could break packages open.", "source": "49 CFR §177.834 / §393.100"},
-    {"id": "hz-014", "q": "The segregation table (49 CFR 177.848) tells you:", "choices": ["Speed limits", "Which hazard classes must not be loaded together", "Parking spots", "Pay rates"], "answer": 1, "explanation": "Some materials react dangerously together (like acids with cyanides); the table says which classes must be separated.", "source": "49 CFR §177.848"},
-    {"id": "hz-015", "q": "Labels on hazmat packages are:", "choices": ["Optional decoration", "Smaller versions of placards required on individual packages", "Price tags", "Advertising"], "answer": 1, "explanation": "Hazard labels on each package identify the class; placards on the vehicle summarize the load.", "source": "49 CFR §172.400"},
-    {"id": "hz-016", "q": "If a hazmat leak or spill occurs, the driver's first duties are to:", "choices": ["Clean it alone", "Stop, keep people away, warn others and call for help per emergency procedures", "Drive faster to the terminal", "Open all packages to check"], "answer": 1, "explanation": "Protect people first: stop, isolate the area, deny entry and get emergency help; report serious incidents immediately.", "source": "49 CFR §171.15 / FMCSA guidance"},
-    {"id": "hz-017", "q": "Certain serious hazmat incidents (death, hospitalization, evacuation, fire) must be reported:", "choices": ["Within 30 days", "As soon as practical by phone, generally within 12 hours", "Only in the annual report", "Never"], "answer": 1, "explanation": "Major incidents require immediate phone notice to the National Response Center, then a written report.", "source": "49 CFR §171.15"},
-    {"id": "hz-018", "q": "A 'poison' or 'toxic' placard (Class 6.1) is mostly:", "choices": ["Red", "White", "Orange", "Green"], "answer": 1, "explanation": "Poison/toxic placards are white with the skull symbol; orange is explosive, red flammable.", "source": "49 CFR §172.519 / §172.554"},
-    {"id": "hz-019", "q": "Carriers must give hazmat employees training that covers:", "choices": ["Only driving skills", "General awareness, safety, security awareness and function-specific duties", "Only first aid", "Only paperwork"], "answer": 1, "explanation": "Hazmat employees must be trained and tested on recognition, safe handling, security and their specific job duties.", "source": "49 CFR §172.704"},
-    {"id": "hz-020", "q": "A vehicle placarded for Class 7 radioactive materials:", "choices": ["Can park anywhere overnight", "Must follow special parking and routing restrictions", "Needs no shipping papers", "Can carry passengers"], "answer": 1, "explanation": "Radioactive and other high-hazard loads face strict routing, parking and attendance rules.", "source": "49 CFR §397.101 / §397.7"}
+    {
+      "id": "hz-001",
+      "q": "To haul placarded hazardous materials, a driver needs:",
+      "choices": [
+        "No extra credential",
+        "A HazMat (H) endorsement plus a TSA security threat assessment",
+        "A pilot license",
+        "A firefighter certificate"
+      ],
+      "answer": 1,
+      "explanation": "The H endorsement requires a knowledge test and a TSA background/security threat assessment.",
+      "source": "49 CFR §383.93 / §383.141"
+    },
+    {
+      "id": "hz-002",
+      "q": "Placards are required on:",
+      "choices": [
+        "Only the front",
+        "All four sides of the vehicle",
+        "The roof only",
+        "The driver door only"
+      ],
+      "answer": 1,
+      "explanation": "Placards must appear on the front, rear and both sides so responders see the hazard from any direction.",
+      "source": "49 CFR §172.504"
+    },
+    {
+      "id": "hz-003",
+      "q": "Table 1 hazard classes (like Division 1.1/1.2 explosives and 2.3 poison gas) must be placarded:",
+      "choices": [
+        "Only over 1,001 lbs",
+        "In any amount",
+        "Only in bulk tanks",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "Table 1 materials are so dangerous that any quantity requires placards; Table 2 materials placard at 1,001 lbs aggregate gross weight.",
+      "source": "49 CFR §172.504"
+    },
+    {
+      "id": "hz-004",
+      "q": "Shipping papers must be kept:",
+      "choices": [
+        "At the home office",
+        "Within the driver's reach while driving and visible or on the seat when the driver is away",
+        "Locked in the trailer",
+        "With the customer"
+      ],
+      "answer": 1,
+      "explanation": "Papers stay in the cab within reach with the seat belt on, or on the driver's seat/in the door pouch when parked, so responders can find them fast.",
+      "source": "49 CFR §177.817"
+    },
+    {
+      "id": "hz-005",
+      "q": "The hazard class for flammable liquids (like gasoline) is:",
+      "choices": [
+        "Class 1",
+        "Class 2",
+        "Class 3",
+        "Class 8"
+      ],
+      "answer": 2,
+      "explanation": "Class 3 is flammable liquid (red placard); Class 8 is corrosive (white/black).",
+      "source": "49 CFR §173.120 / §172.522"
+    },
+    {
+      "id": "hz-006",
+      "q": "A green placard generally marks:",
+      "choices": [
+        "Explosives",
+        "Non-flammable gas (Class 2)",
+        "Radioactive material",
+        "Poison"
+      ],
+      "answer": 1,
+      "explanation": "Green marks non-flammable, non-poisonous compressed gases such as oxygen or nitrogen.",
+      "source": "49 CFR §172.519 / §172.530"
+    },
+    {
+      "id": "hz-007",
+      "q": "The UN/NA four-digit identification number on a load tells responders:",
+      "choices": [
+        "The truck's weight",
+        "Exactly which material is being carried",
+        "The route number",
+        "The carrier's insurance code"
+      ],
+      "answer": 1,
+      "explanation": "The ID number on placards or orange panels identifies the substance in the Emergency Response Guidebook.",
+      "source": "49 CFR §172.336"
+    },
+    {
+      "id": "hz-008",
+      "q": "The Emergency Response Guidebook (ERG) is used to:",
+      "choices": [
+        "Plan fuel stops",
+        "Guide first responders on initial actions for a hazmat incident",
+        "Set speed limits",
+        "Calculate tolls"
+      ],
+      "answer": 1,
+      "explanation": "The ERG maps ID numbers to immediate fire, spill and evacuation actions; carriers must provide emergency response information.",
+      "source": "49 CFR §172.600"
+    },
+    {
+      "id": "hz-009",
+      "q": "Vehicles carrying Division 1.1 or 1.2 explosives must be attended:",
+      "choices": [
+        "Only at night",
+        "At all times",
+        "Only while moving",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "Explosives in these divisions require constant attendance; the vehicle must be watched or parked at a safe haven.",
+      "source": "49 CFR §397.5"
+    },
+    {
+      "id": "hz-010",
+      "q": "Smoking is forbidden within ___ of a vehicle carrying explosives, oxidizers or flammables.",
+      "choices": [
+        "5 feet",
+        "10 feet",
+        "25 feet",
+        "100 feet"
+      ],
+      "answer": 2,
+      "explanation": "No smoking within 25 feet of vehicles carrying classes 1, 3, 4.1, 4.2, 5.1, 5.2 or similar flammables/oxidizers.",
+      "source": "49 CFR §397.13"
+    },
+    {
+      "id": "hz-011",
+      "q": "When fueling a placarded vehicle, the engine must be:",
+      "choices": [
+        "Running",
+        "Off",
+        "Idling high",
+        "In gear"
+      ],
+      "answer": 1,
+      "explanation": "Shut the engine off while fueling to prevent ignition.",
+      "source": "49 CFR §397.15"
+    },
+    {
+      "id": "hz-012",
+      "q": "Vehicles placarded for certain dangerous classes must stop at railroad crossings, including:",
+      "choices": [
+        "Division 1.1/1.2 explosives, Division 2.3 poison gas and certain others listed in the rule",
+        "Every placarded load without exception",
+        "Only empty trailers",
+        "Only Class 8 corrosives"
+      ],
+      "answer": 0,
+      "explanation": "49 CFR 392.10 lists the placarded categories that must stop at railroad crossings, such as 1.1/1.2 explosives and 2.3 poison gas.",
+      "source": "49 CFR §392.10"
+    },
+    {
+      "id": "hz-013",
+      "q": "Hazardous materials packages must be blocked and braced in the vehicle so that:",
+      "choices": [
+        "They look tidy",
+        "They cannot shift, fall or damage each other in transit",
+        "They load faster",
+        "They weigh less"
+      ],
+      "answer": 1,
+      "explanation": "Load securement for hazmat must prevent any movement that could break packages open.",
+      "source": "49 CFR §177.834 / §393.100"
+    },
+    {
+      "id": "hz-014",
+      "q": "The segregation table (49 CFR 177.848) tells you:",
+      "choices": [
+        "Speed limits",
+        "Which hazard classes must not be loaded together",
+        "Parking spots",
+        "Pay rates"
+      ],
+      "answer": 1,
+      "explanation": "Some materials react dangerously together (like acids with cyanides); the table says which classes must be separated.",
+      "source": "49 CFR §177.848"
+    },
+    {
+      "id": "hz-015",
+      "q": "Labels on hazmat packages are:",
+      "choices": [
+        "Optional decoration",
+        "Smaller versions of placards required on individual packages",
+        "Price tags",
+        "Advertising"
+      ],
+      "answer": 1,
+      "explanation": "Hazard labels on each package identify the class; placards on the vehicle summarize the load.",
+      "source": "49 CFR §172.400"
+    },
+    {
+      "id": "hz-016",
+      "q": "If a hazmat leak or spill occurs, the driver's first duties are to:",
+      "choices": [
+        "Clean it alone",
+        "Stop, keep people away, warn others and call for help per emergency procedures",
+        "Drive faster to the terminal",
+        "Open all packages to check"
+      ],
+      "answer": 1,
+      "explanation": "Protect people first: stop, isolate the area, deny entry and get emergency help; report serious incidents immediately.",
+      "source": "49 CFR §171.15 / FMCSA guidance"
+    },
+    {
+      "id": "hz-017",
+      "q": "Certain serious hazmat incidents (death, hospitalization, evacuation, fire) must be reported:",
+      "choices": [
+        "Within 30 days",
+        "As soon as practical by phone, generally within 12 hours",
+        "Only in the annual report",
+        "Never"
+      ],
+      "answer": 1,
+      "explanation": "Major incidents require immediate phone notice to the National Response Center, then a written report.",
+      "source": "49 CFR §171.15"
+    },
+    {
+      "id": "hz-018",
+      "q": "A 'poison' or 'toxic' placard (Class 6.1) is mostly:",
+      "choices": [
+        "Red",
+        "White",
+        "Orange",
+        "Green"
+      ],
+      "answer": 1,
+      "explanation": "Poison/toxic placards are white with the skull symbol; orange is explosive, red flammable.",
+      "source": "49 CFR §172.519 / §172.554"
+    },
+    {
+      "id": "hz-019",
+      "q": "Carriers must give hazmat employees training that covers:",
+      "choices": [
+        "Only driving skills",
+        "General awareness, safety, security awareness and function-specific duties",
+        "Only first aid",
+        "Only paperwork"
+      ],
+      "answer": 1,
+      "explanation": "Hazmat employees must be trained and tested on recognition, safe handling, security and their specific job duties.",
+      "source": "49 CFR §172.704"
+    },
+    {
+      "id": "hz-020",
+      "q": "A vehicle placarded for Class 7 radioactive materials:",
+      "choices": [
+        "Can park anywhere overnight",
+        "Must follow special parking and routing restrictions",
+        "Needs no shipping papers",
+        "Can carry passengers"
+      ],
+      "answer": 1,
+      "explanation": "Radioactive and other high-hazard loads face strict routing, parking and attendance rules.",
+      "source": "49 CFR §397.101 / §397.7"
+    },
+    {
+      "id": "hz-021",
+      "q": "A hazmat shipping paper must:",
+      "choices": [
+        "Be stored in the sleeper berth",
+        "Be within reach or in the driver's door pouch while driving",
+        "Be mailed later",
+        "Be discarded"
+      ],
+      "answer": 1,
+      "explanation": "Keep shipping papers in a pouch on the driver's door or within immediate reach with seat belt on.",
+      "source": "49 CFR §177.817"
+    },
+    {
+      "id": "hz-022",
+      "q": "Which hazard class number is for flammable liquids?",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Class 3 is flammable and combustible liquids.",
+      "source": "49 CFR §173.2"
+    },
+    {
+      "id": "hz-023",
+      "q": "Class 1 hazmat includes:",
+      "choices": [
+        "Explosives",
+        "Gases",
+        "Corrosives",
+        "Radioactive material"
+      ],
+      "answer": 0,
+      "explanation": "Class 1 covers explosives.",
+      "source": "49 CFR §173.2"
+    },
+    {
+      "id": "hz-024",
+      "q": "A red placard typically warns of:",
+      "choices": [
+        "Flammable materials",
+        "Oxidizers",
+        "Corrosives",
+        "Non-flammable gas"
+      ],
+      "answer": 0,
+      "explanation": "Red is the color for flammable hazards.",
+      "source": "49 CFR Part 172 Subpart F"
+    },
+    {
+      "id": "hz-025",
+      "q": "Emergency information for a hazmat load must be:",
+      "choices": [
+        "Kept in the trunk",
+        "Immediately available to the driver",
+        "Sent by mail",
+        "Optional"
+      ],
+      "answer": 1,
+      "explanation": "Emergency response information must be readily accessible during transport.",
+      "source": "49 CFR §172.602"
+    },
+    {
+      "id": "hz-026",
+      "q": "A driver hauling hazmat who parks must:",
+      "choices": [
+        "Attend the vehicle or have it attended in many cases",
+        "Leave it unlocked",
+        "Park anywhere",
+        "Disconnect the placards"
+      ],
+      "answer": 0,
+      "explanation": "Many hazmat classes require attendance while parked.",
+      "source": "49 CFR §397.5"
+    },
+    {
+      "id": "hz-028",
+      "q": "Before loading hazmat, you should check that the packages are:",
+      "choices": [
+        "Properly marked, labeled and not leaking",
+        "Damaged",
+        "Wet",
+        "Unlabeled"
+      ],
+      "answer": 0,
+      "explanation": "Verify packages are intact, labeled and compatible before loading.",
+      "source": "49 CFR Part 177"
+    }
   ]
 }

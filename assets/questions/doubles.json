@@ -1,15 +1,187 @@
 {
   "category": "doubles",
   "questions": [
-    {"id": "dt-001", "q": "The doubles/triples (T) endorsement allows a driver to:", "choices": ["Carry passengers", "Pull more than one trailer", "Haul hazmat", "Drive tankers"], "answer": 1, "explanation": "The T endorsement covers pulling double or triple trailers; it needs a knowledge test on top of Class A.", "source": "49 CFR §383.93 / §383.153"},
-    {"id": "dt-002", "q": "For the most stable combination, the heaviest trailer should be:", "choices": ["Last in line", "First, directly behind the tractor", "In the middle", "It makes no difference"], "answer": 1, "explanation": "Heaviest first, lightest last. A light trailer behind a heavy one whips and overturns more easily.", "source": "FMCSA doubles/triples guidance"},
-    {"id": "dt-003", "q": "Rearward amplification ('crack-the-whip') means:", "choices": ["The last trailer is safest", "Steering movements grow bigger toward the last trailer, raising rollover risk", "The engine gets louder", "Braking distance shrinks"], "answer": 1, "explanation": "A quick lane change is magnified at each coupling; the last trailer can turn over even when the tractor is fine.", "source": "FMCSA doubles/triples guidance"},
-    {"id": "dt-004", "q": "A converter dolly is:", "choices": ["A spare tire carrier", "A coupling device with a fifth wheel that turns a semitrailer into a full trailer", "A loading ramp", "An engine part"], "answer": 1, "explanation": "The dolly adds a fifth wheel and axle(s) under the second trailer's kingpin so it can follow the lead trailer.", "source": "FMCSA doubles/triples guidance"},
-    {"id": "dt-005", "q": "The safest way to make a quick lane change with doubles or triples is:", "choices": ["Fast and sharp", "Slowly and gently, because of rearward amplification", "While braking hard", "Only downhill"], "answer": 1, "explanation": "Every abrupt move multiplies toward the rear; double-check mirrors and move over gradually.", "source": "FMCSA doubles/triples guidance"},
-    {"id": "dt-006", "q": "When coupling a second trailer, you connect the converter dolly to the lead trailer using:", "choices": ["A chain only", "A pintle hook, plus safety chains and air lines", "A rope", "Magnets"], "answer": 1, "explanation": "The dolly's pintle hook attaches to the lead trailer's eye; safety chains and air/electrical lines complete the connection.", "source": "FMCSA doubles/triples guidance"},
-    {"id": "dt-007", "q": "To test the pintle hook connection, you:", "choices": ["Kick the dolly", "Pull gently forward with the trailer brakes applied", "Lift the trailer by hand", "Honk twice"], "answer": 1, "explanation": "A gentle tug against brakes confirms the hook is latched, just like the fifth-wheel tug test.", "source": "FMCSA doubles/triples guidance"},
-    {"id": "dt-008", "q": "Doubles and triples off-track:", "choices": ["Less than a single trailer", "More than a single trailer, so turns need more room", "Only when empty", "Not at all"], "answer": 1, "explanation": "Each added articulation point increases off-tracking; check your path in turns carefully.", "source": "FMCSA CMV driving safety guidance"},
-    {"id": "dt-009", "q": "Doubles and triples are legal:", "choices": ["On every road in the country", "Only on routes designated by the state", "Only at night", "Only without cargo"], "answer": 1, "explanation": "Longer combination vehicles are restricted to designated highways; states set the routes.", "source": "23 CFR §658 / FMCSA guidance"},
-    {"id": "dt-010", "q": "Compared with a single trailer, doubles require:", "choices": ["Shorter following distance", "Greater following distance and smoother driving", "Lower tire pressure", "No pre-trip inspection"], "answer": 1, "explanation": "More weight, more length and more surge points all demand bigger space cushions and smoother inputs.", "source": "FMCSA doubles/triples guidance"}
+    {
+      "id": "dt-001",
+      "q": "The doubles/triples (T) endorsement allows a driver to:",
+      "choices": [
+        "Carry passengers",
+        "Pull more than one trailer",
+        "Haul hazmat",
+        "Drive tankers"
+      ],
+      "answer": 1,
+      "explanation": "The T endorsement covers pulling double or triple trailers; it needs a knowledge test on top of Class A.",
+      "source": "49 CFR §383.93 / §383.153"
+    },
+    {
+      "id": "dt-002",
+      "q": "For the most stable combination, the heaviest trailer should be:",
+      "choices": [
+        "Last in line",
+        "First, directly behind the tractor",
+        "In the middle",
+        "It makes no difference"
+      ],
+      "answer": 1,
+      "explanation": "Heaviest first, lightest last. A light trailer behind a heavy one whips and overturns more easily.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-003",
+      "q": "Rearward amplification ('crack-the-whip') means:",
+      "choices": [
+        "The last trailer is safest",
+        "Steering movements grow bigger toward the last trailer, raising rollover risk",
+        "The engine gets louder",
+        "Braking distance shrinks"
+      ],
+      "answer": 1,
+      "explanation": "A quick lane change is magnified at each coupling; the last trailer can turn over even when the tractor is fine.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-004",
+      "q": "A converter dolly is:",
+      "choices": [
+        "A spare tire carrier",
+        "A coupling device with a fifth wheel that turns a semitrailer into a full trailer",
+        "A loading ramp",
+        "An engine part"
+      ],
+      "answer": 1,
+      "explanation": "The dolly adds a fifth wheel and axle(s) under the second trailer's kingpin so it can follow the lead trailer.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-005",
+      "q": "The safest way to make a quick lane change with doubles or triples is:",
+      "choices": [
+        "Fast and sharp",
+        "Slowly and gently, because of rearward amplification",
+        "While braking hard",
+        "Only downhill"
+      ],
+      "answer": 1,
+      "explanation": "Every abrupt move multiplies toward the rear; double-check mirrors and move over gradually.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-006",
+      "q": "When coupling a second trailer, you connect the converter dolly to the lead trailer using:",
+      "choices": [
+        "A chain only",
+        "A pintle hook, plus safety chains and air lines",
+        "A rope",
+        "Magnets"
+      ],
+      "answer": 1,
+      "explanation": "The dolly's pintle hook attaches to the lead trailer's eye; safety chains and air/electrical lines complete the connection.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-007",
+      "q": "To test the pintle hook connection, you:",
+      "choices": [
+        "Kick the dolly",
+        "Pull gently forward with the trailer brakes applied",
+        "Lift the trailer by hand",
+        "Honk twice"
+      ],
+      "answer": 1,
+      "explanation": "A gentle tug against brakes confirms the hook is latched, just like the fifth-wheel tug test.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-008",
+      "q": "Doubles and triples off-track:",
+      "choices": [
+        "Less than a single trailer",
+        "More than a single trailer, so turns need more room",
+        "Only when empty",
+        "Not at all"
+      ],
+      "answer": 1,
+      "explanation": "Each added articulation point increases off-tracking; check your path in turns carefully.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "dt-009",
+      "q": "Doubles and triples are legal:",
+      "choices": [
+        "On every road in the country",
+        "Only on routes designated by the state",
+        "Only at night",
+        "Only without cargo"
+      ],
+      "answer": 1,
+      "explanation": "Longer combination vehicles are restricted to designated highways; states set the routes.",
+      "source": "23 CFR §658 / FMCSA guidance"
+    },
+    {
+      "id": "dt-010",
+      "q": "Compared with a single trailer, doubles require:",
+      "choices": [
+        "Shorter following distance",
+        "Greater following distance and smoother driving",
+        "Lower tire pressure",
+        "No pre-trip inspection"
+      ],
+      "answer": 1,
+      "explanation": "More weight, more length and more surge points all demand bigger space cushions and smoother inputs.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-011",
+      "q": "Doubles and triples need extra following distance because:",
+      "choices": [
+        "They are longer and heavier to stop",
+        "They are lighter",
+        "They have no brakes",
+        "They are shorter"
+      ],
+      "answer": 0,
+      "explanation": "The extra length and weight lengthen stopping distance.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-012",
+      "q": "When backing doubles, you should:",
+      "choices": [
+        "Avoid backing if possible, and get out and look",
+        "Back up fast",
+        "Ignore mirrors",
+        "Use the horn"
+      ],
+      "answer": 0,
+      "explanation": "Backing doubles is difficult. Avoid it when you can and check the path.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-013",
+      "q": "Which trailer should go in the first position behind the tractor?",
+      "choices": [
+        "The heavier one",
+        "The lighter one",
+        "Either",
+        "Neither"
+      ],
+      "answer": 0,
+      "explanation": "The heavier trailer goes first for stability.",
+      "source": "FMCSA doubles/triples guidance"
+    },
+    {
+      "id": "dt-014",
+      "q": "Drivers of doubles should watch for:",
+      "choices": [
+        "Rearward amplification on lane changes",
+        "Shorter lengths",
+        "Lower speeds only",
+        "Smaller mirrors"
+      ],
+      "answer": 0,
+      "explanation": "The rear trailer can sway more than the tractor.",
+      "source": "FMCSA doubles/triples guidance"
+    }
   ]
 }

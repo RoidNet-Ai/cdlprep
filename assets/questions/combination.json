@@ -1,25 +1,330 @@
 {
   "category": "combination",
   "questions": [
-    {"id": "cv-001", "q": "When coupling, the fifth wheel jaws must close around:", "choices": ["The head of the kingpin", "The shank of the kingpin", "The apron plate", "The locking bar only"], "answer": 1, "explanation": "The jaws grip the shank of the kingpin; catching only the head can let the trailer drop.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-002", "q": "After coupling, how do you test that the fifth wheel is locked?", "choices": ["Look at the paint marks only", "Gently pull the tractor forward with the trailer brakes applied (tug test)", "Raise the landing gear first", "Shake the trailer by hand"], "answer": 1, "explanation": "A gentle pull against the trailer brakes confirms the jaws hold the kingpin.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-003", "q": "When backing under a trailer, the trailer should be at a height where the kingpin:", "choices": ["Hits above the fifth wheel", "Is slightly lower than the fifth wheel so the trailer rises onto it", "Is 2 feet above the fifth wheel", "Rests on the ground"], "answer": 1, "explanation": "Kingpin slightly below the fifth wheel lets the trailer lift onto it without damage or a high hook.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-004", "q": "The two air lines connected between tractor and trailer are:", "choices": ["Fuel and oil lines", "Service and emergency (supply) lines", "Primary and secondary coolant", "High and low voltage"], "answer": 1, "explanation": "The service line applies the trailer brakes; the emergency (supply) line charges trailer tanks and controls breakaway braking.", "source": "FMCSA air brake system guidance"},
-    {"id": "cv-005", "q": "Glad hands are the:", "choices": ["Driver's gloves", "Coupling devices connecting the air lines", "Fifth wheel handles", "Landing gear cranks"], "answer": 1, "explanation": "Glad hands are the sealed couplers that join tractor and trailer air lines; keep the seals clean.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-006", "q": "Before driving away after coupling, the landing gear must be:", "choices": ["Fully raised and the crank secured", "Left halfway", "Removed", "Lowered slightly"], "answer": 0, "explanation": "Fully raise the gear and stow the crank; dragging gear can catch and damage the trailer or road.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-007", "q": "The electrical cord between tractor and trailer (7-way) carries power for:", "choices": ["The trailer brakes' air", "Lights and signals (and ABS power)", "The refrigeration unit only", "The driver's phone"], "answer": 1, "explanation": "The 7-way cord powers trailer lights, signals and ABS; check it is seated and not dragging.", "source": "49 CFR §393 / FMCSA guidance"},
-    {"id": "cv-008", "q": "A trailer jackknife where the trailer pushes the tractor around is usually caused by:", "choices": ["Too much fuel", "Trailer wheels locking while the tractor keeps rolling", "Low tire pressure in the car behind", "A dirty windshield"], "answer": 1, "explanation": "Locked trailer wheels lose side grip and swing; controlled braking and proper loading prevent it.", "source": "FMCSA CMV driving safety guidance"},
-    {"id": "cv-009", "q": "The best way to avoid a jackknife is:", "choices": ["Brake hard in curves", "Brake early and smoothly, especially when empty or on slick roads", "Use only the hand valve", "Drive without trailer brakes"], "answer": 1, "explanation": "Gentle, early braking keeps wheels rolling and gripping; locked wheels are what start a jackknife.", "source": "FMCSA CMV driving safety guidance"},
-    {"id": "cv-010", "q": "When backing a trailer and it starts going the wrong way, the best move is:", "choices": ["Turn the wheel faster", "Pull forward to straighten out (a pull-up) and start again", "Get out and push", "Accelerate backward"], "answer": 1, "explanation": "Pull-ups are normal and safe; fighting a badly angled trailer leads to a jackknife against the cab.", "source": "FMCSA CMV driving safety guidance"},
-    {"id": "cv-011", "q": "While coupling, you should connect the air lines:", "choices": ["After the tug test", "Before backing fully under so trailer brakes hold the trailer still", "Only after landing gear is raised", "Never; they connect themselves"], "answer": 1, "explanation": "Connecting lines early lets the trailer spring brakes release and the service brakes hold during the tug test.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-012", "q": "When uncoupling, you should lower the landing gear:", "choices": ["After pulling away", "Before disconnecting the air lines and fifth wheel", "Only on gravel", "After the trailer tilts"], "answer": 1, "explanation": "Gear down first so the trailer is supported when the fifth wheel opens.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-013", "q": "A 'high hook' or false coupling means:", "choices": ["Jaws closed perfectly", "Jaws closed over the head of the kingpin instead of the shank", "The trailer is too heavy", "The landing gear is bent"], "answer": 1, "explanation": "A false coupling can drop the trailer; always inspect the jaw and do the tug test.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-014", "q": "Trailer swing or sway is best controlled by:", "choices": ["Hard braking", "Steady speed and gentle steering corrections", "Sharp steering inputs", "Shutting off the engine"], "answer": 1, "explanation": "Sudden inputs amplify sway; smooth steering and moderate speed keep the trailer tracking.", "source": "FMCSA CMV driving safety guidance"},
-    {"id": "cv-015", "q": "Off-tracking means:", "choices": ["The trailer follows a tighter inside path than the tractor wheels in a turn", "The GPS loses signal", "The tires wear evenly", "The trailer slides forward"], "answer": 0, "explanation": "Rear wheels track inside the front ones; the longer the vehicle, the more room you must give turns.", "source": "FMCSA CMV driving safety guidance"},
-    {"id": "cv-016", "q": "On the fifth wheel, the sliding fifth wheel allows the driver to:", "choices": ["Change tire size", "Adjust weight distribution between the tractor axles", "Add a second trailer", "Lower the roof"], "answer": 1, "explanation": "Sliding the fifth wheel moves load between the drive and steer axles to meet axle weight limits.", "source": "23 CFR §658.17 / FMCSA guidance"},
-    {"id": "cv-017", "q": "Before coupling, inspect the fifth wheel for:", "choices": ["Damage, missing parts, and proper grease", "Shiny paint", "Rust color", "The brand name"], "answer": 0, "explanation": "Check for cracks, broken parts, correct lubrication, and that the release arm is seated.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-018", "q": "The safety latch on the fifth wheel release handle prevents:", "choices": ["Theft of the trailer", "Accidental release of the locking jaws", "Air leaks", "Overloading"], "answer": 1, "explanation": "The latch keeps the release arm from moving and opening the jaws while driving.", "source": "FMCSA coupling guidance"},
-    {"id": "cv-019", "q": "If a trailer breaks away, its brakes apply because:", "choices": ["The driver pulls a lever", "Loss of emergency-line air pressure lets the trailer spring brakes apply", "The ABS takes over", "The trailer battery switches them on"], "answer": 1, "explanation": "The trailer's spring brakes are held off by air; a broken line dumps that air and the springs apply the brakes.", "source": "FMCSA air brake system guidance"},
-    {"id": "cv-020", "q": "Compared with a single vehicle, a tractor-trailer needs:", "choices": ["Less following distance", "More following distance and longer to pass", "The same stopping distance", "No mirrors"], "answer": 1, "explanation": "Combination vehicles are longer, heavier and slower to stop and accelerate; plan bigger margins everywhere.", "source": "FMCSA CMV driving safety guidance"}
+    {
+      "id": "cv-001",
+      "q": "When coupling, the fifth wheel jaws must close around:",
+      "choices": [
+        "The head of the kingpin",
+        "The shank of the kingpin",
+        "The apron plate",
+        "The locking bar only"
+      ],
+      "answer": 1,
+      "explanation": "The jaws grip the shank of the kingpin; catching only the head can let the trailer drop.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-002",
+      "q": "After coupling, how do you test that the fifth wheel is locked?",
+      "choices": [
+        "Look at the paint marks only",
+        "Gently pull the tractor forward with the trailer brakes applied (tug test)",
+        "Raise the landing gear first",
+        "Shake the trailer by hand"
+      ],
+      "answer": 1,
+      "explanation": "A gentle pull against the trailer brakes confirms the jaws hold the kingpin.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-003",
+      "q": "When backing under a trailer, the trailer should be at a height where the kingpin:",
+      "choices": [
+        "Hits above the fifth wheel",
+        "Is slightly lower than the fifth wheel so the trailer rises onto it",
+        "Is 2 feet above the fifth wheel",
+        "Rests on the ground"
+      ],
+      "answer": 1,
+      "explanation": "Kingpin slightly below the fifth wheel lets the trailer lift onto it without damage or a high hook.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-004",
+      "q": "The two air lines connected between tractor and trailer are:",
+      "choices": [
+        "Fuel and oil lines",
+        "Service and emergency (supply) lines",
+        "Primary and secondary coolant",
+        "High and low voltage"
+      ],
+      "answer": 1,
+      "explanation": "The service line applies the trailer brakes; the emergency (supply) line charges trailer tanks and controls breakaway braking.",
+      "source": "FMCSA air brake system guidance"
+    },
+    {
+      "id": "cv-005",
+      "q": "Glad hands are the:",
+      "choices": [
+        "Driver's gloves",
+        "Coupling devices connecting the air lines",
+        "Fifth wheel handles",
+        "Landing gear cranks"
+      ],
+      "answer": 1,
+      "explanation": "Glad hands are the sealed couplers that join tractor and trailer air lines; keep the seals clean.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-006",
+      "q": "Before driving away after coupling, the landing gear must be:",
+      "choices": [
+        "Fully raised and the crank secured",
+        "Left halfway",
+        "Removed",
+        "Lowered slightly"
+      ],
+      "answer": 0,
+      "explanation": "Fully raise the gear and stow the crank; dragging gear can catch and damage the trailer or road.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-007",
+      "q": "The electrical cord between tractor and trailer (7-way) carries power for:",
+      "choices": [
+        "The trailer brakes' air",
+        "Lights and signals (and ABS power)",
+        "The refrigeration unit only",
+        "The driver's phone"
+      ],
+      "answer": 1,
+      "explanation": "The 7-way cord powers trailer lights, signals and ABS; check it is seated and not dragging.",
+      "source": "49 CFR §393 / FMCSA guidance"
+    },
+    {
+      "id": "cv-008",
+      "q": "A trailer jackknife where the trailer pushes the tractor around is usually caused by:",
+      "choices": [
+        "Too much fuel",
+        "Trailer wheels locking while the tractor keeps rolling",
+        "Low tire pressure in the car behind",
+        "A dirty windshield"
+      ],
+      "answer": 1,
+      "explanation": "Locked trailer wheels lose side grip and swing; controlled braking and proper loading prevent it.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-009",
+      "q": "The best way to avoid a jackknife is:",
+      "choices": [
+        "Brake hard in curves",
+        "Brake early and smoothly, especially when empty or on slick roads",
+        "Use only the hand valve",
+        "Drive without trailer brakes"
+      ],
+      "answer": 1,
+      "explanation": "Gentle, early braking keeps wheels rolling and gripping; locked wheels are what start a jackknife.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-010",
+      "q": "When backing a trailer and it starts going the wrong way, the best move is:",
+      "choices": [
+        "Turn the wheel faster",
+        "Pull forward to straighten out (a pull-up) and start again",
+        "Get out and push",
+        "Accelerate backward"
+      ],
+      "answer": 1,
+      "explanation": "Pull-ups are normal and safe; fighting a badly angled trailer leads to a jackknife against the cab.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-011",
+      "q": "While coupling, you should connect the air lines:",
+      "choices": [
+        "After the tug test",
+        "Before backing fully under so trailer brakes hold the trailer still",
+        "Only after landing gear is raised",
+        "Never; they connect themselves"
+      ],
+      "answer": 1,
+      "explanation": "Connecting lines early lets the trailer spring brakes release and the service brakes hold during the tug test.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-012",
+      "q": "When uncoupling, you should lower the landing gear:",
+      "choices": [
+        "After pulling away",
+        "Before disconnecting the air lines and fifth wheel",
+        "Only on gravel",
+        "After the trailer tilts"
+      ],
+      "answer": 1,
+      "explanation": "Gear down first so the trailer is supported when the fifth wheel opens.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-013",
+      "q": "A 'high hook' or false coupling means:",
+      "choices": [
+        "Jaws closed perfectly",
+        "Jaws closed over the head of the kingpin instead of the shank",
+        "The trailer is too heavy",
+        "The landing gear is bent"
+      ],
+      "answer": 1,
+      "explanation": "A false coupling can drop the trailer; always inspect the jaw and do the tug test.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-014",
+      "q": "Trailer swing or sway is best controlled by:",
+      "choices": [
+        "Hard braking",
+        "Steady speed and gentle steering corrections",
+        "Sharp steering inputs",
+        "Shutting off the engine"
+      ],
+      "answer": 1,
+      "explanation": "Sudden inputs amplify sway; smooth steering and moderate speed keep the trailer tracking.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-015",
+      "q": "Off-tracking means:",
+      "choices": [
+        "The trailer follows a tighter inside path than the tractor wheels in a turn",
+        "The GPS loses signal",
+        "The tires wear evenly",
+        "The trailer slides forward"
+      ],
+      "answer": 0,
+      "explanation": "Rear wheels track inside the front ones; the longer the vehicle, the more room you must give turns.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-016",
+      "q": "On the fifth wheel, the sliding fifth wheel allows the driver to:",
+      "choices": [
+        "Change tire size",
+        "Adjust weight distribution between the tractor axles",
+        "Add a second trailer",
+        "Lower the roof"
+      ],
+      "answer": 1,
+      "explanation": "Sliding the fifth wheel moves load between the drive and steer axles to meet axle weight limits.",
+      "source": "23 CFR §658.17 / FMCSA guidance"
+    },
+    {
+      "id": "cv-017",
+      "q": "Before coupling, inspect the fifth wheel for:",
+      "choices": [
+        "Damage, missing parts, and proper grease",
+        "Shiny paint",
+        "Rust color",
+        "The brand name"
+      ],
+      "answer": 0,
+      "explanation": "Check for cracks, broken parts, correct lubrication, and that the release arm is seated.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-018",
+      "q": "The safety latch on the fifth wheel release handle prevents:",
+      "choices": [
+        "Theft of the trailer",
+        "Accidental release of the locking jaws",
+        "Air leaks",
+        "Overloading"
+      ],
+      "answer": 1,
+      "explanation": "The latch keeps the release arm from moving and opening the jaws while driving.",
+      "source": "FMCSA coupling guidance"
+    },
+    {
+      "id": "cv-019",
+      "q": "If a trailer breaks away, its brakes apply because:",
+      "choices": [
+        "The driver pulls a lever",
+        "Loss of emergency-line air pressure lets the trailer spring brakes apply",
+        "The ABS takes over",
+        "The trailer battery switches them on"
+      ],
+      "answer": 1,
+      "explanation": "The trailer's spring brakes are held off by air; a broken line dumps that air and the springs apply the brakes.",
+      "source": "FMCSA air brake system guidance"
+    },
+    {
+      "id": "cv-020",
+      "q": "Compared with a single vehicle, a tractor-trailer needs:",
+      "choices": [
+        "Less following distance",
+        "More following distance and longer to pass",
+        "The same stopping distance",
+        "No mirrors"
+      ],
+      "answer": 1,
+      "explanation": "Combination vehicles are longer, heavier and slower to stop and accelerate; plan bigger margins everywhere.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-021",
+      "q": "The height of a trailer when coupling should be:",
+      "choices": [
+        "Slightly lower than the fifth wheel",
+        "Slightly higher than the fifth wheel",
+        "Any height",
+        "Much higher"
+      ],
+      "answer": 0,
+      "explanation": "The trailer should be low enough that the kingpin rides up the ramp and the plate is lifted slightly.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-022",
+      "q": "To reduce trailer sway in a combination you should:",
+      "choices": [
+        "Brake harder",
+        "Reduce speed and avoid sudden steering",
+        "Speed up",
+        "Switch lanes"
+      ],
+      "answer": 1,
+      "explanation": "Gentle driving and lower speed reduce sway.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-023",
+      "q": "Combination vehicles need extra caution on:",
+      "choices": [
+        "Dry flat roads only",
+        "Curves and slippery roads",
+        "Parking lots only",
+        "Empty roads only"
+      ],
+      "answer": 1,
+      "explanation": "Trailers can swing, off-track and jackknife on curves and slick surfaces.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-024",
+      "q": "After coupling you should test the connection by:",
+      "choices": [
+        "Pulling forward against the trailer brakes",
+        "Backing up fast",
+        "Honking",
+        "Looking only"
+      ],
+      "answer": 0,
+      "explanation": "A gentle tug test shows the coupling is locked.",
+      "source": "FMCSA CMV driving safety guidance"
+    },
+    {
+      "id": "cv-025",
+      "q": "Before you uncouple, you should:",
+      "choices": [
+        "Park on firm level ground",
+        "Park on soft ground",
+        "Use the hand valve",
+        "Disconnect the air lines first"
+      ],
+      "answer": 0,
+      "explanation": "Firm, level ground keeps the trailer stable.",
+      "source": "FMCSA CMV driving safety guidance"
+    }
   ]
 }
