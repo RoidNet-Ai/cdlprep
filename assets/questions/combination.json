@@ -5,10 +5,10 @@
    "id": "cv-019",
    "q": "Federal rules require trailers with brakes to:",
    "choices": [
-    "Have a manual-only brake",
+    "Rely on the driver to pull a manual brake handle",
     "Apply their brakes automatically and immediately if they break away from the towing vehicle",
-    "Have no brakes",
-    "Use only the hand valve"
+    "Release their brakes automatically if they break away",
+    "Stay unbraked until the driver applies the hand valve"
    ],
    "answer": 1,
    "explanation": "Trailers required to have brakes must have brakes that apply automatically and immediately on breakaway.",
@@ -31,10 +31,10 @@
    "id": "cv-021",
    "q": "Air-braked trailers must be designed so the supply reservoir is protected against backflow of air to the tractor by:",
    "choices": [
-    "A fuel filter",
+    "A fuel filter in the supply line",
     "No-bleed-back relay emergency valves or equivalent",
-    "A fifth wheel lock",
-    "A tire gauge"
+    "A fifth wheel locking jaw",
+    "A tire pressure sensor"
    ],
    "answer": 1,
    "explanation": "No-bleed-back relay emergency valves keep the trailer's reservoir air from flowing back if the tractor loses pressure.",
@@ -45,9 +45,9 @@
    "q": "When a combination is driven in a straight line on a level, smooth, paved surface, how far may the towed vehicle's path deviate from the towing vehicle's path?",
    "choices": [
     "Not more than 3 inches to either side",
-    "1 foot",
-    "3 feet",
-    "No limit"
+    "Not more than 1 foot to either side",
+    "Not more than 3 feet to either side",
+    "There is no limit on deviation"
    ],
    "answer": 0,
    "explanation": "The coupling devices and vehicles must be designed and installed to meet this tracking limit.",
@@ -58,9 +58,9 @@
    "q": "Every fifth wheel assembly must have what?",
    "choices": [
     "A locking mechanism that prevents separation unless a positive manual release is activated",
-    "A paint stripe",
-    "A spare key",
-    "A horn"
+    "A spring-loaded latch that releases when trailer brakes apply",
+    "A paint stripe marking the height of the plate",
+    "A spare coupling jaw stored on the frame"
    ],
    "answer": 0,
    "explanation": "The release may be placed so the driver can operate it from the cab. Readily separable fifth wheels must lock automatically on coupling.",
@@ -70,10 +70,10 @@
    "id": "cv-103",
    "q": "What must a full trailer have for connecting it to the towing vehicle?",
    "choices": [
-    "A tow-bar with a means of attaching it, including a locking device that prevents accidental separation",
-    "Only a rope",
-    "Only tape",
-    "Nothing"
+    "A tow-bar with a locking device that prevents accidental separation",
+    "A tow-bar held by a rope that the driver ties on",
+    "A tow-bar without a lock if the trailer is empty",
+    "A tow-bar held on by gravity alone"
    ],
    "answer": 0,
    "explanation": "The tow-bar must be structurally adequate, securely mounted and allow adequate articulation without excessive slack.",
@@ -83,10 +83,10 @@
    "id": "cv-104",
    "q": "A full trailer or converter dolly must be coupled with a safety device to do what?",
    "choices": [
-    "Prevent the towed vehicle from breaking loose if the tow-bar fails or disconnects",
-    "Make it louder",
-    "Save fuel",
-    "Increase speed"
+    "Keep the towed vehicle from breaking loose if the tow-bar fails",
+    "Make the towed vehicle easier to steer",
+    "Reduce fuel use by smoothing the pull",
+    "Increase the allowed speed of the combination"
    ],
    "answer": 0,
    "explanation": "The safety device must not attach to the pintle hook or other device that holds the tow-bar.",
@@ -97,9 +97,9 @@
    "q": "What ultimate strength must a tow-bar safety device have?",
    "choices": [
     "Not less than the gross weight of the vehicle or vehicles being towed",
-    "Half the weight",
-    "10 pounds",
-    "Any strength"
+    "Half the gross weight of the towed vehicles",
+    "10 pounds per axle",
+    "Any strength that the carrier picks"
    ],
    "answer": 0,
    "explanation": "The safety device must also have no more slack than is necessary to permit proper turning.",
@@ -109,10 +109,10 @@
    "id": "cv-106",
    "q": "If safety chains or cables are used on a towed vehicle, how many must it have (unless a solid-tongue dolly exception applies)?",
    "choices": [
-    "Two chains or cables, or a bridle of a single chain or cable attached at two points",
-    "None",
-    "One thread",
-    "Five"
+    "Two chains or cables, or one bridle attached at two points",
+    "One chain or cable attached at a single point",
+    "Three chains or cables, one on each side and one in the center",
+    "A single strap rated at half the towed weight"
    ],
    "answer": 0,
    "explanation": "Converter dollies with a solid tongue and no swivel may use a single chain or cable if it is in line with the tongue centerline.",
@@ -122,10 +122,10 @@
    "id": "cv-107",
    "q": "Where must the lower half of a fifth wheel be located?",
    "choices": [
-    "So the kingpin and rear axle relationship properly distributes weight and does not unduly interfere with steering and braking",
-    "At the front bumper",
-    "Anywhere",
-    "On the roof"
+    "So weight is distributed properly without unduly interfering with steering and braking",
+    "As far forward as possible to shorten the combination",
+    "At the very rear of the tractor frame",
+    "Wherever the driver finds the trailer easiest to couple"
    ],
    "answer": 0,
    "explanation": "This applies regardless of the condition of loading.",
@@ -135,10 +135,10 @@
    "id": "cv-108",
    "q": "The lower half of a fifth wheel on a tractor must be secured how?",
    "choices": [
-    "To the frame with properly designed brackets and properly tightened bolts of adequate size and grade, or equivalent",
-    "With rope",
-    "With tape",
-    "It floats"
+    "To the frame with properly designed brackets and tightened bolts of the right size",
+    "With welded straps of any steel the carrier has on hand",
+    "With rope or wire if a bolt is not available",
+    "With clamps that the driver tightens by hand each trip"
    ],
    "answer": 0,
    "explanation": "The upper half must be fastened with at least the same security.",

@@ -33,8 +33,8 @@
    "choices": [
     "A tractor-trailer over 26,001 lbs GCWR",
     "A vehicle under 26,001 lbs designed to carry 16 or more passengers including the driver",
-    "Any single vehicle over 26,001 lbs",
-    "Any vehicle with air brakes"
+    "A single vehicle over 26,001 lbs with a 9-passenger capacity",
+    "Any vehicle with air brakes and 16 seats"
    ],
    "answer": 1,
    "explanation": "Class C covers vehicles under the Class A/B weight thresholds that carry 16+ passengers (driver included) or placarded hazardous materials.",
@@ -84,9 +84,9 @@
    "q": "Leaving the scene of an accident while operating a CMV is:",
    "choices": [
     "A traffic infraction only",
-    "A major offense that disqualifies your CDL for at least 1 year",
-    "Only a problem if someone was hurt",
-    "Grounds for a warning letter"
+    "A major offense that disqualifies the CDL for at least 1 year",
+    "A problem only if someone was hurt",
+    "Grounds for a written warning"
    ],
    "answer": 1,
    "explanation": "Leaving the scene of an accident is a major disqualifying offense: at least 1 year for a first offense, life for a second.",
@@ -110,8 +110,8 @@
    "q": "A driver may not operate a CMV in interstate commerce unless the driver is:",
    "choices": [
     "Medically certified as physically qualified",
-    "A member of a union",
-    "Over 40 years old",
+    "A member of a driver union",
+    "At least 40 years old",
     "Certified as a mechanic"
    ],
    "answer": 0,
@@ -148,10 +148,10 @@
    "id": "gk-013",
    "q": "Who must wear a seat belt in a CMV?",
    "choices": [
-    "Only the driver",
-    "Only passengers",
+    "Only the driver, never passengers",
+    "Only passengers seated in the front seat",
     "The driver, and the driver must make sure passengers use restraints where required",
-    "Nobody on short trips"
+    "Nobody on trips shorter than 10 miles"
    ],
    "answer": 2,
    "explanation": "Federal rules require CMV drivers to wear seat belts; passengers must also use restraint systems as required.",
@@ -280,7 +280,7 @@
    "choices": [
     "All three behind the vehicle",
     "100 feet ahead, and 10 and 100 feet behind",
-    "Only on the roof",
+    "One on the roof of the cab",
     "In the oncoming lane"
    ],
    "answer": 1,
@@ -369,10 +369,10 @@
    "id": "gk-038",
    "q": "If your vehicle starts to skid, the first thing to do is:",
    "choices": [
-    "Brake as hard as possible",
-    "Stop braking and steering inputs that caused the skid, then steer where you want to go",
-    "Accelerate out of it",
-    "Turn off the engine"
+    "Brake as hard as possible and hold steady",
+    "Ease off braking and steering, then steer where you want to go",
+    "Accelerate out of it and steer hard",
+    "Turn off the engine and coast"
    ],
    "answer": 1,
    "explanation": "Release the cause (braking or acceleration) and steer in the direction you want the vehicle to go.",
@@ -395,10 +395,10 @@
    "id": "gk-051",
    "q": "A driver who takes medicine that causes drowsiness should:",
    "choices": [
-    "Drive only at night",
+    "Drive only at night when drowsiness is less risky",
     "Check the label and ask a doctor; do not drive if it impairs you",
-    "Double the caffeine",
-    "Ignore it if prescribed"
+    "Take extra caffeine to offset the effect",
+    "Ignore the label if the drug is prescribed"
    ],
    "answer": 1,
    "explanation": "Many prescription and over-the-counter drugs impair driving; a driver must not drive while using a substance that harms alertness.",
@@ -409,9 +409,9 @@
    "q": "After an accident involving a CMV, alcohol testing is required when:",
    "choices": [
     "There is a fatality, or certain citations with injury or tow-away damage",
-    "Only at the driver's request",
-    "Never; testing is voluntary",
-    "Only for hazmat carriers"
+    "Only when the driver asks for a test",
+    "Never, testing after an accident is voluntary",
+    "Only when the carrier hauls hazardous materials"
    ],
    "answer": 0,
    "explanation": "Federal rules require post-accident testing after a fatality, or when a citation is issued together with injury or disabling damage.",
@@ -424,7 +424,7 @@
     "A private choice with no penalty",
     "The same as a positive test, with disqualification",
     "A small fine only",
-    "Grounds for a warning"
+    "Grounds for a written warning"
    ],
    "answer": 1,
    "explanation": "Refusing a required test equals a positive result under the rules, with the same consequences.",
@@ -434,10 +434,10 @@
    "id": "gk-054",
    "q": "A pre-trip inspection should be done:",
    "choices": [
-    "Once a month",
+    "Once a month, with a review of the maintenance log",
     "Every time before driving, and you review the last inspection report",
-    "Only mechanics do it",
-    "Only after repairs"
+    "Only after repairs by a mechanic",
+    "Only when the vehicle is carrying passengers"
    ],
    "answer": 1,
    "explanation": "Before driving, the driver must be satisfied the vehicle is safe and review the last driver vehicle inspection report.",
@@ -447,10 +447,10 @@
    "id": "gk-055",
    "q": "During a roadside inspection, an out-of-service order means:",
    "choices": [
-    "Drive home slowly",
+    "The driver may drive home slowly",
     "The vehicle or driver may not operate until the problem is fixed",
-    "A 10-minute stop",
-    "A fine only"
+    "It is a 10-minute stop for a quick check",
+    "The driver pays a fine and keeps driving"
    ],
    "answer": 1,
    "explanation": "Out-of-service means no driving until the cited condition is corrected; violating it brings heavy penalties.",
@@ -473,10 +473,10 @@
    "id": "gk-060",
    "q": "Which of these is a 'serious traffic violation' for CDL purposes?",
    "choices": [
-    "A broken tail light",
-    "Excessive speeding (15 mph or more over the limit)",
-    "An expired parking meter",
-    "A cracked windshield"
+    "Driving 5 mph over the limit in a work zone",
+    "Excessive speeding, 15 mph or more over the limit",
+    "Parking in a no-parking zone for an hour",
+    "Failing to dim headlights for oncoming traffic"
    ],
    "answer": 1,
    "explanation": "Serious violations include excessive speeding, reckless driving, improper lane changes, following too closely, and texting or hand-held phone use.",
@@ -603,10 +603,10 @@
    "id": "gk-070",
    "q": "To drive a CMV, a driver must be able to read and speak English well enough to:",
    "choices": [
-    "Order a meal",
-    "Talk with the public, read highway signs and signals, answer official questions and fill in reports",
-    "Write long essays",
-    "Translate for others"
+    "Order food and make small talk with co-workers",
+    "Talk with the public, read signs, answer officials and complete reports",
+    "Write long reports on trip safety",
+    "Translate for other drivers when needed"
    ],
    "answer": 1,
    "explanation": "The driver qualification rule sets these English requirements.",
@@ -644,7 +644,7 @@
    "choices": [
     "A serious traffic violation",
     "A major offense",
-    "No offense",
+    "Not an offense at all",
     "A parking violation"
    ],
    "answer": 0,
@@ -717,6 +717,292 @@
    "source": "49 CFR §383.93(a)(2)"
   },
   {
+   "id": "gk-301",
+   "q": "If you fail the air brake knowledge test or take the skills test in a vehicle without air brakes, what restriction goes on your CDL?",
+   "choices": [
+    "No CMV equipped with any type of air brakes",
+    "No CMV with a manual transmission",
+    "No CMV that carries passengers",
+    "No CMV that carries hazardous materials"
+   ],
+   "answer": 0,
+   "explanation": "The State must restrict the driver from operating a CMV equipped with any type of air brakes.",
+   "source": "49 CFR §383.95(a)"
+  },
+  {
+   "id": "gk-302",
+   "q": "You take your CDL skills test in a vehicle with automatic transmission. What restriction results?",
+   "choices": [
+    "No CMV with a manual transmission",
+    "No CMV with air brakes",
+    "No Class B vehicles",
+    "No night driving"
+   ],
+   "answer": 0,
+   "explanation": "Testing in an automatic transmission vehicle puts a restriction against operating a CMV with a manual transmission.",
+   "source": "49 CFR §383.95(c)"
+  },
+  {
+   "id": "gk-303",
+   "q": "You take the Group A skills test with air over hydraulic brakes. What restriction applies?",
+   "choices": [
+    "No CMV with brakes that operate fully on the air brake principle",
+    "No CMV with any brakes of any kind",
+    "No CMV towing a trailer",
+    "No CMV carrying hazardous materials"
+   ],
+   "answer": 0,
+   "explanation": "Testing with air over hydraulic brakes restricts the driver from vehicles with a system operating fully on the air brake principle.",
+   "source": "49 CFR §383.95(b)"
+  },
+  {
+   "id": "gk-304",
+   "q": "If a Group A skills test is done with a pintle hook connection instead of a fifth wheel, what restriction is placed?",
+   "choices": [
+    "No fifth-wheel tractor-trailer that needs Group A",
+    "No straight truck of any weight",
+    "No trailer that is empty",
+    "No tractor that has air brakes"
+   ],
+   "answer": 0,
+   "explanation": "A pintle hook or other non-fifth wheel test restricts the driver from fifth-wheel tractor-trailer combinations requiring a Group A CDL.",
+   "source": "49 CFR §383.95(d)"
+  },
+  {
+   "id": "gk-305",
+   "q": "For federal CDL rules, air brakes include which braking systems?",
+   "choices": [
+    "Any system operating fully or partially on the air brake principle",
+    "Only systems that run fully on air, never partly",
+    "Only hydraulic systems with air assist lines",
+    "Only the parking brake system"
+   ],
+   "answer": 0,
+   "explanation": "The air brake restriction covers any system working fully or partially on the air brake principle, including air over hydraulic.",
+   "source": "49 CFR §383.95(a)(2)"
+  },
+  {
+   "id": "gk-306",
+   "q": "Who may legally operate a CMV in the United States?",
+   "choices": [
+    "A driver who passed the required tests and holds a CDL from the State of domicile",
+    "Anyone with a regular license and a valid medical card",
+    "Anyone age 18 or older who has a clean driving record",
+    "Anyone holding a CDL from a State they are only visiting"
+   ],
+   "answer": 0,
+   "explanation": "No person may operate a CMV unless they passed the knowledge and skills tests and hold a CDL from their State or jurisdiction of domicile, with listed exceptions.",
+   "source": "49 CFR §383.23(a)"
+  },
+  {
+   "id": "gk-307",
+   "q": "What must each bus, truck and truck-tractor have?",
+   "choices": [
+    "A windshield",
+    "A sunroof",
+    "A spoiler",
+    "Tinted rear glass"
+   ],
+   "answer": 0,
+   "explanation": "Each bus, truck and truck-tractor must have a windshield mounted using the full periphery of the glazing material.",
+   "source": "49 CFR §393.60(b)"
+  },
+  {
+   "id": "gk-308",
+   "q": "Tinting is allowed on the windshield and the windows to the immediate right and left of the driver if the light transmittance is at least what?",
+   "choices": [
+    "70 percent",
+    "50 percent",
+    "30 percent",
+    "10 percent"
+   ],
+   "answer": 0,
+   "explanation": "Parallel luminous transmittance of not less than 70 percent is required in the marked portions.",
+   "source": "49 CFR §393.60(d)"
+  },
+  {
+   "id": "gk-309",
+   "q": "A windshield crack is acceptable in the driver's critical area if it is what?",
+   "choices": [
+    "A crack not intersected by any other crack",
+    "Any crack under a foot",
+    "Any crack on the passenger side only",
+    "Any crack if it is dusty"
+   ],
+   "answer": 0,
+   "explanation": "Any crack that is not intersected by any other cracks is an allowed exception.",
+   "source": "49 CFR §393.60(c)(2)"
+  },
+  {
+   "id": "gk-310",
+   "q": "A damaged area on a windshield can be ignored if it can be covered by a disc of what size and is not closer than 3 inches to another damaged area?",
+   "choices": [
+    "3/4 inch",
+    "3 inches",
+    "6 inches",
+    "1 foot"
+   ],
+   "answer": 0,
+   "explanation": "A damaged area coverable by a 3/4 inch disc, and not closer than 3 inches to another such area, is allowed.",
+   "source": "49 CFR §393.60(c)(3)"
+  },
+  {
+   "id": "gk-311",
+   "q": "What window must a truck or truck-tractor have?",
+   "choices": [
+    "At least one window on each side of the driver's compartment",
+    "A rear window only",
+    "No window if the cab has air conditioning",
+    "A driver-side window only"
+   ],
+   "answer": 0,
+   "explanation": "Each truck and truck-tractor needs at least one window on each side of the driver's compartment of at least 200 square inches (with limited exceptions).",
+   "source": "49 CFR §393.61"
+  },
+  {
+   "id": "gk-312",
+   "q": "Where must a fuel tank NOT be located on a power unit?",
+   "choices": [
+    "Any part forward of the front axle",
+    "Behind the cab and over the frame",
+    "Beside the frame rail",
+    "Under the cab, near the center"
+   ],
+   "answer": 0,
+   "explanation": "No part of a fuel tank may be forward of the front axle of a power unit.",
+   "source": "49 CFR §393.65(b)(2)"
+  },
+  {
+   "id": "gk-313",
+   "q": "Where must fuel system fill pipe openings be located?",
+   "choices": [
+    "Outside the passenger compartment and cargo compartment",
+    "Inside the cab, near the driver's seat",
+    "Inside the sleeper berth",
+    "Inside the cargo area, near the door"
+   ],
+   "answer": 0,
+   "explanation": "Fill pipe openings must be outside the passenger and cargo compartments.",
+   "source": "49 CFR §393.65(b)(4)"
+  },
+  {
+   "id": "gk-314",
+   "q": "Can a fuel line run between a towed vehicle and the vehicle towing it while the combination is moving?",
+   "choices": [
+    "No",
+    "Yes, always",
+    "Yes, on highways",
+    "Yes, if short"
+   ],
+   "answer": 0,
+   "explanation": "A fuel line may not extend between a towed vehicle and the towing vehicle while the combination is in motion.",
+   "source": "49 CFR §393.65(b)(5)"
+  },
+  {
+   "id": "gk-315",
+   "q": "Must a fuel tank be securely attached to the vehicle?",
+   "choices": [
+    "Yes, in a workmanlike manner",
+    "No, it may rest on the frame",
+    "Only on buses",
+    "Only on new trucks"
+   ],
+   "answer": 0,
+   "explanation": "Each fuel tank must be securely attached to the motor vehicle in a workmanlike manner.",
+   "source": "49 CFR §393.65(c)"
+  },
+  {
+   "id": "gk-316",
+   "q": "Can a sleeper berth be installed in a semitrailer?",
+   "choices": [
+    "No, except a house trailer",
+    "Yes",
+    "Only in refrigerated trailers",
+    "Only in flatbeds"
+   ],
+   "answer": 0,
+   "explanation": "A sleeper berth must not be installed in or on a semitrailer or full trailer other than a house trailer.",
+   "source": "49 CFR §393.76(b)(1)"
+  },
+  {
+   "id": "gk-317",
+   "q": "A sleeper berth installed after September 30, 1975 must be at least what size?",
+   "choices": [
+    "75 inches long, 24 inches wide and 24 inches high",
+    "50 inches long, 20 inches wide and 20 inches high",
+    "60 inches long, 18 inches wide and 18 inches high",
+    "100 inches long, 36 inches wide and 36 inches high"
+   ],
+   "answer": 0,
+   "explanation": "The table requires 75 inches long, 24 wide and 24 high for berths installed after September 30, 1975.",
+   "source": "49 CFR §393.76(a)(1)"
+  },
+  {
+   "id": "gk-318",
+   "q": "A sleeper berth within a cargo space must be what?",
+   "choices": [
+    "Securely compartmentalized from the remainder of the cargo space",
+    "Open to the cargo area for ventilation",
+    "Left unlocked at all times for safety",
+    "Free to slide along the cargo floor"
+   ],
+   "answer": 0,
+   "explanation": "A berth within the cargo space must be securely compartmentalized from the rest of the cargo space.",
+   "source": "49 CFR §393.76(b)(2)"
+  },
+  {
+   "id": "gk-319",
+   "q": "Which heater type is prohibited in a space occupied by persons?",
+   "choices": [
+    "One that conducts engine exhaust gases into the space",
+    "Any electric heater with a guard",
+    "A fully enclosed heater",
+    "A heater with its heating elements protected"
+   ],
+   "answer": 0,
+   "explanation": "Exhaust heaters that conduct engine exhaust gases into or through any space occupied by persons are prohibited.",
+   "source": "49 CFR §393.77(a)(1)"
+  },
+  {
+   "id": "gk-320",
+   "q": "Portable heaters may NOT be used in a space occupied by persons except where?",
+   "choices": [
+    "The cargo space of a vehicle being loaded or unloaded",
+    "The sleeper berth, while the driver sleeps",
+    "The driver's cab, on cold nights",
+    "The passenger area of a bus"
+   ],
+   "answer": 0,
+   "explanation": "Portable heaters are not allowed in occupied spaces except in the cargo space while loading or unloading.",
+   "source": "49 CFR §393.77(a)(6)"
+  },
+  {
+   "id": "gk-321",
+   "q": "A vehicle found unsafe while on the highway may continue operating only how far?",
+   "choices": [
+    "To the nearest place where it can be repaired safely, if that is less hazardous than leaving it",
+    "To the destination, if it seems to run safely at lower speed",
+    "To the next weigh station, where it must be inspected",
+    "To the home terminal, as long as the trip is under 100 miles"
+   ],
+   "answer": 0,
+   "explanation": "It may continue only to the nearest place of safe repair, if that is less hazardous to the public than leaving it on the highway.",
+   "source": "49 CFR §396.7(b)"
+  },
+  {
+   "id": "gk-322",
+   "q": "Can a motor vehicle be operated in a condition likely to cause an accident or breakdown?",
+   "choices": [
+    "No",
+    "Yes, if the trip is short",
+    "Yes, if it is daytime",
+    "Yes, if the driver is experienced"
+   ],
+   "answer": 0,
+   "explanation": "A motor vehicle shall not be operated in a condition likely to cause an accident or a breakdown.",
+   "source": "49 CFR §396.7(a)"
+  },
+  {
    "id": "gk-130",
    "q": "Within how many hours before going on duty or operating a CMV is a driver forbidden to use alcohol?",
    "choices": [
@@ -734,7 +1020,7 @@
    "q": "A driver is on duty. Which of these is prohibited under the alcohol rule?",
    "choices": [
     "Possessing beer that is not part of a shipment",
-    "Having a cup of coffee",
+    "Drinking a cup of black coffee",
     "Carrying a first aid kit",
     "Carrying a spare tire"
    ],
@@ -760,9 +1046,9 @@
    "q": "Which statement about using alcohol while performing safety-sensitive functions is correct?",
    "choices": [
     "No driver shall use alcohol while performing safety-sensitive functions",
-    "One drink is allowed",
-    "It is allowed on breaks",
-    "It is allowed if the load is empty"
+    "One drink is allowed if the load is light",
+    "Alcohol is allowed during breaks between runs",
+    "Alcohol is allowed if the vehicle is empty"
    ],
    "answer": 0,
    "explanation": "On-duty alcohol use is prohibited, and an employer who knows must not let the driver continue.",
@@ -772,10 +1058,10 @@
    "id": "gk-134",
    "q": "A driver is tested and has an alcohol concentration of 0.02 to less than 0.04. What must happen?",
    "choices": [
-    "The driver continues as normal",
-    "The driver may not perform safety-sensitive functions until the next regularly scheduled duty period, but not less than 24 hours after the test",
-    "The driver is disqualified for life",
-    "The driver loses the CDL for one year"
+    "May continue the run but must be retested at the next stop",
+    "Must not perform safety-sensitive duties until the next duty period, and at least 24 hours",
+    "Is disqualified from holding a CDL for one year",
+    "Must pay a fine and may return to work in one hour"
    ],
    "answer": 1,
    "explanation": "An alcohol level of 0.02 to 0.039 removes the driver from duty for at least 24 hours after the test, though the employer may not take further action under this part based solely on that result.",
@@ -786,9 +1072,9 @@
    "q": "Which drugs are a driver never allowed to use on duty, even with no medical prescription?",
    "choices": [
     "Any Schedule I substance, such as heroin",
-    "Cough drops",
-    "Vitamins",
-    "Caffeine"
+    "Any cough syrup with a codeine label",
+    "Any vitamin supplement",
+    "Any caffeinated drink"
    ],
    "answer": 0,
    "explanation": "Schedule I substances in 21 CFR 1308.11 are always prohibited for drivers who perform safety-sensitive functions.",
@@ -798,10 +1084,10 @@
    "id": "gk-136",
    "q": "A driver may use a non-Schedule I controlled substance only when what is true?",
    "choices": [
-    "It is prescribed by a licensed medical practitioner who knows the driver's history and advised that it will not adversely affect safe driving",
-    "A friend recommended it",
-    "It was bought online without a prescription",
-    "The driver feels fine"
+    "A licensed practitioner who knows the driver's history advised it will not affect safe driving",
+    "A friend who is a nurse said it should be fine for driving",
+    "The driver bought it online and feels no side effects",
+    "The carrier's dispatcher approved it by phone"
    ],
    "answer": 0,
    "explanation": "The practitioner must be familiar with the driver's medical history and have advised the driver that the substance will not adversely affect the ability to operate a CMV safely.",
@@ -811,10 +1097,10 @@
    "id": "gk-137",
    "q": "Under the drug rule for drivers, which substances are prohibited when a driver is on duty?",
    "choices": [
-    "Schedule I drugs, amphetamines, narcotics, and any other substance that makes the driver incapable of driving safely",
-    "Only illegal street drugs",
-    "Only alcohol",
-    "Only energy drinks"
+    "Schedule I drugs, amphetamines, narcotics, and any substance that makes the driver unsafe",
+    "Only illegal street drugs sold without a prescription",
+    "Only alcohol, marijuana and cocaine",
+    "Only drugs that cause visible impairment during a stop"
    ],
    "answer": 0,
    "explanation": "Possession, influence or use of these substances is banned. Medical use under instructions of a practitioner who advised it will not affect driving is an exception for items 2 to 4.",
@@ -825,9 +1111,9 @@
    "q": "An employer may require a driver to do what regarding prescribed medicines?",
    "choices": [
     "Inform the employer of any therapeutic drug use",
-    "Pay for them",
-    "Stop all medication",
-    "Stop driving for a year"
+    "Pay for any prescribed medicine out of pocket",
+    "Stop all medication before every trip",
+    "Stop driving for a year after any prescription"
    ],
    "answer": 0,
    "explanation": "The rule allows an employer to require drivers to report therapeutic drug use.",
@@ -837,10 +1123,10 @@
    "id": "gk-139",
    "q": "When must a driver take a controlled substances test before first performing safety-sensitive functions for an employer?",
    "choices": [
-    "Before the driver is first used, as a condition of being used (pre-employment test)",
-    "After 6 months",
-    "Only after an accident",
-    "Only if suspected"
+    "Before first performing safety-sensitive work, as a pre-employment test",
+    "After six months with the employer",
+    "Only after an accident has happened",
+    "Only if a supervisor suspects drug use"
    ],
    "answer": 0,
    "explanation": "The employer must receive a verified negative test result before the driver first performs safety-sensitive work, unless an exception applies.",
@@ -850,10 +1136,10 @@
    "id": "gk-140",
    "q": "On what must a reasonable suspicion test for alcohol or drugs be based?",
    "choices": [
-    "Specific, contemporaneous, articulable observations of the driver's appearance, behavior, speech or body odor",
-    "A rumor",
-    "A coworker's guess",
-    "A random coin toss"
+    "Specific, contemporaneous, articulable observations of appearance, behavior, speech or body odor",
+    "A tip from another driver that the driver was seen drinking",
+    "A pattern of late arrivals over the past month",
+    "A positive result from a random test last year"
    ],
    "answer": 0,
    "explanation": "The observations must be specific and made at the time, by a supervisor or company official trained in the signs of misuse.",
@@ -866,7 +1152,7 @@
     "The person who determined that reasonable suspicion existed",
     "A trained technician",
     "A qualified breath alcohol technician",
-    "A certified collector"
+    "A certified specimen collector"
    ],
    "answer": 0,
    "explanation": "The supervisor who made the reasonable suspicion determination must not administer the alcohol test.",
@@ -902,10 +1188,10 @@
    "id": "gk-144",
    "q": "A driver is suspected of alcohol impairment but no test is done. When may the driver return to duty?",
    "choices": [
-    "After the driver tests below 0.02, or after 24 hours have passed",
-    "After one hour",
-    "After one cup of coffee",
-    "Immediately"
+    "After a test below 0.02, or after 24 hours have passed",
+    "After one hour of rest and a meal",
+    "After one cup of strong coffee",
+    "Immediately, with no waiting"
    ],
    "answer": 0,
    "explanation": "An impaired driver cannot perform safety-sensitive functions until a test shows less than 0.02 or 24 hours have elapsed.",
@@ -942,9 +1228,9 @@
    "q": "What is the minimum annual random testing rate for controlled substances stated in the federal rule?",
    "choices": [
     "10 percent of driver positions",
-    "25 percent",
+    "25 percent of driver positions",
     "50 percent of the average number of driver positions",
-    "100 percent"
+    "100 percent of driver positions"
    ],
    "answer": 2,
    "explanation": "The rule sets a minimum of 50 percent for drugs and 10 percent for alcohol, and the FMCSA Administrator may change them based on industry violation rates.",
@@ -955,9 +1241,9 @@
    "q": "A driver tests positive, or adulterates or substitutes a specimen, in a controlled substances test. What follows?",
    "choices": [
     "The driver may not report for duty or perform safety-sensitive functions",
-    "Nothing happens",
-    "A warning only",
-    "The driver switches routes"
+    "Nothing happens if it is the first positive",
+    "The driver receives a written warning and keeps driving",
+    "The driver is moved to a different route"
    ],
    "answer": 0,
    "explanation": "A positive, adulterated or substituted result bars the driver from safety-sensitive functions, and the employer must not permit them.",
@@ -967,10 +1253,10 @@
    "id": "gk-149",
    "q": "Which refusals count as a refusal to test under the rule?",
    "choices": [
-    "Refusing pre-employment, post-accident, random, reasonable suspicion, return-to-duty or follow-up tests",
-    "Only random tests",
-    "Only post-accident tests",
-    "Only follow-up tests"
+    "Refusing a pre-employment, random, post-accident, reasonable-suspicion, return-to-duty or follow-up test",
+    "Refusing a random test only, since the others are voluntary",
+    "Refusing only a post-accident test after a fatal crash",
+    "Refusing only a follow-up test ordered after a violation"
    ],
    "answer": 0,
    "explanation": "The rule lists all of these test types. A driver who refuses may not perform safety-sensitive functions.",
@@ -1046,9 +1332,9 @@
    "q": "Which condition does the medical standard say a driver must NOT have?",
    "choices": [
     "A current clinical diagnosis of alcoholism",
-    "A cold",
-    "A broken fingernail",
-    "A sunburn"
+    "A common cold with a mild cough",
+    "A history of a broken arm two years ago",
+    "A sunburn that is healing"
    ],
    "answer": 0,
    "explanation": "The standard also excludes epilepsy or any condition likely to cause loss of consciousness or loss of ability to control a CMV.",
@@ -1059,9 +1345,9 @@
    "q": "Which of these is covered by the medical standard for a CMV driver, if it is likely to interfere with safe driving?",
    "choices": [
     "High blood pressure, respiratory dysfunction or a psychiatric disorder",
-    "Preferred music",
-    "Eye color",
-    "A favorite seat"
+    "A preference for working at night or in cold weather",
+    "Having brown eyes or being left-handed",
+    "Having a favorite seat position or cab setup"
    ],
    "answer": 0,
    "explanation": "The standard lists conditions that interfere with driving ability, including cardiovascular, respiratory, blood pressure and mental conditions.",
@@ -1073,8 +1359,8 @@
    "choices": [
     "The federal FMCSA regulation",
     "The local law",
-    "Whichever is cheaper",
-    "Neither"
+    "Whichever is cheaper to follow",
+    "Neither applies"
    ],
    "answer": 0,
    "explanation": "CMVs must follow the laws of the jurisdiction they operate in, but an FMCSA regulation with a higher standard of care prevails.",
@@ -1084,10 +1370,10 @@
    "id": "gk-158",
    "q": "May a motor carrier schedule a run that requires driving faster than the posted speed limits?",
    "choices": [
-    "No, schedules must not require speeds above the limits",
+    "No, schedules must not require speeds above the posted limits",
     "Yes, if the load is urgent",
-    "Yes, at night",
-    "Yes, on interstates"
+    "Yes, at night when roads are empty",
+    "Yes, on interstate highways only"
    ],
    "answer": 0,
    "explanation": "No carrier may schedule a run, or permit or require operation, that would need speeds greater than those prescribed.",
@@ -1097,10 +1383,10 @@
    "id": "gk-159",
    "q": "Before driving, the driver must be satisfied that which of these are in good working order?",
    "choices": [
-    "Service brakes, parking brake, steering, lights, tires, horn, wipers, mirrors and coupling devices",
-    "Only the radio",
-    "Only the paint",
-    "Only the seat cover"
+    "Service brakes, parking brake, steering, lights, tires, horn, wipers, mirrors, coupling devices",
+    "Engine oil, coolant, battery, fuel level and belts",
+    "Cab cleanliness, paint, seat covers, radio and air conditioning",
+    "Trip route, fuel receipts, toll records and driver pay"
    ],
    "answer": 0,
    "explanation": "The list also includes reflectors, so every required safety part must be checked.",
@@ -1111,9 +1397,9 @@
    "q": "Which cargo condition is NOT allowed when operating a CMV?",
    "choices": [
     "Cargo that obscures the driver's view ahead or to the sides",
-    "Cargo properly distributed",
-    "Doors secured",
-    "Tarps secured"
+    "Cargo that is properly distributed and balanced",
+    "Cargo behind doors that are secured",
+    "Cargo covered by a properly fastened tarp"
    ],
    "answer": 0,
    "explanation": "Cargo must not obscure the view, interfere with arms or legs, block access to emergency equipment, or block exits.",
@@ -1125,8 +1411,8 @@
    "choices": [
     "All other occupants are properly restrained",
     "Passengers may ride in the cargo area",
-    "Passengers may stand",
-    "No one rides"
+    "Passengers may stand in the cab",
+    "No one else may ride"
    ],
    "answer": 0,
    "explanation": "Drivers must not operate such a vehicle unless every other occupant uses the installed seat belts.",
@@ -1137,9 +1423,9 @@
    "q": "When a CMV is stopped on the road or shoulder for any cause other than a necessary traffic stop, what is the first action?",
    "choices": [
     "Activate the hazard warning flashers immediately",
-    "Sound the horn",
-    "Leave the vehicle",
-    "Call dispatch"
+    "Sound the horn to warn other drivers",
+    "Leave the vehicle and set up warning triangles",
+    "Call dispatch before doing anything else"
    ],
    "answer": 0,
    "explanation": "The driver must immediately turn on the hazard flashers and keep them on until the warning devices are in place.",
@@ -1162,10 +1448,10 @@
    "id": "gk-164",
    "q": "Warning devices are NOT required when stopped within a business or residential district of a municipality except when?",
    "choices": [
-    "Lighted lamps are required and street lighting is insufficient to make the CMV clearly visible at 500 feet",
-    "The vehicle is empty",
-    "It is Sunday",
-    "The driver is tired"
+    "Lighted lamps are required and street lighting does not make the CMV visible at 500 feet",
+    "The vehicle carries any cargo at all and is parked longer than 10 minutes",
+    "The CMV is stopped on a Sunday or holiday near an intersection",
+    "The driver is stopped at a traffic signal for more than one cycle"
    ],
    "answer": 0,
    "explanation": "Within a city district the devices are generally not needed, unless it is dark enough that lamps are required and lighting is too weak.",
@@ -1175,10 +1461,10 @@
    "id": "gk-165",
    "q": "When may a driver fuel a CMV with the engine running?",
    "choices": [
-    "Only when it is necessary to run the engine to fuel the vehicle",
-    "Always",
-    "Never in any case",
-    "Only at night"
+    "Only when the engine must run to operate the fueling",
+    "Always, to keep the engine warm in cold weather",
+    "Never, under any circumstance",
+    "Only at night when no one is near"
    ],
    "answer": 0,
    "explanation": "The engine must normally be off during fueling. The nozzle must stay in contact with the fuel intake the entire time.",
@@ -1189,9 +1475,9 @@
    "q": "During fueling, the nozzle of the fuel hose must be doing what?",
    "choices": [
     "Continuously in contact with the intake pipe of the tank",
-    "Held a foot away",
-    "Set on the ground",
-    "Wrapped in cloth"
+    "Held about a foot away from the intake pipe",
+    "Set on the ground while the tank fills",
+    "Wrapped in cloth to avoid spills"
    ],
    "answer": 0,
    "explanation": "Constant contact helps prevent static sparks. Smoking and open flames are not allowed near a CMV being fueled.",
@@ -1214,10 +1500,10 @@
    "id": "gk-168",
    "q": "Who may ride in a CMV other than a bus?",
    "choices": [
-    "Only persons authorized in writing by the motor carrier, plus certain exceptions such as emergency aid",
-    "Anyone",
-    "Only children",
-    "Only friends"
+    "Only people authorized in writing by the carrier, plus some exceptions",
+    "Anyone the driver chooses, if they wear a seat belt",
+    "Only family members of the driver on trips under 100 miles",
+    "Any hitchhiker, as long as the driver agrees"
    ],
    "answer": 0,
    "explanation": "Exceptions include employees assigned to the vehicle, persons aided in an emergency, and a livestock attendant.",
@@ -1227,10 +1513,10 @@
    "id": "gk-169",
    "q": "Which statement about towing or pushing a bus with passengers aboard is correct?",
    "choices": [
-    "A disabled bus with passengers aboard must not be towed or pushed, except where the hazard would be greater",
-    "It is routine",
-    "It is allowed at any speed",
-    "It is allowed on highways"
+    "It must not be towed or pushed with passengers, unless the hazard would be greater",
+    "It may be towed at any speed if the driver agrees",
+    "It may be towed on highways with passengers aboard",
+    "It may be pushed whenever it is running late"
    ],
    "answer": 0,
    "explanation": "The rule has a narrow exception where observing it would increase the hazard to passengers.",
@@ -1240,10 +1526,10 @@
    "id": "gk-170",
    "q": "For the texting ban, driving includes which situation?",
    "choices": [
-    "Being temporarily stationary because of traffic or a signal with the motor running",
-    "Only moving at highway speed",
-    "Only parked with the motor off",
-    "Only on interstates"
+    "Being stopped for traffic or a signal with the motor running",
+    "Moving only at highway speed",
+    "Being parked with the engine off at a rest area",
+    "Being on an interstate highway only"
    ],
    "answer": 0,
    "explanation": "Texting is allowed only when necessary to communicate with law enforcement or emergency services.",
@@ -1253,10 +1539,10 @@
    "id": "gk-171",
    "q": "Which standard applies to a driver who uses a hand-held phone while driving a CMV?",
    "choices": [
-    "It is prohibited, except to communicate with law enforcement or emergency services",
-    "It is allowed on empty roads",
-    "It is allowed on speaker only",
-    "It is allowed when parked on the road"
+    "Prohibited, except to contact law enforcement or emergency services",
+    "Allowed on empty roads with light traffic",
+    "Allowed if used on speaker phone only",
+    "Allowed when stopped on the shoulder of the road"
    ],
    "answer": 0,
    "explanation": "Carriers also may not allow or require drivers to use a hand-held phone while driving.",
@@ -1267,9 +1553,9 @@
    "q": "On a bus, where must all standees be?",
    "choices": [
     "Rearward of the standee line or other prescribed means",
-    "Anywhere",
-    "Beside the driver",
-    "On the steps"
+    "Forward of the standee line near the driver",
+    "On the steps by the entry door",
+    "Anywhere that has floor space"
    ],
    "answer": 0,
    "explanation": "Aisle seats must also meet §393.91, and baggage must be stowed so exits stay clear.",
@@ -1280,9 +1566,9 @@
    "q": "Lamps and reflective devices must not be obscured by what?",
    "choices": [
     "The tailboard, any part of the load or its covering, dirt or added equipment",
-    "Clean glass",
-    "The sun",
-    "Only road signs"
+    "Clean lens covers and polished chrome trim",
+    "Reflective tape, if it is applied correctly",
+    "Properly mounted brackets that are original equipment"
    ],
    "answer": 0,
    "explanation": "Required lamps and reflective devices must stay visible. Only conspicuity on trailer front end protection may be covered by the load.",
@@ -1305,10 +1591,10 @@
    "id": "gk-102",
    "q": "Which of these counts as adverse driving conditions under the hours-of-service rule?",
    "choices": [
-    "Snow, ice, sleet, fog or unusual road or traffic conditions not known when the driver started",
-    "A driver feeling bored",
-    "A late dispatch only",
-    "Normal rush hour that was known in advance"
+    "Snow, ice, fog or road and traffic conditions unknown when the driver left",
+    "A long traffic jam the driver knew about before starting",
+    "A driver who feels bored and sleepy on the trip",
+    "A late dispatch from the carrier"
    ],
    "answer": 0,
    "explanation": "The conditions must not have been known, or reasonably knowable, before the duty day or driving period began.",
@@ -1318,10 +1604,10 @@
    "id": "gk-103",
    "q": "In an emergency, a driver may complete the run without violating hours-of-service rules if what is true?",
    "choices": [
-    "The run could reasonably have been completed absent the emergency",
-    "The driver feels fine",
-    "The load is valuable",
-    "The carrier approves by text"
+    "The run could reasonably have been finished if not for the emergency",
+    "The driver feels fine enough to continue",
+    "The load is valuable and urgent",
+    "The carrier approves it by text message"
    ],
    "answer": 0,
    "explanation": "The emergency exception applies only to runs that could reasonably have been finished without the emergency.",
@@ -1331,10 +1617,10 @@
    "id": "gk-104",
    "q": "Under the 150 air-mile radius short-haul exception, a driver is exempt from keeping a record of duty status if the driver is released from work within how many hours of coming on duty?",
    "choices": [
-    "8 hours",
-    "10 hours",
+    "8 consecutive hours",
+    "10 consecutive hours",
     "14 consecutive hours",
-    "24 hours"
+    "24 consecutive hours"
    ],
    "answer": 2,
    "explanation": "The driver must operate within 150 air miles of the work reporting location and be released within 14 consecutive hours, among other conditions.",
@@ -1383,10 +1669,10 @@
    "id": "gk-108",
    "q": "Which combination can add up to 10 consecutive hours off duty for a driver of a property-carrying CMV with a sleeper berth?",
    "choices": [
-    "At least 7 consecutive hours in the sleeper berth plus up to 3 hours in the passenger seat of the moving vehicle, immediately before or after",
-    "4 hours of sleeper berth and 6 hours driving",
-    "Any 5 hours of rest",
-    "1 hour off duty"
+    "At least 7 hours in the sleeper berth plus up to 3 hours in the passenger seat",
+    "At least 4 hours in the sleeper berth plus up to 6 hours in the passenger seat",
+    "At least 7 hours in the sleeper berth plus up to 3 hours of on-duty loading",
+    "Any 5 hours of rest plus 5 hours as a passenger"
    ],
    "answer": 0,
    "explanation": "A 7-hour sleeper berth period plus up to 3 hours in the passenger seat of the moving vehicle counts as 10 consecutive hours.",
@@ -1396,10 +1682,10 @@
    "id": "gk-109",
    "q": "The 30-minute break required after 8 hours of driving can be met by which kind of time?",
    "choices": [
-    "Only off-duty time",
-    "Off-duty, sleeper berth or on-duty not driving time, or a combination",
-    "Only sleeper berth time",
-    "Only time spent driving slowly"
+    "Only off-duty time at a terminal or truck stop",
+    "Off-duty, sleeper berth or on-duty not-driving time, or a combination",
+    "Only sleeper berth time of at least 30 minutes",
+    "Only time spent driving at a reduced speed"
    ],
    "answer": 1,
    "explanation": "A consecutive 30-minute interruption of driving status satisfies the break, and it does not have to be off duty.",
@@ -1448,10 +1734,10 @@
    "id": "gk-113",
    "q": "What does on-duty time include?",
    "choices": [
-    "Only time spent driving",
-    "All time from beginning work or being required to be in readiness to work until relieved of all responsibility, including time inspecting or servicing the vehicle",
-    "Only loading time",
-    "Only time at a terminal"
+    "All time spent driving on public roads, but not time inspecting or servicing the vehicle",
+    "All time from starting work or being in readiness until relieved, including inspecting the vehicle",
+    "All time from the first dispatch call until the driver reaches home, including meals",
+    "All time spent at a terminal, but not time spent loading or inspecting"
    ],
    "answer": 1,
    "explanation": "On-duty time includes waiting to be dispatched at a facility, inspecting, servicing or conditioning a CMV, and other work for the carrier.",
@@ -1462,9 +1748,9 @@
    "q": "What does driving time mean in the hours-of-service rules?",
    "choices": [
     "All time spent at the driving controls of a CMV in operation",
-    "Only time at highway speed",
-    "Time spent loading",
-    "Time in the sleeper berth"
+    "Only time spent at highway speed",
+    "Time spent loading the vehicle",
+    "Time spent resting in the sleeper berth"
    ],
    "answer": 0,
    "explanation": "Driving time is all time at the controls of a CMV in operation, including traffic delays.",
@@ -1474,10 +1760,10 @@
    "id": "gk-115",
    "q": "What does an electronic logging device (ELD) do?",
    "choices": [
-    "Automatically records a driver's driving time and facilitates accurate recording of hours of service",
-    "Plays music",
-    "Measures tire tread",
-    "Controls the engine speed limiter only"
+    "Automatically records driving time to support accurate hours of service",
+    "Measures tire tread depth at every stop",
+    "Limits the engine speed on downgrades",
+    "Records the cargo weight on each axle"
    ],
    "answer": 0,
    "explanation": "An ELD is meant to record driving time automatically, so records are accurate.",
@@ -1526,10 +1812,10 @@
    "id": "gk-119",
    "q": "How is the 8-consecutive-day period defined in the hours-of-service rules?",
    "choices": [
-    "It starts on any day at the time the motor carrier designates for a 24-hour period",
-    "It always starts on Monday",
-    "It always starts at midnight",
-    "It starts when the driver wakes"
+    "It starts on any day at the time the carrier designates for a 24-hour period",
+    "It always starts on Monday at 12:00 midnight",
+    "It starts whenever the driver wakes after a long rest",
+    "It starts on the first day of each month"
    ],
    "answer": 0,
    "explanation": "The 7- and 8-day periods begin on any day at the time the carrier designates for a 24-hour period.",
@@ -1539,10 +1825,10 @@
    "id": "gk-120",
    "q": "While traveling as a passenger on a trip for the carrier, a passenger-carrying CMV driver's travel time counts as on duty unless what happens?",
    "choices": [
-    "It is never counted",
-    "The driver is given at least 8 consecutive hours off duty on arrival at the destination",
-    "The driver sleeps in transit",
-    "The trip is under 100 miles"
+    "The driver sleeps in the vehicle during the trip",
+    "The driver gets at least 8 consecutive hours off duty on arrival",
+    "The trip is shorter than 100 miles",
+    "The driver is traveling in a vehicle owned by the driver"
    ],
    "answer": 1,
    "explanation": "If at least 8 consecutive hours off duty follow arrival, the whole period is treated as off duty.",
@@ -1565,10 +1851,10 @@
    "id": "gk-180",
    "q": "When must a driver prepare a written vehicle inspection report (DVIR)?",
    "choices": [
-    "At the completion of each day's work on each vehicle operated",
-    "Once a week",
-    "Only after an accident",
-    "Only when asked by police"
+    "At the completion of each day's work on each vehicle",
+    "Once a week, on the last work day of the week",
+    "Only after an accident has happened",
+    "Only when asked for it by the police"
    ],
    "answer": 0,
    "explanation": "The report is prepared at the end of each day's work for each vehicle operated. A driver who operates more than one vehicle prepares a report for each.",
@@ -1578,10 +1864,10 @@
    "id": "gk-181",
    "q": "What must the DVIR identify?",
    "choices": [
-    "The vehicle and any defect or deficiency that would affect safe operation or cause a breakdown",
-    "The cargo price",
-    "The driver's salary",
-    "The fuel brand"
+    "The vehicle and any defect that would affect safe operation or cause a breakdown",
+    "The vehicle and the date of its last paint job or wash",
+    "The cargo carried and the delivery times for each stop",
+    "The vehicle and every cosmetic scratch, even if minor"
    ],
    "answer": 0,
    "explanation": "A driver is not required to prepare a report if no defect or deficiency is discovered or reported.",
@@ -1605,9 +1891,9 @@
    "q": "For how long must a motor carrier keep the DVIR, the repair certification and the driver's review certification?",
    "choices": [
     "3 months from the date the report was prepared",
-    "7 days",
-    "30 days",
-    "5 years"
+    "7 days from the date of the report",
+    "30 days from the date of the report",
+    "5 years from the date of the report"
    ],
    "answer": 0,
    "explanation": "The retention period is three months from the date the written report was prepared.",
@@ -1617,10 +1903,10 @@
    "id": "gk-184",
    "q": "Which of these must a DVIR cover at minimum?",
    "choices": [
-    "Service brakes including trailer connections, parking brake, steering, lights and reflectors, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment",
-    "Only the radio",
-    "Only the paint",
-    "Only the seats"
+    "Brakes, steering, lights, tires, horn, wipers, mirrors, coupling devices, wheels and emergency equipment",
+    "Engine oil, coolant, battery, fuel, transmission fluid and belts",
+    "Cab cleanliness, paint, seat covers, radio and air conditioning",
+    "Cargo weight, trip route, fuel receipts, toll records and driver pay"
    ],
    "answer": 0,
    "explanation": "The list covers the parts and accessories that affect safe operation and is the minimum list; every item in it must be reported if defective.",
@@ -1631,9 +1917,9 @@
    "q": "Before driving a motor vehicle, a driver must be satisfied of what?",
    "choices": [
     "That the vehicle is in safe operating condition",
-    "That the radio works",
-    "That fuel is cheap",
-    "That the cargo is insured"
+    "That the radio and heater work",
+    "That fuel prices at the next stop are low",
+    "That the cargo is insured for the trip"
    ],
    "answer": 0,
    "explanation": "The driver must also review the last DVIR when one is required and sign that it was reviewed and that repairs were certified.",
@@ -1644,9 +1930,9 @@
    "q": "Before driving, a driver must do what with the last DVIR when one is required?",
    "choices": [
     "Review it and sign to acknowledge the review and the repair certification",
-    "Throw it away",
-    "Hide it",
-    "Ignore it"
+    "Sign it only if the vehicle has had no defects",
+    "Send it to the dispatcher without signing",
+    "Return it to the previous driver for correction"
    ],
    "answer": 0,
    "explanation": "Signing acknowledges that the driver has reviewed the report and that there is a certification that required repairs were done.",
@@ -1657,35 +1943,22 @@
    "q": "How often must every commercial motor vehicle pass a periodic (annual) inspection?",
    "choices": [
     "At least once during the preceding 12 months",
-    "Every week",
-    "Every 10 years",
-    "Never"
+    "At least once every week",
+    "At least once every 10 years",
+    "It is never required"
    ],
    "answer": 0,
    "explanation": "The carrier must not use a CMV unless each required component passed an inspection at least once in the preceding 12 months.",
    "source": "49 CFR §396.17(c)"
   },
   {
-   "id": "gk-188",
-   "q": "How often must pushout windows, emergency doors and emergency door marking lights in buses be inspected?",
-   "choices": [
-    "At least every 90 days",
-    "Every year",
-    "Every 5 years",
-    "Never"
-   ],
-   "answer": 0,
-   "explanation": "This is in addition to the systematic inspection, repair and maintenance duty of the carrier.",
-   "source": "49 CFR §396.3(a)(2)"
-  },
-  {
    "id": "gk-189",
    "q": "What does an \"Out-of-Service\" sticker on a vehicle mean?",
    "choices": [
-    "The vehicle must not be operated until all repairs required by the out-of-service notice are completed",
-    "It may be driven to any place",
-    "It is a discount",
-    "The vehicle is new"
+    "The vehicle must not be driven until the required repairs are done",
+    "The vehicle may be driven to the next terminal only",
+    "The vehicle needs a wash before its next trip",
+    "The vehicle passed an inspection with no problems"
    ],
    "answer": 0,
    "explanation": "No one may remove the sticker before all required repairs are completed, and no carrier may require or permit operation.",
@@ -1696,9 +1969,9 @@
    "q": "Authorized personnel will declare a vehicle out of service when?",
    "choices": [
     "Its mechanical condition or loading would likely cause an accident or a breakdown",
-    "It is dirty",
-    "It is red",
-    "The driver is hungry"
+    "It has any cosmetic damage visible to the inspector",
+    "It has not been washed within the last 30 days",
+    "It carries cargo that the driver did not personally load"
    ],
    "answer": 0,
    "explanation": "The vehicle is marked with an Out-of-Service Vehicle sticker.",

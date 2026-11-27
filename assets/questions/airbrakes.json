@@ -31,10 +31,10 @@
    "id": "ab-005",
    "q": "Why must air tanks be drained regularly?",
    "choices": [
-    "To add more air",
+    "To raise system pressure faster in cold weather",
     "To remove water and oil that can damage the system and freeze",
-    "To lower tire pressure",
-    "To test the horn"
+    "To reset the low-pressure warning after a stop",
+    "To keep the compressor governor from cutting in"
    ],
    "answer": 1,
    "explanation": "Air reservoirs must have a manually operated condensate drain valve. Draining removes the water and oil that collect in the tanks.",
@@ -44,10 +44,10 @@
    "id": "ab-006",
    "q": "An air-braked CMV must have a pressure gauge that:",
    "choices": [
-    "Shows fuel level",
+    "Is mounted on the trailer and shows brake temperature",
     "Is visible to the driver and shows the air pressure available for braking",
-    "Is only on the trailer",
-    "Is optional"
+    "Is visible to the driver and shows engine oil pressure",
+    "Is required only on vehicles built before 1975"
    ],
    "answer": 1,
    "explanation": "Air-braked vehicles need a gauge visible to the driver in the normal seat position showing the pressure available for braking.",
@@ -57,10 +57,10 @@
    "id": "ab-008",
    "q": "A tractor that tows an air-braked trailer must have a system that:",
    "choices": [
-    "Locks the fifth wheel",
+    "Applies the trailer brakes whenever the tractor is parked",
     "Protects the tractor air pressure if the trailer loses air or breaks away",
-    "Doubles tank size",
-    "Turns the compressor off"
+    "Keeps trailer pressure at 100 psi no matter what",
+    "Releases the trailer spring brakes if pressure drops"
    ],
    "answer": 1,
    "explanation": "The towing vehicle protection system keeps the tractor service brakes able to stop it if the trailer breaks away.",
@@ -71,9 +71,9 @@
    "q": "Which of these must be fitted with an antilock brake system (ABS) that controls at least one front and one rear axle?",
    "choices": [
     "Truck tractors built on or after March 1, 1997",
-    "Only buses",
-    "Only trailers",
-    "No vehicles"
+    "Truck tractors built before March 1, 1995",
+    "Straight trucks built before January 1, 1990",
+    "Hydraulic-braked buses built before 1980"
    ],
    "answer": 0,
    "explanation": "Air-braked truck tractors built on or after March 1, 1997 must have ABS and an indicator lamp for the driver.",
@@ -109,10 +109,10 @@
    "id": "ab-102",
    "q": "Which of these is one of the air brake knowledge areas a CDL applicant must know?",
    "choices": [
-    "Tire retreading methods",
+    "How to rebuild a compressor with shop tools",
     "The dangers of a contaminated air supply (dirt, moisture and oil)",
-    "How to rebuild a compressor",
-    "Fuel tax rules"
+    "How to calibrate the speedometer by road test",
+    "How to set the trailer axle to a lower height"
    ],
    "answer": 1,
    "explanation": "Dirt, water and oil in the air supply can damage valves and cause brake failure, so drivers must know the dangers.",
@@ -122,10 +122,10 @@
    "id": "ab-103",
    "q": "Which air brake inspection tests must a driver know how to perform for en route and post-trip checks?",
    "choices": [
-    "Tests of the air loss rate with and without the engine running, and the pressures at which the low-pressure warning and tractor protection valve activate",
-    "Only a visual check of the paint",
-    "Tests of the radio",
-    "A test of the horn only"
+    "Air loss rate tests and the pressures that trigger the low-pressure warning and tractor protection valve",
+    "Tests of engine compression and turbocharger pressure",
+    "Tests of compressor drive belt tension and oil pressure",
+    "Tests of tire pressure and wheel torque at each axle"
    ],
    "answer": 0,
    "explanation": "The rule names air-loss tests and checks of the pressure levels where the warning device and tractor protection valve act.",
@@ -136,9 +136,9 @@
    "q": "Which brake controls may be combined into one control on a vehicle with emergency brakes?",
    "choices": [
     "The emergency control may be combined with the service or the parking control, but not all three",
-    "All three may be combined",
-    "Only the service and parking controls",
-    "No controls may ever be combined"
+    "All three may be combined into one control",
+    "Only the service and parking controls may be combined",
+    "Emergency and parking controls only, never with service"
    ],
    "answer": 0,
    "explanation": "The driver must be able to reach the emergency control from the seat, belted. All three controls cannot be one.",
@@ -201,9 +201,9 @@
    "q": "A truck-tractor with air brakes that tows an air-braked trailer needs two means of activating the trailer's emergency brakes. What must one of them do?",
    "choices": [
     "Work automatically when the tractor's air supply drops to a fixed pressure between 20 and 45 psi",
-    "Work only when the driver steps out",
-    "Work only at 100 psi",
-    "Work only with the engine off"
+    "Work only when the driver sets the parking brake by hand",
+    "Work automatically at a fixed pressure between 60 and 80 psi",
+    "Work only if the trailer supply line is disconnected by hand"
    ],
    "answer": 0,
    "explanation": "The automatic means acts when supply pressure falls to a fixed value of not less than 20 psi and not more than 45 psi. The other is a manual control the driver can reach from the seat.",
@@ -226,10 +226,10 @@
    "id": "ab-111",
    "q": "On an air-braked bus, what must happen if a brake line to a front wheel breaks?",
    "choices": [
-    "All brakes fail",
+    "All brakes fail together",
     "The driver can still apply the rear wheel brakes",
-    "The bus must be abandoned",
-    "The parking brake releases"
+    "The bus must be abandoned at once",
+    "The parking brake releases automatically"
    ],
    "answer": 1,
    "explanation": "The system must be built so the driver can still apply the brakes on the rear wheels despite the broken line.",
@@ -239,10 +239,10 @@
    "id": "ab-112",
    "q": "Brake tubing and hoses must be installed so they do what?",
    "choices": [
-    "Touch the exhaust for warmth",
+    "Are clamped tight against the frame to stop all movement",
     "Are secured against chafing and kinking and kept away from the exhaust and other heat",
-    "Hang loose",
-    "Are painted"
+    "Are routed along the exhaust so they stay warm",
+    "Are left slack so they can hang as low as possible"
    ],
    "answer": 1,
    "explanation": "Brake lines must be flexible enough for normal motion, secured against damage and kept away from high temperatures.",
@@ -343,10 +343,10 @@
    "id": "ab-120",
    "q": "A manual device that reduces front-wheel braking effort may be used only under what conditions?",
    "choices": [
-    "Always",
-    "Only on vehicles built before March 1, 1975, and only in adverse conditions such as wet, snowy or icy roads",
-    "On any new truck",
-    "When the vehicle is empty"
+    "On any vehicle, whenever the driver wants softer braking",
+    "Only on vehicles built before March 1, 1975, and only in adverse conditions like ice",
+    "Only on vehicles built after March 1, 1975, on dry roads",
+    "Only on vehicles carrying hazardous materials"
    ],
    "answer": 1,
    "explanation": "Manual front-brake limiting valves are allowed only on older vehicles and only in poor traction conditions.",
@@ -356,10 +356,10 @@
    "id": "ab-121",
    "q": "Brakes on a lift axle must be capable of operating when?",
    "choices": [
-    "Never",
+    "Only when the axle is raised off the road",
     "Whenever the lift axle is lowered and its tires contact the road",
-    "Only when raised",
-    "Only at night"
+    "Only when the vehicle is loaded above 50 percent",
+    "Only when the vehicle is traveling under 20 mph"
    ],
    "answer": 1,
    "explanation": "Lift axle brakes need not work while the axle is raised, but they must apply whenever it is lowered onto the road.",
@@ -383,9 +383,9 @@
    "q": "With a power-braked vehicle, how must the service brakes be arranged?",
    "choices": [
     "One application valve must operate all service brakes of the vehicle or combination",
-    "Each axle has its own pedal",
-    "Only the front brakes work",
-    "The driver must pump each wheel"
+    "Each axle brake is applied by its own separate pedal",
+    "Only the front brakes are on the service system",
+    "The driver must pump each brake chamber in turn"
    ],
    "answer": 0,
    "explanation": "A single application valve must cause all service brakes on the vehicle or combination to operate.",
@@ -409,9 +409,9 @@
    "q": "What protects a service reservoir system from losing air if there is a leak between the reservoir and the air source?",
    "choices": [
     "Check valves or equivalent devices",
-    "A longer hose",
-    "A larger gauge",
-    "The driver's seat belt"
+    "A longer supply hose",
+    "A larger pressure gauge",
+    "A second compressor"
    ],
    "answer": 0,
    "explanation": "Check valves must be able to be tested without disconnecting any air line or fitting.",
@@ -421,10 +421,10 @@
    "id": "ab-126",
    "q": "May an air-braked vehicle use automatic condensate drain valves?",
    "choices": [
-    "No, they are forbidden",
+    "No, they are forbidden on all air-braked vehicles",
     "Yes, if they can be operated manually or a manual drain is kept",
     "Yes, but only on trailers",
-    "Only on buses"
+    "Yes, but only if there is no manual drain at all"
    ],
    "answer": 1,
    "explanation": "Each reservoir must have a drain valve that can be operated manually. Automatic valves are allowed if manual draining remains possible.",
@@ -500,9 +500,9 @@
    "q": "Trailers built on or after March 1, 1998 and required to have ABS must also have what?",
    "choices": [
     "An exterior ABS malfunction indicator lamp",
-    "A sleeper berth",
-    "A radio",
-    "A fire extinguisher"
+    "An interior cab warning buzzer only",
+    "A second air tank with a separate gauge",
+    "A sleeper berth warning lamp"
    ],
    "answer": 0,
    "explanation": "The lamp lets inspectors and drivers see an ABS fault from outside the trailer.",
@@ -552,9 +552,9 @@
    "q": "The brake stopping tests in the federal rule are done on what kind of surface and in what kind of lane?",
    "choices": [
     "A hard, level, dry, smooth surface, in a 12-foot lane",
-    "Wet gravel, in a 6-foot lane",
-    "Snow, in a 20-foot lane",
-    "Any road at any speed"
+    "A wet gravel surface, in a 6-foot lane",
+    "A snowy surface, in a 20-foot lane",
+    "Any road surface, at any speed"
    ],
    "answer": 0,
    "explanation": "The vehicle must be centered in a 12-foot lane and not leave it during the test.",

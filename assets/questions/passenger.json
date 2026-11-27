@@ -5,10 +5,10 @@
    "id": "ps-004",
    "q": "A bus transporting passengers must stop at railroad grade crossings:",
    "choices": [
-    "Only if a train is visible",
+    "Only when a train can be seen",
     "Yes, at every crossing unless a listed exception applies",
-    "Only when full",
-    "Never"
+    "Only when the bus is full of passengers",
+    "No, a bus never needs to stop at a crossing"
    ],
    "answer": 1,
    "explanation": "Every bus transporting passengers must stop, look and listen before crossing, except where §392.10(b) lists an exception.",
@@ -18,10 +18,10 @@
    "id": "ps-007",
    "q": "Baggage and freight on a bus must be stowed so that:",
    "choices": [
-    "It fills the aisle",
-    "Every occupant has unobstructed access to all exits and the driver can operate the bus freely",
-    "It sits on the driver's lap",
-    "It is loose"
+    "Low bags may be placed in the aisle",
+    "Every occupant has unobstructed access to all exits and the driver can operate freely",
+    "Bags may rest against an exit door if they are not heavy",
+    "Light bags may be left loose on the floor"
    ],
    "answer": 1,
    "explanation": "Baggage must be secured to give the driver free movement, give occupants unobstructed access to exits, and protect against falling articles.",
@@ -44,10 +44,10 @@
    "id": "ps-009",
    "q": "Standees on a bus must be:",
    "choices": [
-    "Anywhere",
+    "Forward of the standee line",
     "Rearward of the standee line",
-    "On the seats",
-    "At the front only"
+    "Seated on the stair wells",
+    "Beside the driver on the left"
    ],
    "answer": 1,
    "explanation": "All standees must be rearward of the standee line or other means the rules prescribe.",
@@ -58,9 +58,9 @@
    "q": "At a railroad crossing where a bus carrying passengers must stop, after stopping the driver must:",
    "choices": [
     "Listen and look in each direction for a train",
-    "Keep going at once",
-    "Switch off the lights",
-    "Honk twice and cross"
+    "Keep going at once without stopping",
+    "Switch off the headlights and cross",
+    "Honk twice and then cross"
    ],
    "answer": 0,
    "explanation": "The driver stops, listens and looks in each direction, and makes sure no train is approaching.",
@@ -84,9 +84,9 @@
    "q": "Where must standees on a bus be?",
    "choices": [
     "Rearward of the standee line or other prescribed means",
-    "Forward of the driver",
-    "On the steps",
-    "Anywhere"
+    "Forward of the driver's seat",
+    "On the entrance steps by the door",
+    "Anywhere that has open floor space"
    ],
    "answer": 0,
    "explanation": "A bus designed for standees must be marked with a contrasting line at least 2 inches wide or other means to show the area where standing is prohibited.",
@@ -97,9 +97,9 @@
    "q": "Aisle seats in a bus must be designed to do what when unoccupied?",
    "choices": [
     "Fold automatically and leave a clear aisle",
-    "Stay down",
-    "Be removed daily",
-    "Lock in place"
+    "Stay down so they are easy to sit on",
+    "Be locked in the down position",
+    "Be removed when the bus is empty"
    ],
    "answer": 0,
    "explanation": "No bus may be operated if any seat is not securely fastened to the vehicle.",
@@ -109,10 +109,10 @@
    "id": "ps-103",
    "q": "Baggage or freight on a bus must be stowed so that it assures what?",
    "choices": [
-    "Driver freedom of movement, unobstructed access to all exits and protection from falling or shifting items",
-    "It blocks the exits",
-    "It rests in the aisle",
-    "It covers the windows"
+    "Driver freedom of movement, clear access to exits and protection from falling items",
+    "That it fills the aisle so it cannot slide forward",
+    "That it rests against an exit door for support",
+    "That it covers the windows to prevent glare"
    ],
    "answer": 0,
    "explanation": "A person may not drive a bus unless these conditions are met.",
@@ -122,10 +122,10 @@
    "id": "ps-104",
    "q": "May a disabled bus with passengers aboard be towed or pushed?",
    "choices": [
-    "Not, except where the hazard to passengers would be greater if the rule were followed",
-    "Yes, always",
-    "Yes, at highway speed",
-    "Yes, if the radio is off"
+    "No, unless the hazard to passengers would be greater otherwise",
+    "Yes, at any speed to the next terminal",
+    "Yes, but only on interstate highways",
+    "Yes, if all the passengers agree"
    ],
    "answer": 0,
    "explanation": "A bus with passengers aboard also may not be used to tow or push a disabled vehicle, with the same exception.",
@@ -135,10 +135,10 @@
    "id": "ps-105",
    "q": "May a person ride inside the closed body of a CMV with no means of exit from the inside?",
    "choices": [
-    "No, there must be means on the inside to exit that can be readily operated",
-    "Yes",
-    "Yes, if short",
-    "Yes, if quiet"
+    "No, there must be an inside exit that is readily operable",
+    "Yes, if the trip is shorter than an hour",
+    "Yes, if a window is cracked open",
+    "Yes, if the door can be locked from outside"
    ],
    "answer": 0,
    "explanation": "The inside means of exit must be in a condition that permits ready operation by the occupant.",
@@ -176,8 +176,8 @@
    "choices": [
     "Every bus transporting passengers",
     "Only school buses",
-    "Only empty buses",
-    "No bus"
+    "Only buses that are full",
+    "Only buses carrying more than 30 people"
    ],
    "answer": 0,
    "explanation": "Every bus transporting passengers must stop at railroad grade crossings unless a listed exception applies.",
@@ -200,10 +200,10 @@
    "id": "ps-110",
    "q": "At which railroad crossing is a stop NOT required?",
    "choices": [
-    "One where a police officer or crossing flagman directs traffic to proceed",
-    "Any crossing in a rural area",
-    "Any crossing with no gates",
-    "Any crossing at night"
+    "One where a police officer or flagman directs traffic to proceed",
+    "A rural crossing with a single track",
+    "A crossing without gates or lights",
+    "Any crossing when the driver is running late"
    ],
    "answer": 0,
    "explanation": "A stop is not required when a police officer or crossing flagman directs traffic to proceed.",
@@ -213,10 +213,10 @@
    "id": "ps-111",
    "q": "A stop at a railroad crossing is not required when the crossing is controlled by what?",
    "choices": [
-    "A functioning highway traffic signal showing green that permits crossing without slowing or stopping",
-    "Any flashing light",
-    "A yield sign",
-    "A warning sign alone"
+    "A working highway signal showing green that allows crossing without stopping",
+    "A working highway signal showing flashing yellow lights",
+    "A crossing gate that is raised with no train in view",
+    "A stop sign placed by the railroad company"
    ],
    "answer": 0,
    "explanation": "The exception applies to a crossing controlled by a functioning highway traffic signal transmitting a green indication that, under local law, permits proceeding without slowing or stopping.",
@@ -227,9 +227,9 @@
    "q": "A stop is not required at an abandoned railroad crossing if it is marked how?",
    "choices": [
     "With a sign indicating the rail line is abandoned",
-    "With a yellow stripe",
-    "With a flashing light",
-    "It is never exempt"
+    "With a yellow stripe painted across the tracks",
+    "With a flashing light that is turned off",
+    "It is never exempt, even if the line is abandoned"
    ],
    "answer": 0,
    "explanation": "An abandoned crossing marked with a sign indicating that the rail line is abandoned is exempt from the stop.",
@@ -239,10 +239,10 @@
    "id": "ps-113",
    "q": "When fog, ice, rain or smoke reduces visibility or traction, what must a CMV driver do?",
    "choices": [
-    "Use extreme caution and reduce speed, stopping operation if conditions become sufficiently dangerous",
-    "Keep the same speed",
-    "Speed up to clear the area",
-    "Turn off headlights"
+    "Use extreme caution, reduce speed and stop if conditions get too dangerous",
+    "Keep speed to stay on schedule and turn on the flashers",
+    "Speed up to clear the area before conditions get worse",
+    "Turn off the headlights to reduce glare in fog"
    ],
    "answer": 0,
    "explanation": "Speed must be reduced, and operation must stop until the vehicle can be operated safely if conditions become sufficiently dangerous.",
@@ -252,10 +252,10 @@
    "id": "ps-114",
    "q": "Can a driver of a CMV other than a bus carry an unauthorized rider?",
    "choices": [
-    "Only with written authorization from the motor carrier, with some exceptions",
-    "Yes, any friend",
-    "Yes, any child",
-    "Yes, if paid cash"
+    "Only with written permission from the carrier, with some exceptions",
+    "Yes, any friend of the driver who asks",
+    "Yes, any child who rides with a parent present",
+    "Yes, anyone who pays the driver in cash"
    ],
    "answer": 0,
    "explanation": "Written carrier authorization is required, except for assigned employees, people helped in an accident or emergency, and an attendant for livestock.",

@@ -1,174 +1,174 @@
 {
-  "category": "pretrip",
-  "questions": [
-    {
-      "id": "pt-002",
-      "q": "For a 20-inch steering wheel with power steering, steering wheel lash must not exceed:",
-      "choices": [
-        "1 1/4 inches",
-        "5 1/4 inches",
-        "8 inches",
-        "12 inches"
-      ],
-      "answer": 1,
-      "explanation": "The rule lists 2 1/2 inches for manual steering and 5 1/4 inches for power steering on a 20-inch wheel.",
-      "source": "49 CFR §393.209(b)"
-    },
-    {
-      "id": "pt-004",
-      "q": "Emergency equipment required on every CMV includes:",
-      "choices": [
-        "A TV",
-        "A charged fire extinguisher, three reflective triangles, and spare electrical fuses",
-        "A spare engine",
-        "A first-aid certificate for the carrier"
-      ],
-      "answer": 1,
-      "explanation": "Required: fire extinguisher, warning devices for stopped vehicles (triangles), and spare fuses for each kind used.",
-      "source": "49 CFR §393.95"
-    },
-    {
-      "id": "pt-005",
-      "q": "During the pre-trip, windshield wipers and washers must be:",
-      "choices": [
-        "Working properly",
-        "Removed for summer",
-        "Only present",
-        "Checked once a year"
-      ],
-      "answer": 0,
-      "explanation": "Wipers and washers must operate so the driver can see in bad weather.",
-      "source": "49 CFR §393.78(a)"
-    },
-    {
-      "id": "pt-006",
-      "q": "Which lights should you check in a pre-trip walk-around?",
-      "choices": [
-        "Only headlights",
-        "Headlights, turn signals, four-way flashers, clearance, brake and tail lights",
-        "Dome light only",
-        "Fog lights only"
-      ],
-      "answer": 1,
-      "explanation": "All required lamps must work: head, tail, brake, turn, clearance, marker and hazard flashers.",
-      "source": "49 CFR §393.11; §393.24"
-    },
-    {
-      "id": "pt-009",
-      "q": "On the exhaust system you are checking for:",
-      "choices": [
-        "Leaks and damage, since fumes can enter the cab",
-        "Chrome shine",
-        "Loudness",
-        "Pipe length"
-      ],
-      "answer": 0,
-      "explanation": "Exhaust leaks under the cab can poison the driver with carbon monoxide and are out-of-service defects.",
-      "source": "49 CFR §393.83(a)"
-    },
-    {
-      "id": "pt-013",
-      "q": "Every bus, truck and truck tractor must have rear-vision mirrors:",
-      "choices": [
-        "Only on the left side",
-        "Two, one on each side, firmly attached outside",
-        "None if you have a camera",
-        "Only on the roof"
-      ],
-      "answer": 1,
-      "explanation": "Two mirrors, one at each side, must show the highway to the rear along both sides of the vehicle.",
-      "source": "49 CFR §393.80(a)"
-    },
-    {
-      "id": "pt-014",
-      "q": "Which of these items must a driver vehicle inspection report cover?",
-      "choices": [
-        "The radio",
-        "Coupling devices",
-        "Seat covers",
-        "Paint color"
-      ],
-      "answer": 1,
-      "explanation": "The report covers service brakes, parking brake, steering, lighting, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment.",
-      "source": "49 CFR §396.11(a)(1)"
-    },
-    {
-      "id": "pt-015",
-      "q": "Brake hoses and lines should be checked for:",
-      "choices": [
-        "Color",
-        "Cracks, chafing, kinks and leaks",
-        "Brand names",
-        "Length only"
-      ],
-      "answer": 1,
-      "explanation": "Damaged lines leak air or fluid and can cause brake failure; rubbing hoses must be secured.",
-      "source": "49 CFR §393.45(b)"
-    },
-    {
-      "id": "pt-016",
-      "q": "Wheel and rim problems to look for:",
-      "choices": [
-        "Cracked rims, missing lugs, rust trails around nuts",
-        "Shiny rims",
-        "Painted wheels",
-        "New valve caps"
-      ],
-      "answer": 0,
-      "explanation": "Rust trails and shiny threads point to loose lug nuts; cracked rims can burst.",
-      "source": "49 CFR §393.205"
-    },
-    {
-      "id": "pt-020",
-      "q": "Cargo doors and tie-downs are checked to make sure:",
-      "choices": [
-        "They look new",
-        "They close, latch and hold the load securely",
-        "They are painted",
-        "They open fast"
-      ],
-      "answer": 1,
-      "explanation": "Loose doors and failed securement drop cargo on the road; the driver is responsible for a secure load.",
-      "source": "49 CFR §392.9(a)(2)"
-    },
-    {
-      "id": "pt-021",
-      "q": "Before driving, the driver must review the last driver vehicle inspection report and:",
-      "choices": [
-        "Ignore repairs",
-        "Sign it to acknowledge the review and the repair certification",
-        "Hide it",
-        "Destroy it"
-      ],
-      "answer": 1,
-      "explanation": "The driver must be satisfied the vehicle is safe, review the last report and sign it.",
-      "source": "49 CFR §396.13"
-    },
-    {
-      "id": "pt-022",
-      "q": "Tires other than front-wheel tires on a truck must have a tread groove depth of at least:",
-      "choices": [
-        "1/32 inch",
-        "2/32 inch",
-        "4/32 inch",
-        "8/32 inch"
-      ],
-      "answer": 1,
-      "explanation": "Front tires need 4/32 inch. Other tires need at least 2/32 inch measured in a major tread groove.",
-      "source": "49 CFR §393.75(b)-(c)"
-    },
-    {
-      "id": "pt-023",
-      "q": "Lamps and reflectors required on a CMV must NOT be obscured by:",
-      "choices": [
-        "Dirt or any part of the load or its covering",
-        "Clean glass",
-        "The bulb itself",
-        "Paint on the bumper only"
-      ],
-      "answer": 0,
-      "explanation": "Required lamps and reflective devices must not be hidden by the load, its covering, dirt or added equipment.",
-      "source": "49 CFR §393.9(b)"
-    }
-  ]
+ "category": "pretrip",
+ "questions": [
+  {
+   "id": "pt-002",
+   "q": "For a 20-inch steering wheel with power steering, steering wheel lash must not exceed:",
+   "choices": [
+    "1 1/4 inches",
+    "5 1/4 inches",
+    "8 inches",
+    "12 inches"
+   ],
+   "answer": 1,
+   "explanation": "The rule lists 2 1/2 inches for manual steering and 5 1/4 inches for power steering on a 20-inch wheel.",
+   "source": "49 CFR §393.209(b)"
+  },
+  {
+   "id": "pt-004",
+   "q": "Emergency equipment required on every CMV includes:",
+   "choices": [
+    "A first-aid kit, a flashlight and a set of tire chains",
+    "A charged fire extinguisher, reflective triangles and spare electrical fuses",
+    "A spare tire, a jack and a tow rope",
+    "A CB radio, a compass and a road map"
+   ],
+   "answer": 1,
+   "explanation": "Required: fire extinguisher, warning devices for stopped vehicles (triangles), and spare fuses for each kind used.",
+   "source": "49 CFR §393.95"
+  },
+  {
+   "id": "pt-005",
+   "q": "During the pre-trip, windshield wipers and washers must be:",
+   "choices": [
+    "Working properly",
+    "Removed for summer",
+    "Only present",
+    "Checked once a year"
+   ],
+   "answer": 0,
+   "explanation": "Wipers and washers must operate so the driver can see in bad weather.",
+   "source": "49 CFR §393.78(a)"
+  },
+  {
+   "id": "pt-006",
+   "q": "Which lights should you check in a pre-trip walk-around?",
+   "choices": [
+    "Headlights only, since the rest are optional",
+    "Headlights, turn signals, flashers, clearance, brake and tail lights",
+    "Headlights and the dome light only",
+    "Fog lights and the dome light only"
+   ],
+   "answer": 1,
+   "explanation": "All required lamps must work: head, tail, brake, turn, clearance, marker and hazard flashers.",
+   "source": "49 CFR §393.11; §393.24"
+  },
+  {
+   "id": "pt-009",
+   "q": "On the exhaust system you are checking for:",
+   "choices": [
+    "Leaks and damage, since fumes can enter the cab",
+    "The shine of the chrome stack",
+    "How loud the engine runs",
+    "Whether the pipe is the standard length"
+   ],
+   "answer": 0,
+   "explanation": "Exhaust leaks under the cab can poison the driver with carbon monoxide and are out-of-service defects.",
+   "source": "49 CFR §393.83(a)"
+  },
+  {
+   "id": "pt-013",
+   "q": "Every bus, truck and truck tractor must have rear-vision mirrors:",
+   "choices": [
+    "Only one, on the left side",
+    "Two, one on each side, firmly attached outside",
+    "None, if the vehicle has a rear camera",
+    "One, on the roof center"
+   ],
+   "answer": 1,
+   "explanation": "Two mirrors, one at each side, must show the highway to the rear along both sides of the vehicle.",
+   "source": "49 CFR §393.80(a)"
+  },
+  {
+   "id": "pt-014",
+   "q": "Which of these items must a driver vehicle inspection report cover?",
+   "choices": [
+    "The radio",
+    "Coupling devices",
+    "Seat covers",
+    "Paint color"
+   ],
+   "answer": 1,
+   "explanation": "The report covers service brakes, parking brake, steering, lighting, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "pt-015",
+   "q": "Brake hoses and lines should be checked for:",
+   "choices": [
+    "Color fading and label wear",
+    "Cracks, chafing, kinks and leaks",
+    "Brand name and size markings",
+    "Whether they are the longest allowed length"
+   ],
+   "answer": 1,
+   "explanation": "Damaged lines leak air or fluid and can cause brake failure; rubbing hoses must be secured.",
+   "source": "49 CFR §393.45(b)"
+  },
+  {
+   "id": "pt-016",
+   "q": "Wheel and rim problems to look for:",
+   "choices": [
+    "Cracked rims, missing lugs, rust trails around nuts",
+    "Shiny finish and polished lug nuts",
+    "Fresh paint on the rims",
+    "New valve caps on all tires"
+   ],
+   "answer": 0,
+   "explanation": "Rust trails and shiny threads point to loose lug nuts; cracked rims can burst.",
+   "source": "49 CFR §393.205"
+  },
+  {
+   "id": "pt-020",
+   "q": "Cargo doors and tie-downs are checked to make sure:",
+   "choices": [
+    "They look clean and freshly painted",
+    "They close, latch and hold the load securely",
+    "They open as quickly as possible",
+    "They are the same color as the cab"
+   ],
+   "answer": 1,
+   "explanation": "Loose doors and failed securement drop cargo on the road; the driver is responsible for a secure load.",
+   "source": "49 CFR §392.9(a)(2)"
+  },
+  {
+   "id": "pt-021",
+   "q": "Before driving, the driver must review the last driver vehicle inspection report and:",
+   "choices": [
+    "Delete the repair notes if they are old",
+    "Sign it to acknowledge the review and the repair certification",
+    "Hide it from the next driver",
+    "Return it to the dispatcher unsigned"
+   ],
+   "answer": 1,
+   "explanation": "The driver must be satisfied the vehicle is safe, review the last report and sign it.",
+   "source": "49 CFR §396.13"
+  },
+  {
+   "id": "pt-022",
+   "q": "Tires other than front-wheel tires on a truck must have a tread groove depth of at least:",
+   "choices": [
+    "1/32 inch",
+    "2/32 inch",
+    "4/32 inch",
+    "8/32 inch"
+   ],
+   "answer": 1,
+   "explanation": "Front tires need 4/32 inch. Other tires need at least 2/32 inch measured in a major tread groove.",
+   "source": "49 CFR §393.75(b)-(c)"
+  },
+  {
+   "id": "pt-023",
+   "q": "Lamps and reflectors required on a CMV must NOT be obscured by:",
+   "choices": [
+    "Dirt or any part of the load or its covering",
+    "Clean glass lens covers",
+    "The vehicle's own reflector housing",
+    "A properly mounted light bracket"
+   ],
+   "answer": 0,
+   "explanation": "Required lamps and reflective devices must not be hidden by the load, its covering, dirt or added equipment.",
+   "source": "49 CFR §393.9(b)"
+  }
+ ]
 }

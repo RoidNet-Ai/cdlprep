@@ -1,31 +1,31 @@
 {
-  "category": "schoolbus",
-  "questions": [
-    {
-      "id": "sb-001",
-      "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:",
-      "choices": [
-        "Nothing extra",
-        "A school bus knowledge test and a skills test in a school bus",
-        "A medical degree",
-        "A teaching license"
-      ],
-      "answer": 1,
-      "explanation": "A school bus endorsement requires passing the passenger endorsement tests plus a school bus knowledge test and a skills test.",
-      "source": "49 CFR §383.123(a)"
-    },
-    {
-      "id": "sb-011",
-      "q": "The school bus endorsement knowledge test must cover which topics?",
-      "choices": [
-        "Only parking rules",
-        "Loading and unloading children, emergency exits and evacuation, and railroad crossing laws",
-        "Only cargo securement",
-        "Only air brakes"
-      ],
-      "answer": 1,
-      "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
-      "source": "49 CFR §383.123(a)(2)"
-    }
-  ]
+ "category": "schoolbus",
+ "questions": [
+  {
+   "id": "sb-001",
+   "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:",
+   "choices": [
+    "A teacher's license from the local school board",
+    "A school bus knowledge test and a skills test in a school bus",
+    "A first aid and CPR certificate only",
+    "A school district employment letter"
+   ],
+   "answer": 1,
+   "explanation": "A school bus endorsement requires passing the passenger endorsement tests plus a school bus knowledge test and a skills test.",
+   "source": "49 CFR §383.123(a)"
+  },
+  {
+   "id": "sb-011",
+   "q": "The school bus endorsement knowledge test must cover which topics?",
+   "choices": [
+    "Only street parking rules in the area around schools",
+    "Loading and unloading children, emergency exits and railroad crossing laws",
+    "Only cargo securement for loads of school supplies",
+    "Only air brake adjustment procedures for buses"
+   ],
+   "answer": 1,
+   "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
+   "source": "49 CFR §383.123(a)(2)"
+  }
+ ]
 }

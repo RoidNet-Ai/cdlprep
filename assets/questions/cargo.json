@@ -69,10 +69,10 @@
    "id": "cg-006",
    "q": "When must edge protection be used with a tiedown?",
    "choices": [
-    "Only with chains",
-    "Whenever the tiedown would be subject to abrasion or cutting where it touches the cargo",
-    "Only on flatbed trailers",
-    "Never, if the tiedown is new"
+    "Only when the tiedown is a chain on a flatbed",
+    "Whenever the tiedown would be abraded or cut where it touches cargo",
+    "Only when the cargo weighs under 1,000 pounds",
+    "Never, as long as the tiedown is new"
    ],
    "answer": 1,
    "explanation": "Edge protection must resist abrasion, cutting and crushing wherever a tiedown could be abraded or cut by the cargo.",
@@ -97,8 +97,8 @@
    "choices": [
     "One-fourth of the breaking strength listed in the standard",
     "One-half of the breaking strength",
-    "The full breaking strength",
-    "Zero"
+    "Three-fourths of the breaking strength",
+    "The full breaking strength"
    ],
    "answer": 0,
    "explanation": "Unmarked steel strapping is rated at one-fourth of the breaking strength listed in ASTM D3953-97.",
@@ -147,10 +147,10 @@
    "id": "cg-011",
    "q": "What is the working load limit of a tiedown assembly?",
    "choices": [
-    "The highest WLL of any component",
-    "The average of its components",
+    "The highest WLL of any single component",
+    "The average WLL of all the components",
     "The lowest WLL of any component or of the anchor points, whichever is less",
-    "The WLL of the strap only"
+    "The WLL of the strap alone, ignoring hardware"
    ],
    "answer": 2,
    "explanation": "A tiedown is only as strong as its weakest part, including the tensioner, connectors and the anchor points.",
@@ -226,9 +226,9 @@
    "q": "An article is blocked against forward movement by a headerboard. The minimum number of tiedowns is based on what?",
    "choices": [
     "One tiedown for every 10 feet of article length or fraction",
-    "Always four tiedowns",
-    "Its color",
-    "No tiedowns are needed"
+    "Always four tiedowns, whatever the length",
+    "The weight of the article only",
+    "No tiedown is needed for a blocked article"
    ],
    "answer": 0,
    "explanation": "A blocked article needs at least one tiedown for every 10 feet of length, or fraction of 10 feet.",
@@ -251,10 +251,10 @@
    "id": "cg-019",
    "q": "A front end structure used for cargo securement must extend to what height?",
    "choices": [
-    "2 feet above the floor",
+    "2 feet above the floor of the vehicle",
     "4 feet above the floor or the height that blocks the cargo, whichever is lower",
-    "8 feet",
-    "The height of the cab roof"
+    "8 feet above the floor of the vehicle",
+    "The height of the cab roof, whichever is higher"
    ],
    "answer": 1,
    "explanation": "The headerboard must reach 4 feet above the floor or the height that blocks forward movement of the load, whichever is lower.",
@@ -342,7 +342,7 @@
    "id": "cg-026",
    "q": "Before hauling a hydraulic shovel, what must be done with its accessory equipment?",
    "choices": [
-    "Left raised for balance",
+    "Left raised for better balance",
     "Completely lowered and secured to the vehicle",
     "Removed and left behind",
     "Covered with a tarp only"
@@ -381,10 +381,10 @@
    "id": "cg-029",
    "q": "A roll-on/roll-off container's rear securement must be installed within what distance of the container's rear?",
    "choices": [
-    "1 meter",
+    "1 meter (3 ft 3 in)",
     "2 meters (6 ft 7 in)",
-    "5 meters",
-    "No limit"
+    "5 meters (16 ft 5 in)",
+    "There is no distance limit"
    ],
    "answer": 1,
    "explanation": "The rear securement mechanisms must be no more than two meters (6 ft 7 in) from the rear of the container.",
@@ -421,9 +421,9 @@
    "q": "Cargo that is likely to roll must be restrained by what?",
    "choices": [
     "Chocks, wedges, a cradle or an equivalent means",
-    "A single tiedown",
-    "Its own weight",
-    "A sign"
+    "One tiedown placed over the top",
+    "Its own weight and friction alone",
+    "A warning sign on the load"
    ],
    "answer": 0,
    "explanation": "The means of preventing rolling must not be able to come loose by itself while the vehicle is moving.",
@@ -434,9 +434,9 @@
    "q": "Articles placed side by side and secured with transverse tiedowns must do what?",
    "choices": [
     "Touch each other, or be prevented from shifting toward each other",
-    "Be at least a foot apart",
-    "Be of different weights",
-    "Be covered"
+    "Be at least one foot apart from each other",
+    "Be of different weights to balance the load",
+    "Be covered by a tarp before tying down"
    ],
    "answer": 0,
    "explanation": "Items must be in direct contact or blocked so they cannot slide together while in transit.",
@@ -459,10 +459,10 @@
    "id": "cg-035",
    "q": "The cargo securement rules in §393.106 do NOT apply to which kind of load?",
    "choices": [
-    "Boxes on a flatbed",
-    "Bulk liquids, grain or sand carried in a tank or hopper that is part of the vehicle structure",
-    "Pipes",
-    "Machinery"
+    "Pallets of boxed goods strapped on a flatbed",
+    "Bulk liquids, grain or sand in a tank or hopper that is part of the vehicle",
+    "Steel coils loaded on a trailer",
+    "A bulldozer carried on a lowboy trailer"
    ],
    "answer": 1,
    "explanation": "Commodities in bulk that lack fixed shape, carried in a tank, hopper or similar part of the vehicle, are outside that section.",
@@ -472,10 +472,10 @@
    "id": "cg-036",
    "q": "Cargo is considered adequately secured if it is carried in what kind of vehicle?",
    "choices": [
-    "Any open truck",
+    "An open truck with the cargo piled to the cab roof",
     "A sided vehicle with strong enough walls that each article cannot shift or tip enough to affect stability",
-    "A vehicle with no cargo area",
-    "A vehicle at night"
+    "Any vehicle with tiedowns that are not marked",
+    "Any enclosed vehicle with unlocked doors"
    ],
    "answer": 1,
    "explanation": "Each article must touch, or be close enough to, a wall or other article so it cannot shift or tip enough to affect handling.",
@@ -485,10 +485,10 @@
    "id": "cg-037",
    "q": "A tiedown must be attached and secured so that it cannot do what while the vehicle is in transit?",
    "choices": [
-    "Become loose, unfasten, open or release",
-    "Be seen",
-    "Get wet",
-    "Be adjusted"
+    "Become loose, unfasten, open or release in transit",
+    "Be seen by the driver",
+    "Be adjusted by the driver",
+    "Get wet in the rain"
    ],
    "answer": 0,
    "explanation": "Tiedowns must stay fastened. The driver must check them, since vibration can loosen them.",
@@ -498,10 +498,10 @@
    "id": "cg-038",
    "q": "If a tiedown is repaired, how must the repair be made?",
    "choices": [
-    "With any available tape",
-    "According to the applicable standards or the manufacturer's instructions",
-    "By tying a knot",
-    "It cannot be repaired by anyone"
+    "With any available tape or wire",
+    "As the standards or the manufacturer's instructions require",
+    "By tying a knot at the damaged point",
+    "A tiedown can never be repaired by anyone"
    ],
    "answer": 1,
    "explanation": "Repairs must follow the standard for the material or the manufacturer's instructions.",
@@ -511,10 +511,10 @@
    "id": "cg-039",
    "q": "Steel strapping 1 inch or wider needs how many pairs of crimps in each seal?",
    "choices": [
-    "One",
+    "At least one",
     "At least two",
-    "Four",
-    "None"
+    "At least four",
+    "None, if the strap is new"
    ],
    "answer": 1,
    "explanation": "Wide steel strapping needs at least two pairs of crimps per seal, and an end-over-end lap joint needs at least two seals.",
@@ -526,8 +526,8 @@
    "choices": [
     "The weight of the article",
     "One-half times the weight of the article",
-    "Twice the weight",
-    "One-tenth of the weight"
+    "Twice the weight of the article",
+    "One-tenth of the weight of the article"
    ],
    "answer": 1,
    "explanation": "Add the credited WLL of every tiedown. The total must reach at least half the weight of the load.",

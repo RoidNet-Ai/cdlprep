@@ -5,10 +5,10 @@
    "id": "hz-001",
    "q": "To haul placarded hazardous materials, a driver needs:",
    "choices": [
-    "No extra credential",
+    "No extra credential beyond the CDL",
     "A HazMat (H) endorsement plus a TSA security threat assessment",
-    "A pilot license",
-    "A firefighter certificate"
+    "A Class A license with a tank endorsement only",
+    "A medical card marked for hazardous materials"
    ],
    "answer": 1,
    "explanation": "The H endorsement requires a knowledge test and a TSA background/security threat assessment.",
@@ -96,10 +96,10 @@
    "id": "hz-012",
    "q": "Vehicles placarded for certain dangerous classes must stop at railroad crossings, including:",
    "choices": [
-    "Division 1.1/1.2 explosives, Division 2.3 poison gas and certain others listed in the rule",
-    "Every placarded load without exception",
-    "Only empty trailers",
-    "Only Class 8 corrosives"
+    "Division 1.1/1.2 explosives, Division 2.3 poison gas and others the rule lists",
+    "Every placarded load, without exceptions",
+    "Only loads of Class 8 corrosives in bulk",
+    "Only placarded trailers that are empty"
    ],
    "answer": 0,
    "explanation": "49 CFR 392.10 lists the placarded categories that must stop at railroad crossings, such as 1.1/1.2 explosives and 2.3 poison gas.",
@@ -109,10 +109,10 @@
    "id": "hz-013",
    "q": "Hazardous materials packages must be blocked and braced in the vehicle so that:",
    "choices": [
-    "They look tidy",
+    "They look tidy to roadside inspectors",
     "They cannot shift, fall or damage each other in transit",
-    "They load faster",
-    "They weigh less"
+    "They can be loaded and unloaded faster",
+    "The load weighs less overall"
    ],
    "answer": 1,
    "explanation": "Load securement for hazmat must prevent any movement that could break packages open.",
@@ -122,10 +122,10 @@
    "id": "hz-014",
    "q": "The segregation table (49 CFR 177.848) tells you:",
    "choices": [
-    "Speed limits",
+    "Speed limits for placarded vehicles",
     "Which hazard classes must not be loaded together",
-    "Parking spots",
-    "Pay rates"
+    "Which tunnels hazmat vehicles may use",
+    "Weight limits for hazmat bridges"
    ],
    "answer": 1,
    "explanation": "The segregation table says which hazard classes may not be loaded or transported together in the same vehicle.",
@@ -135,10 +135,10 @@
    "id": "hz-015",
    "q": "Hazard labels on hazardous materials packages are:",
    "choices": [
-    "Optional decoration",
+    "Optional markings the shipper may add",
     "Hazard-class diamonds required on each package, as the rules specify",
-    "Price tags",
-    "Advertising"
+    "Price tags for the carrier's billing",
+    "Advertising for the shipper's brand"
    ],
    "answer": 1,
    "explanation": "Non-bulk packages must be labeled as specified in the hazardous materials table. Placards are used on the vehicle.",
@@ -148,10 +148,10 @@
    "id": "hz-017",
    "q": "Certain serious hazmat incidents (death, hospitalization, evacuation, fire) must be reported:",
    "choices": [
-    "Within 30 days",
+    "Within 30 days by certified mail",
     "As soon as practical by phone, generally within 12 hours",
-    "Only in the annual report",
-    "Never"
+    "Only in the carrier's annual report",
+    "Only if a third party asks for it"
    ],
    "answer": 1,
    "explanation": "Major incidents require immediate phone notice to the National Response Center, then a written report.",
@@ -174,10 +174,10 @@
    "id": "hz-019",
    "q": "Carriers must give hazmat employees training that covers:",
    "choices": [
-    "Only driving skills",
-    "General awareness, safety, security awareness and function-specific duties",
-    "Only first aid",
-    "Only paperwork"
+    "Only driving skills for the vehicle being operated",
+    "General awareness, safety, security awareness and function-specific training",
+    "Only first aid and CPR for injured people",
+    "Only carrier paperwork, billing and dispatch procedures"
    ],
    "answer": 1,
    "explanation": "Hazmat employees must be trained and tested on recognition, safe handling, security and their specific job duties.",
@@ -187,10 +187,10 @@
    "id": "hz-020",
    "q": "A vehicle carrying a highway route controlled quantity of Class 7 (radioactive) material must generally travel:",
    "choices": [
-    "On any road",
-    "Only on preferred routes (Interstate or state-designated)",
-    "Only at night",
-    "Only in towns"
+    "On any road the driver chooses",
+    "Only on preferred routes (Interstate or state-designated routes)",
+    "Only at night to avoid traffic",
+    "Only on roads inside towns and cities"
    ],
    "answer": 1,
    "explanation": "Such vehicles must be operated only over preferred routes, with limited exceptions.",
@@ -200,10 +200,10 @@
    "id": "hz-021",
    "q": "While driving a vehicle carrying hazardous materials, the shipping paper must be:",
    "choices": [
-    "In the trunk",
-    "Within the driver's immediate reach while belted, and visible or in the driver's door holder",
-    "Mailed to the shipper",
-    "Left at the dock"
+    "In the sleeper berth with the other trip papers",
+    "Within the driver's reach while belted, or in the driver's door pouch",
+    "In the glove box with the vehicle registration",
+    "With the dispatcher until the load is delivered"
    ],
    "answer": 1,
    "explanation": "It must be within immediate reach with the lap belt fastened, and either visible to someone entering the cab or in a holder on the driver's door.",
@@ -213,10 +213,10 @@
    "id": "hz-022",
    "q": "Emergency response information for a hazmat load must be:",
    "choices": [
-    "Optional",
+    "Optional for carriers of small loads",
     "Immediately accessible to drivers and others who may need it in an incident",
-    "Kept at the carrier's office only",
-    "Printed in any language"
+    "Kept at the carrier's main office only",
+    "Printed in any language the carrier prefers"
    ],
    "answer": 1,
    "explanation": "Carriers must keep it in the same manner as shipping papers, immediately accessible to drivers. It must be printed legibly in English.",
@@ -227,9 +227,9 @@
    "q": "A vehicle carries hazardous materials covered by Table 2 and less than 1,001 pounds aggregate gross weight (non-bulk). Is a placard required?",
    "choices": [
     "No, unless bulk packaging or materials under §172.505 are involved",
-    "Yes, always",
-    "Only at night",
-    "Only on interstates"
+    "Yes, a placard is always required",
+    "Only if the trip is made at night",
+    "Only if the trip is made on interstates"
    ],
    "answer": 0,
    "explanation": "Table 2 materials in less than 454 kg (1,001 lb) aggregate gross weight need no placards, except for bulk packagings and §172.505 materials. Table 1 materials need placards in any quantity.",
@@ -239,10 +239,10 @@
    "id": "hz-102",
    "q": "Which materials require placards in any quantity?",
    "choices": [
-    "Table 1 materials such as Explosives 1.1, 1.2, 1.3, Poison Gas (2.3), Dangerous When Wet (4.3) and Poison Inhalation Hazard",
-    "Any liquid",
-    "Table 2 materials only",
-    "None"
+    "Table 1 materials such as Explosives 1.1, 1.2, 1.3 and Poison Gas (2.3)",
+    "Table 2 materials such as Flammable Liquid and Corrosive",
+    "Combustible liquids carried in non-bulk packages",
+    "Any hazardous material in a package under 119 gallons"
    ],
    "answer": 0,
    "explanation": "Table 1 also lists certain temperature-controlled organic peroxides (5.2) and Radioactive Yellow III (7).",
@@ -268,7 +268,7 @@
     "A DANGEROUS placard",
     "A red flag",
     "A blank sign",
-    "No sign"
+    "No placard at all"
    ],
    "answer": 0,
    "explanation": "The DANGEROUS placard is an option for mixed Table 2 loads in non-bulk packages.",
@@ -344,9 +344,9 @@
    "q": "When more than one division placard is required for Class 1 materials on one vehicle, which placard is displayed?",
    "choices": [
     "Only the placard of the lowest division number",
-    "All of them",
-    "The highest division number",
-    "None"
+    "All of the division placards must be shown",
+    "Only the placard of the highest division number",
+    "No Class 1 placard is displayed"
    ],
    "answer": 0,
    "explanation": "This rule applies to explosives divisions on the same transport vehicle.",
@@ -357,9 +357,9 @@
    "q": "Can a FLAMMABLE placard replace a COMBUSTIBLE placard?",
    "choices": [
     "Yes, on a cargo tank or portable tank",
-    "Never",
-    "Only on trailers",
-    "Only on buses"
+    "Never, they must always be shown separately",
+    "Only on trailers that carry no cargo",
+    "Only on buses carrying fuel"
    ],
    "answer": 0,
    "explanation": "It can also be used on a compartmented tank car that holds both flammable and combustible liquids.",
@@ -369,10 +369,10 @@
    "id": "hz-112",
    "q": "A vehicle containing explosives 1.1, 1.2 or 1.3 must be attended by whom?",
    "choices": [
-    "Its driver or a qualified representative of the carrier at all times",
-    "No one",
-    "Anyone passing by",
-    "Only at night"
+    "Its driver or a qualified carrier representative, at all times",
+    "Any member of the public who offers",
+    "No one, if the doors are locked and sealed",
+    "A security guard at night only"
    ],
    "answer": 0,
    "explanation": "Exceptions exist on carrier or shipper property or in a safe haven when a bailee aware of the explosives has the vehicle in unobstructed view.",
@@ -395,10 +395,10 @@
    "id": "hz-114",
    "q": "What does \"attended\" mean for a hazmat vehicle?",
    "choices": [
-    "The person in charge is on the vehicle, awake and not in a sleeper berth, or within 100 feet with the vehicle in unobstructed view",
-    "The driver is in a motel",
-    "The driver is within a mile",
-    "The driver is asleep in the sleeper"
+    "The person in charge is on the vehicle and awake, or within 100 feet with it in clear view",
+    "The person in charge is within one mile of the vehicle",
+    "The person in charge is asleep in the sleeper berth",
+    "The person in charge is inside a building across the lot"
    ],
    "answer": 0,
    "explanation": "A qualified representative must be designated, know the material, be trained in emergency procedures and be authorized and able to move the vehicle.",
@@ -421,10 +421,10 @@
    "id": "hz-116",
    "q": "Before loading or unloading any hazardous material, what must be done with the motor vehicle?",
    "choices": [
-    "The handbrake must be securely set and other reasonable precautions taken to prevent motion",
-    "The engine must be revved",
-    "The doors must be open",
-    "The lights must be off"
+    "Set the handbrake and take other precautions to prevent motion",
+    "Keep the engine running to hold the brake pressure",
+    "Open the cargo doors to ventilate the vehicle",
+    "Turn off all lights to avoid sparks"
    ],
    "answer": 0,
    "explanation": "No hazardous material may be loaded or unloaded unless the handbrake is securely set.",
@@ -435,9 +435,9 @@
    "q": "A package of hazardous material not permanently attached to a vehicle must be secured against what?",
    "choices": [
     "Shifting, including relative motion between packages",
-    "Cold",
-    "Noise",
-    "Daylight"
+    "Exposure to direct sunlight",
+    "Changes in the outside temperature",
+    "Fuel odor in the cargo area"
    ],
    "answer": 0,
    "explanation": "Packages must be secured under conditions normally incident to transportation.",
@@ -448,9 +448,9 @@
    "q": "A package marked with orientation arrows must be loaded and kept how?",
    "choices": [
     "In the position indicated by the markings during transportation",
-    "Upside down",
-    "On its side",
-    "However is easiest"
+    "On its side whenever that is more stable",
+    "Upside down to protect the closure",
+    "Whichever way saves the most loading time"
    ],
    "answer": 0,
    "explanation": "Packages with package orientation markings under §172.312 must remain in the indicated position.",
@@ -461,9 +461,9 @@
    "q": "Class 4 (flammable solid) and Class 5 (oxidizing) materials likely to become hazardous when wet must be handled how?",
    "choices": [
     "Kept from getting wet during loading and kept dry in transit",
-    "Soaked before loading",
-    "Loaded in the rain",
-    "Left open"
+    "Soaked first to keep dust down",
+    "Loaded in the rain to keep it cool",
+    "Left uncovered to air out in transit"
    ],
    "answer": 0,
    "explanation": "The lading of such vehicles must also be contained within the body and covered by the body, tarps or other suitable means.",
@@ -473,10 +473,10 @@
    "id": "hz-120",
    "q": "Who must have a shipping paper before accepting a hazardous material for highway transport?",
    "choices": [
-    "The carrier: it may not accept or transport hazmat without a shipping paper unless excepted",
-    "Nobody",
-    "Only the shipper's boss",
-    "Only train carriers"
+    "The carrier, which may not transport hazmat without a shipping paper",
+    "Only the shipper, since the carrier just drives the load",
+    "Only rail and air carriers, never highway carriers",
+    "Only the broker who booked the load for the shipper"
    ],
    "answer": 0,
    "explanation": "An initial carrier also must not accept the material unless the paper includes a shipper's certification as required by §172.204.",
@@ -487,9 +487,9 @@
    "q": "If a shipping paper is carried with other papers, how must it be distinguished?",
    "choices": [
     "By distinctively tabbing it or having it appear first",
-    "By hiding it",
-    "By folding it",
-    "By coloring the truck"
+    "By stapling it to the cargo",
+    "By keeping it in a sealed envelope",
+    "By placing it last in the stack of papers"
    ],
    "answer": 0,
    "explanation": "The paper must be readily available to and recognizable by authorities in the event of an accident or inspection.",
@@ -500,9 +500,9 @@
    "q": "Emergency response information for hazmat must be available when?",
    "choices": [
     "Immediately, at all times the hazardous material is present",
-    "Only on weekends",
-    "Only when asked next week",
-    "Never"
+    "Within 24 hours after an accident",
+    "Only while loading and unloading",
+    "Only while the driver is in the cab"
    ],
    "answer": 0,
    "explanation": "It must also be immediately available to government representatives who respond to or investigate an incident.",
@@ -512,10 +512,10 @@
    "id": "hz-123",
    "q": "Which of these must emergency response information include as a minimum?",
    "choices": [
-    "Immediate hazards to health, risks of fire or explosion, and immediate precautions in an accident",
-    "The driver's lunch plan",
-    "The truck color",
-    "The fuel price"
+    "Immediate health hazards, fire or explosion risks and immediate precautions",
+    "The shipper's billing terms and invoice number",
+    "Fuel stops and the planned route for the trip",
+    "A list of tolls and weigh stations on the route"
    ],
    "answer": 0,
    "explanation": "It also includes the basic description and technical name of the material.",
@@ -526,9 +526,9 @@
    "q": "How often must a hazmat employee receive recurrent hazmat training?",
    "choices": [
     "At least once every three years",
-    "Every week",
-    "Every 10 years",
-    "Never"
+    "At least once every year",
+    "At least once every five years",
+    "Only once, at the time of hire"
    ],
    "answer": 0,
    "explanation": "A new hazmat employee may perform functions before training is complete if supervised and trained within 90 days of employment or a change in job function.",

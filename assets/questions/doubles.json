@@ -7,8 +7,8 @@
    "choices": [
     "Carry passengers",
     "Pull more than one trailer",
-    "Haul hazmat",
-    "Drive tankers"
+    "Haul hazardous materials",
+    "Drive tank vehicles"
    ],
    "answer": 1,
    "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
@@ -19,9 +19,9 @@
    "q": "In a driveaway-towaway operation, how many saddle-mounts may be used in any combination?",
    "choices": [
     "No more than three",
-    "Ten",
-    "One hundred",
-    "None"
+    "No more than ten",
+    "No more than one hundred",
+    "None may be used"
    ],
    "answer": 0,
    "explanation": "No more than one tow-bar or ball-and-socket type coupling device may be used in any combination.",
@@ -32,9 +32,9 @@
    "q": "When vehicles are towed by triple saddle-mounts, which towed vehicles must have brakes acting on all wheels in contact with the roadway?",
    "choices": [
     "All but the final towed vehicle",
-    "Only the final one",
-    "None",
-    "Only the first"
+    "Only the final towed vehicle",
+    "None of the towed vehicles",
+    "Only the first towed vehicle"
    ],
    "answer": 0,
    "explanation": "This is part of the driveaway-towaway rules.",
