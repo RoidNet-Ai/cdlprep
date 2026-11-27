@@ -41,7 +41,7 @@ void main() {
 
   test('repository search finds known questions', () async {
     final repo = QuestionRepository();
-    final results = await repo.search('air pressure warning');
+    final results = await repo.search('continuous warning signal');
     expect(results.any((q) => q.id == 'ab-001'), true);
   });
 
