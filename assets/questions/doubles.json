@@ -1,18 +1,44 @@
 {
-  "category": "doubles",
-  "questions": [
-    {
-      "id": "dt-001",
-      "q": "The doubles/triples (T) endorsement allows a driver to:",
-      "choices": [
-        "Carry passengers",
-        "Pull more than one trailer",
-        "Haul hazmat",
-        "Drive tankers"
-      ],
-      "answer": 1,
-      "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
-      "source": "49 CFR §383.93(b)(1)"
-    }
-  ]
+ "category": "doubles",
+ "questions": [
+  {
+   "id": "dt-001",
+   "q": "The doubles/triples (T) endorsement allows a driver to:",
+   "choices": [
+    "Carry passengers",
+    "Pull more than one trailer",
+    "Haul hazmat",
+    "Drive tankers"
+   ],
+   "answer": 1,
+   "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
+   "source": "49 CFR §383.93(b)(1)"
+  },
+  {
+   "id": "dt-101",
+   "q": "In a driveaway-towaway operation, how many saddle-mounts may be used in any combination?",
+   "choices": [
+    "No more than three",
+    "Ten",
+    "One hundred",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "No more than one tow-bar or ball-and-socket type coupling device may be used in any combination.",
+   "source": "49 CFR §393.71(a)(1)"
+  },
+  {
+   "id": "dt-102",
+   "q": "When vehicles are towed by triple saddle-mounts, which towed vehicles must have brakes acting on all wheels in contact with the roadway?",
+   "choices": [
+    "All but the final towed vehicle",
+    "Only the final one",
+    "None",
+    "Only the first"
+   ],
+   "answer": 0,
+   "explanation": "This is part of the driveaway-towaway rules.",
+   "source": "49 CFR §393.71(a)(3)"
+  }
+ ]
 }

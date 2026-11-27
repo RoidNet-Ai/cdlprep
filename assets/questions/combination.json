@@ -1,44 +1,148 @@
 {
-  "category": "combination",
-  "questions": [
-    {
-      "id": "cv-019",
-      "q": "Federal rules require trailers with brakes to:",
-      "choices": [
-        "Have a manual-only brake",
-        "Apply their brakes automatically and immediately if they break away from the towing vehicle",
-        "Have no brakes",
-        "Use only the hand valve"
-      ],
-      "answer": 1,
-      "explanation": "Trailers required to have brakes must have brakes that apply automatically and immediately on breakaway.",
-      "source": "49 CFR §393.43(d)"
-    },
-    {
-      "id": "cv-020",
-      "q": "A truck or truck tractor with air brakes that tows an air-braked trailer must have how many means of activating the trailer's emergency brakes?",
-      "choices": [
-        "One",
-        "Two",
-        "Three",
-        "None"
-      ],
-      "answer": 1,
-      "explanation": "One means must work automatically if supply pressure drops, and a second must be a manual control the driver can use.",
-      "source": "49 CFR §393.43(b)"
-    },
-    {
-      "id": "cv-021",
-      "q": "Air-braked trailers must be designed so the supply reservoir is protected against backflow of air to the tractor by:",
-      "choices": [
-        "A fuel filter",
-        "No-bleed-back relay emergency valves or equivalent",
-        "A fifth wheel lock",
-        "A tire gauge"
-      ],
-      "answer": 1,
-      "explanation": "No-bleed-back relay emergency valves keep the trailer's reservoir air from flowing back if the tractor loses pressure.",
-      "source": "49 CFR §393.43(e)"
-    }
-  ]
+ "category": "combination",
+ "questions": [
+  {
+   "id": "cv-019",
+   "q": "Federal rules require trailers with brakes to:",
+   "choices": [
+    "Have a manual-only brake",
+    "Apply their brakes automatically and immediately if they break away from the towing vehicle",
+    "Have no brakes",
+    "Use only the hand valve"
+   ],
+   "answer": 1,
+   "explanation": "Trailers required to have brakes must have brakes that apply automatically and immediately on breakaway.",
+   "source": "49 CFR §393.43(d)"
+  },
+  {
+   "id": "cv-020",
+   "q": "A truck or truck tractor with air brakes that tows an air-braked trailer must have how many means of activating the trailer's emergency brakes?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "answer": 1,
+   "explanation": "One means must work automatically if supply pressure drops, and a second must be a manual control the driver can use.",
+   "source": "49 CFR §393.43(b)"
+  },
+  {
+   "id": "cv-021",
+   "q": "Air-braked trailers must be designed so the supply reservoir is protected against backflow of air to the tractor by:",
+   "choices": [
+    "A fuel filter",
+    "No-bleed-back relay emergency valves or equivalent",
+    "A fifth wheel lock",
+    "A tire gauge"
+   ],
+   "answer": 1,
+   "explanation": "No-bleed-back relay emergency valves keep the trailer's reservoir air from flowing back if the tractor loses pressure.",
+   "source": "49 CFR §393.43(e)"
+  },
+  {
+   "id": "cv-101",
+   "q": "When a combination is driven in a straight line on a level, smooth, paved surface, how far may the towed vehicle's path deviate from the towing vehicle's path?",
+   "choices": [
+    "Not more than 3 inches to either side",
+    "1 foot",
+    "3 feet",
+    "No limit"
+   ],
+   "answer": 0,
+   "explanation": "The coupling devices and vehicles must be designed and installed to meet this tracking limit.",
+   "source": "49 CFR §393.70(a)"
+  },
+  {
+   "id": "cv-102",
+   "q": "Every fifth wheel assembly must have what?",
+   "choices": [
+    "A locking mechanism that prevents separation unless a positive manual release is activated",
+    "A paint stripe",
+    "A spare key",
+    "A horn"
+   ],
+   "answer": 0,
+   "explanation": "The release may be placed so the driver can operate it from the cab. Readily separable fifth wheels must lock automatically on coupling.",
+   "source": "49 CFR §393.70(b)(2)"
+  },
+  {
+   "id": "cv-103",
+   "q": "What must a full trailer have for connecting it to the towing vehicle?",
+   "choices": [
+    "A tow-bar with a means of attaching it, including a locking device that prevents accidental separation",
+    "Only a rope",
+    "Only tape",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "The tow-bar must be structurally adequate, securely mounted and allow adequate articulation without excessive slack.",
+   "source": "49 CFR §393.70(c)"
+  },
+  {
+   "id": "cv-104",
+   "q": "A full trailer or converter dolly must be coupled with a safety device to do what?",
+   "choices": [
+    "Prevent the towed vehicle from breaking loose if the tow-bar fails or disconnects",
+    "Make it louder",
+    "Save fuel",
+    "Increase speed"
+   ],
+   "answer": 0,
+   "explanation": "The safety device must not attach to the pintle hook or other device that holds the tow-bar.",
+   "source": "49 CFR §393.70(d)"
+  },
+  {
+   "id": "cv-105",
+   "q": "What ultimate strength must a tow-bar safety device have?",
+   "choices": [
+    "Not less than the gross weight of the vehicle or vehicles being towed",
+    "Half the weight",
+    "10 pounds",
+    "Any strength"
+   ],
+   "answer": 0,
+   "explanation": "The safety device must also have no more slack than is necessary to permit proper turning.",
+   "source": "49 CFR §393.70(d)(3)"
+  },
+  {
+   "id": "cv-106",
+   "q": "If safety chains or cables are used on a towed vehicle, how many must it have (unless a solid-tongue dolly exception applies)?",
+   "choices": [
+    "Two chains or cables, or a bridle of a single chain or cable attached at two points",
+    "None",
+    "One thread",
+    "Five"
+   ],
+   "answer": 0,
+   "explanation": "Converter dollies with a solid tongue and no swivel may use a single chain or cable if it is in line with the tongue centerline.",
+   "source": "49 CFR §393.70(d)(5)"
+  },
+  {
+   "id": "cv-107",
+   "q": "Where must the lower half of a fifth wheel be located?",
+   "choices": [
+    "So the kingpin and rear axle relationship properly distributes weight and does not unduly interfere with steering and braking",
+    "At the front bumper",
+    "Anywhere",
+    "On the roof"
+   ],
+   "answer": 0,
+   "explanation": "This applies regardless of the condition of loading.",
+   "source": "49 CFR §393.70(b)(3)"
+  },
+  {
+   "id": "cv-108",
+   "q": "The lower half of a fifth wheel on a tractor must be secured how?",
+   "choices": [
+    "To the frame with properly designed brackets and properly tightened bolts of adequate size and grade, or equivalent",
+    "With rope",
+    "With tape",
+    "It floats"
+   ],
+   "answer": 0,
+   "explanation": "The upper half must be fastened with at least the same security.",
+   "source": "49 CFR §393.70(b)(1)(i)"
+  }
+ ]
 }

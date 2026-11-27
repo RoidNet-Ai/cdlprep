@@ -283,5 +283,21 @@
 "hz-122": "También debe estar disponible de inmediato para representantes del gobierno que respondan a un incidente o lo investiguen.",
 "hz-123": "También incluye la descripción básica y el nombre técnico del material.",
 "hz-124": "Un empleado nuevo puede realizar funciones antes de completar la capacitación si es supervisado y se capacita dentro de 90 días del empleo o cambio de función.",
-"hz-125": "El empleado debe ser supervisado entretanto por un empleado capacitado, como exige la regla."
+"hz-125": "El empleado debe ser supervisado entretanto por un empleado capacitado, como exige la regla.",
+"cv-101": "Los dispositivos de acoplamiento y los vehículos deben diseñarse e instalarse para cumplir este límite de seguimiento.",
+"cv-102": "El mecanismo de liberación puede ubicarse para que el conductor lo opere desde la cabina. Las quintas ruedas fácilmente separables deben trabarse automáticamente al acoplar.",
+"cv-103": "La barra de remolque debe ser estructuralmente adecuada, estar bien montada y permitir articulación sin holgura excesiva.",
+"cv-104": "El dispositivo de seguridad no debe fijarse al gancho de pivote ni a otro dispositivo que sujeta la barra de remolque.",
+"cv-105": "El dispositivo de seguridad tampoco debe tener más holgura que la necesaria para girar correctamente.",
+"cv-106": "Los dollies conversores con lengüeta sólida y sin pivote pueden usar una sola cadena o cable si está alineada con el eje de la lengüeta.",
+"cv-107": "Esto se aplica sin importar la condición de carga.",
+"cv-108": "La mitad superior debe fijarse con al menos la misma seguridad.",
+"dt-101": "No se puede usar más de un tipo de acoplamiento de barra o de bola y casquillo en una combinación.",
+"dt-102": "Esto forma parte de las reglas de transporte por conducción y remolque.",
+"ps-101": "Un autobús diseñado para pasajeros de pie debe marcarse con una línea de contraste de al menos 2 pulgadas u otro medio que indique la zona prohibida.",
+"ps-102": "Ningún autobús debe operarse si algún asiento no está firmemente sujeto al vehículo.",
+"ps-103": "Nadie puede conducir un autobús salvo que se cumplan estas condiciones.",
+"ps-104": "Un autobús con pasajeros tampoco puede usarse para remolcar o empujar un vehículo averiado, con la misma excepción.",
+"ps-105": "El medio de salida interior debe estar en condiciones que permitan su operación inmediata por el ocupante.",
+"ps-106": "Los autobuses deben cumplir los requisitos de salidas de emergencia de FMVSS 217 según su fecha de fabricación, como indica el §393.62."
 }
