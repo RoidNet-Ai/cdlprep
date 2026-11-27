@@ -263,94 +263,29 @@
     },
     {
       "id": "hz-021",
-      "q": "A hazmat shipping paper must:",
+      "q": "While driving a vehicle carrying hazardous materials, the shipping paper must be:",
       "choices": [
-        "Be stored in the sleeper berth",
-        "Be within reach or in the driver's door pouch while driving",
-        "Be mailed later",
-        "Be discarded"
+        "In the trunk",
+        "Within the driver's immediate reach while belted, and visible or in the driver's door holder",
+        "Mailed to the shipper",
+        "Left at the dock"
       ],
       "answer": 1,
-      "explanation": "Keep shipping papers in a pouch on the driver's door or within immediate reach with seat belt on.",
-      "source": "49 CFR §177.817"
+      "explanation": "It must be within immediate reach with the lap belt fastened, and either visible to someone entering the cab or in a holder on the driver's door.",
+      "source": "49 CFR §177.817(e)"
     },
     {
       "id": "hz-022",
-      "q": "Which hazard class number is for flammable liquids?",
+      "q": "Emergency response information for a hazmat load must be:",
       "choices": [
-        "1",
-        "2",
-        "3",
-        "6"
-      ],
-      "answer": 2,
-      "explanation": "Class 3 is flammable and combustible liquids.",
-      "source": "49 CFR §173.2"
-    },
-    {
-      "id": "hz-023",
-      "q": "Class 1 hazmat includes:",
-      "choices": [
-        "Explosives",
-        "Gases",
-        "Corrosives",
-        "Radioactive material"
-      ],
-      "answer": 0,
-      "explanation": "Class 1 covers explosives.",
-      "source": "49 CFR §173.2"
-    },
-    {
-      "id": "hz-024",
-      "q": "A red placard typically warns of:",
-      "choices": [
-        "Flammable materials",
-        "Oxidizers",
-        "Corrosives",
-        "Non-flammable gas"
-      ],
-      "answer": 0,
-      "explanation": "Red is the color for flammable hazards.",
-      "source": "49 CFR Part 172 Subpart F"
-    },
-    {
-      "id": "hz-025",
-      "q": "Emergency information for a hazmat load must be:",
-      "choices": [
-        "Kept in the trunk",
-        "Immediately available to the driver",
-        "Sent by mail",
-        "Optional"
+        "Optional",
+        "Immediately accessible to drivers and others who may need it in an incident",
+        "Kept at the carrier's office only",
+        "Printed in any language"
       ],
       "answer": 1,
-      "explanation": "Emergency response information must be readily accessible during transport.",
+      "explanation": "Carriers must keep it in the same manner as shipping papers, immediately accessible to drivers. It must be printed legibly in English.",
       "source": "49 CFR §172.602"
-    },
-    {
-      "id": "hz-026",
-      "q": "A driver hauling hazmat who parks must:",
-      "choices": [
-        "Attend the vehicle or have it attended in many cases",
-        "Leave it unlocked",
-        "Park anywhere",
-        "Disconnect the placards"
-      ],
-      "answer": 0,
-      "explanation": "Many hazmat classes require attendance while parked.",
-      "source": "49 CFR §397.5"
-    },
-    {
-      "id": "hz-028",
-      "q": "Before loading hazmat, you should check that the packages are:",
-      "choices": [
-        "Properly marked, labeled and not leaking",
-        "Damaged",
-        "Wet",
-        "Unlabeled"
-      ],
-      "answer": 0,
-      "explanation": "Verify packages are intact, labeled and compatible before loading.",
-      "source": "49 CFR Part 177"
     }
   ]
 }

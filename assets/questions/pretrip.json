@@ -263,81 +263,42 @@
     },
     {
       "id": "pt-021",
-      "q": "The first step of a pre-trip inspection is to:",
+      "q": "Before driving, the driver must review the last driver vehicle inspection report and:",
       "choices": [
-        "Review the last inspection report",
-        "Start the engine",
-        "Drive away",
-        "Open the cargo"
+        "Ignore repairs",
+        "Sign it to acknowledge the review and the repair certification",
+        "Hide it",
+        "Destroy it"
       ],
-      "answer": 0,
-      "explanation": "Review the previous report to see known defects.",
+      "answer": 1,
+      "explanation": "The driver must be satisfied the vehicle is safe, review the last report and sign it.",
       "source": "49 CFR §396.13"
     },
     {
       "id": "pt-022",
-      "q": "During the walk-around you should check the tires for:",
+      "q": "Tires other than front-wheel tires on a truck must have a tread groove depth of at least:",
       "choices": [
-        "Proper inflation, tread and damage",
-        "Color",
-        "Brand",
-        "Price"
+        "1/32 inch",
+        "2/32 inch",
+        "4/32 inch",
+        "8/32 inch"
       ],
-      "answer": 0,
-      "explanation": "Check inflation, tread depth and sidewalls.",
-      "source": "49 CFR §393.75"
+      "answer": 1,
+      "explanation": "Front tires need 4/32 inch. Other tires need at least 2/32 inch measured in a major tread groove.",
+      "source": "49 CFR §393.75(b)-(c)"
     },
     {
       "id": "pt-023",
-      "q": "Your brakes should be tested:",
+      "q": "Lamps and reflectors required on a CMV must NOT be obscured by:",
       "choices": [
-        "After the vehicle is moving slowly",
-        "While parked",
-        "Never",
-        "Only on the highway"
+        "Dirt or any part of the load or its covering",
+        "Clean glass",
+        "The bulb itself",
+        "Paint on the bumper only"
       ],
       "answer": 0,
-      "explanation": "A slow-speed brake check shows if they work.",
-      "source": "49 CFR §396.13"
-    },
-    {
-      "id": "pt-024",
-      "q": "Fluid leaks under the vehicle should:",
-      "choices": [
-        "Be reported and checked before driving",
-        "Be ignored",
-        "Be wiped",
-        "Be painted"
-      ],
-      "answer": 0,
-      "explanation": "Leaks can mean a mechanical problem. Find the cause before driving.",
-      "source": "49 CFR §396.13"
-    },
-    {
-      "id": "pt-025",
-      "q": "Lights and reflectors must be:",
-      "choices": [
-        "Clean and working",
-        "Covered",
-        "Optional",
-        "Removed"
-      ],
-      "answer": 0,
-      "explanation": "Check all lights and reflectors before each trip.",
-      "source": "49 CFR §393.9"
-    },
-    {
-      "id": "pt-026",
-      "q": "The 'three-point contact' rule when climbing in or out of the cab means:",
-      "choices": [
-        "Keep three of hands and feet on the vehicle at all times",
-        "Use three mirrors",
-        "Wear three layers",
-        "Make three stops"
-      ],
-      "answer": 0,
-      "explanation": "Keeping three points of contact prevents falls.",
-      "source": "FMCSA CMV driving safety guidance"
+      "explanation": "Required lamps and reflective devices must not be hidden by the load, its covering, dirt or added equipment.",
+      "source": "49 CFR §393.9(b)"
     }
   ]
 }

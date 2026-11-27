@@ -783,7 +783,7 @@
     },
     {
       "id": "gk-061",
-      "q": "How many consecutive hours off duty must a property-carrying driver have before starting a new 11-hour driving period?",
+      "q": "How many consecutive hours off duty must a property-carrying driver take before driving a new shift?",
       "choices": [
         "6 hours",
         "8 hours",
@@ -791,90 +791,51 @@
         "12 hours"
       ],
       "answer": 2,
-      "explanation": "The 11-hour driving limit may only be used after 10 consecutive hours off duty.",
-      "source": "49 CFR §395.3"
+      "explanation": "A driver may not drive without first taking 10 consecutive hours off duty.",
+      "source": "49 CFR §395.3(a)(1)"
     },
     {
       "id": "gk-062",
-      "q": "The 14-hour driving window for a property-carrying driver:",
+      "q": "A property-carrying driver may not drive after having been on duty 70 hours in a period of:",
       "choices": [
-        "Can be paused by a nap on the road",
-        "Starts when you come on duty and does not stop for breaks",
-        "Only counts hours spent driving",
-        "Resets after any 30-minute break"
-      ],
-      "answer": 1,
-      "explanation": "The 14-hour window keeps running once you start, including breaks, unless the sleeper-berth provisions apply.",
-      "source": "49 CFR §395.3"
-    },
-    {
-      "id": "gk-063",
-      "q": "A property-carrying driver's 60/70-hour limit is counted over:",
-      "choices": [
-        "5 or 6 consecutive days",
-        "7 or 8 consecutive days",
-        "10 consecutive days",
+        "5 consecutive days",
+        "8 consecutive days",
+        "14 consecutive days",
         "30 consecutive days"
       ],
       "answer": 1,
-      "explanation": "You may not drive after 60 hours on duty in 7 days or 70 hours in 8 days, depending on the carrier's schedule.",
-      "source": "49 CFR §395.3"
+      "explanation": "The weekly limit is 60 hours in 7 days, or 70 hours in 8 days if the carrier operates every day of the week.",
+      "source": "49 CFR §395.3(b)"
+    },
+    {
+      "id": "gk-063",
+      "q": "A CDL holder convicted of a traffic law violation (other than parking) must tell their employer within:",
+      "choices": [
+        "10 days",
+        "30 days",
+        "60 days",
+        "90 days"
+      ],
+      "answer": 1,
+      "explanation": "The employer must be notified in writing within 30 days of the conviction.",
+      "source": "49 CFR §383.31(a)"
     },
     {
       "id": "gk-064",
-      "q": "Who is responsible for the safe operation of a CMV on the road?",
-      "choices": [
-        "Only the dispatcher",
-        "Only the carrier",
-        "The driver",
-        "Only the shipper"
-      ],
-      "answer": 2,
-      "explanation": "Drivers are responsible for the vehicle, its load and safe operation while driving.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-065",
-      "q": "Within how many days must a CDL holder tell their employer about a traffic conviction (other than parking)?",
-      "choices": [
-        "30 days",
-        "60 days",
-        "90 days",
-        "1 year"
-      ],
-      "answer": 0,
-      "explanation": "A CDL holder must notify the employer within 30 days of a conviction, and the state licensing agency as well.",
-      "source": "49 CFR §383.31"
-    },
-    {
-      "id": "gk-066",
-      "q": "A CDL holder who is convicted of a traffic violation in another state must notify their home state licensing agency within:",
-      "choices": [
-        "7 days",
-        "30 days",
-        "60 days",
-        "6 months"
-      ],
-      "answer": 1,
-      "explanation": "Notification to the home state is due within 30 days of the conviction.",
-      "source": "49 CFR §383.31"
-    },
-    {
-      "id": "gk-067",
-      "q": "How many warning triangles (reflective devices) must be carried on a typical CMV?",
+      "q": "When a CMV is stopped on the road for a reason other than a traffic stop, how many reflective triangles or fusees must be placed?",
       "choices": [
         "One",
         "Two",
         "Three",
-        "Six"
+        "Four"
       ],
       "answer": 2,
-      "explanation": "Three bidirectional reflective triangles are the standard required set.",
-      "source": "49 CFR §392.22"
+      "explanation": "Three bidirectional reflective triangles (or three lighted fusees) are placed as the rule specifies.",
+      "source": "49 CFR §392.22(b)"
     },
     {
-      "id": "gk-068",
-      "q": "When a CMV stops on the road for an emergency, warning devices must be placed within:",
+      "id": "gk-065",
+      "q": "After a CMV stops on the road in an emergency, the warning devices must be placed within:",
       "choices": [
         "2 minutes",
         "10 minutes",
@@ -882,38 +843,25 @@
         "30 minutes"
       ],
       "answer": 1,
-      "explanation": "Place the devices within 10 minutes of stopping, and turn on the hazard lights right away.",
-      "source": "49 CFR §392.22"
+      "explanation": "Place them as soon as possible, and in any event within 10 minutes. Turn on the hazard flashers right away.",
+      "source": "49 CFR §392.22(a)-(b)"
     },
     {
-      "id": "gk-069",
-      "q": "What is the minimum total working load limit of tiedowns compared with the weight of the cargo they secure?",
+      "id": "gk-066",
+      "q": "The tiedowns that secure cargo must have an aggregate working load limit of at least:",
       "choices": [
-        "10%",
-        "25%",
-        "50%",
-        "100%"
+        "One-tenth of the cargo weight",
+        "One-quarter of the cargo weight",
+        "One-half of the cargo weight",
+        "Twice the cargo weight"
       ],
       "answer": 2,
-      "explanation": "The aggregate working load limit of the tiedowns must be at least half the weight of the cargo.",
-      "source": "49 CFR §393.106"
+      "explanation": "The aggregate working load limit must be at least one-half times the weight of the cargo.",
+      "source": "49 CFR §393.106(d)"
     },
     {
-      "id": "gk-070",
-      "q": "The driver of a CMV may not operate it while the driver's ability is impaired by:",
-      "choices": [
-        "Illness or fatigue to the point it makes driving unsafe",
-        "Only alcohol",
-        "Only drugs",
-        "Only a broken tooth"
-      ],
-      "answer": 0,
-      "explanation": "Drivers may not operate a CMV when illness, fatigue or any other cause makes it unsafe.",
-      "source": "49 CFR §392.3"
-    },
-    {
-      "id": "gk-071",
-      "q": "A driver vehicle inspection report must be kept by the carrier for at least:",
+      "id": "gk-067",
+      "q": "A motor carrier must keep a driver vehicle inspection report and its repair certification for:",
       "choices": [
         "1 week",
         "1 month",
@@ -921,307 +869,138 @@
         "1 year"
       ],
       "answer": 2,
-      "explanation": "The carrier keeps the original DVIR and any certification of repairs for 3 months.",
-      "source": "49 CFR §396.11"
+      "explanation": "Reports and repair certifications are kept for three months from the date the report was prepared.",
+      "source": "49 CFR §396.11(a)(4)"
     },
     {
-      "id": "gk-072",
-      "q": "A CDL skills test has which three parts?",
+      "id": "gk-068",
+      "q": "The CDL skills test covers which three areas?",
       "choices": [
-        "Written test, road test, eye test",
-        "Vehicle inspection, basic vehicle control, road test",
-        "Weigh-in, load check, parking",
-        "Backing, coupling, fueling"
+        "Written, hearing and vision",
+        "Pre-trip inspection, basic vehicle control and on-road driving",
+        "Weighing, loading and fueling",
+        "Backing, parking and fueling"
       ],
       "answer": 1,
-      "explanation": "The skills test covers a vehicle inspection test, basic control skills and an on-road driving test.",
+      "explanation": "Applicants must show pre-trip inspection skills, basic vehicle control skills and safe on-road driving skills.",
       "source": "49 CFR §383.113"
     },
     {
-      "id": "gk-073",
-      "q": "A commercial learner's permit must be held for at least how long before taking the CDL skills test?",
+      "id": "gk-069",
+      "q": "A commercial learner's permit holder may not take the CDL skills test during the first ___ after the permit is issued.",
       "choices": [
+        "24 hours",
         "7 days",
         "14 days",
-        "30 days",
-        "90 days"
+        "30 days"
       ],
-      "answer": 1,
-      "explanation": "There is a 14-day wait after getting the CLP before the skills test.",
-      "source": "49 CFR §383.25"
+      "answer": 2,
+      "explanation": "The CLP holder is not eligible for the skills test in the first 14 days after initial issuance.",
+      "source": "49 CFR §383.25(e)"
     },
     {
-      "id": "gk-074",
-      "q": "A CDL applicant must be able to read and speak English well enough to:",
+      "id": "gk-070",
+      "q": "To drive a CMV, a driver must be able to read and speak English well enough to:",
       "choices": [
-        "Order food",
-        "Converse with the public, understand highway signs and respond to officials",
-        "Write reports",
+        "Order a meal",
+        "Talk with the public, read highway signs and signals, answer official questions and fill in reports",
+        "Write long essays",
         "Translate for others"
       ],
       "answer": 1,
-      "explanation": "Federal rules require enough English to talk with the public, read signs and make entries on reports.",
-      "source": "49 CFR §391.11"
+      "explanation": "The driver qualification rule sets these English requirements.",
+      "source": "49 CFR §391.11(b)(2)"
     },
     {
-      "id": "gk-075",
-      "q": "After a serious crash, a driver who is alive and able must:",
+      "id": "gk-071",
+      "q": "Which of these is a major offense for a CDL holder?",
       "choices": [
-        "Leave immediately",
-        "Stay and cooperate, and call for help",
-        "Move the vehicle far away",
-        "Wait for the shipper"
+        "Parking in a no-parking zone",
+        "Using a CMV to commit a felony",
+        "Forgetting a daily wash",
+        "Burned-out dome light"
       ],
       "answer": 1,
-      "explanation": "Stop, secure the scene, call emergency services and cooperate. Leaving the scene is a disqualifying offense.",
-      "source": "49 CFR §383.51"
+      "explanation": "Using the vehicle to commit a felony is on the list of major offenses, with a minimum 1-year disqualification for a first conviction.",
+      "source": "49 CFR §383.51(b)"
     },
     {
-      "id": "gk-076",
-      "q": "Which of the following is a major offense that can disqualify a CDL?",
+      "id": "gk-072",
+      "q": "Driving a CMV while your CDL is suspended because of earlier CMV violations is:",
       "choices": [
-        "A parking ticket",
-        "Using a vehicle to commit a felony",
-        "Forgetting to wash the truck",
-        "A faulty headlight"
+        "A major offense",
+        "A parking violation",
+        "Not an offense",
+        "A paperwork error"
       ],
-      "answer": 1,
-      "explanation": "Using a CMV in the commission of a felony is a major offense.",
-      "source": "49 CFR §383.51"
+      "answer": 0,
+      "explanation": "It appears among the major offenses, with a minimum 1-year disqualification on a first conviction.",
+      "source": "49 CFR §383.51(b)"
     },
     {
-      "id": "gk-077",
-      "q": "If you are caught driving a CMV while your CDL is suspended, you commit:",
+      "id": "gk-073",
+      "q": "Driving a CMV without your CDL in your possession is listed as:",
       "choices": [
-        "A minor error",
         "A serious traffic violation",
+        "A major offense",
         "No offense",
-        "A parking offense"
+        "A parking violation"
       ],
-      "answer": 1,
-      "explanation": "Driving a CMV while your CDL is revoked, suspended or disqualified is a serious violation.",
-      "source": "49 CFR §383.51"
+      "answer": 0,
+      "explanation": "It is one of the serious traffic violations in the disqualification table. A driver who proves within 30 days that they held a valid CDL may avoid disqualification.",
+      "source": "49 CFR §383.51(c)"
     },
     {
-      "id": "gk-078",
-      "q": "A driver's CDL must be carried:",
-      "choices": [
-        "Only in the sleeper",
-        "Whenever driving a CMV",
-        "Only on interstate trips",
-        "Only on weekends"
-      ],
-      "answer": 1,
-      "explanation": "Carry your CDL whenever you drive a commercial motor vehicle.",
-      "source": "49 CFR §383.23"
-    },
-    {
-      "id": "gk-079",
-      "q": "A CDL driver can hold how many driver's licenses?",
+      "id": "gk-074",
+      "q": "How many driver's licenses may a person who operates a CMV hold at one time?",
       "choices": [
         "One",
         "Two",
         "Three",
-        "As many as needed"
+        "No limit"
       ],
       "answer": 0,
-      "explanation": "Federal rules allow only one driver's license at a time.",
+      "explanation": "No person who operates a CMV may have more than one driver's license at any time.",
       "source": "49 CFR §383.21"
     },
     {
-      "id": "gk-080",
-      "q": "The best way to avoid a rear-end crash is to:",
+      "id": "gk-075",
+      "q": "A CDL driver who fails to stop at a crossing where a stop is always required faces a first-offense disqualification of at least:",
       "choices": [
-        "Follow closely",
-        "Keep enough space and look far ahead",
-        "Tap the horn",
-        "Brake late"
+        "10 days",
+        "60 days",
+        "6 months",
+        "3 years"
       ],
       "answer": 1,
-      "explanation": "Space around the vehicle buys time to react.",
-      "source": "FMCSA CMV driving safety guidance"
+      "explanation": "Railroad-highway crossing offenses carry a minimum 60-day disqualification for a first offense.",
+      "source": "49 CFR §383.51(d)"
     },
     {
-      "id": "gk-081",
-      "q": "In a skid on slick pavement, you should avoid:",
+      "id": "gk-076",
+      "q": "The manufacturer's rated loaded weight of a single vehicle is called its:",
       "choices": [
-        "Easing off the accelerator",
-        "Looking where you want to go",
-        "Slamming on the brakes",
-        "Steering gently"
-      ],
-      "answer": 2,
-      "explanation": "Hard braking can lock the wheels and worsen the skid.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-082",
-      "q": "Your stopping distance is the sum of:",
-      "choices": [
-        "Reaction and braking distance only",
-        "Perception, reaction and braking distance",
-        "Braking distance only",
-        "Reaction distance only"
-      ],
-      "answer": 1,
-      "explanation": "Perception distance plus reaction distance plus braking distance equals total stopping distance.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-083",
-      "q": "When speed doubles, braking distance becomes about:",
-      "choices": [
-        "The same",
-        "Twice as long",
-        "Four times as long",
-        "Half as long"
-      ],
-      "answer": 2,
-      "explanation": "Braking distance grows with the square of speed, so doubling speed means about four times the braking distance.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-084",
-      "q": "Black ice is most likely to be found:",
-      "choices": [
-        "On dry roads",
-        "On bridges and shaded spots",
-        "Only on highways at noon",
-        "At rest stops only"
-      ],
-      "answer": 1,
-      "explanation": "Bridges and shaded areas freeze first and stay icy longer.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-085",
-      "q": "To reduce glare at night you should:",
-      "choices": [
-        "Stare at oncoming lights",
-        "Look at the right edge of the road",
-        "Close one eye",
-        "Turn on high beams"
-      ],
-      "answer": 1,
-      "explanation": "Looking toward the right edge keeps you on your lane without being blinded.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-086",
-      "q": "A 'blind spot' for a truck driver is:",
-      "choices": [
-        "An area you cannot see in your mirrors",
-        "The windshield",
-        "The glove box",
-        "A dark road"
+        "GVWR",
+        "GCWR",
+        "Tare weight",
+        "Axle weight"
       ],
       "answer": 0,
-      "explanation": "Large trucks have blind spots on all sides, especially the right side and directly behind.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-087",
-      "q": "Before changing lanes you should:",
-      "choices": [
-        "Signal and check mirrors",
-        "Honk",
-        "Speed up",
-        "Brake"
-      ],
-      "answer": 0,
-      "explanation": "Signal early, check your mirrors and make sure the space is clear before moving over.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-088",
-      "q": "Which has the greatest effect on stopping distance for a loaded truck?",
-      "choices": [
-        "The radio",
-        "Vehicle weight and speed",
-        "The paint",
-        "The seats"
-      ],
-      "answer": 1,
-      "explanation": "Heavier vehicles and higher speeds need much longer to stop.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-089",
-      "q": "When driving in heavy rain you should:",
-      "choices": [
-        "Keep the same speed",
-        "Slow down and increase following distance",
-        "Use cruise control",
-        "Tailgate"
-      ],
-      "answer": 1,
-      "explanation": "Wet roads reduce traction. Slow down and allow more space.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-090",
-      "q": "Using cruise control on slippery roads is:",
-      "choices": [
-        "Recommended",
-        "Not recommended",
-        "Required",
-        "Legal only at night"
-      ],
-      "answer": 1,
-      "explanation": "Cruise control can cause loss of control on wet or icy roads.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-091",
-      "q": "You are driving and feel sleepy. The best action is to:",
-      "choices": [
-        "Drink more coffee",
-        "Stop and rest in a safe place",
-        "Open the window",
-        "Turn up the music"
-      ],
-      "answer": 1,
-      "explanation": "Only sleep cures fatigue. Stop at a safe place.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-092",
-      "q": "A vehicle's gross vehicle weight rating (GVWR) is:",
-      "choices": [
-        "The weight it is built to carry, including the vehicle",
-        "The weight of the cargo only",
-        "The empty weight",
-        "The fuel weight"
-      ],
-      "answer": 0,
-      "explanation": "GVWR is the manufacturer's maximum loaded weight for a single vehicle.",
+      "explanation": "GVWR is the value specified by the manufacturer as the loaded weight of a single vehicle.",
       "source": "49 CFR §383.5"
     },
     {
-      "id": "gk-093",
-      "q": "A CDL holder's disqualification for a first offense of driving under the influence of alcohol is at least:",
+      "id": "gk-077",
+      "q": "Driving while ability or alertness is impaired by illness or fatigue is:",
       "choices": [
-        "30 days",
-        "6 months",
-        "1 year",
-        "5 years"
+        "Allowed if you feel fine",
+        "Prohibited when it makes driving unsafe",
+        "Allowed on short trips",
+        "Allowed with the radio on"
       ],
-      "answer": 2,
-      "explanation": "A first offense brings at least a 1-year disqualification.",
-      "source": "49 CFR §383.51"
-    },
-    {
-      "id": "gk-094",
-      "q": "A railroad grade crossing violation can cause a disqualification of at least:",
-      "choices": [
-        "60 days for the first offense",
-        "1 year",
-        "3 years",
-        "None"
-      ],
-      "answer": 0,
-      "explanation": "A first railroad crossing violation carries a minimum 60-day disqualification.",
-      "source": "49 CFR §383.51"
+      "answer": 1,
+      "explanation": "No driver may drive when ability or alertness is so impaired through fatigue, illness or any other cause as to make driving unsafe.",
+      "source": "49 CFR §392.3"
     }
   ]
 }

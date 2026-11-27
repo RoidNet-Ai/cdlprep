@@ -133,68 +133,29 @@
     },
     {
       "id": "ps-011",
-      "q": "When a bus is stopped at a railroad crossing, the driver should:",
+      "q": "At a railroad crossing where a bus carrying passengers must stop, after stopping the driver must:",
       "choices": [
-        "Open the door and listen for trains",
-        "Stay in gear",
-        "Speed up",
-        "Turn on the radio"
+        "Listen and look in each direction for a train",
+        "Keep going at once",
+        "Switch off the lights",
+        "Honk twice and cross"
       ],
       "answer": 0,
-      "explanation": "Open the door and window and look and listen for trains.",
-      "source": "49 CFR §392.10"
+      "explanation": "The driver stops, listens and looks in each direction, and makes sure no train is approaching.",
+      "source": "49 CFR §392.10(a)"
     },
     {
       "id": "ps-012",
-      "q": "The aisle of a bus must be:",
+      "q": "When crossing railroad tracks in a vehicle that must stop first, the driver:",
       "choices": [
-        "Clear of baggage",
-        "Used for storage",
-        "Blocked by luggage",
-        "Locked"
+        "Should shift gears on the tracks",
+        "Must not shift gears while crossing",
+        "Should stop on the tracks",
+        "Should race across"
       ],
-      "answer": 0,
-      "explanation": "Aisles and exits must remain clear for safe evacuation.",
-      "source": "FMCSA bus driver guidance"
-    },
-    {
-      "id": "ps-013",
-      "q": "A bus driver should help prevent passenger injuries by:",
-      "choices": [
-        "Stopping gently and smoothly",
-        "Braking suddenly",
-        "Speeding",
-        "Ignoring them"
-      ],
-      "answer": 0,
-      "explanation": "Smooth driving reduces falls and injuries.",
-      "source": "FMCSA bus driver guidance"
-    },
-    {
-      "id": "ps-014",
-      "q": "If a passenger is disruptive, the driver should:",
-      "choices": [
-        "Stop in a safe place and handle it calmly",
-        "Ignore it",
-        "Speed up",
-        "Argue"
-      ],
-      "answer": 0,
-      "explanation": "Safe handling protects everyone on board.",
-      "source": "FMCSA bus driver guidance"
-    },
-    {
-      "id": "ps-015",
-      "q": "Before leaving a stop, the bus driver should:",
-      "choices": [
-        "Check mirrors and make sure it is safe to pull away",
-        "Leave quickly",
-        "Skip the check",
-        "Close the windows"
-      ],
-      "answer": 0,
-      "explanation": "Always check around the bus before moving.",
-      "source": "FMCSA bus driver guidance"
+      "answer": 1,
+      "explanation": "The driver crosses in a gear that completes the crossing without a gear change and must not shift while crossing.",
+      "source": "49 CFR §392.10(a)"
     }
   ]
 }
