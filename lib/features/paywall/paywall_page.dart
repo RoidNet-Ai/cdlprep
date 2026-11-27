@@ -100,7 +100,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
     final theme = Theme.of(context);
     if (billing.pro) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
-        if (mounted && context.canPop()) context.pop();
+        if (context.mounted && context.canPop()) context.pop();
       });
     }
     if (_selected == null || !pk.containsKey(_selected)) {
@@ -204,7 +204,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                       : () async {
                           final ok =
                               await ref.read(billingProvider.notifier).buy(sel);
-                          if (ok && mounted && context.canPop()) context.pop();
+                          if (ok && context.mounted && context.canPop()) context.pop();
                         },
                   child: Text(
                     _kind(sel) == BillingConfig.yearly &&
