@@ -68,7 +68,9 @@ class StatsPage extends ConsumerWidget {
                 ),
                 title: Text(e.categoryId == 'mixed'
                     ? context.tr('examAllMixed')
-                    : catTitle(e.categoryId)),
+                    : e.categoryId == 'challenge'
+                        ? context.tr('smartChallenge')
+                        : catTitle(e.categoryId)),
                 subtitle: Text(e.dateIso.substring(0, 10)),
                 trailing: Text(
                     '${e.correct}/${e.total}  ·  ${context.tr(e.passed ? 'statsPassed' : 'statsFailed')}'),

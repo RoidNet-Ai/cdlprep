@@ -95,3 +95,36 @@ for lang in ("en", "ar", "es"):
     for i, n in enumerate(SCREENS, 1):
         frame(lang, n, 1290, 2796, f"{OUT}/apple/{lang}/{i:02d}_{n[3:]}.png")
 print("done")
+
+
+# ---- Google Play feature graphic 1024x500 (per language) ----
+FG_TEXT = {
+    "en": ("CDL Prep 2027", "Practice questions with sources"),
+    "es": ("Examen CDL 2027", "Preguntas con fuentes"),
+    "ar": ("CDL Prep 2027", "أسئلة تدريب مع مصادرها"),
+}
+def feature(lang, path):
+    W, H = 1024, 500
+    base = gradient(W, H); d = ImageDraw.Draw(base)
+    icon = Image.open(os.path.join(ROOT, "assets", "icon", "icon.png")).convert("RGBA").resize((110, 110))
+    m = Image.new("L", (110, 110), 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, 110, 110], 24, fill=255)
+    rtl = lang == "ar"
+    tx = W - 60 if rtl else 60
+    f1 = ImageFont.truetype(FONT[lang], 64 if lang != "es" else 58)
+    f2 = ImageFont.truetype(FONT[lang], 34)
+    for txt, f, y, col in ((FG_TEXT[lang][0], f1, 220, WHITE), (FG_TEXT[lang][1], f2, 320, AMBER)):
+        w, b = text_w(d, txt, f, lang)
+        x = tx - w - b[0] if rtl else tx - b[0]
+        d.text((x, y), txt, font=f, fill=col, direction="rtl" if rtl else None, language="ar" if rtl else None)
+    base.paste(icon, (W - 60 - 110 if rtl else 60, 70), m)
+    s = Image.open(os.path.join(SRC, lang, "01_home.png")).convert("RGB")
+    pw = 300; s = s.resize((pw, int(s.height * pw / s.width)), Image.LANCZOS)
+    px = 60 if rtl else W - pw - 70; top = 60; bz = 8
+    d.rounded_rectangle([px - bz, top - bz, px + pw + bz, H + 300], 36, fill=(14, 20, 36))
+    mk = Image.new("L", s.size, 0); ImageDraw.Draw(mk).rounded_rectangle([0, 0, s.width, s.height + 300], 28, fill=255)
+    base.paste(s, (px, top), mk)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    base.convert("RGB").save(path)
+
+for lang in ("en", "ar", "es"):
+    feature(lang, f"{OUT}/google/{lang}/feature_graphic.png")

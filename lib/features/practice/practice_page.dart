@@ -36,18 +36,24 @@ class _PracticeTile extends ConsumerWidget {
   const _PracticeTile({required this.category});
   final QuizCategory category;
 
-  void _start(BuildContext context, WidgetRef ref, List<Question> pool,
-      String suffix) {
+  void _start(
+    BuildContext context,
+    WidgetRef ref,
+    List<Question> pool,
+    String suffix,
+  ) {
     if (pool.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text(context.tr('emptyCategoryBody'))));
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text(context.tr('emptyCategoryBody'))));
       return;
     }
     ref.read(progressProvider.notifier).setLastCategory(category.id);
     context.push(
       '/quiz',
       extra: QuizConfig(
-        title: '${context.cat(category.id, context.cat(category.id, category.title))}$suffix',
+        title:
+            '${context.cat(category.id, context.cat(category.id, category.title))}$suffix',
         questions: List.of(pool)..shuffle(),
         mode: QuizMode.practice,
         categoryId: category.id,
@@ -72,21 +78,22 @@ class _PracticeTile extends ConsumerWidget {
     final unseen = questions
         .where((q) => !progress.attempts.containsKey(q.id))
         .toList();
-    final missed =
-        questions.where((q) => progress.missed.contains(q.id)).toList();
+    final missed = questions
+        .where((q) => progress.missed.contains(q.id))
+        .toList();
     final answered = questions.length - unseen.length;
 
     return Card(
       child: ExpansionTile(
         title: Text(context.cat(category.id, category.title)),
         subtitle: Text(
-            context.tr('practiceTileSub', {
-          'n': '${questions.length}',
-          'a': '$answered',
-          'm': '${missed.length}'
-        })),
-        childrenPadding:
-            const EdgeInsets.only(left: 16, right: 16, bottom: 12),
+          context.tr('practiceTileSub', {
+            'n': '${questions.length}',
+            'a': '$answered',
+            'm': '${missed.length}',
+          }),
+        ),
+        childrenPadding: const EdgeInsets.only(left: 16, right: 16, bottom: 12),
         children: [
           Row(
             children: [
@@ -111,16 +118,28 @@ class _PracticeTile extends ConsumerWidget {
               OutlinedButton(
                 onPressed: unseen.isEmpty
                     ? null
-                    : () => _start(context, ref, unseen, ' · ${context.tr('suffixNew')}'),
+                    : () => _start(
+                        context,
+                        ref,
+                        unseen,
+                        ' · ${context.tr('suffixNew')}',
+                      ),
                 child: Text(
-                    '${context.tr('practiceUnseen')} (${unseen.length})'),
+                  '${context.tr('practiceUnseen')} (${unseen.length})',
+                ),
               ),
               OutlinedButton(
                 onPressed: missed.isEmpty
                     ? null
-                    : () => _start(context, ref, missed, ' · ${context.tr('suffixMissed')}'),
+                    : () => _start(
+                        context,
+                        ref,
+                        missed,
+                        ' · ${context.tr('suffixMissed')}',
+                      ),
                 child: Text(
-                    '${context.tr('practiceMissed')} (${missed.length})'),
+                  '${context.tr('practiceMissed')} (${missed.length})',
+                ),
               ),
             ],
           ),
@@ -130,15 +149,19 @@ class _PracticeTile extends ConsumerWidget {
   }
 }
 
-
 /// Cross-category study modes: random, hard, saved, diagnostic.
 class _SmartModes extends ConsumerWidget {
   const _SmartModes();
 
-  void _go(BuildContext context, String title, List<Question> pool,
-      {QuizMode mode = QuizMode.practice,
-      int? timeLimitSec,
-      bool proOnly = false}) {
+  void _go(
+    BuildContext context,
+    String title,
+    List<Question> pool, {
+    QuizMode mode = QuizMode.practice,
+    int? timeLimitSec,
+    String categoryId = 'mixed',
+    bool proOnly = false,
+  }) {
     if (pool.isEmpty) {
       ScaffoldMessenger.of(context)
           .showSnackBar(SnackBar(content: Text(context.tr('smartEmpty'))));
@@ -150,7 +173,7 @@ class _SmartModes extends ConsumerWidget {
         title: title,
         questions: pool,
         mode: mode,
-        categoryId: 'mixed',
+        categoryId: categoryId,
         timeLimitSec: timeLimitSec,
         proOnly: proOnly,
       ),
@@ -182,6 +205,39 @@ class _SmartModes extends ConsumerWidget {
       return scored.take(20).toList()..shuffle();
     }
 
+    // Challenge: 20 timed questions from the user's weak spots (missed or
+    // under 70% accuracy), padded with unseen questions.
+    List<Question> challenge() {
+      final weak = <Question>[
+        for (final q in all)
+          if (progress.missed.contains(q.id) ||
+              ((progress.attempts[q.id] ?? 0) > 0 &&
+                  (progress.correct[q.id] ?? 0) / progress.attempts[q.id]! <
+                      0.7))
+            q,
+      ]..shuffle();
+      final out = weak.take(20).toList();
+      if (out.length < 20) {
+        final unseen = [
+          for (final q in all)
+            if ((progress.attempts[q.id] ?? 0) == 0) q,
+        ]..shuffle();
+        out.addAll(unseen.take(20 - out.length));
+      }
+      return out..shuffle();
+    }
+
+    final badge =
+        progress.exams
+            .where(
+              (e) =>
+                  e.categoryId == 'challenge' &&
+                  e.total > 0 &&
+                  e.correct / e.total >= 0.9,
+            )
+            .length >=
+        2;
+
     Widget tile(IconData icon, String title, String sub, VoidCallback onTap) {
       return Card(
         child: ListTile(
@@ -197,35 +253,63 @@ class _SmartModes extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(context.tr('smartModes'),
-            style: Theme.of(context).textTheme.titleMedium),
-        const SizedBox(height: 8),
-        tile(Icons.shuffle, context.tr('smartRandom'),
-            context.tr('smartRandomSub'),
-            () => _go(context, context.tr('smartRandom'), _take(all, 20))),
-        const SizedBox(height: 8),
-        tile(Icons.whatshot_outlined, context.tr('smartHard'),
-            context.tr('smartHardSub'),
-            () => _go(context, context.tr('smartHard'), hard(),
-                proOnly: true)),
+        Text(
+          context.tr('smartModes'),
+          style: Theme.of(context).textTheme.titleMedium,
+        ),
         const SizedBox(height: 8),
         tile(
-            Icons.bookmark_outline,
+          Icons.shuffle,
+          context.tr('smartRandom'),
+          context.tr('smartRandomSub'),
+          () => _go(context, context.tr('smartRandom'), _take(all, 20)),
+        ),
+        const SizedBox(height: 8),
+        tile(
+          Icons.whatshot_outlined,
+          context.tr('smartHard'),
+          context.tr('smartHardSub'),
+          () => _go(context, context.tr('smartHard'), hard(), proOnly: true),
+        ),
+        const SizedBox(height: 8),
+        tile(
+          Icons.bookmark_outline,
+          context.tr('smartSaved'),
+          context.tr('smartSavedSub'),
+          () => _go(
+            context,
             context.tr('smartSaved'),
-            context.tr('smartSavedSub'),
-            () => _go(
-                context,
-                context.tr('smartSaved'),
-                (all.where((q) => progress.bookmarks.contains(q.id)).toList()
-                  ..shuffle()))),
+            (all.where((q) => progress.bookmarks.contains(q.id)).toList()
+              ..shuffle()),
+          ),
+        ),
         const SizedBox(height: 8),
         tile(
-            Icons.fact_check_outlined,
+          badge ? Icons.military_tech : Icons.bolt_outlined,
+          context.tr('smartChallenge'),
+          context.tr(badge ? 'smartChallengeBadge' : 'smartChallengeSub'),
+          () => _go(
+            context,
+            context.tr('smartChallenge'),
+            challenge(),
+            mode: QuizMode.exam,
+            categoryId: 'challenge',
+            timeLimitSec: 20 * AppConfig.examTimePerQuestionSec,
+          ),
+        ),
+        const SizedBox(height: 8),
+        tile(
+          Icons.fact_check_outlined,
+          context.tr('smartDiagnostic'),
+          context.tr('smartDiagnosticSub'),
+          () => _go(
+            context,
             context.tr('smartDiagnostic'),
-            context.tr('smartDiagnosticSub'),
-            () => _go(context, context.tr('smartDiagnostic'), _take(all, 30),
-                mode: QuizMode.exam,
-                timeLimitSec: 30 * AppConfig.examTimePerQuestionSec)),
+            _take(all, 30),
+            mode: QuizMode.exam,
+            timeLimitSec: 30 * AppConfig.examTimePerQuestionSec,
+          ),
+        ),
         const SizedBox(height: 16),
       ],
     );
