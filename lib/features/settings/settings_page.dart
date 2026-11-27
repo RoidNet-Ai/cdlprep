@@ -44,6 +44,7 @@ class SettingsPage extends ConsumerWidget {
                   subtitle: Padding(
                     padding: const EdgeInsets.only(top: 8),
                     child: SegmentedButton<String>(
+                      showSelectedIcon: false,
                       segments: [
                         ButtonSegment(
                           value: 'system',

@@ -143,6 +143,10 @@ void main() {
       await tester.pumpAndSettle();
     }
 
+    // Warm the question cache so the first screen renders loaded data.
+    await _pumpScreen(tester, const HomePage(), prefs);
+    await _pumpScreen(tester, const HomePage(), prefs);
+
     for (final lang in ['en', 'ar', 'es']) {
       _lang = lang;
       _bright = Brightness.light;
@@ -159,10 +163,6 @@ void main() {
       await _pumpScreen(tester, QuizPage(config: quiz), prefs);
       await answered(qs, 'general', false);
       await shot('02_quiz');
-      await tester.drag(find.byType(ListView).first, const Offset(0, -560));
-      await tester.pumpAndSettle();
-      await shot('03_explanation');
-
       await _pumpScreen(tester, const ExamPage(), prefs);
       await shot('04_exam');
       await _pumpScreen(tester, const StatsPage(), prefs);
@@ -195,6 +195,19 @@ void main() {
       await shot('09_search');
       await _pumpScreen(tester, const SettingsPage(), prefs);
       await shot('10_settings');
+
+      final dq = general.skip(7).take(5).toList();
+      await _pumpScreen(
+          tester,
+          QuizPage(
+              config: QuizConfig(
+                  title: 'General Knowledge',
+                  questions: dq,
+                  mode: QuizMode.practice,
+                  categoryId: 'daily')),
+          prefs);
+      await answered(dq, 'daily', true);
+      await shot('11_daily');
     }
   });
 }
