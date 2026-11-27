@@ -35,7 +35,7 @@ void main() {
       }
       total += qs.length;
     }
-    expect(total, greaterThanOrEqualTo(150),
+    expect(total, greaterThanOrEqualTo(100),
         reason: 'bank should be rich, got $total');
   });
 

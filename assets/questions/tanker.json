@@ -1,15 +1,31 @@
 {
   "category": "tanker",
   "questions": [
-    {"id": "tk-001", "q": "Liquid surge in a tanker is dangerous mainly because it:", "choices": ["Cools the engine", "Can push the vehicle forward in stops and roll it in turns", "Improves braking", "Raises fuel economy"], "answer": 1, "explanation": "Moving liquid shifts the load: forward surge shoves you through stops, and side surge in curves can roll the tanker.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-002", "q": "Baffles inside a tank reduce:", "choices": ["All surge completely", "Forward-and-back surge, but not side-to-side surge", "Fuel use", "The tank's weight"], "answer": 1, "explanation": "Baffled tanks slow front-to-back surge; side-to-side movement remains, so curve speed still matters.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-003", "q": "Smooth-bore (unbaffled) tanks have:", "choices": ["No surge", "The strongest forward-and-back surge", "Less rollover risk", "Built-in ABS"], "answer": 1, "explanation": "With nothing inside to slow the liquid, smooth-bore tanks surge hardest in stops and starts.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-004", "q": "Outage is:", "choices": ["A power failure", "The empty space left in the tank for liquid expansion", "A leak", "A loading dock"], "answer": 1, "explanation": "Liquids expand with heat; leave room (outage/ullage) or pressure can rupture the tank or blow the dome lid.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-005", "q": "Tankers have a high center of gravity, so the rollover risk is highest when:", "choices": ["Driving straight on a highway", "Taking curves and ramps too fast, especially partly loaded", "Parked", "Fueling"], "answer": 1, "explanation": "High center of gravity plus moving liquid makes tankers roll easier than box trailers; slow down well before curves.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-006", "q": "A partly loaded tanker handles worse than a full one because:", "choices": ["Full tanks surge more", "Partial loads leave room for liquid to move and surge", "Full tanks are lighter", "Partial loads overheat"], "answer": 1, "explanation": "The more empty space, the more the liquid can move; extremely heavy or dense liquids may require running partly full to stay legal on weight, so drive extra smoothly.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-007", "q": "Bulkheads with holes in them are called:", "choices": ["Baffles", "Dolly legs", "Glad hands", "Slack adjusters"], "answer": 0, "explanation": "Baffles are bulkheads with holes that let liquid through slowly, reducing surge.", "source": "FMCSA tanker safety guidance"},
-    {"id": "tk-008", "q": "When hauling dense liquids like acids, legal weight may be reached with a tank that is:", "choices": ["Completely full", "Only partly full, which increases surge and demands extra care", "Empty", "Pressurized"], "answer": 1, "explanation": "Dense products hit axle limits before the tank is full; the partial load surges more, so braking and cornering need bigger margins.", "source": "23 CFR §658.17 / FMCSA guidance"},
-    {"id": "tk-009", "q": "The tank endorsement (N) is required to drive:", "choices": ["Any pickup truck", "A vehicle carrying liquid or gaseous materials in tanks over 119 gallons with a total of 1,000 gallons or more", "Only fire trucks", "Any bus"], "answer": 1, "explanation": "The N endorsement applies to permanently or temporarily mounted tanks over 119 gallons each and 1,000 gallons combined.", "source": "49 CFR §383.5"},
-    {"id": "tk-010", "q": "The smoothest way to drive a tanker is to:", "choices": ["Brake late and hard", "Start, steer and brake gently and early", "Keep rpm high at all times", "Take curves fast to beat the surge"], "answer": 1, "explanation": "Gentle inputs keep the liquid calm; late braking and fast curves invite surge and rollover.", "source": "FMCSA tanker safety guidance"}
+    {
+      "id": "tk-009",
+      "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
+      "choices": [
+        "119 gallons",
+        "500 gallons",
+        "1,000 gallons",
+        "5,000 gallons"
+      ],
+      "answer": 2,
+      "explanation": "A tank vehicle has individual tanks over 119 gallons and an aggregate rated capacity of 1,000 gallons or more.",
+      "source": "49 CFR §383.5"
+    },
+    {
+      "id": "tk-010",
+      "q": "A person who operates a tank vehicle with an aggregate rated capacity of 1,000 gallons or more must also hold:",
+      "choices": [
+        "No extra credential",
+        "A State-issued tank vehicle endorsement on the CDL",
+        "A passenger endorsement",
+        "A hazmat permit from the carrier"
+      ],
+      "answer": 1,
+      "explanation": "Tank vehicles are one of the vehicle types that need a State-issued endorsement in addition to the CDL.",
+      "source": "49 CFR §383.93(b)(3)"
+    }
   ]
 }

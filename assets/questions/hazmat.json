@@ -12,7 +12,7 @@
       ],
       "answer": 1,
       "explanation": "The H endorsement requires a knowledge test and a TSA background/security threat assessment.",
-      "source": "49 CFR §383.93 / §383.141"
+      "source": "49 CFR §383.93(b)(4); §383.141(b)"
     },
     {
       "id": "hz-002",
@@ -25,7 +25,7 @@
       ],
       "answer": 1,
       "explanation": "Placards must appear on the front, rear and both sides so responders see the hazard from any direction.",
-      "source": "49 CFR §172.504"
+      "source": "49 CFR §172.504(a)"
     },
     {
       "id": "hz-003",
@@ -38,20 +38,7 @@
       ],
       "answer": 1,
       "explanation": "Table 1 materials are so dangerous that any quantity requires placards; Table 2 materials placard at 1,001 lbs aggregate gross weight.",
-      "source": "49 CFR §172.504"
-    },
-    {
-      "id": "hz-004",
-      "q": "Shipping papers must be kept:",
-      "choices": [
-        "At the home office",
-        "Within the driver's reach while driving and visible or on the seat when the driver is away",
-        "Locked in the trailer",
-        "With the customer"
-      ],
-      "answer": 1,
-      "explanation": "Papers stay in the cab within reach with the seat belt on, or on the driver's seat/in the door pouch when parked, so responders can find them fast.",
-      "source": "49 CFR §177.817"
+      "source": "49 CFR §172.504(c), (e)"
     },
     {
       "id": "hz-005",
@@ -63,47 +50,8 @@
         "Class 8"
       ],
       "answer": 2,
-      "explanation": "Class 3 is flammable liquid (red placard); Class 8 is corrosive (white/black).",
-      "source": "49 CFR §173.120 / §172.522"
-    },
-    {
-      "id": "hz-006",
-      "q": "A green placard generally marks:",
-      "choices": [
-        "Explosives",
-        "Non-flammable gas (Class 2)",
-        "Radioactive material",
-        "Poison"
-      ],
-      "answer": 1,
-      "explanation": "Green marks non-flammable, non-poisonous compressed gases such as oxygen or nitrogen.",
-      "source": "49 CFR §172.519 / §172.530"
-    },
-    {
-      "id": "hz-007",
-      "q": "The UN/NA four-digit identification number on a load tells responders:",
-      "choices": [
-        "The truck's weight",
-        "Exactly which material is being carried",
-        "The route number",
-        "The carrier's insurance code"
-      ],
-      "answer": 1,
-      "explanation": "The ID number on placards or orange panels identifies the substance in the Emergency Response Guidebook.",
-      "source": "49 CFR §172.336"
-    },
-    {
-      "id": "hz-008",
-      "q": "The Emergency Response Guidebook (ERG) is used to:",
-      "choices": [
-        "Plan fuel stops",
-        "Guide first responders on initial actions for a hazmat incident",
-        "Set speed limits",
-        "Calculate tolls"
-      ],
-      "answer": 1,
-      "explanation": "The ERG maps ID numbers to immediate fire, spill and evacuation actions; carriers must provide emergency response information.",
-      "source": "49 CFR §172.600"
+      "explanation": "Flammable liquids such as gasoline are Class 3 hazardous materials.",
+      "source": "49 CFR §173.120"
     },
     {
       "id": "hz-009",
@@ -116,7 +64,7 @@
       ],
       "answer": 1,
       "explanation": "Explosives in these divisions require constant attendance; the vehicle must be watched or parked at a safe haven.",
-      "source": "49 CFR §397.5"
+      "source": "49 CFR §397.5(a)"
     },
     {
       "id": "hz-010",
@@ -155,7 +103,7 @@
       ],
       "answer": 0,
       "explanation": "49 CFR 392.10 lists the placarded categories that must stop at railroad crossings, such as 1.1/1.2 explosives and 2.3 poison gas.",
-      "source": "49 CFR §392.10"
+      "source": "49 CFR §392.10(a)(3)"
     },
     {
       "id": "hz-013",
@@ -168,7 +116,7 @@
       ],
       "answer": 1,
       "explanation": "Load securement for hazmat must prevent any movement that could break packages open.",
-      "source": "49 CFR §177.834 / §393.100"
+      "source": "49 CFR §177.834(a)"
     },
     {
       "id": "hz-014",
@@ -180,34 +128,21 @@
         "Pay rates"
       ],
       "answer": 1,
-      "explanation": "Some materials react dangerously together (like acids with cyanides); the table says which classes must be separated.",
+      "explanation": "The segregation table says which hazard classes may not be loaded or transported together in the same vehicle.",
       "source": "49 CFR §177.848"
     },
     {
       "id": "hz-015",
-      "q": "Labels on hazmat packages are:",
+      "q": "Hazard labels on hazardous materials packages are:",
       "choices": [
         "Optional decoration",
-        "Smaller versions of placards required on individual packages",
+        "Hazard-class diamonds required on each package, as the rules specify",
         "Price tags",
         "Advertising"
       ],
       "answer": 1,
-      "explanation": "Hazard labels on each package identify the class; placards on the vehicle summarize the load.",
+      "explanation": "Non-bulk packages must be labeled as specified in the hazardous materials table. Placards are used on the vehicle.",
       "source": "49 CFR §172.400"
-    },
-    {
-      "id": "hz-016",
-      "q": "If a hazmat leak or spill occurs, the driver's first duties are to:",
-      "choices": [
-        "Clean it alone",
-        "Stop, keep people away, warn others and call for help per emergency procedures",
-        "Drive faster to the terminal",
-        "Open all packages to check"
-      ],
-      "answer": 1,
-      "explanation": "Protect people first: stop, isolate the area, deny entry and get emergency help; report serious incidents immediately.",
-      "source": "49 CFR §171.15 / FMCSA guidance"
     },
     {
       "id": "hz-017",
@@ -220,11 +155,11 @@
       ],
       "answer": 1,
       "explanation": "Major incidents require immediate phone notice to the National Response Center, then a written report.",
-      "source": "49 CFR §171.15"
+      "source": "49 CFR §171.15(a)"
     },
     {
       "id": "hz-018",
-      "q": "A 'poison' or 'toxic' placard (Class 6.1) is mostly:",
+      "q": "The background of the POISON (TOXIC) placard is:",
       "choices": [
         "Red",
         "White",
@@ -232,8 +167,8 @@
         "Green"
       ],
       "answer": 1,
-      "explanation": "Poison/toxic placards are white with the skull symbol; orange is explosive, red flammable.",
-      "source": "49 CFR §172.519 / §172.554"
+      "explanation": "The POISON placard has a white background with black symbol, text and border.",
+      "source": "49 CFR §172.554(b)"
     },
     {
       "id": "hz-019",
@@ -250,16 +185,16 @@
     },
     {
       "id": "hz-020",
-      "q": "A vehicle placarded for Class 7 radioactive materials:",
+      "q": "A vehicle carrying a highway route controlled quantity of Class 7 (radioactive) material must generally travel:",
       "choices": [
-        "Can park anywhere overnight",
-        "Must follow special parking and routing restrictions",
-        "Needs no shipping papers",
-        "Can carry passengers"
+        "On any road",
+        "Only on preferred routes (Interstate or state-designated)",
+        "Only at night",
+        "Only in towns"
       ],
       "answer": 1,
-      "explanation": "Radioactive and other high-hazard loads face strict routing, parking and attendance rules.",
-      "source": "49 CFR §397.101 / §397.7"
+      "explanation": "Such vehicles must be operated only over preferred routes, with limited exceptions.",
+      "source": "49 CFR §397.101(b)"
     },
     {
       "id": "hz-021",

@@ -2,43 +2,17 @@
   "category": "pretrip",
   "questions": [
     {
-      "id": "pt-001",
-      "q": "During the pre-trip engine-compartment check you should inspect all of these EXCEPT:",
-      "choices": [
-        "Oil level",
-        "Coolant level",
-        "Belts and hoses",
-        "The radio antenna"
-      ],
-      "answer": 3,
-      "explanation": "Engine checks cover fluids, belts, hoses, wiring, the alternator, water pump and leaks; the antenna has no safety role.",
-      "source": "49 CFR §396.13 / FMCSA guidance"
-    },
-    {
       "id": "pt-002",
-      "q": "Acceptable steering wheel play (lash) on a 20-inch wheel is no more than about:",
+      "q": "For a 20-inch steering wheel with power steering, steering wheel lash must not exceed:",
       "choices": [
-        "2 degrees",
-        "10 degrees",
-        "30 degrees",
-        "90 degrees"
+        "1 1/4 inches",
+        "5 1/4 inches",
+        "8 inches",
+        "12 inches"
       ],
       "answer": 1,
-      "explanation": "More than about 10 degrees of free play (about 2 inches at the rim of a 20-inch wheel) means the steering needs repair.",
-      "source": "49 CFR §396 appendix G"
-    },
-    {
-      "id": "pt-003",
-      "q": "Checking tire inflation during a pre-trip is best done with:",
-      "choices": [
-        "A kick",
-        "A tire gauge",
-        "A guess",
-        "Looking at the tread"
-      ],
-      "answer": 1,
-      "explanation": "Only a gauge gives real pressure; an underinflated dual can look fine and still overheat and fail.",
-      "source": "49 CFR §393.75 / FMCSA guidance"
+      "explanation": "The rule lists 2 1/2 inches for manual steering and 5 1/4 inches for power steering on a 20-inch wheel.",
+      "source": "49 CFR §393.209(b)"
     },
     {
       "id": "pt-004",
@@ -64,7 +38,7 @@
       ],
       "answer": 0,
       "explanation": "Wipers and washers must operate so the driver can see in bad weather.",
-      "source": "49 CFR §393.78"
+      "source": "49 CFR §393.78(a)"
     },
     {
       "id": "pt-006",
@@ -77,33 +51,7 @@
       ],
       "answer": 1,
       "explanation": "All required lamps must work: head, tail, brake, turn, clearance, marker and hazard flashers.",
-      "source": "49 CFR §393 subpart B"
-    },
-    {
-      "id": "pt-007",
-      "q": "A service brake test after starting out is done by:",
-      "choices": [
-        "Driving 55 mph and slamming the brakes",
-        "Pulling forward at about 5 mph, applying the brakes, and noting any pull or delay",
-        "Pumping the pedal 20 times",
-        "Turning the engine off"
-      ],
-      "answer": 1,
-      "explanation": "A low-speed stop confirms the brakes engage promptly and evenly without pulling to one side.",
-      "source": "FMCSA brake test guidance"
-    },
-    {
-      "id": "pt-008",
-      "q": "The parking brake test is done by:",
-      "choices": [
-        "Releasing it and coasting downhill",
-        "Applying the parking brake and gently pulling against it in low gear",
-        "Driving on the highway",
-        "Reading the gauge only"
-      ],
-      "answer": 1,
-      "explanation": "Gently pulling against the set parking brake confirms it actually holds the vehicle.",
-      "source": "FMCSA brake test guidance"
+      "source": "49 CFR §393.11; §393.24"
     },
     {
       "id": "pt-009",
@@ -116,72 +64,33 @@
       ],
       "answer": 0,
       "explanation": "Exhaust leaks under the cab can poison the driver with carbon monoxide and are out-of-service defects.",
-      "source": "49 CFR §393.83"
-    },
-    {
-      "id": "pt-010",
-      "q": "Suspension defects to look for include:",
-      "choices": [
-        "Cracked or missing spring leaves and leaking air bags",
-        "Dust on the frame",
-        "Old paint",
-        "The brand of shock absorbers"
-      ],
-      "answer": 0,
-      "explanation": "Broken springs, worn bushings and leaking air bags affect control and weight carrying.",
-      "source": "49 CFR §396 appendix G"
-    },
-    {
-      "id": "pt-011",
-      "q": "Frame cracks are:",
-      "choices": [
-        "Normal wear",
-        "A serious defect; the frame must not be cracked or have unauthorized repairs",
-        "Only cosmetic",
-        "Fixed by paint"
-      ],
-      "answer": 1,
-      "explanation": "The frame carries everything; cracks or improper welds can lead to failure.",
-      "source": "49 CFR §396 appendix G"
-    },
-    {
-      "id": "pt-012",
-      "q": "The fuel cap must be:",
-      "choices": [
-        "Left open for venting",
-        "Tight and secure with no leaks",
-        "Replaced daily",
-        "Made of glass"
-      ],
-      "answer": 1,
-      "explanation": "A missing or leaking cap spills fuel and creates a fire hazard.",
-      "source": "49 CFR §393.67"
+      "source": "49 CFR §393.83(a)"
     },
     {
       "id": "pt-013",
-      "q": "When checking mirrors, you should:",
+      "q": "Every bus, truck and truck tractor must have rear-vision mirrors:",
       "choices": [
-        "Clean and adjust each mirror before driving",
-        "Only use the left mirror",
-        "Remove convex mirrors",
-        "Point them at the sky"
+        "Only on the left side",
+        "Two, one on each side, firmly attached outside",
+        "None if you have a camera",
+        "Only on the roof"
       ],
-      "answer": 0,
-      "explanation": "Clean, adjusted flat and convex mirrors are the only way to track traffic around a large vehicle.",
-      "source": "49 CFR §393.80"
+      "answer": 1,
+      "explanation": "Two mirrors, one at each side, must show the highway to the rear along both sides of the vehicle.",
+      "source": "49 CFR §393.80(a)"
     },
     {
       "id": "pt-014",
-      "q": "Coupling-system items on the pre-trip include checking:",
+      "q": "Which of these items must a driver vehicle inspection report cover?",
       "choices": [
-        "The radio volume",
-        "Fifth wheel, kingpin, locking jaws, air lines and electrical cord",
-        "The trailer's cargo manifests",
-        "The trailer's interior lights"
+        "The radio",
+        "Coupling devices",
+        "Seat covers",
+        "Paint color"
       ],
       "answer": 1,
-      "explanation": "Coupling failures cause separations; inspect jaws, kingpin, lines and cords for wear and damage.",
-      "source": "49 CFR §396 appendix G"
+      "explanation": "The report covers service brakes, parking brake, steering, lighting, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment.",
+      "source": "49 CFR §396.11(a)(1)"
     },
     {
       "id": "pt-015",
@@ -194,7 +103,7 @@
       ],
       "answer": 1,
       "explanation": "Damaged lines leak air or fluid and can cause brake failure; rubbing hoses must be secured.",
-      "source": "49 CFR §393.45 / §396 appendix G"
+      "source": "49 CFR §393.45(b)"
     },
     {
       "id": "pt-016",
@@ -207,46 +116,7 @@
       ],
       "answer": 0,
       "explanation": "Rust trails and shiny threads point to loose lug nuts; cracked rims can burst.",
-      "source": "49 CFR §393.205 / §396 appendix G"
-    },
-    {
-      "id": "pt-017",
-      "q": "Engine oil level should be checked:",
-      "choices": [
-        "After a full day of driving hot",
-        "Before starting, per the dipstick range",
-        "Once a month",
-        "Never; the gauge is enough"
-      ],
-      "answer": 1,
-      "explanation": "Check oil before driving; running low destroys the engine.",
-      "source": "FMCSA pre-trip guidance"
-    },
-    {
-      "id": "pt-018",
-      "q": "Coolant level is checked in the:",
-      "choices": [
-        "Fuel tank",
-        "Radiator or overflow reservoir, never opening a hot cap",
-        "Tire valve",
-        "Air tank"
-      ],
-      "answer": 1,
-      "explanation": "Check coolant cold at the reservoir; opening a hot radiator cap causes severe burns.",
-      "source": "FMCSA pre-trip guidance"
-    },
-    {
-      "id": "pt-019",
-      "q": "The horn, heater and defroster are checked because:",
-      "choices": [
-        "They are comfort items with no rules",
-        "They are required safety items for warning others and keeping the windshield clear",
-        "They raise the truck's value",
-        "They are optional"
-      ],
-      "answer": 1,
-      "explanation": "A working horn and defroster/defogger are required equipment.",
-      "source": "49 CFR §393.68 / §393.77"
+      "source": "49 CFR §393.205"
     },
     {
       "id": "pt-020",
@@ -259,7 +129,7 @@
       ],
       "answer": 1,
       "explanation": "Loose doors and failed securement drop cargo on the road; the driver is responsible for a secure load.",
-      "source": "49 CFR §392.9 / §393.100"
+      "source": "49 CFR §392.9(a)(2)"
     },
     {
       "id": "pt-021",

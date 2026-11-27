@@ -12,7 +12,7 @@
       ],
       "answer": 0,
       "explanation": "Class A covers combination vehicles with a GCWR of 26,001 lbs or more when the towed vehicle exceeds 10,000 lbs GVWR.",
-      "source": "49 CFR §383.91"
+      "source": "49 CFR §383.91(a)(1)"
     },
     {
       "id": "gk-002",
@@ -25,7 +25,7 @@
       ],
       "answer": 1,
       "explanation": "A single vehicle at 26,001 lbs GVWR or more (towing 10,000 lbs or less) requires a Class B CDL.",
-      "source": "49 CFR §383.91"
+      "source": "49 CFR §383.91(a)(2)"
     },
     {
       "id": "gk-003",
@@ -38,7 +38,7 @@
       ],
       "answer": 1,
       "explanation": "Class C covers vehicles under the Class A/B weight thresholds that carry 16+ passengers (driver included) or placarded hazardous materials.",
-      "source": "49 CFR §383.91"
+      "source": "49 CFR §383.91(a)(3)"
     },
     {
       "id": "gk-004",
@@ -51,7 +51,7 @@
       ],
       "answer": 1,
       "explanation": "For CMV operation the federal limit is 0.04% BAC, half the common passenger-vehicle limit. Any detectable alcohol also puts you out of service for 24 hours.",
-      "source": "49 CFR §392.5"
+      "source": "49 CFR §382.201; §383.51(b)"
     },
     {
       "id": "gk-005",
@@ -64,7 +64,7 @@
       ],
       "answer": 2,
       "explanation": "A first DUI offense in a CMV disqualifies the CDL for 1 year (3 years if hauling hazmat; a second offense means life).",
-      "source": "49 CFR §383.51"
+      "source": "49 CFR §383.51(b)"
     },
     {
       "id": "gk-006",
@@ -77,7 +77,7 @@
       ],
       "answer": 1,
       "explanation": "Any detectable alcohol means a 24-hour out-of-service order, even below the 0.04% illegal limit.",
-      "source": "49 CFR §392.5"
+      "source": "49 CFR §392.5(a)(2), (c)"
     },
     {
       "id": "gk-007",
@@ -90,7 +90,7 @@
       ],
       "answer": 1,
       "explanation": "Leaving the scene of an accident is a major disqualifying offense: at least 1 year for a first offense, life for a second.",
-      "source": "49 CFR §383.51"
+      "source": "49 CFR §383.51(b)"
     },
     {
       "id": "gk-008",
@@ -103,33 +103,20 @@
       ],
       "answer": 2,
       "explanation": "Federal rules set 21 as the minimum age for interstate CMV driving. Some states allow intrastate CDLs at 18.",
-      "source": "49 CFR §391.11"
+      "source": "49 CFR §391.11(b)(1)"
     },
     {
       "id": "gk-009",
-      "q": "Which document must a CDL driver carry to prove they are medically qualified?",
+      "q": "A driver may not operate a CMV in interstate commerce unless the driver is:",
       "choices": [
-        "A birth certificate",
-        "A medical examiner's certificate",
-        "A union card",
-        "A vehicle inspection report"
-      ],
-      "answer": 1,
-      "explanation": "Interstate CMV drivers must be medically examined and carry a current medical examiner's certificate (or have it on file with their state).",
-      "source": "49 CFR §391.41"
-    },
-    {
-      "id": "gk-010",
-      "q": "Federal rules require a CMV driver to be able to:",
-      "choices": [
-        "Speak and read English well enough to do the job",
-        "Pass a college English test",
-        "Speak two languages",
-        "Write reports in cursive"
+        "Medically certified as physically qualified",
+        "A member of a union",
+        "Over 40 years old",
+        "Certified as a mechanic"
       ],
       "answer": 0,
-      "explanation": "A driver must read and speak English enough to talk with the public, understand signs and signals, answer officials, and fill out reports.",
-      "source": "49 CFR §391.11"
+      "explanation": "Drivers subject to the rule must be medically certified as physically qualified to drive a CMV.",
+      "source": "49 CFR §391.41(a)(1)"
     },
     {
       "id": "gk-011",
@@ -154,8 +141,8 @@
         "Only banned in school zones"
       ],
       "answer": 1,
-      "explanation": "CMV drivers may not hold a phone to make a call; hands-free use is the legal way to talk.",
-      "source": "49 CFR §392.82"
+      "explanation": "A driver may not use a hand-held mobile phone while driving a CMV, except to contact law enforcement or emergency services.",
+      "source": "49 CFR §392.82(a)"
     },
     {
       "id": "gk-013",
@@ -181,7 +168,7 @@
       ],
       "answer": 2,
       "explanation": "A 30-minute break is required after 8 cumulative hours of driving time.",
-      "source": "49 CFR §395.3"
+      "source": "49 CFR §395.3(a)(3)(ii)"
     },
     {
       "id": "gk-015",
@@ -194,7 +181,7 @@
       ],
       "answer": 1,
       "explanation": "A driver may drive a maximum of 11 hours after 10 consecutive hours off duty.",
-      "source": "49 CFR §395.3"
+      "source": "49 CFR §395.3(a)(1), (a)(3)(i)"
     },
     {
       "id": "gk-016",
@@ -207,7 +194,7 @@
       ],
       "answer": 0,
       "explanation": "Driving is not allowed after the end of the 14th consecutive hour from the start of the duty period, regardless of breaks.",
-      "source": "49 CFR §395.3"
+      "source": "49 CFR §395.3(a)(2)"
     },
     {
       "id": "gk-017",
@@ -220,7 +207,7 @@
       ],
       "answer": 1,
       "explanation": "The limit is 70 hours on duty in 8 consecutive days (60 hours in 7 days if the carrier does not operate every day).",
-      "source": "49 CFR §395.3"
+      "source": "49 CFR §395.3(b)(2)"
     },
     {
       "id": "gk-018",
@@ -233,7 +220,7 @@
       ],
       "answer": 2,
       "explanation": "At least 34 consecutive hours off duty restarts the 7/8-day period.",
-      "source": "49 CFR §395.3"
+      "source": "49 CFR §395.3(c)"
     },
     {
       "id": "gk-019",
@@ -246,11 +233,11 @@
       ],
       "answer": 1,
       "explanation": "Cargo and securement must be inspected within the first 50 miles, then at every change of duty status, every 3 hours, or every 150 miles, whichever comes first.",
-      "source": "49 CFR §392.9"
+      "source": "49 CFR §392.9(b)(2)"
     },
     {
       "id": "gk-020",
-      "q": "Minimum legal tread depth for a steer-axle tire is:",
+      "q": "The minimum tread groove depth for a tire on the front wheels of a truck or truck tractor is:",
       "choices": [
         "1/32 inch",
         "2/32 inch",
@@ -259,7 +246,7 @@
       ],
       "answer": 2,
       "explanation": "Steer tires need at least 4/32 inch of tread; all other positions need 2/32 inch.",
-      "source": "49 CFR §393.75"
+      "source": "49 CFR §393.75(b)"
     },
     {
       "id": "gk-021",
@@ -272,7 +259,7 @@
       ],
       "answer": 1,
       "explanation": "Non-hazmat CMVs need an extinguisher rated 5 B:C or more (two extinguishers adding up to that also count); hazmat loads require 10 B:C.",
-      "source": "49 CFR §393.95"
+      "source": "49 CFR §393.95(a)(1)"
     },
     {
       "id": "gk-022",
@@ -285,7 +272,7 @@
       ],
       "answer": 0,
       "explanation": "On a one-way or divided highway: one triangle about 10 feet behind, one about 100 feet behind, and one about 200 feet behind the stopped vehicle.",
-      "source": "49 CFR §392.22"
+      "source": "49 CFR §392.22(b)(2)(v)"
     },
     {
       "id": "gk-023",
@@ -298,7 +285,7 @@
       ],
       "answer": 1,
       "explanation": "On an undivided road, place one about 100 feet in front and one about 10 feet and one about 100 feet behind the vehicle, so both directions are warned.",
-      "source": "49 CFR §392.22"
+      "source": "49 CFR §392.22(b)(1)"
     },
     {
       "id": "gk-024",
@@ -311,7 +298,7 @@
       ],
       "answer": 2,
       "explanation": "Required stops must be made within 50 feet of, and no closer than 15 feet to, the nearest rail.",
-      "source": "49 CFR §392.10"
+      "source": "49 CFR §392.10(a)"
     },
     {
       "id": "gk-025",
@@ -324,7 +311,7 @@
       ],
       "answer": 1,
       "explanation": "Never shift gears while crossing tracks; a missed shift can leave you stopped on the rails.",
-      "source": "49 CFR §392.10"
+      "source": "49 CFR §392.10(a)"
     },
     {
       "id": "gk-026",
@@ -337,7 +324,7 @@
       ],
       "answer": 2,
       "explanation": "The federal cap is 80,000 lbs gross weight, subject to axle and bridge-formula limits.",
-      "source": "23 CFR §658.17"
+      "source": "23 CFR §658.17(b)"
     },
     {
       "id": "gk-027",
@@ -350,111 +337,20 @@
       ],
       "answer": 1,
       "explanation": "Federal limits: 20,000 lbs on a single axle and 34,000 lbs on a tandem axle, plus the bridge formula.",
-      "source": "23 CFR §658.17"
-    },
-    {
-      "id": "gk-028",
-      "q": "How far ahead should a CMV driver look while driving?",
-      "choices": [
-        "Just past the hood",
-        "3-5 seconds ahead",
-        "12-15 seconds ahead",
-        "One city block"
-      ],
-      "answer": 2,
-      "explanation": "Look 12-15 seconds ahead (about a quarter mile on the highway) so you have time to react and stop.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-029",
-      "q": "How often should a driver check their mirrors?",
-      "choices": [
-        "About every 8-10 seconds",
-        "Once a minute",
-        "Only before lane changes",
-        "Every 30 seconds"
-      ],
-      "answer": 0,
-      "explanation": "Check mirrors every 8-10 seconds to track the traffic around you and spot problems early.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-030",
-      "q": "As a rule of thumb, how much following distance does a large truck need under 40 mph?",
-      "choices": [
-        "One second for every 10 feet of vehicle length",
-        "Two seconds total",
-        "One car length per 10 mph",
-        "Three seconds in all cases"
-      ],
-      "answer": 0,
-      "explanation": "Below 40 mph keep at least one second for every 10 feet of vehicle length; above 40 mph add one more second.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-031",
-      "q": "At 55 mph on dry pavement with good brakes, a loaded tractor-trailer needs roughly how far to stop?",
-      "choices": [
-        "About 100 feet",
-        "About 200 feet",
-        "About 300 feet",
-        "Over 400 feet"
-      ],
-      "answer": 3,
-      "explanation": "At 55 mph, perception distance, reaction distance and braking distance add up to more than 400 feet for a large truck.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-032",
-      "q": "Hydroplaning can begin at speeds as low as about:",
-      "choices": [
-        "15 mph",
-        "30 mph",
-        "50 mph",
-        "65 mph"
-      ],
-      "answer": 1,
-      "explanation": "On a wet road with standing water, tires can lose contact at around 30 mph. Slow down in rain.",
-      "source": "FMCSA CMV driving safety guidance"
+      "source": "23 CFR §658.17(c)-(d)"
     },
     {
       "id": "gk-033",
-      "q": "On a wet road, you should reduce speed by about:",
+      "q": "When rain, snow, ice, fog or smoke reduce visibility or traction, the rules require you to:",
       "choices": [
-        "One tenth",
-        "One third",
-        "One half",
-        "Nothing if you have ABS"
+        "Keep your normal speed",
+        "Use extreme caution and reduce speed",
+        "Use cruise control",
+        "Follow closer to see better"
       ],
       "answer": 1,
-      "explanation": "Cut speed by about a third on wet pavement, by half on packed snow, and crawl or stop on ice.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-034",
-      "q": "You should dim your high beams within ___ of an oncoming vehicle.",
-      "choices": [
-        "200 feet",
-        "500 feet",
-        "1,000 feet",
-        "1,500 feet"
-      ],
-      "answer": 1,
-      "explanation": "Dim high beams within 500 feet of an oncoming vehicle and within 500 feet when following another vehicle.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-035",
-      "q": "Posted speed limits on curves and exit ramps are set for:",
-      "choices": [
-        "Fully loaded trucks",
-        "Cars; trucks should go slower",
-        "Empty trucks only",
-        "All vehicles equally"
-      ],
-      "answer": 1,
-      "explanation": "Ramp and curve speeds are designed for passenger cars; a high, heavy truck should take them slower than posted.",
-      "source": "FMCSA CMV driving safety guidance"
+      "explanation": "Extreme caution must be used when hazardous conditions affect visibility or traction, and speed must be reduced.",
+      "source": "49 CFR §392.14"
     },
     {
       "id": "gk-036",
@@ -467,20 +363,7 @@
       ],
       "answer": 1,
       "explanation": "Get out and look at the area before and during backing whenever possible; use a helper when you can.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-037",
-      "q": "What is the main reason empty trucks need more care when braking?",
-      "choices": [
-        "They always have bad brakes",
-        "Less weight means less traction, so wheels can lock and skid sooner",
-        "The engine brake stops working",
-        "They are slower to steer"
-      ],
-      "answer": 1,
-      "explanation": "An empty vehicle has less traction, so it can actually need greater stopping distance than a loaded one.",
-      "source": "FMCSA CMV driving safety guidance"
+      "source": "General safe-driving practice (backing is a topic in 49 CFR Part 380, App. A). Not a regulation."
     },
     {
       "id": "gk-038",
@@ -493,7 +376,7 @@
       ],
       "answer": 1,
       "explanation": "Release the cause (braking or acceleration) and steer in the direction you want the vehicle to go.",
-      "source": "FMCSA CMV driving safety guidance"
+      "source": "General safe-driving practice (skid control is a topic in 49 CFR Part 380, App. A). Not a regulation."
     },
     {
       "id": "gk-039",
@@ -506,150 +389,7 @@
       ],
       "answer": 1,
       "explanation": "Drivers must prepare a written report on the vehicle's condition at the completion of each day's work.",
-      "source": "49 CFR §396.11"
-    },
-    {
-      "id": "gk-040",
-      "q": "Fatigue is dangerous mainly because it:",
-      "choices": [
-        "Makes the engine run hotter",
-        "Slows reaction time and cloud judgment like alcohol does",
-        "Only affects night drivers",
-        "Is fixed by loud music"
-      ],
-      "answer": 1,
-      "explanation": "Being tired impairs reactions and judgment in ways similar to alcohol; the only real cure is sleep.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-041",
-      "q": "Which is NOT a legal way to fight fatigue while driving?",
-      "choices": [
-        "Stopping for a nap",
-        "Getting regular sleep before trips",
-        "Drinking coffee as a short-term aid",
-        "Keeping driving on willpower alone"
-      ],
-      "answer": 3,
-      "explanation": "Willpower does not overcome fatigue; rest is the only reliable fix. Caffeine is a temporary aid at best.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-042",
-      "q": "When driving at night, you should:",
-      "choices": [
-        "Drive faster because there is less traffic",
-        "Keep speed low enough to stop within the distance lit by your headlights",
-        "Use high beams in fog",
-        "Wear sunglasses against glare"
-      ],
-      "answer": 1,
-      "explanation": "Never outdrive your headlights; you must be able to stop within the lit distance ahead.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-043",
-      "q": "In fog, the correct lights to use are:",
-      "choices": [
-        "High beams",
-        "Low beams",
-        "Parking lights only",
-        "No lights to avoid glare"
-      ],
-      "answer": 1,
-      "explanation": "Low beams work best in fog; high beams reflect off the fog and blind you.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-044",
-      "q": "Strong crosswinds are most dangerous for:",
-      "choices": [
-        "Loaded box trailers and empty vans with big side area",
-        "Low sports cars",
-        "Vehicles with full tanks",
-        "Nothing; trucks ignore wind"
-      ],
-      "answer": 0,
-      "explanation": "Large side surfaces catch the wind; empty vans and box trailers are easiest to push or tip.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-045",
-      "q": "On a long downgrade, the right way to control speed is:",
-      "choices": [
-        "Brake hard at the bottom",
-        "Use light steady braking pressure with the right gear and engine brake",
-        "Pump the brakes the whole way",
-        "Coast in neutral"
-      ],
-      "answer": 1,
-      "explanation": "Pick a safe speed and gear before the grade, then hold it with light, steady braking and the engine retarder; coasting in neutral is illegal and dangerous.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-046",
-      "q": "If your brakes fail on a downgrade, you should:",
-      "choices": [
-        "Turn off the engine immediately",
-        "Look for an escape ramp or an uphill grade and steer into it",
-        "Jump out",
-        "Shift into reverse"
-      ],
-      "answer": 1,
-      "explanation": "Use an escape ramp if there is one, or steer uphill; scraping the shoulder or railing to slow down is better than a runaway.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-047",
-      "q": "Brake fade happens because:",
-      "choices": [
-        "Brakes freeze in cold weather",
-        "Brakes overheat from heavy or repeated use and lose stopping power",
-        "Air compressors are too strong",
-        "Tires are new"
-      ],
-      "answer": 1,
-      "explanation": "Overheated brakes expand away from the drum and fade; control speed with gearing to prevent it.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-048",
-      "q": "When another driver is aggressive toward you, the safest response is to:",
-      "choices": [
-        "Match their speed to teach a lesson",
-        "Avoid eye contact, slow down, and let them go",
-        "Block them from passing",
-        "Honk repeatedly"
-      ],
-      "answer": 1,
-      "explanation": "Do not engage with road rage; create space and let the aggressive driver leave.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-049",
-      "q": "The safest way to handle a turn in a large vehicle is to:",
-      "choices": [
-        "Swing wide at high speed",
-        "Slow down before the turn and watch for off-tracking of the rear wheels",
-        "Brake hard mid-turn",
-        "Cut the corner to save space"
-      ],
-      "answer": 1,
-      "explanation": "Slow before turning; rear wheels track inside the front ones (off-tracking), so plan the path to keep the trailer clear of curbs and cars.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-050",
-      "q": "Overhead clearance signs tell you:",
-      "choices": [
-        "The exact safe height in all weather",
-        "An indicated clearance you should treat with caution, since repaving or snow can reduce it",
-        "Truck speed limits",
-        "Where to park"
-      ],
-      "answer": 1,
-      "explanation": "Posted clearances can shrink after repaving or with snow and cargo weight; know your real height and never gamble.",
-      "source": "FMCSA CMV driving safety guidance"
+      "source": "49 CFR §396.11(a)(1)"
     },
     {
       "id": "gk-051",
@@ -662,7 +402,7 @@
       ],
       "answer": 1,
       "explanation": "Many prescription and over-the-counter drugs impair driving; a driver must not drive while using a substance that harms alertness.",
-      "source": "49 CFR §392.4"
+      "source": "49 CFR §392.4(a)"
     },
     {
       "id": "gk-052",
@@ -675,7 +415,7 @@
       ],
       "answer": 0,
       "explanation": "Federal rules require post-accident testing after a fatality, or when a citation is issued together with injury or disabling damage.",
-      "source": "49 CFR §382.303"
+      "source": "49 CFR §382.303(a)"
     },
     {
       "id": "gk-053",
@@ -688,19 +428,19 @@
       ],
       "answer": 1,
       "explanation": "Refusing a required test equals a positive result under the rules, with the same consequences.",
-      "source": "49 CFR §382.211"
+      "source": "49 CFR §382.211; §383.51(b)"
     },
     {
       "id": "gk-054",
       "q": "A pre-trip inspection should be done:",
       "choices": [
         "Once a month",
-        "Before the first trip of each day and when taking over a vehicle",
-        "Only by mechanics",
+        "Every time before driving, and you review the last inspection report",
+        "Only mechanics do it",
         "Only after repairs"
       ],
       "answer": 1,
-      "explanation": "A driver must be satisfied the vehicle is safe before driving it, at the start of each day and each vehicle change.",
+      "explanation": "Before driving, the driver must be satisfied the vehicle is safe and review the last driver vehicle inspection report.",
       "source": "49 CFR §396.13"
     },
     {
@@ -717,45 +457,6 @@
       "source": "49 CFR §395.13"
     },
     {
-      "id": "gk-056",
-      "q": "How should a driver handle a tailgater?",
-      "choices": [
-        "Brake-check them",
-        "Increase following distance ahead and avoid quick changes",
-        "Speed up to escape",
-        "Turn on hazard lights permanently"
-      ],
-      "answer": 1,
-      "explanation": "More space ahead gives you room to brake gently, which is the safe way to manage a tailgater.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-057",
-      "q": "When passing a bicycle, a CMV driver should:",
-      "choices": [
-        "Pass as close as possible",
-        "Leave plenty of space and avoid cutting back in too soon",
-        "Sound the horn continuously",
-        "Follow within one car length"
-      ],
-      "answer": 1,
-      "explanation": "Bicycles are unstable and can fall; give them room and merge back only when fully clear.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
-      "id": "gk-058",
-      "q": "The purpose of marking a vehicle's stopping position far enough from an intersection or crosswalk is to:",
-      "choices": [
-        "Save fuel",
-        "Give crossing pedestrians and turning traffic safe room",
-        "Block cross traffic",
-        "Reserve the lane"
-      ],
-      "answer": 1,
-      "explanation": "Stopping before crosswalks and leaving space protects pedestrians and keeps the intersection usable.",
-      "source": "FMCSA CMV driving safety guidance"
-    },
-    {
       "id": "gk-059",
       "q": "If a driver is convicted of two serious traffic violations in 3 years in a CMV, the CDL disqualification is at least:",
       "choices": [
@@ -766,7 +467,7 @@
       ],
       "answer": 1,
       "explanation": "Two serious violations in 3 years bring at least a 60-day disqualification; three bring at least 120 days.",
-      "source": "49 CFR §383.51"
+      "source": "49 CFR §383.51(c)"
     },
     {
       "id": "gk-060",
@@ -779,7 +480,7 @@
       ],
       "answer": 1,
       "explanation": "Serious violations include excessive speeding, reckless driving, improper lane changes, following too closely, and texting or hand-held phone use.",
-      "source": "49 CFR §383.51"
+      "source": "49 CFR §383.51(c)"
     },
     {
       "id": "gk-061",
@@ -1001,6 +702,19 @@
       "answer": 1,
       "explanation": "No driver may drive when ability or alertness is so impaired through fatigue, illness or any other cause as to make driving unsafe.",
       "source": "49 CFR §392.3"
+    },
+    {
+      "id": "gk-078",
+      "q": "Which endorsements are the only ones allowed on a commercial learner's permit (CLP)?",
+      "choices": [
+        "Hazmat, tank and doubles",
+        "Passenger, school bus and tank vehicle",
+        "Doubles and triples only",
+        "All endorsements"
+      ],
+      "answer": 1,
+      "explanation": "A CLP may carry only the passenger (P), school bus (S) and tank vehicle (N) endorsements.",
+      "source": "49 CFR §383.93(a)(2)"
     }
   ]
 }
