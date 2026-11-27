@@ -64,7 +64,7 @@ class StatsPage extends ConsumerWidget {
               child: ListTile(
                 leading: Icon(
                   e.passed ? Icons.check_circle : Icons.cancel,
-                  color: e.passed ? AppColors.correct : AppColors.wrong,
+                  color: e.passed ? AppColors.correct(context) : AppColors.wrong(context),
                 ),
                 title: Text(e.categoryId == 'mixed'
                     ? context.tr('examAllMixed')

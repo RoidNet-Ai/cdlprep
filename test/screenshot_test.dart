@@ -41,8 +41,10 @@ Future<void> _pumpScreen(
   Widget child,
   SharedPreferences prefs,
 ) async {
-  tester.view.physicalSize = const Size(1080, 1920);
-  tester.view.devicePixelRatio = 1.0;
+  // Phone logical size (390x844 dp) at 3x so store-frame text reads
+  // like a real phone, not a tablet.
+  tester.view.physicalSize = const Size(1170, 2532);
+  tester.view.devicePixelRatio = 3.0;
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     ProviderScope(

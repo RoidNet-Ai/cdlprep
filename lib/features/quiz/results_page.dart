@@ -37,7 +37,7 @@ class ResultsPage extends ConsumerWidget {
                   Icon(
                     passed ? Icons.emoji_events : Icons.refresh,
                     size: 56,
-                    color: passed ? AppColors.correct : AppColors.warning,
+                    color: passed ? AppColors.correct(context) : AppColors.warning(context),
                   ),
                   const SizedBox(height: 8),
                   Text(
@@ -60,7 +60,7 @@ class ResultsPage extends ConsumerWidget {
                     value: total == 0 ? 0 : correct / total,
                     minHeight: 10,
                     borderRadius: BorderRadius.circular(5),
-                    color: passed ? AppColors.correct : AppColors.wrong,
+                    color: passed ? AppColors.correct(context) : AppColors.wrong(context),
                   ),
                 ],
               ),
@@ -83,11 +83,11 @@ class ResultsPage extends ConsumerWidget {
                       const SizedBox(height: 8),
                       Text(
                         '✗ ${outcome.config.questions[i].choices[outcome.answers[i] ?? 0]}',
-                        style: const TextStyle(color: AppColors.wrong),
+                        style: TextStyle(color: AppColors.wrong(context)),
                       ),
                       Text(
                         '✓ ${outcome.config.questions[i].choices[outcome.config.questions[i].answerIndex]}',
-                        style: const TextStyle(color: AppColors.correct),
+                        style: TextStyle(color: AppColors.correct(context)),
                       ),
                       const SizedBox(height: 6),
                       Text(outcome.config.questions[i].explanation,

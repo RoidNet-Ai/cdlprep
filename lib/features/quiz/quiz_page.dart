@@ -164,7 +164,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                     style: TextStyle(
                       fontWeight: FontWeight.bold,
                       color: (_secondsLeft! < 60)
-                          ? AppColors.wrong
+                          ? AppColors.wrong(context)
                           : Theme.of(context).colorScheme.onSurface,
                     ),
                   ),
@@ -271,12 +271,12 @@ class _ChoiceTile extends StatelessWidget {
     IconData? icon;
     if (showResult) {
       if (isCorrect) {
-        border = AppColors.correct;
-        fill = AppColors.correct.withValues(alpha: 0.12);
+        border = AppColors.correct(context);
+        fill = AppColors.correctFill(context);
         icon = Icons.check_circle;
       } else if (picked) {
-        border = AppColors.wrong;
-        fill = AppColors.wrong.withValues(alpha: 0.12);
+        border = AppColors.wrong(context);
+        fill = AppColors.wrongFill(context);
         icon = Icons.cancel;
       }
     } else if (picked) {
@@ -308,7 +308,7 @@ class _ChoiceTile extends StatelessWidget {
                   const SizedBox(width: 8),
                   Icon(icon,
                       size: 20,
-                      color: isCorrect ? AppColors.correct : AppColors.wrong),
+                      color: isCorrect ? AppColors.correct(context) : AppColors.wrong(context)),
                 ],
               ],
             ),
@@ -336,7 +336,7 @@ class _ExplanationCard extends StatelessWidget {
               children: [
                 Icon(correct ? Icons.check_circle : Icons.cancel,
                     size: 18,
-                    color: correct ? AppColors.correct : AppColors.wrong),
+                    color: correct ? AppColors.correct(context) : AppColors.wrong(context)),
                 const SizedBox(width: 6),
                 Text(
                   correct
@@ -344,7 +344,7 @@ class _ExplanationCard extends StatelessWidget {
                       : context.tr('wrongAnswer'),
                   style: TextStyle(
                     fontWeight: FontWeight.bold,
-                    color: correct ? AppColors.correct : AppColors.wrong,
+                    color: correct ? AppColors.correct(context) : AppColors.wrong(context),
                   ),
                 ),
               ],
