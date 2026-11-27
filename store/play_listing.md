@@ -45,7 +45,7 @@ Most CDL practice test apps recycle the same question banks. This CDL prep app w
 Honest note: these are original practice questions, not official exam questions. Rules vary by state and change over time; always confirm details with your state's official CDL manual before your CDL exam.
 
 ✅ Works fully offline
-✅ No account, no ads tracking, no lock-in
+✅ No account needed. Your progress is stored on your device
 ✅ Daily goal and streak to keep your CDL prep consistent
 
 Start your CDL practice test routine today and walk into your CDL exam ready.
