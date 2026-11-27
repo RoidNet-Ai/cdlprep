@@ -56,6 +56,7 @@ Future<void> _pumpScreen(
       ),
     ),
   );
+  await tester.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 400)));
   await tester.pumpAndSettle();
 }
 
