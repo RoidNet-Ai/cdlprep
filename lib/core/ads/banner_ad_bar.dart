@@ -45,7 +45,7 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
   Future<void> _load() async {
     final width = MediaQuery.of(context).size.width.truncate();
     final size =
-        await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(width);
+        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
     if (size == null || !mounted) return;
     final ad = BannerAd(
       adUnitId: AdConfig.bannerUnitId,
