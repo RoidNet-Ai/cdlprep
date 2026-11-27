@@ -1,1 +1,0 @@
-Phase 2 only. The app UI is English only, so do NOT upload these listings until a Spanish UI ships. Keyword demand (US, es): examen cdl 9,900/mo, licencia cdl 1,000, cdl en español 480, licencia de conducir comercial 110, examen cdl en español 70, others near zero.

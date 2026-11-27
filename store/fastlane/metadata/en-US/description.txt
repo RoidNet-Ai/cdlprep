@@ -1,11 +1,11 @@
 CDL Practice Test for Class A and Class B
 
-Ready to pass your CDL exam? CDL Prep is a CDL practice test app with 100+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
+Ready to pass your CDL exam? CDL Prep is a CDL practice test app with 290+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
 
 • CDL practice test questions for CDL Class A, CDL Class B and every endorsement
 • CDL permit test and CDL written test practice
 • CDL general knowledge, air brakes test, combination vehicles and pre-trip inspection
-• HAZMAT practice test, tanker endorsement test, doubles/triples, passenger and school bus
+• HAZMAT practice test, cargo securement, passenger and more
 • Timed CDL exam simulator with the 80% passing score
 
 CDL Study Guide by Category
@@ -16,7 +16,7 @@ Your CDL study guide is built around the topics on the CDL exam. Pick your licen
 • AIR BRAKES TEST practice to help you remove the air brakes restriction
 • CDL pre-trip inspection questions for the vehicle inspection test
 • HAZMAT PRACTICE TEST: placards, loading, and emergency basics
-• CDL endorsement test practice for tanker, doubles/triples, passenger and school bus
+• CDL endorsement test practice for hazmat and passenger, plus cargo securement. More endorsements are added as questions are verified
 
 CDL Exam Simulator
 
@@ -32,7 +32,7 @@ Missed questions come back until you answer them correctly twice, so weak spots 
 
 • Missed-question queue that targets your weak topics
 • Daily goal and streak for steady CDL practice test habits
-• Search and bookmarks across the whole CDL study guide
+• Question of the day, search and bookmarks across the whole CDL study guide
 • Light and dark themes, high-contrast text for easy reading in the cab or at home
 • Questions and progress work offline, no account needed
 
@@ -40,10 +40,10 @@ Why Drivers Choose CDL Prep
 
 Every CDL practice test question here is original, written from public federal sources such as 49 CFR and FMCSA guidance. Each answer shows where it comes from, so you learn the rule, not just the answer. Your progress is stored on your device.
 
-Honest note: these are original practice questions, not the official exam questions. Rules vary by state and change over time. Always confirm details in your state's official CDL manual before your CDL exam. CDL Prep is independent and not affiliated with or endorsed by any government agency, FMCSA, AAMVA or a state DMV.
-
-Study Smarter For Your CDL Exam
-
-Take a CDL practice test, and build the confidence to pass your CDL exam, whether you need a CDL permit test, a Class A or Class B CDL, or a hazmat or tanker endorsement.
+Honest note: the app interface and explanations are in English, Spanish and Arabic. Questions and answer choices stay in English, like the real CDL test. These are original practice questions, not the official exam questions. Rules vary by state and change over time. Always confirm details in your state's official CDL manual before your CDL exam. CDL Prep is independent and not affiliated with or endorsed by any government agency, FMCSA, AAMVA or a state DMV.
 
 For support and inquiries: info@roidnet.com
+
+Pro and subscriptions
+
+CDL Prep is free with core practice, one mock exam a day and ads. Pro unlocks unlimited mock exams, weak-area drills and read-aloud. Choose weekly, monthly or yearly auto-renewing subscriptions, or a one-time lifetime purchase. Subscriptions renew automatically at the price shown in the store until you cancel at least 24 hours before the period ends. Payment is charged to your store account. Manage or cancel any time in your store account settings.
