@@ -5,6 +5,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
+import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 
 /// Four short steps: welcome and language, license class, test date, daily
@@ -186,7 +187,9 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
           spacing: 8,
           runSpacing: 8,
           children: [
-            for (final e in _options.entries)
+            for (final e in _options.entries.where((e) =>
+                (ref.watch(categoriesProvider).value ?? const <QuizCategory>[])
+                    .any((c) => c.id == e.key)))
               FilterChip(
                 label: Text(context.cat(e.key, e.value)),
                 selected: _endorsements.contains(e.key),

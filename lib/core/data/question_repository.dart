@@ -17,14 +17,25 @@ class QuestionRepository {
   final Map<String, List<Question>> _cache = {};
   final Random _rng = Random();
 
+  /// Categories with fewer questions than this are hidden everywhere until
+  /// they are filled, so users never see a nearly empty endorsement test.
+  static const int minQuestionsToShow = 10;
+
   Future<List<QuizCategory>> categories() async {
     if (_categories != null) return _categories!;
     final raw = await rootBundle.loadString(_manifestPath);
     final json = jsonDecode(raw) as Map<String, dynamic>;
-    _categories = (json['categories'] as List<dynamic>)
+    final all = (json['categories'] as List<dynamic>)
         .map((e) => QuizCategory.fromJson(e as Map<String, dynamic>))
         .toList();
-    return _categories!;
+    final shown = <QuizCategory>[];
+    for (final c in all) {
+      if ((await questionsFor(c.id)).length >= minQuestionsToShow) {
+        shown.add(c);
+      }
+    }
+    _categories = shown;
+    return shown;
   }
 
   /// Questions of one category. A missing asset means the category has
