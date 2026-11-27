@@ -9,6 +9,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'app.dart';
 import 'core/ads/ad_config.dart';
 import 'core/config/app_config.dart';
+import 'core/reminders/reminders.dart';
 import 'core/state/app_state.dart';
 
 Future<void> main() async {
@@ -28,6 +29,11 @@ Future<void> main() async {
       }
     });
   }
+
+  // Re-apply the opt-in study reminder (follows time-zone changes). Best effort.
+  try {
+    await Reminders.refresh(prefs);
+  } catch (_) {}
 
   if (AppConfig.adsEnabled && !kIsWeb) {
     // Ask for consent where required (EEA/UK), then start the ads SDK.

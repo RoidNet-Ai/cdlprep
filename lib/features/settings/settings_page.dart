@@ -1,5 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
+import 'reminder_tile.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -97,6 +98,7 @@ class SettingsPage extends ConsumerWidget {
                     },
                   ),
                 ),
+                const ReminderTile(),
               ],
             ),
           ),
