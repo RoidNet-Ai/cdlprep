@@ -143,6 +143,58 @@
    "answer": 0,
    "explanation": "The upper half must be fastened with at least the same security.",
    "source": "49 CFR §393.70(b)(1)(i)"
+  },
+  {
+   "id": "cv-201",
+   "q": "May a safety device for a full trailer be attached to the pintle hook that holds the tow-bar?",
+   "choices": [
+    "No, it must not be attached to the same device the tow-bar uses",
+    "Yes, that is the usual place",
+    "Yes, if it has a lock",
+    "Yes, on trips under 10 miles"
+   ],
+   "answer": 0,
+   "explanation": "Older pintle hooks made before July 1, 1973 have a limited exception.",
+   "source": "49 CFR §393.70(d)(1)"
+  },
+  {
+   "id": "cv-202",
+   "q": "How much slack may a tow-bar safety device have?",
+   "choices": [
+    "As much as the driver likes",
+    "No more than needed to let the vehicles turn properly",
+    "At least 3 feet",
+    "None at all"
+   ],
+   "answer": 1,
+   "explanation": "Too much slack lets the tow-bar drop or whip when it fails.",
+   "source": "49 CFR §393.70(d)(2)"
+  },
+  {
+   "id": "cv-203",
+   "q": "How must a tow-bar safety device be connected?",
+   "choices": [
+    "Only to the tow-bar",
+    "Only to the trailer axle",
+    "So the tow-bar cannot drop to the ground if it fails or disconnects",
+    "Loosely, with no connection to the tow vehicle"
+   ],
+   "answer": 2,
+   "explanation": "It connects to the towed and towing vehicles and to the tow-bar.",
+   "source": "49 CFR §393.70(d)(4)"
+  },
+  {
+   "id": "cv-204",
+   "q": "What must the tow-bar and its attachment include to prevent accidental separation?",
+   "choices": [
+    "A paint stripe",
+    "A warning sticker",
+    "A rubber cover",
+    "A locking device"
+   ],
+   "answer": 3,
+   "explanation": "The hitch mounting must also have frame reinforcement or bracing.",
+   "source": "49 CFR §393.70(c)(4)"
   }
  ]
 }

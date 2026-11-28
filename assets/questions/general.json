@@ -2392,6 +2392,58 @@
    "answer": 3,
    "explanation": "Repair or replace any defective part before they are used again.",
    "source": "49 CFR §396.15(c)"
+  },
+  {
+   "id": "gk-440",
+   "q": "A CDL skills test requires applicants to identify each safety-related part for the pre-trip. Which is one of the listed areas?",
+   "choices": [
+    "Cargo manifest",
+    "Engine compartment",
+    "Fuel receipts",
+    "Dispatch records"
+   ],
+   "answer": 1,
+   "explanation": "Other areas include steering, suspension, brakes, wheels and the rear of the vehicle.",
+   "source": "49 CFR §383.113(a)(1)"
+  },
+  {
+   "id": "gk-441",
+   "q": "In an air-braked test vehicle, which skill must the applicant demonstrate?",
+   "choices": [
+    "Replace the compressor",
+    "Rebuild a brake chamber",
+    "Inspect the low pressure warning device to be sure it activates",
+    "Time a brake drum cooling"
+   ],
+   "answer": 2,
+   "explanation": "The applicant must also check air pressure build-up time and the brake system's performance.",
+   "source": "49 CFR §383.113(a)(2)(iii)"
+  },
+  {
+   "id": "gk-442",
+   "q": "How many general knowledge areas must all CMV operators have?",
+   "choices": [
+    "10",
+    "5",
+    "50",
+    "20"
+   ],
+   "answer": 3,
+   "explanation": "They range from safe operations regulations to vehicle control systems.",
+   "source": "49 CFR §383.111(a)"
+  },
+  {
+   "id": "gk-443",
+   "q": "Which topic is on the passenger endorsement knowledge test?",
+   "choices": [
+    "Proper procedures at railroad-highway grade crossings and drawbridges",
+    "Hazmat placarding",
+    "Tank baffles",
+    "Cargo tiedown counts"
+   ],
+   "answer": 0,
+   "explanation": "It also covers loading passengers, emergency exits and unruly passengers.",
+   "source": "49 CFR §383.117(a)(4)"
   }
  ]
 }

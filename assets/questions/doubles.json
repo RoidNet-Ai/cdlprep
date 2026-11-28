@@ -39,6 +39,71 @@
    "answer": 0,
    "explanation": "This is part of the driveaway-towaway rules.",
    "source": "49 CFR §393.71(a)(3)"
+  },
+  {
+   "id": "dt-201",
+   "q": "In a driveaway-towaway operation, what is the most tow-bar or ball-and-socket coupling devices allowed in any combination?",
+   "choices": [
+    "One",
+    "Two",
+    "Three",
+    "Four"
+   ],
+   "answer": 0,
+   "explanation": "Up to three saddle-mounts may be used.",
+   "source": "49 CFR §393.71(a)(2)"
+  },
+  {
+   "id": "dt-202",
+   "q": "What is the heaviest vehicle a bumper-type tow-bar may tow in a driveaway-towaway operation?",
+   "choices": [
+    "1,000 pounds",
+    "5,000 pounds",
+    "10,000 pounds",
+    "26,001 pounds"
+   ],
+   "answer": 1,
+   "explanation": "Bumper tow-bars must not tow heavier vehicles.",
+   "source": "49 CFR §393.71(d)"
+  },
+  {
+   "id": "dt-203",
+   "q": "Unless steering is locked straight, a saddle-mounted towed vehicle must be towed how?",
+   "choices": [
+    "With its rear end mounted on the towing vehicle",
+    "On its own front wheels",
+    "With its front end mounted on the towing vehicle",
+    "Backward on the road"
+   ],
+   "answer": 2,
+   "explanation": "Front wheels also must be restrained if they could project beyond the vehicle width.",
+   "source": "49 CFR §393.71(f)"
+  },
+  {
+   "id": "dt-204",
+   "q": "Which topic must a doubles/triples endorsement applicant know?",
+   "choices": [
+    "Billing methods for freight",
+    "Recipes for trip meals",
+    "Tire brand ratings",
+    "Proper placement of the heaviest trailer"
+   ],
+   "answer": 3,
+   "explanation": "Others include assembly and hookup, off-tracking, rollover and sway.",
+   "source": "49 CFR §383.115(b)"
+  },
+  {
+   "id": "dt-205",
+   "q": "Which topic is on the knowledge list for the doubles/triples endorsement?",
+   "choices": [
+    "Rollover and oscillatory sway in handling and stability",
+    "Cargo billing rules",
+    "Public speaking",
+    "Fuel brand ratings"
+   ],
+   "answer": 0,
+   "explanation": "The list also covers braking and yaw stability in steady turns.",
+   "source": "49 CFR §383.115(c)"
   }
  ]
 }

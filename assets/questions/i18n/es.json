@@ -408,5 +408,18 @@
  "pt-211": "No debe ser visible para el conductor desde su asiento normal.",
  "pt-212": "La norma mantiene los dispositivos fuera del campo de visión del conductor.",
  "pt-213": "Una luz de gálibo tampoco puede combinarse con una luz trasera.",
- "pt-214": "Los CMV con frenos de aire los necesitan desde el 20 de octubre de 1994."
+ "pt-214": "Los CMV con frenos de aire los necesitan desde el 20 de octubre de 1994.",
+ "cv-201": "Los ganchos de remolque fabricados antes del 1 de julio de 1973 tienen una excepción limitada.",
+ "cv-202": "El exceso de holgura deja caer o azotar la barra si falla.",
+ "cv-203": "Se conecta a los vehículos remolcado y remolcador y a la barra de remolque.",
+ "cv-204": "El montaje del enganche también debe tener refuerzo o arriostramiento del bastidor.",
+ "dt-201": "Pueden usarse hasta tres soportes tipo silla.",
+ "dt-202": "Las barras de parachoques no deben remolcar vehículos más pesados.",
+ "dt-203": "Las ruedas delanteras también deben restringirse si pudieran sobresalir del ancho del vehículo.",
+ "dt-204": "Otros incluyen ensamble y enganche, seguimiento de trayectoria, vuelco y balanceo.",
+ "dt-205": "La lista también cubre el frenado y la estabilidad de guiñada en giros constantes.",
+ "gk-440": "Otras áreas incluyen dirección, suspensión, frenos, ruedas y la parte trasera del vehículo.",
+ "gk-441": "El aspirante también debe comprobar el tiempo de acumulación de presión y el rendimiento de los frenos.",
+ "gk-442": "Abarcan desde las normas de operación segura hasta los sistemas de control del vehículo.",
+ "gk-443": "También cubre la carga de pasajeros, las salidas de emergencia y los pasajeros conflictivos."
 }
