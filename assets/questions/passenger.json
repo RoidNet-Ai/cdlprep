@@ -41,19 +41,6 @@
    "source": "49 CFR §392.16(a)"
   },
   {
-   "id": "ps-009",
-   "q": "Standees on a bus must be:",
-   "choices": [
-    "Forward of the standee line",
-    "Rearward of the standee line",
-    "Seated on the stair wells",
-    "Beside the driver on the left"
-   ],
-   "answer": 1,
-   "explanation": "All standees must be rearward of the standee line or other means the rules prescribe.",
-   "source": "49 CFR §392.62(a)"
-  },
-  {
    "id": "ps-011",
    "q": "At a railroad crossing where a bus carrying passengers must stop, after stopping the driver must:",
    "choices": [
