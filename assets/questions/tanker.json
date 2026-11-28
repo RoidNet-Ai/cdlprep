@@ -182,6 +182,97 @@
    "answer": 3,
    "explanation": "Some unloading operations follow a different distance in other sections.",
    "source": "49 CFR §177.834(i)(3)(i)"
+  },
+  {
+   "id": "tk-209",
+   "q": "Which cargo tank handling characteristic must tank drivers be trained about?",
+   "choices": [
+    "Only radio use",
+    "Only paint color",
+    "High center of gravity and liquid surge",
+    "Only tire brand"
+   ],
+   "answer": 2,
+   "explanation": "It includes the effects of surge on braking.",
+   "source": "49 CFR §177.816(b)(2)"
+  },
+  {
+   "id": "tk-210",
+   "q": "Which tank types differ in stability, according to the training rule?",
+   "choices": [
+    "Only steel tanks",
+    "Only new tanks",
+    "Only small tanks",
+    "Baffled, unbaffled and multi-compartmented tanks"
+   ],
+   "answer": 3,
+   "explanation": "Partial loads also affect stability.",
+   "source": "49 CFR §177.816(b)(2)"
+  },
+  {
+   "id": "tk-211",
+   "q": "Cargo tank driver training applies to portable tanks of what capacity?",
+   "choices": [
+    "1,000 gallons or more",
+    "10 gallons",
+    "100 gallons",
+    "50 gallons"
+   ],
+   "answer": 0,
+   "explanation": "It also applies to cargo tanks.",
+   "source": "49 CFR §177.816(b)"
+  },
+  {
+   "id": "tk-212",
+   "q": "What must tank drivers know how to operate?",
+   "choices": [
+    "Only the radio",
+    "Emergency control features of the cargo tank",
+    "Only the heater",
+    "Only the wipers"
+   ],
+   "answer": 1,
+   "explanation": "They must also know loading and unloading procedures.",
+   "source": "49 CFR §177.816(b)(1)"
+  },
+  {
+   "id": "tk-213",
+   "q": "Which CDL endorsement can satisfy the cargo tank driver training requirement?",
+   "choices": [
+    "A school bus endorsement",
+    "A passenger endorsement",
+    "A tank vehicle or hazardous materials endorsement",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Compliance with current CDL requirements may satisfy it.",
+   "source": "49 CFR §177.816(c)"
+  },
+  {
+   "id": "tk-214",
+   "q": "If a cargo tank leaks and further transport is unsafe, where should the vehicle go?",
+   "choices": [
+    "Keep driving",
+    "Park in a city center",
+    "Return to the depot at speed",
+    "Off the traveled part of the highway, with the contents safely disposed of"
+   ],
+   "answer": 3,
+   "explanation": "Every available means must be used to dispose of the contents safely.",
+   "source": "49 CFR §177.823(b)"
+  },
+  {
+   "id": "tk-215",
+   "q": "How far may a leaking cargo tank be moved?",
+   "choices": [
+    "The minimum distance to reach a place where contents can be safely disposed",
+    "Any distance",
+    "To the destination",
+    "To the home base"
+   ],
+   "answer": 0,
+   "explanation": "Leakage onto the highway must be prevented by every available means.",
+   "source": "49 CFR §177.823(c)"
   }
  ]
 }

@@ -325,6 +325,19 @@
    "answer": 0,
    "explanation": "Proper braking procedures are covered as well.",
    "source": "49 CFR §383.117(a)(4)"
+  },
+  {
+   "id": "ps-122",
+   "q": "What must baggage or freight on a bus not interfere with?",
+   "choices": [
+    "The window color",
+    "The driver's movement and access to all exits",
+    "The seat covers",
+    "The ticket price"
+   ],
+   "answer": 1,
+   "explanation": "It must also protect occupants from falling items.",
+   "source": "49 CFR §392.62(c)"
   }
  ]
 }

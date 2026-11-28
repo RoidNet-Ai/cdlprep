@@ -702,6 +702,370 @@
    "answer": 2,
    "explanation": "Otherwise the combination is prohibited.",
    "source": "49 CFR §393.22(b)(2)"
+  },
+  {
+   "id": "pt-242",
+   "q": "How many headlamps must a bus, truck or tractor have, and what color?",
+   "choices": [
+    "Two, white",
+    "One, amber",
+    "Two, red",
+    "Three, white"
+   ],
+   "answer": 0,
+   "explanation": "They are mounted at the same height at the front.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-243",
+   "q": "What color are the required front turn signals?",
+   "choices": [
+    "Red",
+    "Amber",
+    "White",
+    "Green"
+   ],
+   "answer": 1,
+   "explanation": "There must be two, one on each side.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-244",
+   "q": "How many front identification lamps are required on buses and trucks 80 inches or wider, and what color?",
+   "choices": [
+    "Two, red",
+    "Four, white",
+    "Three, amber",
+    "One, amber"
+   ],
+   "answer": 2,
+   "explanation": "They go as close to the top of the vehicle as practicable.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-245",
+   "q": "How many rear identification lamps are required, and what color?",
+   "choices": [
+    "Two, amber",
+    "Three, white",
+    "One, red",
+    "Three, red"
+   ],
+   "answer": 3,
+   "explanation": "They are spaced 6 to 12 inches apart.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-246",
+   "q": "What is the spacing of identification lamp centers?",
+   "choices": [
+    "Not less than 6 inches nor more than 12 inches apart",
+    "1 to 2 inches",
+    "20 to 30 inches",
+    "Any distance"
+   ],
+   "answer": 0,
+   "explanation": "This applies to both front and rear sets of three.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-247",
+   "q": "What color are tail lamps?",
+   "choices": [
+    "Amber",
+    "Red",
+    "White",
+    "Green"
+   ],
+   "answer": 1,
+   "explanation": "There must be two, mounted at the same height.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-248",
+   "q": "At what height range must tail lamps and stop lamps be mounted?",
+   "choices": [
+    "Between 1 and 5 inches",
+    "Between 80 and 120 inches",
+    "Between 15 and 72 inches",
+    "Anywhere"
+   ],
+   "answer": 2,
+   "explanation": "Both must be at the same level.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-249",
+   "q": "What color are stop lamps?",
+   "choices": [
+    "Amber",
+    "White",
+    "Blue",
+    "Red"
+   ],
+   "answer": 3,
+   "explanation": "Amber stop lamps are prohibited.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-250",
+   "q": "Which color of stop lamp or tail lamp is prohibited on a CMV?",
+   "choices": [
+    "Amber",
+    "Red",
+    "White",
+    "Clear"
+   ],
+   "answer": 0,
+   "explanation": "Lamps optically combined with an amber stop or tail lamp are prohibited too.",
+   "source": "49 CFR §393.11(c)"
+  },
+  {
+   "id": "pt-251",
+   "q": "What color are the required front clearance lamps?",
+   "choices": [
+    "Red",
+    "Amber",
+    "White",
+    "Green"
+   ],
+   "answer": 1,
+   "explanation": "Rear clearance lamps are red.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-252",
+   "q": "What color are the required rear clearance lamps?",
+   "choices": [
+    "Amber",
+    "White",
+    "Red",
+    "Yellow"
+   ],
+   "answer": 2,
+   "explanation": "They indicate overall width.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-253",
+   "q": "Where must clearance lamps be mounted vertically?",
+   "choices": [
+    "At the bumper",
+    "At the axle",
+    "Under the cab",
+    "As high as practicable, on the same level"
+   ],
+   "answer": 3,
+   "explanation": "They are placed one on each side of the vertical centerline.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-254",
+   "q": "What color is the rear license plate lamp?",
+   "choices": [
+    "White",
+    "Red",
+    "Amber",
+    "Green"
+   ],
+   "answer": 0,
+   "explanation": "It must illuminate the plate from the top or sides.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-255",
+   "q": "What color are backup lamps?",
+   "choices": [
+    "Red",
+    "White",
+    "Amber",
+    "Blue"
+   ],
+   "answer": 1,
+   "explanation": "One or two are required on buses, trucks and tractors.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-256",
+   "q": "What color are rear turn signals allowed to be?",
+   "choices": [
+    "Green",
+    "White",
+    "Amber or red",
+    "Blue"
+   ],
+   "answer": 2,
+   "explanation": "Front turn signals must be amber.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-257",
+   "q": "What color are front side marker lamps?",
+   "choices": [
+    "Red",
+    "White",
+    "Blue",
+    "Amber"
+   ],
+   "answer": 3,
+   "explanation": "Rear side marker lamps are red.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-258",
+   "q": "What color are rear side marker lamps?",
+   "choices": [
+    "Red",
+    "Amber",
+    "White",
+    "Green"
+   ],
+   "answer": 0,
+   "explanation": "They go as far to the rear as practicable.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-259",
+   "q": "When must intermediate side marker lamps and reflectors be used?",
+   "choices": [
+    "On every vehicle",
+    "If the vehicle is more than 30 feet long",
+    "Only on buses",
+    "Only on tractors"
+   ],
+   "answer": 1,
+   "explanation": "They go near the midpoint between front and rear side marker lamps.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-260",
+   "q": "What color are intermediate side reflex reflectors?",
+   "choices": [
+    "Red",
+    "White",
+    "Amber",
+    "Blue"
+   ],
+   "answer": 2,
+   "explanation": "Front side reflectors are amber too.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-261",
+   "q": "What color are rear reflex reflectors?",
+   "choices": [
+    "Amber",
+    "White",
+    "Green",
+    "Red"
+   ],
+   "answer": 3,
+   "explanation": "There are two, as far apart as practicable.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-262",
+   "q": "What color are the front hazard warning flasher lamps?",
+   "choices": [
+    "Amber",
+    "Red",
+    "White",
+    "Blue"
+   ],
+   "answer": 0,
+   "explanation": "Rear hazard flashers may be amber or red.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-263",
+   "q": "What color may rear hazard flasher lamps be?",
+   "choices": [
+    "White",
+    "Amber or red",
+    "Green",
+    "Blue"
+   ],
+   "answer": 1,
+   "explanation": "They flash together with the turn signals.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-264",
+   "q": "What height range must headlamps be mounted in?",
+   "choices": [
+    "Between 1 and 10 inches",
+    "Between 60 and 100 inches",
+    "Between 22 and 54 inches",
+    "Between 100 and 150 inches"
+   ],
+   "answer": 2,
+   "explanation": "They are placed as far apart as practicable.",
+   "source": "49 CFR §393.11, Table 1"
+  },
+  {
+   "id": "pt-265",
+   "q": "Which trailers must have a conspicuity system?",
+   "choices": [
+    "All pickups",
+    "All buses",
+    "Only tankers",
+    "Trailers 80 inches or wider with GVWR over 10,000 pounds made on or after December 1, 1993"
+   ],
+   "answer": 3,
+   "explanation": "It uses retroreflective sheeting or reflectors.",
+   "source": "49 CFR §393.11(b)"
+  },
+  {
+   "id": "pt-266",
+   "q": "Which trailers are excluded from the conspicuity requirement?",
+   "choices": [
+    "Pole trailers and trailers designed exclusively for living or office use",
+    "All box trailers",
+    "All flatbeds",
+    "All tankers"
+   ],
+   "answer": 0,
+   "explanation": "These types are exempt.",
+   "source": "49 CFR §393.11(b)"
+  },
+  {
+   "id": "pt-267",
+   "q": "Can lamps and reflectors be combined on a CMV?",
+   "choices": [
+    "Never",
+    "Yes, as permitted by §393.22",
+    "Always",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "Combination rules limit certain pairs.",
+   "source": "49 CFR §393.11, Table 1 note"
+  },
+  {
+   "id": "pt-268",
+   "q": "When must a CMV not be driven because of lamps or reflectors?",
+   "choices": [
+    "When they are new",
+    "When they are clean",
+    "When they are obscured by the tailboard, load, cover or dirt",
+    "When they are bright"
+   ],
+   "answer": 2,
+   "explanation": "Lamps and reflective devices required by part 393 must be visible.",
+   "source": "49 CFR §392.33(a)"
+  },
+  {
+   "id": "pt-269",
+   "q": "May the conspicuity treatment on a trailer's front end protection device be obscured by the load?",
+   "choices": [
+    "No",
+    "Only at night",
+    "Only on tankers",
+    "Yes, that is the stated exception"
+   ],
+   "answer": 3,
+   "explanation": "All other required lamps and reflectors must stay visible.",
+   "source": "49 CFR §392.33(b)"
   }
  ]
 }

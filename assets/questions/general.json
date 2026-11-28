@@ -5525,6 +5525,357 @@
    "answer": 1,
    "explanation": "Driving is barred until it is reinstated.",
    "source": "49 CFR §382.503(b)"
+  },
+  {
+   "id": "gk-707",
+   "q": "When a CMV stops on the road or shoulder for a reason other than a necessary traffic stop, what must the driver do first?",
+   "choices": [
+    "Immediately turn on the hazard warning flashers",
+    "Place a flare",
+    "Call the carrier",
+    "Open the hood"
+   ],
+   "answer": 0,
+   "explanation": "Flashers stay on until warning devices are placed.",
+   "source": "49 CFR §392.22(a)"
+  },
+  {
+   "id": "gk-708",
+   "q": "Within how many minutes must warning devices be placed after a CMV stops on the highway?",
+   "choices": [
+    "1 minute",
+    "10 minutes",
+    "30 minutes",
+    "1 hour"
+   ],
+   "answer": 1,
+   "explanation": "It must be done as soon as possible within that time.",
+   "source": "49 CFR §392.22(b)(1)"
+  },
+  {
+   "id": "gk-709",
+   "q": "Where is the first warning device placed on a two-lane road?",
+   "choices": [
+    "100 feet behind",
+    "At the vehicle's front bumper",
+    "On the traffic side, about 10 feet from the vehicle toward approaching traffic",
+    "On the roof"
+   ],
+   "answer": 2,
+   "explanation": "That is 4 paces from the stopped CMV.",
+   "source": "49 CFR §392.22(b)(1)(i)"
+  },
+  {
+   "id": "gk-710",
+   "q": "How far from the stopped CMV are the second and third warning devices placed on a two-lane road?",
+   "choices": [
+    "About 10 feet",
+    "About 500 feet",
+    "About 1,000 feet",
+    "About 100 feet, one ahead and one behind"
+   ],
+   "answer": 3,
+   "explanation": "They go in the center of the occupied lane or shoulder.",
+   "source": "49 CFR §392.22(b)(1)(ii)-(iii)"
+  },
+  {
+   "id": "gk-711",
+   "q": "On a divided or one-way highway, where are the warning devices placed?",
+   "choices": [
+    "At 10 feet, 100 feet and 200 feet toward approaching traffic",
+    "At 10 feet only",
+    "At 500 feet only",
+    "On the roof"
+   ],
+   "answer": 0,
+   "explanation": "They are placed in the direction of approaching traffic.",
+   "source": "49 CFR §392.22(b)(2)(v)"
+  },
+  {
+   "id": "gk-712",
+   "q": "When stopped within 500 feet of a curve or hill crest, where is the warning device placed in that direction?",
+   "choices": [
+    "At 10 feet",
+    "100 to 500 feet from the vehicle",
+    "At the bumper",
+    "50 feet only"
+   ],
+   "answer": 1,
+   "explanation": "It warns drivers who cannot see the vehicle.",
+   "source": "49 CFR §392.22(b)(2)(iv)"
+  },
+  {
+   "id": "gk-713",
+   "q": "A CMV is leaking flammable liquid. What may NOT be used as a warning signal?",
+   "choices": [
+    "Reflective triangles",
+    "Flashers",
+    "A signal that produces a flame near the liquid or gas",
+    "Cones"
+   ],
+   "answer": 2,
+   "explanation": "Flame signals must be kept far enough away to prevent ignition.",
+   "source": "49 CFR §392.22(b)(2)(vi)"
+  },
+  {
+   "id": "gk-714",
+   "q": "With only fusees, how many lighted fusees must be placed at the required locations?",
+   "choices": [
+    "None",
+    "One in total",
+    "Two in total",
+    "At least one at each prescribed location for as long as stopped"
+   ],
+   "answer": 3,
+   "explanation": "They must remain lit as long as the vehicle is stopped.",
+   "source": "49 CFR §392.22(b)(2)(i)"
+  },
+  {
+   "id": "gk-715",
+   "q": "Are warning devices required for a stopped CMV in a business or residential district?",
+   "choices": [
+    "Not unless lighting is needed and street lights are insufficient to show the vehicle",
+    "Always required",
+    "Never required",
+    "Only for hazmat"
+   ],
+   "answer": 0,
+   "explanation": "The exception depends on visibility at 500 feet.",
+   "source": "49 CFR §392.22(b)(2)(iii)"
+  },
+  {
+   "id": "gk-716",
+   "q": "At what distance from the track must a bus stop at a railroad crossing, where a stop is required?",
+   "choices": [
+    "Within 5 feet",
+    "Within 50 feet but not closer than 15 feet",
+    "Within 100 feet",
+    "Right on the tracks"
+   ],
+   "answer": 1,
+   "explanation": "The driver must listen and look in both directions.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "gk-717",
+   "q": "Which vehicle must stop at every railroad grade crossing under the stopping rule?",
+   "choices": [
+    "Every pickup",
+    "Every empty box truck",
+    "Every bus carrying passengers",
+    "Every car"
+   ],
+   "answer": 2,
+   "explanation": "Certain placarded hazmat vehicles must stop too.",
+   "source": "49 CFR §392.10(a)(1)"
+  },
+  {
+   "id": "gk-718",
+   "q": "Which cargo makes a CMV stop at every railroad grade crossing?",
+   "choices": [
+    "Boxes of clothes",
+    "Empty pallets",
+    "Grain",
+    "Placarded Division 1.1 explosives"
+   ],
+   "answer": 3,
+   "explanation": "Chlorine and Class 3 flammable liquid are also on the list.",
+   "source": "49 CFR §392.10(a)(3)(i)"
+  },
+  {
+   "id": "gk-719",
+   "q": "When hazardous visibility or traction conditions exist, what must a driver do?",
+   "choices": [
+    "Use extreme caution and reduce speed",
+    "Keep speed",
+    "Speed up",
+    "Use cruise control"
+   ],
+   "answer": 0,
+   "explanation": "Snow, ice, fog, rain, dust and smoke are examples.",
+   "source": "49 CFR §392.14"
+  },
+  {
+   "id": "gk-720",
+   "q": "If conditions become sufficiently dangerous, what must the CMV operation do?",
+   "choices": [
+    "Continue",
+    "Be discontinued until the vehicle can be safely operated",
+    "Speed up",
+    "Switch drivers"
+   ],
+   "answer": 1,
+   "explanation": "The vehicle must be stopped at a safe place.",
+   "source": "49 CFR §392.14"
+  },
+  {
+   "id": "gk-721",
+   "q": "Must a driver wear the seat belt if the driver's seat has one?",
+   "choices": [
+    "Only on highways",
+    "Only in winter",
+    "Yes, properly restrained",
+    "No"
+   ],
+   "answer": 2,
+   "explanation": "The motor carrier may not require or permit driving without it.",
+   "source": "49 CFR §392.16(a)"
+  },
+  {
+   "id": "gk-722",
+   "q": "In a property-carrying CMV with seat belts for passengers, what must the driver ensure?",
+   "choices": [
+    "Nothing",
+    "Only front passengers belted",
+    "Passengers are seated",
+    "All other occupants are properly restrained"
+   ],
+   "answer": 3,
+   "explanation": "This applies when belts are installed at those seats.",
+   "source": "49 CFR §392.16(b)"
+  },
+  {
+   "id": "gk-723",
+   "q": "What does the rule on schedules and speed limits require of a motor carrier?",
+   "choices": [
+    "Not to schedule runs needing speeds above the limits",
+    "Schedule any run",
+    "Ignore speed limits",
+    "Pay fines only"
+   ],
+   "answer": 0,
+   "explanation": "Schedules must not need speeds above the limits of jurisdictions on the route.",
+   "source": "49 CFR §392.6"
+  },
+  {
+   "id": "gk-724",
+   "q": "If federal rules set a higher standard of care than local law, which applies?",
+   "choices": [
+    "The local rule",
+    "The federal rule",
+    "Neither",
+    "The lower standard"
+   ],
+   "answer": 1,
+   "explanation": "CMVs must follow the laws of the jurisdiction in which they operate.",
+   "source": "49 CFR §392.2"
+  },
+  {
+   "id": "gk-725",
+   "q": "May a driver fuel a CMV with the engine running?",
+   "choices": [
+    "Yes, always",
+    "Yes, in winter",
+    "Not unless it is necessary to run the engine to fuel",
+    "Yes, if on a slope"
+   ],
+   "answer": 2,
+   "explanation": "Smoking or open flame near the vehicle is also prohibited.",
+   "source": "49 CFR §392.50(a)"
+  },
+  {
+   "id": "gk-726",
+   "q": "During fueling, what must the nozzle do?",
+   "choices": [
+    "Be held in the air",
+    "Be left on the ground",
+    "Be hung on the mirror",
+    "Stay continuously in contact with the fuel tank intake pipe"
+   ],
+   "answer": 3,
+   "explanation": "This reduces static spark risk.",
+   "source": "49 CFR §392.50(c)"
+  },
+  {
+   "id": "gk-727",
+   "q": "What must a driver do about other people during fueling?",
+   "choices": [
+    "Prevent, as far as practicable, activities likely to cause fire or explosion",
+    "Ignore them",
+    "Invite them to help",
+    "Let them smoke"
+   ],
+   "answer": 0,
+   "explanation": "Fueling is a fire-risk operation.",
+   "source": "49 CFR §392.50(d)"
+  },
+  {
+   "id": "gk-728",
+   "q": "May a driver attach a lighted fusee to any part of a CMV?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only at night",
+    "Only on trailers"
+   ],
+   "answer": 0,
+   "explanation": "It is prohibited for the driver or anyone else.",
+   "source": "49 CFR §392.24"
+  },
+  {
+   "id": "gk-729",
+   "q": "Which vehicles must not use flame-producing emergency signals?",
+   "choices": [
+    "Every vehicle",
+    "Division 1.1 to 1.3 explosives carriers and Class 3 or Division 2.1 cargo tanks, loaded or empty",
+    "Only buses",
+    "Only pickups"
+   ],
+   "answer": 1,
+   "explanation": "Use reflective triangles instead.",
+   "source": "49 CFR §392.25"
+  },
+  {
+   "id": "gk-730",
+   "q": "May a driver use an open flame heater while the CMV is moving, if used for loading or unloading?",
+   "choices": [
+    "Yes",
+    "Yes, at low speed",
+    "No",
+    "Yes, at night"
+   ],
+   "answer": 2,
+   "explanation": "Such a heater may not be in operation while moving.",
+   "source": "49 CFR §392.67"
+  },
+  {
+   "id": "gk-732",
+   "q": "Who may ride in a CMV other than a bus without being a regular driver?",
+   "choices": [
+    "Anyone",
+    "Friends",
+    "Hitchhikers",
+    "Only authorized persons, such as employees assigned, people aided in an emergency or livestock attendants"
+   ],
+   "answer": 3,
+   "explanation": "The motor carrier must authorize others in writing.",
+   "source": "49 CFR §392.60(a)"
+  },
+  {
+   "id": "gk-733",
+   "q": "Is there an exception to the unauthorized passengers rule for farmers?",
+   "choices": [
+    "Yes, for farmers hauling their own farm products or supplies",
+    "No",
+    "Only for ranchers",
+    "Only for trucks"
+   ],
+   "answer": 0,
+   "explanation": "It applies to vehicles the farmer controls and operates.",
+   "source": "49 CFR §392.60(b)"
+  },
+  {
+   "id": "gk-734",
+   "q": "May a person ride inside a closed CMV body with no inside exit?",
+   "choices": [
+    "Yes",
+    "Yes, if short",
+    "No",
+    "Yes, if told"
+   ],
+   "answer": 2,
+   "explanation": "There must be an inside means of exit that works readily.",
+   "source": "49 CFR §392.64"
   }
  ]
 }

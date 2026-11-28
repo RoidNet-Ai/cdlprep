@@ -1989,6 +1989,318 @@
    "answer": 0,
    "explanation": "Sections 397.3 and 397.9 are excluded.",
    "source": "49 CFR §177.804(a)"
+  },
+  {
+   "id": "hz-332",
+   "q": "What must hazmat drivers be trained in, besides parts 390 through 397?",
+   "choices": [
+    "Pre-trip inspection, vehicle controls, emergency equipment and operation",
+    "Only paperwork",
+    "Only sales",
+    "Only cleaning"
+   ],
+   "answer": 0,
+   "explanation": "Training also covers tunnels, bridges and railroad crossings.",
+   "source": "49 CFR §177.816(a)"
+  },
+  {
+   "id": "hz-333",
+   "q": "Which topics must hazmat driver training include about loading?",
+   "choices": [
+    "Only color of boxes",
+    "Compatibility and segregation, package handling and load securement",
+    "Only price",
+    "Only weather"
+   ],
+   "answer": 1,
+   "explanation": "These apply to mixed loads in particular.",
+   "source": "49 CFR §177.816(a)(6)"
+  },
+  {
+   "id": "hz-334",
+   "q": "May a carrier move a hazmat vehicle that is not placarded?",
+   "choices": [
+    "Yes, always",
+    "Only in an emergency, escorted by authorities, with DOT permission or to protect life or property",
+    "Yes, at night",
+    "Yes, on short trips"
+   ],
+   "answer": 1,
+   "explanation": "The normal rule requires marking and placarding per part 172.",
+   "source": "49 CFR §177.823(a)"
+  },
+  {
+   "id": "hz-335",
+   "q": "How must a driver keep the hazmat shipping paper when not at the vehicle controls?",
+   "choices": [
+    "In the glove box",
+    "In the trunk",
+    "In a holder on the driver's door or on the driver's seat",
+    "At the office"
+   ],
+   "answer": 2,
+   "explanation": "This keeps it readily available in an emergency.",
+   "source": "49 CFR §177.817(e)(2)(ii)"
+  },
+  {
+   "id": "hz-336",
+   "q": "How must the driver keep the shipping paper while at the controls?",
+   "choices": [
+    "Under the seat",
+    "In a bag in the back",
+    "At the dock",
+    "Within immediate reach while belted, and visible or in the door holder"
+   ],
+   "answer": 3,
+   "explanation": "The driver must be able to reach it without unbuckling.",
+   "source": "49 CFR §177.817(e)(2)(i)"
+  },
+  {
+   "id": "hz-337",
+   "q": "How must a hazmat shipping paper be distinguished from other papers?",
+   "choices": [
+    "Tabbed or placed first",
+    "Hidden at the bottom",
+    "Printed in red",
+    "Folded"
+   ],
+   "answer": 0,
+   "explanation": "Authorities must be able to recognize it readily.",
+   "source": "49 CFR §177.817(e)(1)"
+  },
+  {
+   "id": "hz-338",
+   "q": "What must a carrier see on a shipping paper before accepting a hazardous material initially?",
+   "choices": [
+    "A lunch receipt",
+    "The shipper's certification",
+    "A phone number",
+    "A toll slip"
+   ],
+   "answer": 1,
+   "explanation": "The certification meets the §172.204 rules.",
+   "source": "49 CFR §177.817(b)"
+  },
+  {
+   "id": "hz-339",
+   "q": "Who must retain a copy of the received hazmat shipping paper?",
+   "choices": [
+    "No one",
+    "The shipper only",
+    "Each person receiving it, accessible through the principal place of business",
+    "The driver only"
+   ],
+   "answer": 2,
+   "explanation": "It must be available to officials on request.",
+   "source": "49 CFR §177.817(f)"
+  },
+  {
+   "id": "hz-340",
+   "q": "What must a motor carrier mark on the shipping paper when giving a vehicle or container to a rail carrier?",
+   "choices": [
+    "Nothing",
+    "Only the price",
+    "Only the weight",
+    "A description of the container or vehicle and the kind of placard"
+   ],
+   "answer": 3,
+   "explanation": "This applies to interlining with rail.",
+   "source": "49 CFR §177.817(c)"
+  },
+  {
+   "id": "hz-341",
+   "q": "When a hazmat vehicle is stopped on the highway, what must the driver do?",
+   "choices": [
+    "Guard the vehicle and load or take steps to protect them",
+    "Leave it unattended",
+    "Leave the engine running",
+    "Go to sleep"
+   ],
+   "answer": 0,
+   "explanation": "Special care is needed whenever a hazmat vehicle is stopped for a reason other than traffic.",
+   "source": "49 CFR §177.854(a)"
+  },
+  {
+   "id": "hz-342",
+   "q": "What may be used as warning devices for a stopped cargo tank carrying flammable liquid or gas?",
+   "choices": [
+    "Lit fusees",
+    "Reflective triangles or other non-flame devices, per the rule",
+    "Candles",
+    "Matches"
+   ],
+   "answer": 1,
+   "explanation": "Cargo tanks carrying flammable liquid or gas, loaded or empty, follow §392.25.",
+   "source": "49 CFR §177.854(f)(2)"
+  },
+  {
+   "id": "hz-343",
+   "q": "What must happen to a leaking package found in transit?",
+   "choices": [
+    "Ignore it",
+    "Keep driving without checking",
+    "Dispose of it by the safest practical means",
+    "Open it"
+   ],
+   "answer": 2,
+   "explanation": "It may be repaired, overpacked or stored per the rule.",
+   "source": "49 CFR §177.854(b)"
+  },
+  {
+   "id": "hz-344",
+   "q": "When may heat, flame or spark devices be used to repair cargo or fuel containment on a placarded vehicle?",
+   "choices": [
+    "Always",
+    "At night",
+    "On the highway",
+    "Not allowed generally, with limited exceptions"
+   ],
+   "answer": 3,
+   "explanation": "Combustible-only placarded vehicles are excepted.",
+   "source": "49 CFR §177.854(g)(1)"
+  },
+  {
+   "id": "hz-345",
+   "q": "What must be true of a vehicle repaired inside a building if it carries certain hazmat?",
+   "choices": [
+    "Cargo and fuel systems closed and showing no leakage, with a way to remove it in an emergency",
+    "Doors closed and locked",
+    "The load left running",
+    "Engine hot"
+   ],
+   "answer": 0,
+   "explanation": "A person able to operate the vehicle must be available.",
+   "source": "49 CFR §177.854(g)(2)"
+  },
+  {
+   "id": "hz-346",
+   "q": "May a package with a POISON label be carried in the driver's compartment or sleeper?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only small ones",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "POISON GAS and POISON INHALATION HAZARD labels are also barred there.",
+   "source": "49 CFR §177.841(e)(2)"
+  },
+  {
+   "id": "hz-347",
+   "q": "May poison-labeled packages be transported with foodstuffs or feed?",
+   "choices": [
+    "Yes, always",
+    "Yes, if sealed",
+    "Not unless overpacked in a metal drum or in separate closed unit load devices",
+    "Yes, if small"
+   ],
+   "answer": 2,
+   "explanation": "Poison materials must stay separated from edible products.",
+   "source": "49 CFR §177.841(e)(1)"
+  },
+  {
+   "id": "hz-348",
+   "q": "May Division 2.3 or 6.1 packagings be interconnected during transport?",
+   "choices": [
+    "Yes",
+    "Only for gases",
+    "Only with a permit",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "Transport is not permitted if there is any interconnection.",
+   "source": "49 CFR §177.841(c)"
+  },
+  {
+   "id": "hz-349",
+   "q": "What is the maximum total transport index of Class 7 packages in one vehicle?",
+   "choices": [
+    "50",
+    "10",
+    "100",
+    "500"
+   ],
+   "answer": 0,
+   "explanation": "It is found by adding the numbers on the labels.",
+   "source": "49 CFR §177.842(a)"
+  },
+  {
+   "id": "hz-350",
+   "q": "How is the total transport index determined?",
+   "choices": [
+    "By weight",
+    "By adding the transport index numbers on the packages and overpacks",
+    "By color",
+    "By volume"
+   ],
+   "answer": 1,
+   "explanation": "The total may not exceed 50 on a vehicle.",
+   "source": "49 CFR §177.842(a)"
+  },
+  {
+   "id": "hz-351",
+   "q": "How far apart must separate groups of Class 7 packages in a storage location be?",
+   "choices": [
+    "1 foot",
+    "3 feet",
+    "At least 20 feet, measured edge to edge",
+    "100 feet"
+   ],
+   "answer": 2,
+   "explanation": "Each group has a total transport index of no more than 50.",
+   "source": "49 CFR §177.842(b)(2)"
+  },
+  {
+   "id": "hz-352",
+   "q": "How should low specific activity Class 7 materials be loaded?",
+   "choices": [
+    "Loose",
+    "Tipped",
+    "Under tarps only",
+    "To avoid spillage and scattering of loose materials"
+   ],
+   "answer": 3,
+   "explanation": "Loading restrictions are in §173.427.",
+   "source": "49 CFR §177.842(c)"
+  },
+  {
+   "id": "hz-353",
+   "q": "Which materials may not be stored or loaded with cyanides if a mixture generates hydrogen cyanide?",
+   "choices": [
+    "Acids",
+    "Water",
+    "Oil",
+    "Sand"
+   ],
+   "answer": 0,
+   "explanation": "This protects against toxic gas formation.",
+   "source": "49 CFR §177.848(c)"
+  },
+  {
+   "id": "hz-354",
+   "q": "What does the segregation table tell a driver about loading hazmat?",
+   "choices": [
+    "The route",
+    "Which classes may or may not be loaded together",
+    "The speed",
+    "The cost"
+   ],
+   "answer": 1,
+   "explanation": "Follow it for packages that must be labeled or placarded.",
+   "source": "49 CFR §177.848(d)"
+  },
+  {
+   "id": "hz-355",
+   "q": "Which packages does the segregation rule cover?",
+   "choices": [
+    "All packages",
+    "Only empty ones",
+    "Those labeled or placarded, tank compartments and portable tanks",
+    "Only small ones"
+   ],
+   "answer": 2,
+   "explanation": "It applies to materials meeting one or more hazard classes.",
+   "source": "49 CFR §177.848(a)"
   }
  ]
 }
