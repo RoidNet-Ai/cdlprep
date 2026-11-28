@@ -572,6 +572,71 @@
    "answer": 0,
    "explanation": "The basic rule is that brakes must be adequate to stop and hold the vehicle or combination.",
    "source": "49 CFR §393.40(a)"
+  },
+  {
+   "id": "ab-201",
+   "q": "What must an air-braked vehicle have that the driver can see from the normal driving position?",
+   "choices": [
+    "A gauge showing the air pressure available for braking",
+    "A gauge showing the tire tread depth",
+    "A light showing the brake lining thickness",
+    "A meter showing the compressor oil level"
+   ],
+   "answer": 0,
+   "explanation": "The gauge reads in kPa or psi. A warning signal is also required.",
+   "source": "49 CFR §393.51(c)(1)"
+  },
+  {
+   "id": "ab-202",
+   "q": "On a vacuum-braked vehicle, the continuous warning must come on when vacuum in the supply reservoir drops below what?",
+   "choices": [
+    "508 mm (20 inches) of mercury",
+    "203 mm (8 inches) of mercury",
+    "25 mm (1 inch) of mercury",
+    "The same as 55 psi of air"
+   ],
+   "answer": 1,
+   "explanation": "Vacuum brakes also need a gauge visible from the driving position.",
+   "source": "49 CFR §393.51(d)(2)"
+  },
+  {
+   "id": "ab-203",
+   "q": "Truck tractors manufactured on or after which date must have an antilock brake system (air brakes)?",
+   "choices": [
+    "March 1, 1975",
+    "January 1, 1990",
+    "March 1, 1997",
+    "March 1, 2005"
+   ],
+   "answer": 2,
+   "explanation": "Other air-braked CMVs made on or after March 1, 1998 also need ABS.",
+   "source": "49 CFR §393.55(c)(1)"
+  },
+  {
+   "id": "ab-204",
+   "q": "Air-braked trailers manufactured on or after March 1, 1998 must have what on the outside?",
+   "choices": [
+    "A brake wear gauge",
+    "A tire pressure display",
+    "A second air gauge",
+    "An ABS malfunction indicator lamp"
+   ],
+   "answer": 3,
+   "explanation": "The lamp shows the ABS status of the trailer.",
+   "source": "49 CFR §393.55(e)"
+  },
+  {
+   "id": "ab-205",
+   "q": "Trucks and buses with hydraulic brakes manufactured on or after March 1, 1999 must be equipped with what?",
+   "choices": [
+    "An antilock brake system",
+    "A dual air brake system",
+    "A spring brake chamber",
+    "A slack adjuster"
+   ],
+   "answer": 0,
+   "explanation": "They must also have an ABS malfunction indicator.",
+   "source": "49 CFR §393.55(a)"
   }
  ]
 }

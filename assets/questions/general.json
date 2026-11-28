@@ -2184,6 +2184,123 @@
    "answer": 0,
    "explanation": "Schedule I substances stay banned even with a medical note.",
    "source": "49 CFR §392.4(c)"
+  },
+  {
+   "id": "gk-420",
+   "q": "A power unit not carrying placarded hazmat must have a fire extinguisher rated at least what?",
+   "choices": [
+    "10 B:C",
+    "5 B:C, or two extinguishers rated 4 B:C each",
+    "2 B:C, or one rated 1 B:C",
+    "20 B:C"
+   ],
+   "answer": 1,
+   "explanation": "Each extinguisher must show its UL rating from the manufacturer.",
+   "source": "49 CFR §393.95(a)(1)(ii)"
+  },
+  {
+   "id": "gk-421",
+   "q": "A power unit hauling hazmat that requires placarding must have a fire extinguisher rated at least what?",
+   "choices": [
+    "5 B:C",
+    "4 B:C",
+    "10 B:C",
+    "2 B:C"
+   ],
+   "answer": 2,
+   "explanation": "Placarded loads need a higher-rated extinguisher than other loads.",
+   "source": "49 CFR §393.95(a)(1)(i)"
+  },
+  {
+   "id": "gk-422",
+   "q": "How must a fire extinguisher on a power unit be mounted and located?",
+   "choices": [
+    "Loose in the cab for fast use",
+    "Inside a locked compartment",
+    "In the cargo area behind the load",
+    "Readily accessible and securely mounted so it cannot slide or roll"
+   ],
+   "answer": 3,
+   "explanation": "It must also let you see whether it is fully charged.",
+   "source": "49 CFR §393.95(a)(4)"
+  },
+  {
+   "id": "gk-423",
+   "q": "If a vehicle uses fusees instead of triangles, what is the minimum it must carry?",
+   "choices": [
+    "6 fusees",
+    "2 fusees",
+    "3 fusees",
+    "12 fusees"
+   ],
+   "answer": 0,
+   "explanation": "Carry as many extra as needed to meet the §392.22 placement rules.",
+   "source": "49 CFR §393.95(f)(2)"
+  },
+  {
+   "id": "gk-424",
+   "q": "How long must each required fusee be able to burn?",
+   "choices": [
+    "5 minutes",
+    "30 minutes",
+    "10 minutes",
+    "2 hours"
+   ],
+   "answer": 1,
+   "explanation": "Fusees must meet UL standard 912.",
+   "source": "49 CFR §393.95(j)"
+  },
+  {
+   "id": "gk-425",
+   "q": "Which load may NOT be hauled with fusees or other flame-producing warning devices on board?",
+   "choices": [
+    "Sealed bags of grain",
+    "Palletized empty boxes",
+    "Division 1.1, 1.2 or 1.3 explosives",
+    "Passengers on a bus"
+   ],
+   "answer": 2,
+   "explanation": "Cargo tanks for flammable gas or flammable liquid also may not carry them.",
+   "source": "49 CFR §393.95(g)"
+  },
+  {
+   "id": "gk-426",
+   "q": "Required red flags used as warning devices must be at least what size?",
+   "choices": [
+    "4 inches square",
+    "6 inches square",
+    "36 inches square",
+    "12 inches square"
+   ],
+   "answer": 3,
+   "explanation": "They must be on standards that keep them upright.",
+   "source": "49 CFR §393.95(k)"
+  },
+  {
+   "id": "gk-427",
+   "q": "Before driving, the driver must be satisfied that the emergency equipment is what?",
+   "choices": [
+    "In place and ready for use",
+    "Brand new and unused",
+    "Locked in the cargo area",
+    "Listed on the shipping paper"
+   ],
+   "answer": 0,
+   "explanation": "The driver must also use it when and as needed.",
+   "source": "49 CFR §392.8"
+  },
+  {
+   "id": "gk-428",
+   "q": "A truck built so the driver can see the rear in an interior mirror needs how many outside mirrors?",
+   "choices": [
+    "None",
+    "One, on the driver's side",
+    "Two, one on each side",
+    "Three, one on the roof"
+   ],
+   "answer": 1,
+   "explanation": "Without that rear view, buses and trucks need two outside mirrors.",
+   "source": "49 CFR §393.80(b)(2)"
   }
  ]
 }
