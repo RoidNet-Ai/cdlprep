@@ -1963,6 +1963,227 @@
    "answer": 0,
    "explanation": "The vehicle is marked with an Out-of-Service Vehicle sticker.",
    "source": "49 CFR §396.9(c)(1)"
+  },
+  {
+   "id": "gk-401",
+   "q": "How long is a driver placed out of service for violating the alcohol prohibition in §392.5?",
+   "choices": [
+    "24 hours",
+    "8 hours",
+    "72 hours",
+    "Until the next random test"
+   ],
+   "answer": 0,
+   "explanation": "The 24-hour period starts when the out-of-service order is issued.",
+   "source": "49 CFR §392.5(c)"
+  },
+  {
+   "id": "gk-402",
+   "q": "Within how many hours before going on duty may a driver NOT use alcohol?",
+   "choices": [
+    "2 hours",
+    "4 hours",
+    "8 hours",
+    "12 hours"
+   ],
+   "answer": 1,
+   "explanation": "No alcohol use within 4 hours before going on duty or operating a CMV.",
+   "source": "49 CFR §392.5(a)(1)"
+  },
+  {
+   "id": "gk-403",
+   "q": "After a driver gets a 24-hour out-of-service order under the alcohol rule, the driver must report it to the employer within:",
+   "choices": [
+    "7 days",
+    "30 days",
+    "24 hours",
+    "The next paycheck"
+   ],
+   "answer": 2,
+   "explanation": "The report to the State official is separate, due within 30 days.",
+   "source": "49 CFR §392.5(d)(1)"
+  },
+  {
+   "id": "gk-404",
+   "q": "May a driver possess wine, beer or liquor while on duty if it is manifested and transported as part of a shipment?",
+   "choices": [
+    "No, never under any condition",
+    "Only if the bottles are sealed and in the sleeper",
+    "Only if the driver is not the one who loaded it",
+    "Yes, that possession is excepted"
+   ],
+   "answer": 3,
+   "explanation": "Possession of manifested shipment alcohol is excepted. Drinking it is not.",
+   "source": "49 CFR §392.5(a)(3)(i)"
+  },
+  {
+   "id": "gk-405",
+   "q": "When must a driver first inspect the cargo and securement devices after starting a trip?",
+   "choices": [
+    "Within the first 50 miles",
+    "Within the first 5 miles",
+    "Only at the first fuel stop",
+    "After the first 500 miles"
+   ],
+   "answer": 0,
+   "explanation": "Make any needed adjustments, including adding more securement devices.",
+   "source": "49 CFR §392.9(b)(2)"
+  },
+  {
+   "id": "gk-406",
+   "q": "After the first cargo check, the driver must re-examine the load whenever the duty status changes, or after how much driving, whichever comes first?",
+   "choices": [
+    "1 hour or 25 miles",
+    "3 hours or 150 miles",
+    "6 hours or 300 miles",
+    "8 hours or 400 miles"
+   ],
+   "answer": 1,
+   "explanation": "Re-examine and adjust the cargo and securement devices at each of these points.",
+   "source": "49 CFR §392.9(b)(3)"
+  },
+  {
+   "id": "gk-407",
+   "q": "Which drivers are not required to make the 50-mile and re-examination cargo checks?",
+   "choices": [
+    "Drivers who have driven less than 8 hours",
+    "Drivers of vehicles with only one tiedown",
+    "Drivers of sealed vehicles ordered not to open them",
+    "Drivers hauling cargo under 10,000 pounds"
+   ],
+   "answer": 2,
+   "explanation": "The exemption also covers loads loaded so inspection is impracticable.",
+   "source": "49 CFR §392.9(b)(4)"
+  },
+  {
+   "id": "gk-408",
+   "q": "Cargo or objects in the cab must NOT do which of these?",
+   "choices": [
+    "Weigh more than the driver",
+    "Be stacked in the sleeper berth",
+    "Be covered by a tarp",
+    "Block the driver's view or limit arm and leg movement"
+   ],
+   "answer": 3,
+   "explanation": "Cargo must also not block access to emergency equipment or exits.",
+   "source": "49 CFR §392.9(a)(3)"
+  },
+  {
+   "id": "gk-409",
+   "q": "May a driver drive onto a highway-rail crossing without space to clear the tracks?",
+   "choices": [
+    "No, the driver needs room to drive completely through without stopping",
+    "Yes, if the crossing gates are up",
+    "Yes, if traffic ahead is moving slowly",
+    "Yes, if the driver has the right of way"
+   ],
+   "answer": 0,
+   "explanation": "Do not enter unless there is space on the far side for the whole vehicle.",
+   "source": "49 CFR §392.12"
+  },
+  {
+   "id": "gk-410",
+   "q": "What is the maximum aggregate gross weight of materials of trade on a vehicle?",
+   "choices": [
+    "50 kg (110 pounds)",
+    "200 kg (440 pounds)",
+    "1,000 kg (2,200 pounds)",
+    "No limit"
+   ],
+   "answer": 1,
+   "explanation": "Small amounts of fuel for the vehicle may count as materials of trade.",
+   "source": "49 CFR §392.51(a)"
+  },
+  {
+   "id": "gk-411",
+   "q": "What is the package size limit for diesel fuel carried as materials of trade?",
+   "choices": [
+    "30 L (8 gallons)",
+    "100 L (26 gallons)",
+    "450 L (119 gallons)",
+    "1,000 L (264 gallons)"
+   ],
+   "answer": 2,
+   "explanation": "Gasoline and other Packing Group II or III material are limited to 30 L (8 gallons).",
+   "source": "49 CFR §392.51(d)"
+  },
+  {
+   "id": "gk-412",
+   "q": "A flammable gas cylinder (Division 2.1) carried as materials of trade is limited to what gross weight?",
+   "choices": [
+    "10 kg (22 pounds)",
+    "450 kg (992 pounds)",
+    "There is no limit",
+    "100 kg (220 pounds)"
+   ],
+   "answer": 3,
+   "explanation": "Propane and butane are examples of Division 2.1 flammable gas.",
+   "source": "49 CFR §392.51(e)"
+  },
+  {
+   "id": "gk-413",
+   "q": "May a driver text when the CMV is stopped in traffic with the motor running?",
+   "choices": [
+    "No, that still counts as driving",
+    "Yes, if the vehicle is in park",
+    "Yes, if the light is red",
+    "Yes, if the engine idles for under a minute"
+   ],
+   "answer": 0,
+   "explanation": "Driving includes momentary stops for traffic or a traffic control device.",
+   "source": "49 CFR §392.80(c)"
+  },
+  {
+   "id": "gk-414",
+   "q": "Which situation is NOT driving under the hand-held phone rule?",
+   "choices": [
+    "The vehicle is stopped at a red light",
+    "The vehicle was moved off the highway and halted where it can safely remain",
+    "The vehicle is in a traffic jam",
+    "The driver is pausing at a stop sign"
+   ],
+   "answer": 1,
+   "explanation": "Stopping in traffic is still driving, so the phone ban applies there.",
+   "source": "49 CFR §392.82(b)"
+  },
+  {
+   "id": "gk-415",
+   "q": "May a motor carrier allow or require its drivers to use a hand-held phone while driving?",
+   "choices": [
+    "Yes, if the carrier pays for the phone",
+    "Yes, for dispatch calls only",
+    "No, carriers are barred from allowing or requiring it",
+    "Yes, on rural roads"
+   ],
+   "answer": 2,
+   "explanation": "The rule binds both the driver and the carrier.",
+   "source": "49 CFR §392.82(a)(2)"
+  },
+  {
+   "id": "gk-416",
+   "q": "May a carrier permit a driver to drive when too fatigued or ill to drive safely?",
+   "choices": [
+    "Yes, if the driver says they can do one more trip",
+    "Yes, if a coffee break was taken",
+    "Yes, if the load is perishable",
+    "No, unless it is a grave emergency with no safer option"
+   ],
+   "answer": 3,
+   "explanation": "Only a grave emergency with no safer option allows driving to continue to safety.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-417",
+   "q": "Which drug may a driver use on duty if a licensed practitioner advised it will not affect safe driving?",
+   "choices": [
+    "A narcotic or amphetamine prescribed to that driver",
+    "A Schedule I substance",
+    "Any drug a friend recommends",
+    "Any drug the driver buys online"
+   ],
+   "answer": 0,
+   "explanation": "Schedule I substances stay banned even with a medical note.",
+   "source": "49 CFR §392.4(c)"
   }
  ]
 }
