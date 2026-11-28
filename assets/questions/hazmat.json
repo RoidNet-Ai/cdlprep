@@ -923,6 +923,175 @@
    "answer": 3,
    "explanation": "Safety training sits alongside general awareness, function-specific and security awareness training.",
    "source": "49 CFR §172.704(a)(3)"
+  },
+  {
+   "id": "hz-250",
+   "q": "A vehicle carries a poison with a \"Poison Inhalation Hazard\" description. Which placard must it show?",
+   "choices": [
+    "POISON INHALATION HAZARD or POISON GAS",
+    "FLAMMABLE",
+    "CORROSIVE only",
+    "No placard"
+   ],
+   "answer": 0,
+   "explanation": "This is a subsidiary hazard placard requirement.",
+   "source": "49 CFR §172.505(a)"
+  },
+  {
+   "id": "hz-251",
+   "q": "Which subsidiary placard is required for a material that is dangerous when wet?",
+   "choices": [
+    "OXIDIZER",
+    "DANGEROUS WHEN WET, on each side and each end",
+    "FLAMMABLE GAS",
+    "SPONTANEOUSLY COMBUSTIBLE"
+   ],
+   "answer": 1,
+   "explanation": "This applies to materials with that subsidiary hazard as defined in §173.124.",
+   "source": "49 CFR §172.505(c)"
+  },
+  {
+   "id": "hz-252",
+   "q": "A highway route controlled quantity of Class 7 material needs a RADIOACTIVE placard on what background?",
+   "choices": [
+    "A round background",
+    "A striped background",
+    "A square background",
+    "No background"
+   ],
+   "answer": 2,
+   "explanation": "This is the placard on a square background described in §172.527.",
+   "source": "49 CFR §172.507(a)"
+  },
+  {
+   "id": "hz-253",
+   "q": "Placards on a motor vehicle must be clearly visible from which direction?",
+   "choices": [
+    "Only from the front",
+    "Only from above",
+    "Only from the driver's seat",
+    "The direction each faces, except toward a coupled vehicle"
+   ],
+   "answer": 3,
+   "explanation": "The front placard may be on the tractor instead of the cargo body.",
+   "source": "49 CFR §172.516(a)"
+  },
+  {
+   "id": "hz-254",
+   "q": "The front placard of a vehicle may be placed where when a truck-tractor pulls the cargo body?",
+   "choices": [
+    "On the front of the tractor instead of, or in addition to, the cargo body",
+    "Only on the trailer's rear",
+    "Only on the roof",
+    "On the fuel tank"
+   ],
+   "answer": 0,
+   "explanation": "Other placards go on the sides and rear as required.",
+   "source": "49 CFR §172.516(b)"
+  },
+  {
+   "id": "hz-255",
+   "q": "How far must a placard be from a marking that could reduce its effectiveness, such as advertising?",
+   "choices": [
+    "At least 1 inch",
+    "At least 3 inches (76 mm)",
+    "At least 3 feet",
+    "No distance is required"
+   ],
+   "answer": 1,
+   "explanation": "Placards must also stay clear of ladders, pipes, doors and tarps.",
+   "source": "49 CFR §172.516(c)(4)"
+  },
+  {
+   "id": "hz-256",
+   "q": "How must the words or ID number on a placard be displayed?",
+   "choices": [
+    "Vertically, top to bottom",
+    "Diagonally",
+    "Horizontally, reading left to right",
+    "Upside down"
+   ],
+   "answer": 2,
+   "explanation": "The carrier must keep placards legible and visible, not hidden by dirt.",
+   "source": "49 CFR §172.516(c)(5)"
+  },
+  {
+   "id": "hz-257",
+   "q": "A placard on a vehicle must be on a background that does what?",
+   "choices": [
+    "Matches the placard color exactly",
+    "Is painted black",
+    "Is covered with glitter",
+    "Contrasts in color, or the placard has a contrasting outer border"
+   ],
+   "answer": 3,
+   "explanation": "It may use a dotted or solid line outer border.",
+   "source": "49 CFR §172.516(c)(7)"
+  },
+  {
+   "id": "hz-258",
+   "q": "What is the minimum size of each diamond placard?",
+   "choices": [
+    "250 mm (9.84 inches) on each side",
+    "100 mm",
+    "50 inches",
+    "12 inches"
+   ],
+   "answer": 0,
+   "explanation": "Hazard class numerals must be at least 41 mm (1.6 inches) tall.",
+   "source": "49 CFR §172.519(c)(1)"
+  },
+  {
+   "id": "hz-259",
+   "q": "A placard must withstand open weather for how long without a substantial loss of effectiveness?",
+   "choices": [
+    "1 day",
+    "30 days",
+    "3 hours",
+    "1 year"
+   ],
+   "answer": 1,
+   "explanation": "A placard may be of plastic, metal or other suitable material.",
+   "source": "49 CFR §172.519(a)(1)"
+  },
+  {
+   "id": "hz-260",
+   "q": "A bulk packaging of 3,785 L (1,000 gallons) or more must show its ID number where?",
+   "choices": [
+    "On the roof only",
+    "On one side only",
+    "On each side and each end",
+    "Only on the rear"
+   ],
+   "answer": 2,
+   "explanation": "Smaller bulk packagings need it on two opposing sides.",
+   "source": "49 CFR §172.302(a)(1)"
+  },
+  {
+   "id": "hz-261",
+   "q": "What is the minimum height of ID number markings on cargo tanks?",
+   "choices": [
+    "5 mm",
+    "500 mm",
+    "1 inch only on tanks over 5,000 gallons",
+    "50 mm (2 inches)"
+   ],
+   "answer": 3,
+   "explanation": "The width must be at least 6.0 mm.",
+   "source": "49 CFR §172.302(b)(3)"
+  },
+  {
+   "id": "hz-262",
+   "q": "When must a bulk packaging stay marked after it is emptied?",
+   "choices": [
+    "Unless cleaned of residue and purged of vapors, or refilled so any residue is no longer hazardous",
+    "Never, markings come off when empty",
+    "Only for 24 hours",
+    "Only for rail cars"
+   ],
+   "answer": 0,
+   "explanation": "Empty tanks that held hazmat can still be dangerous.",
+   "source": "49 CFR §172.302(d)"
   }
  ]
 }
