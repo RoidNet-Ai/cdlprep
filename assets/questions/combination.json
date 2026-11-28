@@ -195,6 +195,45 @@
    "answer": 3,
    "explanation": "The hitch mounting must also have frame reinforcement or bracing.",
    "source": "49 CFR §393.70(c)(4)"
+  },
+  {
+   "id": "cv-205",
+   "q": "How many saddle-mounts may be used in a driveaway-towaway combination?",
+   "choices": [
+    "One only",
+    "Five",
+    "No limit",
+    "No more than three"
+   ],
+   "answer": 3,
+   "explanation": "Only one tow-bar or ball-and-socket coupling may be used.",
+   "source": "49 CFR §393.71(a)(1)"
+  },
+  {
+   "id": "cv-206",
+   "q": "What weight of vehicle may NOT be towed with a bumper tow-bar?",
+   "choices": [
+    "More than 5,000 pounds",
+    "More than 500 pounds",
+    "More than 1,000 pounds",
+    "Any weight"
+   ],
+   "answer": 0,
+   "explanation": "Bumper-dependent tow-bars transmit force through the bumpers.",
+   "source": "49 CFR §393.71(d)"
+  },
+  {
+   "id": "cv-207",
+   "q": "How must a saddle-mounted vehicle be towed unless its steering is locked straight?",
+   "choices": [
+    "With the rear end mounted",
+    "With the front end mounted on the towing vehicle",
+    "On its side",
+    "Unattended"
+   ],
+   "answer": 1,
+   "explanation": "Front wheel motion must be restrained if the wheels would project beyond the vehicles.",
+   "source": "49 CFR §393.71(f)"
   }
  ]
 }

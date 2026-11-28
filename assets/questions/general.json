@@ -4810,6 +4810,240 @@
    "answer": 0,
    "explanation": "This covers exemption letters or skill performance evaluation certificates.",
    "source": "49 CFR §391.41(a)(1)(ii)"
+  },
+  {
+   "id": "gk-652",
+   "q": "After coming on duty, how many consecutive hours is the driving window for a property-carrying driver?",
+   "choices": [
+    "14 hours",
+    "10 hours",
+    "11 hours",
+    "16 hours"
+   ],
+   "answer": 0,
+   "explanation": "Driving is not allowed after the 14th consecutive hour on duty.",
+   "source": "49 CFR §395.3(a)(2)"
+  },
+  {
+   "id": "gk-653",
+   "q": "What is the maximum total driving time within the 14-hour window?",
+   "choices": [
+    "8 hours",
+    "11 hours",
+    "10 hours",
+    "14 hours"
+   ],
+   "answer": 1,
+   "explanation": "The 14-hour window does not stop for breaks.",
+   "source": "49 CFR §395.3(a)(3)(i)"
+  },
+  {
+   "id": "gk-654",
+   "q": "After how many hours of driving is a 30-minute interruption required?",
+   "choices": [
+    "4 hours",
+    "6 hours",
+    "8 hours",
+    "11 hours"
+   ],
+   "answer": 2,
+   "explanation": "Off-duty, sleeper berth or on-duty not driving time can satisfy it.",
+   "source": "49 CFR §395.3(a)(3)(ii)"
+  },
+  {
+   "id": "gk-655",
+   "q": "How long must the interruption in driving be after 8 hours of driving?",
+   "choices": [
+    "10 minutes",
+    "1 hour",
+    "2 hours",
+    "At least 30 consecutive minutes"
+   ],
+   "answer": 3,
+   "explanation": "Drivers using certain short-haul exceptions are not subject to it.",
+   "source": "49 CFR §395.3(a)(3)(ii)"
+  },
+  {
+   "id": "gk-656",
+   "q": "Which on-duty limit applies in 7 days if the carrier does not operate every day?",
+   "choices": [
+    "60 hours in 7 consecutive days",
+    "70 hours in 7 days",
+    "50 hours",
+    "80 hours"
+   ],
+   "answer": 0,
+   "explanation": "It applies to property-carrying drivers.",
+   "source": "49 CFR §395.3(b)(1)"
+  },
+  {
+   "id": "gk-657",
+   "q": "Which on-duty limit applies if the carrier operates every day of the week?",
+   "choices": [
+    "60 hours in 7 days",
+    "70 hours in 8 consecutive days",
+    "80 hours in 8 days",
+    "50 hours in 8 days"
+   ],
+   "answer": 1,
+   "explanation": "The 8-day period works with carriers operating every day.",
+   "source": "49 CFR §395.3(b)(2)"
+  },
+  {
+   "id": "gk-658",
+   "q": "How much consecutive off-duty time can end a 7- or 8-day period?",
+   "choices": [
+    "10 hours",
+    "24 hours",
+    "34 or more hours",
+    "48 hours"
+   ],
+   "answer": 2,
+   "explanation": "This is often called a restart.",
+   "source": "49 CFR §395.3(c)"
+  },
+  {
+   "id": "gk-659",
+   "q": "May a driver drive for a different motor carrier and ignore time spent with the first?",
+   "choices": [
+    "Yes",
+    "Yes, on weekends",
+    "Yes, if told",
+    "No, limits apply regardless of the number of carriers used"
+   ],
+   "answer": 3,
+   "explanation": "Total on-duty and driving time counts across carriers.",
+   "source": "49 CFR §395.3(a)"
+  },
+  {
+   "id": "gk-660",
+   "q": "Which time can satisfy the 30-minute interruption of driving?",
+   "choices": [
+    "Off-duty, sleeper berth or on-duty not driving",
+    "Driving at low speed",
+    "Only sleeper berth",
+    "Only off duty"
+   ],
+   "answer": 0,
+   "explanation": "It must be at least 30 consecutive minutes.",
+   "source": "49 CFR §395.3(a)(3)(ii)"
+  },
+  {
+   "id": "gk-661",
+   "q": "In an emergency, may a driver complete a run without violating the hours rules?",
+   "choices": [
+    "Never",
+    "Yes, if the run could reasonably have been completed absent the emergency",
+    "Always",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "The emergency exception is limited by that condition.",
+   "source": "49 CFR §395.1(b)(2)"
+  },
+  {
+   "id": "gk-662",
+   "q": "What may a driver do after encountering adverse driving conditions?",
+   "choices": [
+    "Ignore all limits",
+    "Skip the break",
+    "Extend the driving time within limits if conditions prevented safe completion",
+    "Drive 24 hours"
+   ],
+   "answer": 2,
+   "explanation": "Adverse conditions are defined in §395.2.",
+   "source": "49 CFR §395.1(b)(1)"
+  },
+  {
+   "id": "gk-663",
+   "q": "How far back must an employment application list the applicant's residences?",
+   "choices": [
+    "1 year",
+    "10 years",
+    "20 years",
+    "3 years"
+   ],
+   "answer": 3,
+   "explanation": "It also lists accidents and violations in the last 3 years.",
+   "source": "49 CFR §391.21(b)(3)"
+  },
+  {
+   "id": "gk-664",
+   "q": "How many years of accident history must a driver's employment application list?",
+   "choices": [
+    "3 years",
+    "1 year",
+    "7 years",
+    "10 years"
+   ],
+   "answer": 0,
+   "explanation": "Date, nature and any injuries or fatalities are included.",
+   "source": "49 CFR §391.21(b)(7)"
+  },
+  {
+   "id": "gk-665",
+   "q": "How far back must the application list traffic violations other than parking?",
+   "choices": [
+    "10 years",
+    "3 years",
+    "1 year",
+    "5 years"
+   ],
+   "answer": 1,
+   "explanation": "Forfeited bond or collateral counts as a violation too.",
+   "source": "49 CFR §391.21(b)(8)"
+  },
+  {
+   "id": "gk-666",
+   "q": "CDL driver applicants must list additional employers for how many years before the first 3?",
+   "choices": [
+    "3 years",
+    "1 year",
+    "7 years",
+    "10 years"
+   ],
+   "answer": 2,
+   "explanation": "This gives 10 years in total for CDL positions.",
+   "source": "49 CFR §391.21(b)(11)"
+  },
+  {
+   "id": "gk-667",
+   "q": "Within how many days of employment must the carrier request the driver's motor vehicle record?",
+   "choices": [
+    "7 days",
+    "60 days",
+    "90 days",
+    "30 days"
+   ],
+   "answer": 3,
+   "explanation": "The inquiry covers the preceding 3 years.",
+   "source": "49 CFR §391.23(a)(1)"
+  },
+  {
+   "id": "gk-668",
+   "q": "What does the carrier investigate with previous DOT-regulated employers?",
+   "choices": [
+    "The driver's safety performance history for the past 3 years",
+    "The driver's hobbies",
+    "The driver's salary only",
+    "The driver's family"
+   ],
+   "answer": 0,
+   "explanation": "Good-faith efforts must be documented if no reply is obtained.",
+   "source": "49 CFR §391.23(a)(2)"
+  },
+  {
+   "id": "gk-669",
+   "q": "What does a driver's signature on the employment application certify?",
+   "choices": [
+    "That the pay is correct",
+    "That all entries are true and complete",
+    "That the truck is clean",
+    "That the route is safe"
+   ],
+   "answer": 1,
+   "explanation": "The certification appears at the end of the form.",
+   "source": "49 CFR §391.21(b)(12)"
   }
  ]
 }

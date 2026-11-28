@@ -351,6 +351,357 @@
    "answer": 1,
    "explanation": "Air-braked CMVs need them from October 20, 1994.",
    "source": "49 CFR §393.53(a)"
+  },
+  {
+   "id": "pt-215",
+   "q": "What is the minimum tread depth on the front tires of a truck, truck tractor or bus?",
+   "choices": [
+    "4/32 inch",
+    "2/32 inch",
+    "6/32 inch",
+    "1/32 inch"
+   ],
+   "answer": 0,
+   "explanation": "It is measured in a major tread groove, not on tie bars or humps.",
+   "source": "49 CFR §393.75(b)"
+  },
+  {
+   "id": "pt-216",
+   "q": "What is the minimum tread depth on other tires of a CMV?",
+   "choices": [
+    "4/32 inch",
+    "2/32 inch",
+    "1/32 inch",
+    "6/32 inch"
+   ],
+   "answer": 1,
+   "explanation": "It is measured in a major tread groove.",
+   "source": "49 CFR §393.75(c)"
+  },
+  {
+   "id": "pt-217",
+   "q": "Which tire condition makes it illegal to drive?",
+   "choices": [
+    "A dusty sidewall",
+    "A slightly worn logo",
+    "Body ply or belt material exposed through the tread or sidewall",
+    "A clean tread"
+   ],
+   "answer": 2,
+   "explanation": "Tread or sidewall separation also bars use.",
+   "source": "49 CFR §393.75(a)(1)"
+  },
+  {
+   "id": "pt-218",
+   "q": "May a vehicle be operated on a flat tire or a tire with an audible leak?",
+   "choices": [
+    "Yes, at low speed",
+    "Yes, if the load is light",
+    "Yes, for 10 miles",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "A cut exposing ply or belt material also makes the tire unusable.",
+   "source": "49 CFR §393.75(a)(3)"
+  },
+  {
+   "id": "pt-219",
+   "q": "Which tires may NOT be used on the front wheels of a bus?",
+   "choices": [
+    "Regrooved, recapped or retreaded tires",
+    "New tires",
+    "Radial tires",
+    "Tubeless tires"
+   ],
+   "answer": 0,
+   "explanation": "This rule is for buses specifically.",
+   "source": "49 CFR §393.75(d)"
+  },
+  {
+   "id": "pt-220",
+   "q": "What regrooved tires may not be used on the front wheels of a truck or tractor?",
+   "choices": [
+    "Under 1,000 pounds",
+    "Load capacity of 4,920 pounds or more",
+    "Any size",
+    "Dual tires only"
+   ],
+   "answer": 1,
+   "explanation": "The rule limits heavy regrooved tires on front wheels.",
+   "source": "49 CFR §393.75(e)"
+  },
+  {
+   "id": "pt-221",
+   "q": "What speed limit applies to a speed-restricted tire labeled 55 mph or less?",
+   "choices": [
+    "Any speed",
+    "65 mph",
+    "It may not exceed the tire's rated limit",
+    "The posted limit"
+   ],
+   "answer": 2,
+   "explanation": "The label shows the tire's maximum speed.",
+   "source": "49 CFR §393.75(f)"
+  },
+  {
+   "id": "pt-222",
+   "q": "A tire may not carry more weight than what?",
+   "choices": [
+    "Twice its marked weight",
+    "The weight of the vehicle",
+    "Any weight",
+    "The weight marked on its sidewall"
+   ],
+   "answer": 3,
+   "explanation": "Limited exceptions exist for special permits at reduced speed.",
+   "source": "49 CFR §393.75(g)"
+  },
+  {
+   "id": "pt-223",
+   "q": "What cold inflation pressure may a tire have?",
+   "choices": [
+    "Not less than specified for the load being carried",
+    "Any pressure",
+    "Half of specified",
+    "Only maximum"
+   ],
+   "answer": 0,
+   "explanation": "Heat-increased pressure is adjusted by subtracting a buildup factor.",
+   "source": "49 CFR §393.75(i)(1)"
+  },
+  {
+   "id": "pt-224",
+   "q": "What is the minimum fire extinguisher rating for a power unit carrying placarded hazmat?",
+   "choices": [
+    "5 B:C",
+    "10 B:C",
+    "2 B:C",
+    "1 B:C"
+   ],
+   "answer": 1,
+   "explanation": "It must be marked with its UL rating.",
+   "source": "49 CFR §393.95(a)(1)(i)"
+  },
+  {
+   "id": "pt-225",
+   "q": "A power unit not carrying hazmat needs which fire extinguisher setup?",
+   "choices": [
+    "One 1 B:C",
+    "One 10 B:C only",
+    "One 5 B:C or two 4 B:C",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Each must be labeled with its UL rating.",
+   "source": "49 CFR §393.95(a)(1)(ii)"
+  },
+  {
+   "id": "pt-226",
+   "q": "How must a fire extinguisher be mounted on a CMV?",
+   "choices": [
+    "Loose in the cab",
+    "On the floor",
+    "In the trunk",
+    "Securely, so it cannot slide, roll or move vertically"
+   ],
+   "answer": 3,
+   "explanation": "It also must be readily accessible.",
+   "source": "49 CFR §393.95(a)(4)"
+  },
+  {
+   "id": "pt-227",
+   "q": "What must a fire extinguisher show at a glance?",
+   "choices": [
+    "Whether it is fully charged",
+    "Its price",
+    "Its age",
+    "Its brand"
+   ],
+   "answer": 0,
+   "explanation": "It must permit visual determination of charge.",
+   "source": "49 CFR §393.95(a)(3)"
+  },
+  {
+   "id": "pt-228",
+   "q": "Which warning devices does a CMV need for stopped-vehicle warnings?",
+   "choices": [
+    "One flashlight",
+    "Three bidirectional reflective triangles, or at least 6 fusees",
+    "Two cones",
+    "One flare"
+   ],
+   "answer": 1,
+   "explanation": "Other devices may be used in addition, not in place of them.",
+   "source": "49 CFR §393.95(f)"
+  },
+  {
+   "id": "pt-229",
+   "q": "How long must each fusee burn?",
+   "choices": [
+    "5 minutes",
+    "10 minutes",
+    "30 minutes",
+    "2 hours"
+   ],
+   "answer": 2,
+   "explanation": "Fusees must meet the UL standard.",
+   "source": "49 CFR §393.95(j)"
+  },
+  {
+   "id": "pt-230",
+   "q": "Which vehicles must not carry fusees or flame-producing signals?",
+   "choices": [
+    "Pickup trucks",
+    "Passenger buses",
+    "Empty tankers",
+    "Those carrying Division 1.1, 1.2 or 1.3 explosives"
+   ],
+   "answer": 3,
+   "explanation": "Cargo tanks carrying flammable gas or liquid are also restricted.",
+   "source": "49 CFR §393.95(g)"
+  },
+  {
+   "id": "pt-231",
+   "q": "What must wheels and rims be free of?",
+   "choices": [
+    "Cracks and breaks",
+    "Paint",
+    "Mud",
+    "Salt"
+   ],
+   "answer": 0,
+   "explanation": "Stud holes must not be elongated and nuts must not be missing or loose.",
+   "source": "49 CFR §393.205(a)"
+  },
+  {
+   "id": "pt-232",
+   "q": "What is prohibited for wheel studs and nuts?",
+   "choices": [
+    "A thin layer of grease",
+    "Missing or loose nuts or bolts",
+    "A dust cap",
+    "A clean surface"
+   ],
+   "answer": 1,
+   "explanation": "Elongated stud holes are not allowed either.",
+   "source": "49 CFR §393.205(c)"
+  },
+  {
+   "id": "pt-233",
+   "q": "Which leaf spring defect is prohibited?",
+   "choices": [
+    "Light surface dust",
+    "A new spring",
+    "Cracked, broken or missing, or shifted out of position",
+    "A black color"
+   ],
+   "answer": 2,
+   "explanation": "Coil springs and torsion bars must not be cracked or broken.",
+   "source": "49 CFR §393.207(c)"
+  },
+  {
+   "id": "pt-234",
+   "q": "What is the maximum air leakage from an air suspension in a 5-minute period?",
+   "choices": [
+    "10 psi",
+    "20 psi",
+    "0 psi",
+    "3 psi"
+   ],
+   "answer": 3,
+   "explanation": "The vehicle must also be level.",
+   "source": "49 CFR §393.207(f)"
+  },
+  {
+   "id": "pt-235",
+   "q": "At what braking system pressure must the air suspension regulator valve allow air into the suspension?",
+   "choices": [
+    "At least 55 psi",
+    "10 psi",
+    "20 psi",
+    "100 psi"
+   ],
+   "answer": 0,
+   "explanation": "Until then the suspension should receive no air.",
+   "source": "49 CFR §393.207(f)"
+  },
+  {
+   "id": "pt-236",
+   "q": "What is required of axle positioning parts?",
+   "choices": [
+    "Painted",
+    "Not cracked, broken, loose or missing, with proper alignment",
+    "Greased daily",
+    "Replaced yearly"
+   ],
+   "answer": 1,
+   "explanation": "Adjustable axle locking pins must not be missing or disengaged.",
+   "source": "49 CFR §393.207(a)"
+  },
+  {
+   "id": "pt-237",
+   "q": "How must the hazard warning signal operate?",
+   "choices": [
+    "Only with the ignition on",
+    "Only one side",
+    "Independent of the ignition switch, flashing all required turn signals together",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "It must work on every commercial motor vehicle.",
+   "source": "49 CFR §393.19"
+  },
+  {
+   "id": "pt-238",
+   "q": "What must headlamps provide?",
+   "choices": [
+    "Only a flashing beam",
+    "Only a high beam",
+    "Only a low beam",
+    "Upper and lower beams, selectable by the driver and steady-burning"
+   ],
+   "answer": 3,
+   "explanation": "They must be marked and aimed per FMVSS 108.",
+   "source": "49 CFR §393.24(a)"
+  },
+  {
+   "id": "pt-239",
+   "q": "May auxiliary driving lamps replace the required headlamps?",
+   "choices": [
+    "No, they are used in addition to them",
+    "Yes",
+    "Yes, at night",
+    "Yes, in rain"
+   ],
+   "answer": 0,
+   "explanation": "Auxiliary or fog lamps are used with, not instead of, headlamps.",
+   "source": "49 CFR §393.24(b)"
+  },
+  {
+   "id": "pt-240",
+   "q": "May a clearance lamp be combined optically with a tail lamp?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only on trailers",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "Nor with an identification lamp.",
+   "source": "49 CFR §393.22(b)(3)"
+  },
+  {
+   "id": "pt-241",
+   "q": "When may a turn signal lamp be combined with a stop lamp?",
+   "choices": [
+    "Always",
+    "Never",
+    "Only if the stop lamp function is deactivated when the turn signal is on",
+    "Only on trucks"
+   ],
+   "answer": 2,
+   "explanation": "Otherwise the combination is prohibited.",
+   "source": "49 CFR §393.22(b)(2)"
   }
  ]
 }
