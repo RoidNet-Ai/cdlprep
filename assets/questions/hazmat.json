@@ -1560,6 +1560,435 @@
    "answer": 3,
    "explanation": "Transportation is limited to private or contract carriage.",
    "source": "49 CFR §177.834(i)(2)(i)"
+  },
+  {
+   "id": "hz-299",
+   "q": "May a placard be displayed on a vehicle that is not carrying a hazardous material?",
+   "choices": [
+    "No, only when the material is hazardous and the placard shows its hazard",
+    "Yes, for decoration",
+    "Yes, if it is old",
+    "Yes, if it is small"
+   ],
+   "answer": 0,
+   "explanation": "Placards must also conform to the subpart rules.",
+   "source": "49 CFR §172.502(a)(1)"
+  },
+  {
+   "id": "hz-300",
+   "q": "May a sign or slogan like \"Drive Safely\" be displayed if it looks like a placard?",
+   "choices": [
+    "Yes, if small",
+    "No, anything that could be confused with a placard is prohibited",
+    "Yes, if red",
+    "Yes, in the rear"
+   ],
+   "answer": 1,
+   "explanation": "Color, design, shape or content can cause confusion.",
+   "source": "49 CFR §172.502(a)(2)"
+  },
+  {
+   "id": "hz-301",
+   "q": "May placards be displayed even when not required?",
+   "choices": [
+    "No, never",
+    "Only for explosives",
+    "Yes, if they otherwise conform to the rules",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "This is called permissive placarding.",
+   "source": "49 CFR §172.502(c)"
+  },
+  {
+   "id": "hz-302",
+   "q": "Which placard is required for materials with an inhalation poison shipping description?",
+   "choices": [
+    "FLAMMABLE",
+    "OXIDIZER",
+    "CORROSIVE",
+    "POISON INHALATION HAZARD or POISON GAS"
+   ],
+   "answer": 3,
+   "explanation": "The placard goes on each side and each end.",
+   "source": "49 CFR §172.505(a)"
+  },
+  {
+   "id": "hz-303",
+   "q": "Which placard is added for a material that is dangerous when wet as a subsidiary hazard?",
+   "choices": [
+    "DANGEROUS WHEN WET",
+    "FLAMMABLE",
+    "COMBUSTIBLE",
+    "EXPLOSIVES"
+   ],
+   "answer": 0,
+   "explanation": "It goes on each side and each end.",
+   "source": "49 CFR §172.505(c)"
+  },
+  {
+   "id": "hz-304",
+   "q": "Who must give the motor carrier the required placards?",
+   "choices": [
+    "The driver",
+    "The person offering the hazardous material",
+    "The shipper's customer",
+    "The tire shop"
+   ],
+   "answer": 1,
+   "explanation": "They must be provided before or when the material is offered.",
+   "source": "49 CFR §172.506(a)"
+  },
+  {
+   "id": "hz-305",
+   "q": "May a motor carrier transport hazmat without the required placards affixed?",
+   "choices": [
+    "Yes, if short trip",
+    "Yes, at night",
+    "No",
+    "Yes, if licensed"
+   ],
+   "answer": 2,
+   "explanation": "Placards must be affixed as the subpart requires.",
+   "source": "49 CFR §172.506(a)(1)"
+  },
+  {
+   "id": "hz-306",
+   "q": "Where may the required front placard be displayed on a truck tractor?",
+   "choices": [
+    "Only on the cargo body",
+    "Inside the cab",
+    "On the roof",
+    "On the front of the truck-tractor, instead of or in addition to the cargo body"
+   ],
+   "answer": 3,
+   "explanation": "It can be on either or both.",
+   "source": "49 CFR §172.516(b)"
+  },
+  {
+   "id": "hz-307",
+   "q": "How far must a placard be from advertising or other markings?",
+   "choices": [
+    "At least 3 inches",
+    "At least 1 inch",
+    "At least 10 inches",
+    "Touching"
+   ],
+   "answer": 0,
+   "explanation": "Markings must not reduce the placard's effectiveness.",
+   "source": "49 CFR §172.516(c)(4)"
+  },
+  {
+   "id": "hz-308",
+   "q": "How must the words on a placard read?",
+   "choices": [
+    "Vertically",
+    "Horizontally, left to right",
+    "Right to left",
+    "Diagonally"
+   ],
+   "answer": 1,
+   "explanation": "This also applies to identification numbers.",
+   "source": "49 CFR §172.516(c)(5)"
+  },
+  {
+   "id": "hz-309",
+   "q": "Where must a placard be located relative to appurtenances like ladders and doors?",
+   "choices": [
+    "Behind them",
+    "On them",
+    "Clear of them",
+    "Under them"
+   ],
+   "answer": 2,
+   "explanation": "Tarpaulins and pipes also must not cover it.",
+   "source": "49 CFR §172.516(c)(2)"
+  },
+  {
+   "id": "hz-310",
+   "q": "How must placards be maintained by the carrier?",
+   "choices": [
+    "Painted over",
+    "Left dirty",
+    "Replaced yearly",
+    "So format, legibility, color and visibility are not substantially reduced"
+   ],
+   "answer": 3,
+   "explanation": "Damage or dirt can hide the message.",
+   "source": "49 CFR §172.516(c)(6)"
+  },
+  {
+   "id": "hz-311",
+   "q": "What background must a placard be affixed to?",
+   "choices": [
+    "A contrasting color, or have a contrasting outer border",
+    "Any color",
+    "Black only",
+    "White only"
+   ],
+   "answer": 0,
+   "explanation": "A dotted or solid line border may be used.",
+   "source": "49 CFR §172.516(c)(7)"
+  },
+  {
+   "id": "hz-312",
+   "q": "What is the minimum size of each side of a diamond placard?",
+   "choices": [
+    "4 inches",
+    "9.84 inches (250 mm)",
+    "6 inches",
+    "12 inches"
+   ],
+   "answer": 1,
+   "explanation": "It also has a solid line inner border.",
+   "source": "49 CFR §172.519(c)(1)"
+  },
+  {
+   "id": "hz-313",
+   "q": "How long must placard material withstand open weather exposure?",
+   "choices": [
+    "1 day",
+    "7 days",
+    "30 days without substantial loss of effectiveness",
+    "1 year"
+   ],
+   "answer": 2,
+   "explanation": "It may be plastic, metal or other suitable material.",
+   "source": "49 CFR §172.519(a)(1)"
+  },
+  {
+   "id": "hz-314",
+   "q": "What must appear in the lower corner of a hazard placard?",
+   "choices": [
+    "The driver's name",
+    "The date",
+    "The carrier's phone",
+    "The hazard class or division number"
+   ],
+   "answer": 3,
+   "explanation": "Hazard text like \"FLAMMABLE\" is not required except on some placards.",
+   "source": "49 CFR §172.519(b)(4)"
+  },
+  {
+   "id": "hz-315",
+   "q": "What minimum height do hazard class numerals on a placard have?",
+   "choices": [
+    "1.6 inches (41 mm)",
+    "0.5 inch",
+    "3 inches",
+    "5 inches"
+   ],
+   "answer": 0,
+   "explanation": "Hazard text letters also need to be at least 1.6 inches high.",
+   "source": "49 CFR §172.519(c)(2)"
+  },
+  {
+   "id": "hz-316",
+   "q": "What markings go on bulk packaging of 1,000 gallons or more?",
+   "choices": [
+    "Nothing",
+    "The ID number on each side and each end",
+    "One side only",
+    "The top only"
+   ],
+   "answer": 1,
+   "explanation": "Smaller packagings display it on two opposing sides.",
+   "source": "49 CFR §172.302(a)(1)"
+  },
+  {
+   "id": "hz-317",
+   "q": "Where must ID numbers be marked on bulk packaging under 1,000 gallons?",
+   "choices": [
+    "On each side and each end",
+    "On the top",
+    "On two opposing sides",
+    "On the floor"
+   ],
+   "answer": 2,
+   "explanation": "The capacity is below 3,785 liters.",
+   "source": "49 CFR §172.302(a)(2)"
+  },
+  {
+   "id": "hz-318",
+   "q": "What minimum height must markings on cargo tanks have?",
+   "choices": [
+    "0.5 inch",
+    "1 inch",
+    "4 inches",
+    "2 inches (50 mm)"
+   ],
+   "answer": 3,
+   "explanation": "Rail cars need markings at least 3.9 inches high.",
+   "source": "49 CFR §172.302(b)(3)"
+  },
+  {
+   "id": "hz-319",
+   "q": "When may a bulk packaging marked with a shipping name be left without markings after emptying?",
+   "choices": [
+    "When sufficiently cleaned and purged of residue and vapors",
+    "Never",
+    "When driven away",
+    "When parked"
+   ],
+   "answer": 0,
+   "explanation": "Or when refilled with a material needing different or no markings.",
+   "source": "49 CFR §172.302(d)"
+  },
+  {
+   "id": "hz-320",
+   "q": "What must a hazmat shipping description be printed in?",
+   "choices": [
+    "Any language",
+    "English, legible",
+    "Code",
+    "Abbreviations"
+   ],
+   "answer": 1,
+   "explanation": "Codes or abbreviations are not allowed unless specifically authorized.",
+   "source": "49 CFR §172.201(a)(2)"
+  },
+  {
+   "id": "hz-321",
+   "q": "How must hazmat entries appear on a shipping paper with non-hazmat items?",
+   "choices": [
+    "Last in small type",
+    "In pencil",
+    "First, in contrasting color, or marked with an X in an HM column",
+    "In another language"
+   ],
+   "answer": 2,
+   "explanation": "The \"X\" may be replaced by \"RQ\" when appropriate.",
+   "source": "49 CFR §172.201(a)(1)"
+  },
+  {
+   "id": "hz-322",
+   "q": "How must a multi-page shipping paper be numbered?",
+   "choices": [
+    "Not numbered",
+    "Only the last page numbered",
+    "With letters",
+    "Consecutively, with the first page showing the total pages"
+   ],
+   "answer": 3,
+   "explanation": "For example \"Page 1 of 4 pages.\"",
+   "source": "49 CFR §172.201(c)"
+  },
+  {
+   "id": "hz-323",
+   "q": "What kind of training must a hazmat employee receive on emergency response information?",
+   "choices": [
+    "Safety training",
+    "Marketing training",
+    "Sales training",
+    "Computer training"
+   ],
+   "answer": 0,
+   "explanation": "Safety training also covers protective measures and avoiding accidents.",
+   "source": "49 CFR §172.704(a)(3)"
+  },
+  {
+   "id": "hz-324",
+   "q": "What is the first required type of hazmat employee training?",
+   "choices": [
+    "Accident reporting",
+    "General awareness/familiarization",
+    "Tank cleaning",
+    "Sales"
+   ],
+   "answer": 1,
+   "explanation": "It helps employees recognize and identify hazardous materials.",
+   "source": "49 CFR §172.704(a)(1)"
+  },
+  {
+   "id": "hz-325",
+   "q": "Within how many days must a new hazmat employee finish training?",
+   "choices": [
+    "30 days",
+    "180 days",
+    "90 days",
+    "1 year"
+   ],
+   "answer": 2,
+   "explanation": "Until then, they work under direct supervision.",
+   "source": "49 CFR §172.704(c)(1)(ii)"
+  },
+  {
+   "id": "hz-326",
+   "q": "Under what supervision may a new hazmat employee perform functions before training is complete?",
+   "choices": [
+    "No supervision",
+    "A manager by phone",
+    "A coworker who is also new",
+    "Direct supervision of a trained, knowledgeable employee"
+   ],
+   "answer": 3,
+   "explanation": "Training must be completed within 90 days.",
+   "source": "49 CFR §172.704(c)(1)(i)"
+  },
+  {
+   "id": "hz-327",
+   "q": "May a carrier transport hazmat if its hazmat employees are untrained?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only with permits",
+    "Only in daytime"
+   ],
+   "answer": 0,
+   "explanation": "Training must meet part 177 and subpart H of part 172.",
+   "source": "49 CFR §177.800(c)"
+  },
+  {
+   "id": "hz-328",
+   "q": "How must hazmat shipments be moved?",
+   "choices": [
+    "At the carrier's convenience",
+    "Without unnecessary delay from loading until final unloading",
+    "Only on weekdays",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "The rule covers the time from loading begins to final unloading.",
+   "source": "49 CFR §177.800(d)"
+  },
+  {
+   "id": "hz-329",
+   "q": "Which texting and phone rules apply to placarded hazmat drivers?",
+   "choices": [
+    "Both allowed",
+    "Texting only",
+    "No texting and no hand-held mobile phone use while driving",
+    "Calls only"
+   ],
+   "answer": 2,
+   "explanation": "The carrier may not allow or require them either.",
+   "source": "49 CFR §177.804(b)"
+  },
+  {
+   "id": "hz-330",
+   "q": "Which railroad crossing rule applies to placarded hazmat transport?",
+   "choices": [
+    "No special rule",
+    "Stop on the tracks",
+    "Cross at speed",
+    "The safe clearance rule: have room to drive completely through"
+   ],
+   "answer": 3,
+   "explanation": "The rule also applies to select agents or toxins.",
+   "source": "49 CFR §177.804(b)(1)"
+  },
+  {
+   "id": "hz-331",
+   "q": "Which parts of the FMCSRs must hazmat carriers comply with?",
+   "choices": [
+    "Part 383 and parts 390 through 397, as they apply",
+    "Only part 100",
+    "Only part 382",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Sections 397.3 and 397.9 are excluded.",
+   "source": "49 CFR §177.804(a)"
   }
  ]
 }
