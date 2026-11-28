@@ -546,6 +546,123 @@
    "answer": 0,
    "explanation": "The employee must be supervised by a trained employee in the meantime, as the rule requires.",
    "source": "49 CFR §172.704(c)(1)(ii)"
+  },
+  {
+   "id": "hz-201",
+   "q": "What must be true of the handbrake while hazmat is loaded onto or unloaded from a motor vehicle?",
+   "choices": [
+    "It must be securely set",
+    "It may be left off if the engine is running",
+    "It is set only for explosives",
+    "It is set only after loading ends"
+   ],
+   "answer": 0,
+   "explanation": "Take other reasonable steps so the vehicle cannot move during loading or unloading.",
+   "source": "49 CFR §177.834(e)"
+  },
+  {
+   "id": "hz-202",
+   "q": "Hazmat packages not permanently attached to the vehicle must be loaded so they do what?",
+   "choices": [
+    "Can slide freely to balance the load",
+    "Do not shift, including against each other, in normal transport",
+    "Rest against the cab only",
+    "Are stacked as high as possible"
+   ],
+   "answer": 1,
+   "explanation": "Packages with valves or fittings need extra care so the fittings are protected.",
+   "source": "49 CFR §177.834(a)"
+  },
+  {
+   "id": "hz-203",
+   "q": "Which class of material is among those for which smoking is forbidden while loading or unloading?",
+   "choices": [
+    "Class 6 poison only",
+    "Class 8 corrosive",
+    "Class 3 flammable liquid",
+    "Class 9 miscellaneous"
+   ],
+   "answer": 2,
+   "explanation": "The rule also covers Class 1, Class 4, Class 5 and Division 2.1.",
+   "source": "49 CFR §177.834(c)"
+  },
+  {
+   "id": "hz-204",
+   "q": "Who is responsible for making sure its hazmat employees are trained before transporting hazmat by motor vehicle?",
+   "choices": [
+    "The shipper only",
+    "The state licensing agency",
+    "The local fire department",
+    "The carrier"
+   ],
+   "answer": 3,
+   "explanation": "A carrier may not transport hazmat unless every hazmat employee involved is trained.",
+   "source": "49 CFR §177.800(c)"
+  },
+  {
+   "id": "hz-205",
+   "q": "Shipments of hazardous materials must move how?",
+   "choices": [
+    "Without unnecessary delay, from the start of loading to final unloading",
+    "Only during daylight",
+    "Only after a rest stop each hour",
+    "At no more than 45 mph"
+   ],
+   "answer": 0,
+   "explanation": "Hazmat must not sit around longer than needed.",
+   "source": "49 CFR §177.800(d)"
+  },
+  {
+   "id": "hz-206",
+   "q": "May a vehicle display a hazmat placard that is not required for its load?",
+   "choices": [
+    "No, never",
+    "Yes, if the placard fits the material and the placarding rules",
+    "Only for explosives",
+    "Only for loads over 1,001 pounds"
+   ],
+   "answer": 1,
+   "explanation": "This is permissive placarding.",
+   "source": "49 CFR §172.502(c)"
+  },
+  {
+   "id": "hz-207",
+   "q": "Which sign may NOT be displayed on a vehicle if it could be confused with a placard?",
+   "choices": [
+    "The company logo on the door",
+    "The vehicle's license plate",
+    "A slogan or advertisement that looks like a placard in color, shape or design",
+    "A speed limit sticker"
+   ],
+   "answer": 2,
+   "explanation": "A slogan such as \"Drive Safely\" is the example the rule gives.",
+   "source": "49 CFR §172.502(a)(2)"
+  },
+  {
+   "id": "hz-208",
+   "q": "Who must provide the required placards to the motor carrier for the load?",
+   "choices": [
+    "The state DOT",
+    "The driver, at the driver's cost",
+    "The next carrier",
+    "The person offering the hazmat (the shipper)"
+   ],
+   "answer": 3,
+   "explanation": "The shipper must provide them unless the vehicle is already correctly placarded.",
+   "source": "49 CFR §172.506(a)"
+  },
+  {
+   "id": "hz-209",
+   "q": "May a motor carrier transport hazmat if the required placards are not on the vehicle?",
+   "choices": [
+    "No, the required placards must be affixed",
+    "Yes, if the driver carries them in the cab",
+    "Yes, on trips under 50 miles",
+    "Yes, if the shipper agrees"
+   ],
+   "answer": 0,
+   "explanation": "Carry the placards on the vehicle in the way the rules require.",
+   "source": "49 CFR §172.506(a)(1)"
   }
  ]
 }

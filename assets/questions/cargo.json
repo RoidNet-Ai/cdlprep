@@ -532,6 +532,58 @@
    "answer": 1,
    "explanation": "Add the credited WLL of every tiedown. The total must reach at least half the weight of the load.",
    "source": "49 CFR §393.106(d)"
+  },
+  {
+   "id": "cg-201",
+   "q": "An unblocked article is 5 feet or less long and weighs 1,100 pounds or less. How many tiedowns are required at minimum?",
+   "choices": [
+    "Two",
+    "One",
+    "Three",
+    "None"
+   ],
+   "answer": 1,
+   "explanation": "Heavier or longer articles need more tiedowns.",
+   "source": "49 CFR §393.110(b)(1)"
+  },
+  {
+   "id": "cg-202",
+   "q": "An unblocked article is 5 feet or less long but weighs more than 1,100 pounds. What is the minimum number of tiedowns?",
+   "choices": [
+    "One",
+    "Three",
+    "Two",
+    "Four"
+   ],
+   "answer": 2,
+   "explanation": "Two are also needed for articles over 5 and up to 10 feet, at any weight.",
+   "source": "49 CFR §393.110(b)(2)(i)"
+  },
+  {
+   "id": "cg-203",
+   "q": "An unblocked article is 12 feet long. What is the minimum number of tiedowns?",
+   "choices": [
+    "Two",
+    "Four",
+    "One",
+    "Three"
+   ],
+   "answer": 3,
+   "explanation": "Two for the first 10 feet, plus one more for each additional 10 feet or fraction.",
+   "source": "49 CFR §393.110(b)(3)"
+  },
+  {
+   "id": "cg-204",
+   "q": "An article is blocked against forward movement. How many tiedowns does it need at minimum?",
+   "choices": [
+    "One for every 10 feet of length, or fraction thereof",
+    "None",
+    "Two for every article",
+    "One for every 5 feet"
+   ],
+   "answer": 0,
+   "explanation": "Blocking can be a headerboard, a bulkhead or other secured articles.",
+   "source": "49 CFR §393.110(c)"
   }
  ]
 }
