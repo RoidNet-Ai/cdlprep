@@ -637,6 +637,253 @@
    "answer": 0,
    "explanation": "They must also have an ABS malfunction indicator.",
    "source": "49 CFR §393.55(a)"
+  },
+  {
+   "id": "ab-206",
+   "q": "What is the minimum brake lining thickness on a steering axle of a truck or bus with a continuous lining strip?",
+   "choices": [
+    "3/16 inch",
+    "1/8 inch",
+    "1/4 inch",
+    "1/2 inch"
+   ],
+   "answer": 0,
+   "explanation": "Shoes with two pads need at least 1/4 inch at the shoe center.",
+   "source": "49 CFR §393.47(d)(1)"
+  },
+  {
+   "id": "ab-207",
+   "q": "What is the minimum lining thickness on non-steering axle drum brakes of an air-braked CMV?",
+   "choices": [
+    "1/8 inch",
+    "1/4 inch",
+    "3/16 inch",
+    "1/2 inch"
+   ],
+   "answer": 1,
+   "explanation": "Disc brakes may be worn to 1/8 inch.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-208",
+   "q": "What is the minimum lining or pad thickness for non-steering axle disc brakes on an air-braked CMV?",
+   "choices": [
+    "1/4 inch",
+    "3/16 inch",
+    "1/8 inch",
+    "1/2 inch"
+   ],
+   "answer": 2,
+   "explanation": "Drum brakes need at least 1/4 inch.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-210",
+   "q": "What must be true of slack adjuster length on each end of an axle?",
+   "choices": [
+    "The left must be longer",
+    "They must differ by 1 inch",
+    "They may be any length",
+    "The effective length must be the same"
+   ],
+   "answer": 3,
+   "explanation": "Equal length keeps both wheels braking evenly.",
+   "source": "49 CFR §393.47(c)"
+  },
+  {
+   "id": "ab-211",
+   "q": "What is the pushrod stroke readjustment limit for a Type 30 clamp-type standard stroke chamber?",
+   "choices": [
+    "2 inches",
+    "1 1/4 inches",
+    "1 3/4 inches",
+    "2 1/2 inches"
+   ],
+   "answer": 0,
+   "explanation": "Stroke beyond the limit means the brakes are out of adjustment.",
+   "source": "49 CFR §393.47(e)(1)"
+  },
+  {
+   "id": "ab-212",
+   "q": "What is the pushrod stroke readjustment limit for a Type 20 clamp-type standard stroke chamber?",
+   "choices": [
+    "1 1/4 inches",
+    "1 3/4 inches",
+    "2 1/2 inches",
+    "3 inches"
+   ],
+   "answer": 1,
+   "explanation": "The long stroke Type 20 limit is 2 inches.",
+   "source": "49 CFR §393.47(e)(1)"
+  },
+  {
+   "id": "ab-213",
+   "q": "What is the pushrod stroke readjustment limit for a Type 36 clamp-type chamber?",
+   "choices": [
+    "1 1/4 inches",
+    "3 inches",
+    "2 1/2 inches",
+    "1 3/4 inches"
+   ],
+   "answer": 2,
+   "explanation": "Type 36 is listed only as a standard stroke chamber.",
+   "source": "49 CFR §393.47(e)(1)"
+  },
+  {
+   "id": "ab-214",
+   "q": "What must brake components prevent, according to the general rule?",
+   "choices": [
+    "Any use of the pedal",
+    "All noise",
+    "Any heat",
+    "Excessive fading and grabbing"
+   ],
+   "answer": 3,
+   "explanation": "They must give safe and reliable stopping.",
+   "source": "49 CFR §393.47(a)"
+  },
+  {
+   "id": "ab-215",
+   "q": "At what air pressure must a low-air warning signal come on?",
+   "choices": [
+    "55 psi or less, or half the governor cutout pressure, whichever is less",
+    "20 psi",
+    "100 psi",
+    "85 psi only"
+   ],
+   "answer": 0,
+   "explanation": "The warning must be continuous and audible or visible to the driver.",
+   "source": "49 CFR §393.51(c)(2)"
+  },
+  {
+   "id": "ab-216",
+   "q": "Where must the air pressure gauge be visible from?",
+   "choices": [
+    "Only from the engine bay",
+    "The normal driving position",
+    "Outside the cab",
+    "The passenger seat only"
+   ],
+   "answer": 1,
+   "explanation": "The gauge shows air pressure available for braking.",
+   "source": "49 CFR §393.51(c)(1)"
+  },
+  {
+   "id": "ab-217",
+   "q": "At what vacuum level must a vacuum brake warning signal come on?",
+   "choices": [
+    "Less than 20 inches",
+    "Less than 1 inch",
+    "Less than 8 inches of mercury",
+    "Less than 30 inches"
+   ],
+   "answer": 2,
+   "explanation": "A vacuum gauge visible to the driver is also required.",
+   "source": "49 CFR §393.51(d)(2)"
+  },
+  {
+   "id": "ab-218",
+   "q": "Which vehicles must have a warning signal for service brake failure?",
+   "choices": [
+    "Only buses",
+    "Only trailers",
+    "Only vehicles made after 2020",
+    "Every bus, truck and truck tractor, with limited exceptions"
+   ],
+   "answer": 3,
+   "explanation": "Hydraulic brakes need a brake system indicator lamp.",
+   "source": "49 CFR §393.51(a)"
+  },
+  {
+   "id": "ab-219",
+   "q": "When must an air-braked CMV made after October 1994 have automatic brake adjusters?",
+   "choices": [
+    "On or after October 20, 1994",
+    "Only after 2010",
+    "Only after 2000",
+    "Only for buses"
+   ],
+   "answer": 0,
+   "explanation": "Hydraulic systems have an October 20, 1993 date.",
+   "source": "49 CFR §393.53(b)"
+  },
+  {
+   "id": "ab-220",
+   "q": "What must an air-braked CMV with exposed pushrods and external automatic adjusters show?",
+   "choices": [
+    "A speed display",
+    "A brake adjustment indicator",
+    "A fuel gauge",
+    "A tire monitor"
+   ],
+   "answer": 1,
+   "explanation": "It displays under-adjustment of the service brake.",
+   "source": "49 CFR §393.53(c)"
+  },
+  {
+   "id": "ab-221",
+   "q": "Which truck tractors must have ABS?",
+   "choices": [
+    "Only those made after 2010",
+    "Those made before 1990",
+    "Those made on or after March 1, 1997",
+    "Only hazmat tractors"
+   ],
+   "answer": 2,
+   "explanation": "Other air-braked vehicles need ABS if made on or after March 1, 1998.",
+   "source": "49 CFR §393.55(c)(1)"
+  },
+  {
+   "id": "ab-222",
+   "q": "Which other air-braked CMVs (not tractors) must have ABS?",
+   "choices": [
+    "Only those made after 2005",
+    "Only buses",
+    "None",
+    "Those made on or after March 1, 1998"
+   ],
+   "answer": 3,
+   "explanation": "Driveaway-towaway operations are excepted.",
+   "source": "49 CFR §393.55(c)(2)"
+  },
+  {
+   "id": "ab-223",
+   "q": "Which trailers made on or after March 1, 1998 need an external ABS malfunction lamp?",
+   "choices": [
+    "Trailers, including converter dollies, with air-brake ABS",
+    "Only box trailers",
+    "Only flatbeds",
+    "Only tankers"
+   ],
+   "answer": 0,
+   "explanation": "The lamp shows a malfunction of the trailer ABS.",
+   "source": "49 CFR §393.55(e)"
+  },
+  {
+   "id": "ab-224",
+   "q": "What do brake tubing and hoses need to be protected from?",
+   "choices": [
+    "Daylight",
+    "Chafing, kinking and contact with the exhaust or high heat",
+    "Cold air",
+    "Rain"
+   ],
+   "answer": 1,
+   "explanation": "They must be long and flexible enough for all normal motion.",
+   "source": "49 CFR §393.45(b)"
+  },
+  {
+   "id": "ab-225",
+   "q": "What must be true of brake connections for air, vacuum or hydraulic systems?",
+   "choices": [
+    "Wrapped with tape",
+    "Painted yellow",
+    "Free of leaks and constrictions",
+    "Oversized"
+   ],
+   "answer": 2,
+   "explanation": "Leaks or constrictions affect brake performance.",
+   "source": "49 CFR §393.45(d)"
   }
  ]
 }

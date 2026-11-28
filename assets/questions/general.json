@@ -3874,6 +3874,448 @@
    "answer": 3,
    "explanation": "Hazmat is a knowledge-test endorsement.",
    "source": "49 CFR §383.93(b)(4); §383.5"
+  },
+  {
+   "id": "gk-577",
+   "q": "What condition of a windshield in the driver's view area is allowed?",
+   "choices": [
+    "A large star crack",
+    "Several crossing cracks",
+    "Heavy dark discoloration",
+    "A crack not intersected by another crack"
+   ],
+   "answer": 3,
+   "explanation": "A tiny damage spot covered by a 3/4-inch disc is allowed if spaced 3 inches from others.",
+   "source": "49 CFR §393.60(c)(2)"
+  },
+  {
+   "id": "gk-578",
+   "q": "What is the minimum light transmittance allowed for tinted windshields and driver-side windows?",
+   "choices": [
+    "70 percent",
+    "50 percent",
+    "30 percent",
+    "90 percent"
+   ],
+   "answer": 0,
+   "explanation": "This applies to the windshield and the windows to the immediate right and left of the driver.",
+   "source": "49 CFR §393.60(d)"
+  },
+  {
+   "id": "gk-579",
+   "q": "How far below the upper edge of the windshield may an antenna or similar device be mounted?",
+   "choices": [
+    "Up to 12 inches",
+    "No more than 6 inches",
+    "Up to 20 inches",
+    "Anywhere"
+   ],
+   "answer": 1,
+   "explanation": "Such devices must be outside the wiper sweep and sight lines.",
+   "source": "49 CFR §393.60(e)(1)(i)"
+  },
+  {
+   "id": "gk-580",
+   "q": "How far from the bottom of the windshield may required decals extend?",
+   "choices": [
+    "Not more than 10 inches",
+    "Not more than 1 inch",
+    "Not more than 4 1/2 inches",
+    "Any distance"
+   ],
+   "answer": 2,
+   "explanation": "Inspection decals may go at the bottom or sides.",
+   "source": "49 CFR §393.60(e)(2)"
+  },
+  {
+   "id": "gk-581",
+   "q": "How many rear-vision mirrors must a bus, truck or truck tractor have?",
+   "choices": [
+    "One at the center",
+    "Three",
+    "None if a camera is used",
+    "Two, one at each side"
+   ],
+   "answer": 3,
+   "explanation": "They must be firmly attached to the outside.",
+   "source": "49 CFR §393.80(a)"
+  },
+  {
+   "id": "gk-582",
+   "q": "When is only one outside mirror required on a truck?",
+   "choices": [
+    "When the driver has a view to the rear by an interior mirror",
+    "When the truck is empty",
+    "At night",
+    "On city roads"
+   ],
+   "answer": 0,
+   "explanation": "That mirror must be on the driver's side.",
+   "source": "49 CFR §393.80(b)(2)"
+  },
+  {
+   "id": "gk-584",
+   "q": "May an exhaust system discharge immediately below the fuel tank or filler pipe?",
+   "choices": [
+    "Yes, if shielded",
+    "No",
+    "Yes, on trucks",
+    "Yes, in winter"
+   ],
+   "answer": 1,
+   "explanation": "Fuel and hot exhaust are a fire hazard.",
+   "source": "49 CFR §393.83(b)"
+  },
+  {
+   "id": "gk-585",
+   "q": "How may an exhaust system be repaired?",
+   "choices": [
+    "With tape",
+    "With wrap",
+    "Not temporarily with wrap or patches",
+    "With rags"
+   ],
+   "answer": 2,
+   "explanation": "The system must also be securely fastened and not leak.",
+   "source": "49 CFR §393.83(f)"
+  },
+  {
+   "id": "gk-586",
+   "q": "Where must a gasoline bus exhaust discharge?",
+   "choices": [
+    "Near the front door",
+    "Under the driver",
+    "At the roof front",
+    "At or within 6 inches forward of the rearmost part"
+   ],
+   "answer": 3,
+   "explanation": "Buses with other fuels have a 15-inch rule.",
+   "source": "49 CFR §393.83(c)"
+  },
+  {
+   "id": "gk-587",
+   "q": "Where must a TV screen in the driver's compartment be located?",
+   "choices": [
+    "To the rear of the back of the driver's seat",
+    "On the dashboard",
+    "At the steering wheel",
+    "Next to the mirror"
+   ],
+   "answer": 0,
+   "explanation": "It must not be visible to the driver.",
+   "source": "49 CFR §393.88"
+  },
+  {
+   "id": "gk-588",
+   "q": "What must every fifth wheel assembly have?",
+   "choices": [
+    "A rubber cover",
+    "A locking mechanism that prevents separation unless manually released",
+    "A sensor light",
+    "A speed limiter"
+   ],
+   "answer": 1,
+   "explanation": "The lower half must be secured with properly sized brackets and bolts.",
+   "source": "49 CFR §393.70(b)(2)"
+  },
+  {
+   "id": "gk-589",
+   "q": "What must a full trailer be equipped with to be towed?",
+   "choices": [
+    "A fifth wheel",
+    "A rear cargo door",
+    "A tow-bar with a locking device against accidental separation",
+    "A speed sensor"
+   ],
+   "answer": 2,
+   "explanation": "The tow-bar must be structurally adequate and securely mounted.",
+   "source": "49 CFR §393.70(c)"
+  },
+  {
+   "id": "gk-590",
+   "q": "What strength must a tow-bar failure safety device have?",
+   "choices": [
+    "Half the towed weight",
+    "One-tenth",
+    "Any strength",
+    "Not less than the gross weight of the towed vehicle or vehicles"
+   ],
+   "answer": 3,
+   "explanation": "It must have no more slack than needed for turning.",
+   "source": "49 CFR §393.70(d)(3)"
+  },
+  {
+   "id": "gk-591",
+   "q": "How many safety chains or cables must a full trailer normally have?",
+   "choices": [
+    "Two, or a single bridle attached at two points",
+    "One thin cable",
+    "None",
+    "Three always"
+   ],
+   "answer": 0,
+   "explanation": "Converter dollies with a solid tongue may use one in line with the tongue.",
+   "source": "49 CFR §393.70(d)(5)"
+  },
+  {
+   "id": "gk-592",
+   "q": "Where must a tow-bar safety device not be attached?",
+   "choices": [
+    "To the vehicle frame",
+    "To the pintle hook or the device the tow-bar attaches to",
+    "To a frame extension",
+    "To a cross member"
+   ],
+   "answer": 1,
+   "explanation": "It must prevent the tow-bar from dropping to the ground if it fails.",
+   "source": "49 CFR §393.70(d)(1)"
+  },
+  {
+   "id": "gk-593",
+   "q": "What must a driver do before driving, regarding the last driver vehicle inspection report?",
+   "choices": [
+    "Review it and sign that repairs were certified",
+    "Throw it away",
+    "Ignore it",
+    "Mail it to the carrier"
+   ],
+   "answer": 0,
+   "explanation": "The driver must also be satisfied the vehicle is in safe operating condition.",
+   "source": "49 CFR §396.13(b)-(c)"
+  },
+  {
+   "id": "gk-594",
+   "q": "Is the driver required to sign the last report for a defect on a towed unit no longer in the combination?",
+   "choices": [
+    "Yes, always",
+    "No",
+    "Only for hazmat",
+    "Only for buses"
+   ],
+   "answer": 1,
+   "explanation": "The signature rule does not apply to such units.",
+   "source": "49 CFR §396.13(c)"
+  },
+  {
+   "id": "gk-595",
+   "q": "When must a driver prepare a written vehicle inspection report?",
+   "choices": [
+    "Once a month",
+    "Only after an accident",
+    "At the completion of each day's work on each vehicle operated",
+    "Only before a long trip"
+   ],
+   "answer": 2,
+   "explanation": "If several vehicles were driven, a report is needed for each.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "gk-596",
+   "q": "Who must sign the driver vehicle inspection report on a two-driver operation?",
+   "choices": [
+    "Both drivers always",
+    "The carrier owner",
+    "The dispatcher",
+    "One driver, if both agree on the defects"
+   ],
+   "answer": 3,
+   "explanation": "Only one signature is needed when both agree.",
+   "source": "49 CFR §396.11(a)(2)(ii)"
+  },
+  {
+   "id": "gk-597",
+   "q": "Which items must the driver vehicle inspection report cover at a minimum?",
+   "choices": [
+    "Service brakes, parking brake, steering, lighting, tires and other listed parts",
+    "Only the engine oil",
+    "Only paint condition",
+    "Only the radio"
+   ],
+   "answer": 0,
+   "explanation": "It also covers horn, wipers, mirrors, coupling devices, wheels and emergency equipment.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "gk-599",
+   "q": "Which vehicle parts does the periodic inspection cover?",
+   "choices": [
+    "Only the engine",
+    "At least those listed in appendix A to part 396",
+    "Only the tires",
+    "Only the cab"
+   ],
+   "answer": 1,
+   "explanation": "For a tractor and trailers, each unit is inspected.",
+   "source": "49 CFR §396.17(a)"
+  },
+  {
+   "id": "gk-600",
+   "q": "What proof of the annual inspection must be on the vehicle?",
+   "choices": [
+    "A plain receipt",
+    "A radio call",
+    "A report, or a sticker or decal with the date, carrier name and certification",
+    "A written promise"
+   ],
+   "answer": 2,
+   "explanation": "The proof must identify the vehicle if not clearly marked.",
+   "source": "49 CFR §396.17(c)"
+  },
+  {
+   "id": "gk-601",
+   "q": "What are the minimum qualifications for an annual inspector regarding training or experience?",
+   "choices": [
+    "Six months of driving",
+    "A high school diploma",
+    "No requirement",
+    "A State or Federal training program, or a total of at least 1 year of training or experience"
+   ],
+   "answer": 3,
+   "explanation": "Evidence must be kept while the person inspects and for one year after.",
+   "source": "49 CFR §396.19(a)(3)"
+  },
+  {
+   "id": "gk-602",
+   "q": "How long must periodic inspection reports be kept?",
+   "choices": [
+    "14 months from the inspection date",
+    "1 month",
+    "3 years",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "Keep it where the vehicle is housed or maintained.",
+   "source": "49 CFR §396.21(b)(1)"
+  },
+  {
+   "id": "gk-603",
+   "q": "Who must be named in a periodic inspection report?",
+   "choices": [
+    "Only the driver",
+    "The inspector, the carrier, the vehicle and the date",
+    "Only the shipper",
+    "Only the insurer"
+   ],
+   "answer": 1,
+   "explanation": "It also lists components inspected and certifies accuracy.",
+   "source": "49 CFR §396.21(a)"
+  },
+  {
+   "id": "gk-604",
+   "q": "Before starting a driveaway-towaway operation of combined vehicles, what must be checked?",
+   "choices": [
+    "That the radio works",
+    "That the driver has a hat",
+    "That tow-bar or saddle-mount connections are secure and function without binding",
+    "That fuel is full"
+   ],
+   "answer": 2,
+   "explanation": "The towed vehicle should follow without whipping or swerving.",
+   "source": "49 CFR §396.15(b)"
+  },
+  {
+   "id": "gk-605",
+   "q": "After a driveaway-towaway trip, what must be inspected before reuse?",
+   "choices": [
+    "The radio",
+    "The cab roof",
+    "The mirrors only",
+    "Tow-bars and saddle-mounts for worn, bent, cracked or missing parts"
+   ],
+   "answer": 3,
+   "explanation": "They are disassembled and inspected before being used again.",
+   "source": "49 CFR §396.15(c)"
+  },
+  {
+   "id": "gk-606",
+   "q": "Within what distance of a vehicle carrying explosives or flammables is smoking prohibited?",
+   "choices": [
+    "25 feet",
+    "5 feet",
+    "50 feet",
+    "100 feet"
+   ],
+   "answer": 0,
+   "explanation": "It applies to Class 1, Class 5, Division 2.1, Class 3 and Divisions 4.1 and 4.2.",
+   "source": "49 CFR §397.13"
+  },
+  {
+   "id": "gk-607",
+   "q": "Is smoking allowed near an empty tank vehicle that carried flammable liquid or gas and is marked or placarded?",
+   "choices": [
+    "Yes, if empty",
+    "No, not within 25 feet",
+    "Yes, at night",
+    "Yes, if the engine is off"
+   ],
+   "answer": 1,
+   "explanation": "Empty tanks can hold flammable vapor.",
+   "source": "49 CFR §397.13(b)"
+  },
+  {
+   "id": "gk-608",
+   "q": "How soon must a driver submit a record of duty status to the carrier?",
+   "choices": [
+    "Within 24 hours",
+    "Within 30 days",
+    "Within 13 days of the 24-hour period",
+    "Within 60 days"
+   ],
+   "answer": 2,
+   "explanation": "The record must cover each 24-hour period.",
+   "source": "49 CFR §395.8(a)(2)(ii)"
+  },
+  {
+   "id": "gk-609",
+   "q": "When may a carrier let a driver use paper logs instead of an ELD?",
+   "choices": [
+    "Whenever the driver prefers",
+    "On long hauls",
+    "Never",
+    "When records are needed on not more than 8 days in any 30-day period"
+   ],
+   "answer": 3,
+   "explanation": "Other exceptions include certain driveaway-towaway operations and pre-2000 vehicles.",
+   "source": "49 CFR §395.8(a)(1)(ii)(A)(1)"
+  },
+  {
+   "id": "gk-610",
+   "q": "Paper logs must be recorded in how many copies for each 24-hour period?",
+   "choices": [
+    "In duplicate",
+    "One copy",
+    "Three copies",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "They use a specified grid.",
+   "source": "49 CFR §395.8(a)(1)(ii)(B)"
+  },
+  {
+   "id": "gk-611",
+   "q": "Which vehicles manufactured before which model year may use paper logs instead of an ELD?",
+   "choices": [
+    "Before 2010",
+    "Before model year 2000",
+    "Before 1990",
+    "Before 2015"
+   ],
+   "answer": 1,
+   "explanation": "The model year is shown in the VIN on the registration.",
+   "source": "49 CFR §395.8(a)(1)(ii)(A)(4)"
+  },
+  {
+   "id": "gk-612",
+   "q": "Which drivers must carry out the 'sealed load' exception to inspect cargo within 50 miles?",
+   "choices": [
+    "All drivers",
+    "Only new drivers",
+    "None, sealed loads ordered not to be opened are excepted",
+    "Only drivers over 21"
+   ],
+   "answer": 2,
+   "explanation": "The exception also covers loads that make inspection impracticable.",
+   "source": "49 CFR §392.9(b)(4)"
   }
  ]
 }
