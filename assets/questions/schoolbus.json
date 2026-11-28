@@ -65,6 +65,71 @@
    "answer": 2,
    "explanation": "It covers other warning and passenger safety devices required for school buses.",
    "source": "49 CFR §383.123(a)(2)(i)"
+  },
+  {
+   "id": "sb-204",
+   "q": "What must an applicant for the school bus endorsement first qualify for?",
+   "choices": [
+    "The hazmat endorsement",
+    "The passenger endorsement, knowledge and skills",
+    "The tanker endorsement",
+    "The doubles endorsement"
+   ],
+   "answer": 1,
+   "explanation": "The school bus test then adds its own topics.",
+   "source": "49 CFR §383.123(a)(1)"
+  },
+  {
+   "id": "sb-205",
+   "q": "Which topics must the school bus knowledge test cover?",
+   "choices": [
+    "Only seat belts",
+    "Only fuel",
+    "Loading children, stop signal devices, emergency exits and railroad crossings",
+    "Only ticket prices"
+   ],
+   "answer": 2,
+   "explanation": "It includes external mirror systems and flashing lights.",
+   "source": "49 CFR §383.123(a)(2)"
+  },
+  {
+   "id": "sb-206",
+   "q": "In what vehicle must a school bus skills test be taken?",
+   "choices": [
+    "Any bus",
+    "Any truck",
+    "A pickup truck",
+    "A school bus of the same vehicle group the applicant will drive"
+   ],
+   "answer": 3,
+   "explanation": "The group is defined in §383.91(a).",
+   "source": "49 CFR §383.123(a)(3)"
+  },
+  {
+   "id": "sb-207",
+   "q": "What must school bus drivers know about the devices on their bus?",
+   "choices": [
+    "Safe operation of stop signal devices and flashing lights",
+    "Only the radio",
+    "Only the heater",
+    "Only the wipers"
+   ],
+   "answer": 0,
+   "explanation": "These are required by State or Federal law for school buses.",
+   "source": "49 CFR §383.123(a)(2)(i)"
+  },
+  {
+   "id": "sb-208",
+   "q": "What emergency knowledge must the school bus test cover?",
+   "choices": [
+    "Cargo loading",
+    "Emergency exits and procedures for safely evacuating passengers",
+    "Fuel prices",
+    "Route maps"
+   ],
+   "answer": 1,
+   "explanation": "Railroad-highway crossing laws must also be known.",
+   "source": "49 CFR §383.123(a)(2)(ii)"
   }
  ]
 }

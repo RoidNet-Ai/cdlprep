@@ -273,6 +273,58 @@
    "answer": 3,
    "explanation": "Markings must follow the applicable federal emergency exit standard.",
    "source": "49 CFR §393.62(e)"
+  },
+  {
+   "id": "ps-117",
+   "q": "What topics are covered by the passenger endorsement knowledge test?",
+   "choices": [
+    "Only ticket sales",
+    "Loading and unloading passengers, emergency exits, emergencies, crossings and braking",
+    "Only cleaning",
+    "Only route planning"
+   ],
+   "answer": 1,
+   "explanation": "It also covers operating practices not otherwise specified.",
+   "source": "49 CFR §383.117(a)"
+  },
+  {
+   "id": "ps-118",
+   "q": "In what vehicle must the passenger endorsement skills test be taken?",
+   "choices": [
+    "Any truck",
+    "A tank truck",
+    "A passenger vehicle of the applicable vehicle group",
+    "A van with cargo"
+   ],
+   "answer": 2,
+   "explanation": "The vehicle must satisfy the group requirements in §383.91.",
+   "source": "49 CFR §383.117(b)"
+  },
+  {
+   "id": "ps-119",
+   "q": "Which emergency topics are on the passenger knowledge test?",
+   "choices": [
+    "Fuel pricing",
+    "Weather forecasting",
+    "Route maps",
+    "Fires and unruly passengers"
+   ],
+   "answer": 3,
+   "explanation": "Proper use of emergency exits including push-out windows is included too.",
+   "source": "49 CFR §383.117(a)(3)"
+  },
+  {
+   "id": "ps-120",
+   "q": "Which procedures must a passenger endorsement applicant know at crossings?",
+   "choices": [
+    "Railroad-highway grade crossings and drawbridges",
+    "Only toll booths",
+    "Only parking lots",
+    "Only gas stations"
+   ],
+   "answer": 0,
+   "explanation": "Proper braking procedures are covered as well.",
+   "source": "49 CFR §383.117(a)(4)"
   }
  ]
 }

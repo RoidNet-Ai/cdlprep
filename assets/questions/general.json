@@ -4316,6 +4316,500 @@
    "answer": 2,
    "explanation": "The exception also covers loads that make inspection impracticable.",
    "source": "49 CFR §392.9(b)(4)"
+  },
+  {
+   "id": "gk-613",
+   "q": "How many general knowledge areas must all CMV operators know under the federal CDL knowledge rule?",
+   "choices": [
+    "20",
+    "10",
+    "5",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "The list starts with safe operations regulations.",
+   "source": "49 CFR §383.111(a)"
+  },
+  {
+   "id": "gk-614",
+   "q": "Which federal parts' driver-related rules must CMV operators know?",
+   "choices": [
+    "Only part 382",
+    "Parts 391, 392, 393, 395, 396 and 397",
+    "Only part 100",
+    "Only part 600"
+   ],
+   "answer": 1,
+   "explanation": "This includes inspection, repair and maintenance requirements.",
+   "source": "49 CFR §383.111(a)(1)"
+  },
+  {
+   "id": "gk-615",
+   "q": "Which effects on safe CMV operation must a driver know under the knowledge rule?",
+   "choices": [
+    "Only weather",
+    "Only road color",
+    "Fatigue, poor vision, hearing impairment and general health",
+    "Only fuel prices"
+   ],
+   "answer": 2,
+   "explanation": "Alcohol and drug effects are included too.",
+   "source": "49 CFR §383.111(a)(1)(iii)"
+  },
+  {
+   "id": "gk-616",
+   "q": "What must a driver know about the controls and instruments commonly found on CMVs?",
+   "choices": [
+    "Only their brand",
+    "Only their price",
+    "Only their color",
+    "Their purpose and function"
+   ],
+   "answer": 3,
+   "explanation": "This is the safe vehicle control systems area.",
+   "source": "49 CFR §383.111(a)(2)"
+  },
+  {
+   "id": "gk-617",
+   "q": "Which basic maneuvers must CMV operators know how to perform?",
+   "choices": [
+    "Starting, stopping, backing in a straight line and turning",
+    "Only parking",
+    "Only reversing uphill",
+    "Only lane changes"
+   ],
+   "answer": 0,
+   "explanation": "Off-tracking is part of the turning rules.",
+   "source": "49 CFR §383.111(a)(4)"
+  },
+  {
+   "id": "gk-618",
+   "q": "Which elements of shifting must a CMV operator know?",
+   "choices": [
+    "Only first gear",
+    "When to shift, double clutching, shift patterns and the effects of improper shifting",
+    "Only reverse",
+    "Only how to start"
+   ],
+   "answer": 1,
+   "explanation": "Improper shifting has consequences for control and safety.",
+   "source": "49 CFR §383.111(a)(5)"
+  },
+  {
+   "id": "gk-619",
+   "q": "Which visual search skills must a CMV operator know?",
+   "choices": [
+    "Only looking at the dashboard",
+    "Only looking at the hood",
+    "Seeing ahead and to the sides, using mirrors and seeing to the rear",
+    "Only looking forward"
+   ],
+   "answer": 2,
+   "explanation": "Proper visual search is a required knowledge area.",
+   "source": "49 CFR §383.111(a)(7)"
+  },
+  {
+   "id": "gk-620",
+   "q": "Which communication skills must a driver know under the knowledge rule?",
+   "choices": [
+    "Using only CB radio",
+    "Only speaking loudly",
+    "Only waving",
+    "Signaling intent and communicating presence with horn or lights"
+   ],
+   "answer": 3,
+   "explanation": "It also covers the hazards of failing to signal properly.",
+   "source": "49 CFR §383.111(a)(8)"
+  },
+  {
+   "id": "gk-621",
+   "q": "What relationships must a driver understand under the speed management knowledge area?",
+   "choices": [
+    "Speed with stopping distance, surface, road shape, visibility and traffic flow",
+    "Speed and fuel color",
+    "Speed and tire brand",
+    "Speed and radio volume"
+   ],
+   "answer": 0,
+   "explanation": "Each affects safe speed selection.",
+   "source": "49 CFR §383.111(a)(9)"
+  },
+  {
+   "id": "gk-622",
+   "q": "What space does the space management knowledge area cover?",
+   "choices": [
+    "Only cargo space",
+    "Space ahead, to the rear, to the sides and for traffic gaps",
+    "Only seat space",
+    "Only sleeper space"
+   ],
+   "answer": 1,
+   "explanation": "It includes the idea of a space cushion.",
+   "source": "49 CFR §383.111(a)(10)"
+  },
+  {
+   "id": "gk-623",
+   "q": "What must pre-trip inspection skills let an applicant do on all test vehicles?",
+   "choices": [
+    "Repair any part",
+    "Replace tires",
+    "Identify each safety-related part and explain what to inspect",
+    "Weigh the cargo"
+   ],
+   "answer": 2,
+   "explanation": "Parts include the engine compartment, steering, suspension, brakes and wheels.",
+   "source": "49 CFR §383.113(a)(1)"
+  },
+  {
+   "id": "gk-624",
+   "q": "On a test vehicle with air brakes, what must the applicant check with the engine running?",
+   "choices": [
+    "That the radio works",
+    "That the tires are new",
+    "That the horn is loud",
+    "That the system maintains an adequate supply of compressed air"
+   ],
+   "answer": 3,
+   "explanation": "Build-up time and alarm deactivation are also checked.",
+   "source": "49 CFR §383.113(a)(2)(iv)"
+  },
+  {
+   "id": "gk-625",
+   "q": "Where must CDL skills tests be conducted?",
+   "choices": [
+    "On-street, or a combination of on-street and off-street conditions",
+    "Only in a parking lot",
+    "Only on a simulator",
+    "Only indoors"
+   ],
+   "answer": 0,
+   "explanation": "Simulators may never replace on-street testing.",
+   "source": "49 CFR §383.113(d)"
+  },
+  {
+   "id": "gk-626",
+   "q": "May a State use a simulator in place of on-street skills testing?",
+   "choices": [
+    "Yes, always",
+    "No, simulators cannot substitute for on-street testing",
+    "Yes, for hazmat",
+    "Yes, for buses"
+   ],
+   "answer": 1,
+   "explanation": "Simulators may be used only in addition.",
+   "source": "49 CFR §383.113(e)"
+  },
+  {
+   "id": "gk-627",
+   "q": "Which skill is part of the safe on-road driving skills test?",
+   "choices": [
+    "Packing a lunch",
+    "Washing the truck",
+    "Choosing a safe gap for lane changes, passing and entering traffic",
+    "Writing a letter"
+   ],
+   "answer": 2,
+   "explanation": "Proper turn positioning is also tested.",
+   "source": "49 CFR §383.113(c)(4)"
+  },
+  {
+   "id": "gk-628",
+   "q": "What turn positioning skill is tested?",
+   "choices": [
+    "Turning with no signal",
+    "Turning as wide as possible",
+    "Turning from any lane",
+    "Positioning before and during a turn to prevent others passing on the wrong side"
+   ],
+   "answer": 3,
+   "explanation": "The applicant must also manage off-tracking.",
+   "source": "49 CFR §383.113(c)(5)"
+  },
+  {
+   "id": "gk-629",
+   "q": "Which basic control skill must a CDL applicant show for backing?",
+   "choices": [
+    "Back in a straight line, check path and clearance, and back along a curved path",
+    "Back only in a straight line",
+    "Back without looking",
+    "Back with the radio on"
+   ],
+   "answer": 0,
+   "explanation": "Both straight and curved path backing are skills tested.",
+   "source": "49 CFR §383.113(b)(4),(7)"
+  },
+  {
+   "id": "gk-630",
+   "q": "What is the minimum age to obtain a commercial learner's permit under the federal rule?",
+   "choices": [
+    "18",
+    "16",
+    "21",
+    "25"
+   ],
+   "answer": 0,
+   "explanation": "The applicant must provide proof of age.",
+   "source": "49 CFR §383.71(a)(1)"
+  },
+  {
+   "id": "gk-631",
+   "q": "What test must a person pass before getting a CLP?",
+   "choices": [
+    "A skills test",
+    "A general knowledge test",
+    "A road test",
+    "A medical test only"
+   ],
+   "answer": 1,
+   "explanation": "Endorsement knowledge tests are needed for P, S or N endorsements on the CLP.",
+   "source": "49 CFR §383.71(a)(2)"
+  },
+  {
+   "id": "gk-632",
+   "q": "How many driver's licenses may a CDL or CLP applicant hold?",
+   "choices": [
+    "Up to two",
+    "One per vehicle class",
+    "Only one, from one State",
+    "As many as needed"
+   ],
+   "answer": 2,
+   "explanation": "The applicant must certify they hold no license from more than one State.",
+   "source": "49 CFR §383.71(a)(3)"
+  },
+  {
+   "id": "gk-633",
+   "q": "For how many years back must an applicant list States where licensed to drive?",
+   "choices": [
+    "3 years",
+    "5 years",
+    "20 years",
+    "10 years"
+   ],
+   "answer": 3,
+   "explanation": "The same list is required for the initial CDL.",
+   "source": "49 CFR §383.71(a)(7)"
+  },
+  {
+   "id": "gk-634",
+   "q": "What must a CDL applicant do with their non-CDL license and CLP?",
+   "choices": [
+    "Surrender them to the State",
+    "Keep them as backup",
+    "Give them to the employer",
+    "Mail them to the FMCSA"
+   ],
+   "answer": 0,
+   "explanation": "This keeps the applicant at one license.",
+   "source": "49 CFR §383.71(b)(6)"
+  },
+  {
+   "id": "gk-635",
+   "q": "The skills test vehicle must be what?",
+   "choices": [
+    "Any passenger car",
+    "Representative of the type of vehicle the applicant expects to drive",
+    "A pickup only",
+    "A bus only"
+   ],
+   "answer": 1,
+   "explanation": "The applicant certifies it is representative.",
+   "source": "49 CFR §383.71(b)(2)-(3)"
+  },
+  {
+   "id": "gk-636",
+   "q": "How long may a CLP be valid without retaking knowledge tests?",
+   "choices": [
+    "Five years",
+    "Two years",
+    "No more than one year",
+    "Six months"
+   ],
+   "answer": 2,
+   "explanation": "A CLP issued for less than a year may be renewed within that limit.",
+   "source": "49 CFR §383.73(a)(3)"
+  },
+  {
+   "id": "gk-637",
+   "q": "Which endorsements are allowed on a CLP?",
+   "choices": [
+    "Hazmat and doubles",
+    "Hazmat only",
+    "Doubles only",
+    "Passenger, school bus and tank vehicle"
+   ],
+   "answer": 3,
+   "explanation": "All other federal endorsements are prohibited on a CLP.",
+   "source": "49 CFR §383.73(a)(4)"
+  },
+  {
+   "id": "gk-638",
+   "q": "How many years of employment history must an applicant list for a CMV driving job?",
+   "choices": [
+    "10 years",
+    "1 year",
+    "3 years",
+    "20 years"
+   ],
+   "answer": 0,
+   "explanation": "It lists previous employers, dates and reasons for leaving.",
+   "source": "49 CFR §383.35(c)"
+  },
+  {
+   "id": "gk-639",
+   "q": "What must an applicant certify about their employment history?",
+   "choices": [
+    "That it is short",
+    "That all information is true and complete",
+    "That it is private",
+    "That it is old"
+   ],
+   "answer": 1,
+   "explanation": "The employer must say previous employers may be contacted.",
+   "source": "49 CFR §383.35(d)"
+  },
+  {
+   "id": "gk-640",
+   "q": "May an employer use a driver who has more than one CDL?",
+   "choices": [
+    "Yes",
+    "Only part time",
+    "No",
+    "Only with a waiver"
+   ],
+   "answer": 2,
+   "explanation": "Neither may an employer use a driver without the proper class or endorsements.",
+   "source": "49 CFR §383.37(c)"
+  },
+  {
+   "id": "gk-641",
+   "q": "May an employer allow a driver to drive while subject to an out-of-service order?",
+   "choices": [
+    "Yes",
+    "Only locally",
+    "Only by day",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "This covers the driver, the vehicle or the carrier operation.",
+   "source": "49 CFR §383.37(d)"
+  },
+  {
+   "id": "gk-642",
+   "q": "What is the maximum period of an imminent hazard disqualification without further FMCSA steps?",
+   "choices": [
+    "30 days",
+    "1 year",
+    "10 days",
+    "90 days"
+   ],
+   "answer": 0,
+   "explanation": "A longer period requires the FMCSA to follow the added procedures.",
+   "source": "49 CFR §383.52(b)"
+  },
+  {
+   "id": "gk-643",
+   "q": "How are overlapping disqualification periods served?",
+   "choices": [
+    "One after the other",
+    "Concurrently",
+    "Only the longer one",
+    "Only the first"
+   ],
+   "answer": 1,
+   "explanation": "This applies when disqualifications arise from multiple provisions.",
+   "source": "49 CFR §383.52(e)"
+  },
+  {
+   "id": "gk-644",
+   "q": "After how many months without a medical exam and certification must a driver be re-examined?",
+   "choices": [
+    "6 months",
+    "12 months",
+    "24 months",
+    "60 months"
+   ],
+   "answer": 2,
+   "explanation": "Some drivers, like insulin-treated diabetics, need 12 months.",
+   "source": "49 CFR §391.45(b)"
+  },
+  {
+   "id": "gk-645",
+   "q": "How often must a driver with insulin-treated diabetes be medically examined?",
+   "choices": [
+    "Every 24 months",
+    "Every 5 years",
+    "Every 3 months",
+    "At least every 12 months"
+   ],
+   "answer": 3,
+   "explanation": "The driver must have a medical examiner's certificate under the proper standards.",
+   "source": "49 CFR §391.45(e)"
+  },
+  {
+   "id": "gk-646",
+   "q": "Which injury or disease requires a driver to be re-examined?",
+   "choices": [
+    "One that impairs the ability to perform normal duties",
+    "A common cold",
+    "A paper cut",
+    "A bruised thumb"
+   ],
+   "answer": 0,
+   "explanation": "The re-exam applies to physical or mental injury or disease.",
+   "source": "49 CFR §391.45(g)"
+  },
+  {
+   "id": "gk-647",
+   "q": "What distant visual acuity is required in each eye, with or without correction?",
+   "choices": [
+    "20/10",
+    "At least 20/40",
+    "20/100",
+    "20/200"
+   ],
+   "answer": 1,
+   "explanation": "Distant binocular acuity of 20/40 in both eyes is also required.",
+   "source": "49 CFR §391.41(b)(10)(i)"
+  },
+  {
+   "id": "gk-648",
+   "q": "Which diagnosis can disqualify a driver on medical grounds?",
+   "choices": [
+    "A mild cold",
+    "A paper allergy",
+    "Epilepsy or any condition likely to cause loss of consciousness",
+    "Left-handedness"
+   ],
+   "answer": 2,
+   "explanation": "Mental or psychiatric disorders likely to interfere with driving also count.",
+   "source": "49 CFR §391.41(b)(8)"
+  },
+  {
+   "id": "gk-649",
+   "q": "Who must carry a current medical examiner's certificate while on duty, aside from the CDL exception?",
+   "choices": [
+    "No one",
+    "Only mechanics",
+    "Only dispatchers",
+    "A person subject to the physical qualification rule"
+   ],
+   "answer": 3,
+   "explanation": "A driver with a medical variance must carry a copy of the variance documentation.",
+   "source": "49 CFR §391.41(a)(1)"
+  },
+  {
+   "id": "gk-650",
+   "q": "What must a driver with a medical variance carry on duty?",
+   "choices": [
+    "A copy of the variance documentation",
+    "A restaurant receipt",
+    "An empty form",
+    "A picture of a doctor"
+   ],
+   "answer": 0,
+   "explanation": "This covers exemption letters or skill performance evaluation certificates.",
+   "source": "49 CFR §391.41(a)(1)(ii)"
   }
  ]
 }
