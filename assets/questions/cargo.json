@@ -1637,6 +1637,201 @@
    "answer": 3,
    "explanation": "It must be strong enough to contain them.",
    "source": "49 CFR §393.116(a)(3)"
+  },
+  {
+   "id": "cg-296",
+   "q": "The aggregate working load limit of tiedowns on a group of concrete pipes must be at least what?",
+   "choices": [
+    "Half the total weight of the pipes",
+    "The weight of one pipe",
+    "One-tenth of the weight",
+    "Twice the weight"
+   ],
+   "answer": 0,
+   "explanation": "This applies on flatbeds and lowboys.",
+   "source": "49 CFR §393.124(b)(1)"
+  },
+  {
+   "id": "cg-297",
+   "q": "How far may an intermodal container move forward, aft or sideways when secured on a chassis?",
+   "choices": [
+    "No more than 6 inches",
+    "No more than 1/2 inch",
+    "No more than 2 feet",
+    "Any distance"
+   ],
+   "answer": 1,
+   "explanation": "Vertical movement is limited to 1 inch.",
+   "source": "49 CFR §393.126(b)(2)"
+  },
+  {
+   "id": "cg-298",
+   "q": "How far may an intermodal container move vertically when secured on a chassis?",
+   "choices": [
+    "No more than 1 foot",
+    "No more than 6 inches",
+    "No more than 1 inch",
+    "Any distance"
+   ],
+   "answer": 2,
+   "explanation": "Horizontal limit is 1/2 inch.",
+   "source": "49 CFR §393.126(b)(2)"
+  },
+  {
+   "id": "cg-299",
+   "q": "Which corners of an intermodal container must be secured to the chassis?",
+   "choices": [
+    "Only the front",
+    "Only the rear",
+    "Only one side",
+    "All lower corners"
+   ],
+   "answer": 3,
+   "explanation": "Devices must not unfasten unintentionally.",
+   "source": "49 CFR §393.126(b)(1)"
+  },
+  {
+   "id": "cg-300",
+   "q": "Must the front and rear of an intermodal container be secured independently?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only when loaded",
+    "Only at night"
+   ],
+   "answer": 0,
+   "explanation": "This applies on container chassis.",
+   "source": "49 CFR §393.126(b)(3)"
+  },
+  {
+   "id": "cg-301",
+   "q": "Minimum tiedowns for tracked or wheeled heavy equipment of 10,000 pounds or more?",
+   "choices": [
+    "One",
+    "Four",
+    "Two",
+    "Six"
+   ],
+   "answer": 1,
+   "explanation": "They restrain lateral, forward, rearward and vertical movement.",
+   "source": "49 CFR §393.130(c)(1)"
+  },
+  {
+   "id": "cg-302",
+   "q": "How should accessory equipment such as a hydraulic shovel be carried?",
+   "choices": [
+    "Raised",
+    "Loose",
+    "Completely lowered and secured",
+    "Hanging free"
+   ],
+   "answer": 2,
+   "explanation": "This is part of preparing heavy equipment.",
+   "source": "49 CFR §393.130(b)(1)"
+  },
+  {
+   "id": "cg-303",
+   "q": "What must be done about articulated equipment in transit?",
+   "choices": [
+    "Left free to swing",
+    "Locked open only",
+    "Ignored",
+    "Restrained to prevent articulation"
+   ],
+   "answer": 3,
+   "explanation": "Articulation can shift the load.",
+   "source": "49 CFR §393.130(b)(2)"
+  },
+  {
+   "id": "cg-304",
+   "q": "Boulder rules apply to rock weighing more than what?",
+   "choices": [
+    "5,000 kg (11,000 lb) or over 2 cubic meters",
+    "50 kg",
+    "100 lb",
+    "1,000 lb"
+   ],
+   "answer": 0,
+   "explanation": "This is for open vehicles or ones not designed for the rock.",
+   "source": "49 CFR §393.136(a)(1)"
+  },
+  {
+   "id": "cg-305",
+   "q": "Cargo must be secured to prevent what according to the general rule?",
+   "choices": [
+    "Only theft",
+    "Leaking, spilling, blowing or falling off",
+    "Only noise",
+    "Only fuel use"
+   ],
+   "answer": 1,
+   "explanation": "Cargo must also not shift to affect stability.",
+   "source": "49 CFR §393.100(b)"
+  },
+  {
+   "id": "cg-306",
+   "q": "Cargo rules apply to which vehicles?",
+   "choices": [
+    "Only buses",
+    "Only tankers",
+    "Trucks, tractors, semitrailers, full trailers and pole trailers",
+    "Only pickups"
+   ],
+   "answer": 2,
+   "explanation": "This is the subpart applicability.",
+   "source": "49 CFR §393.100(a)"
+  },
+  {
+   "id": "cg-307",
+   "q": "What may a shifting load not adversely affect?",
+   "choices": [
+    "Paint color",
+    "Radio signal",
+    "Tire brand",
+    "Vehicle stability or maneuverability"
+   ],
+   "answer": 3,
+   "explanation": "Cargo must be immobilized or secured.",
+   "source": "49 CFR §393.100(c)"
+  },
+  {
+   "id": "cg-308",
+   "q": "A roll-on/roll-off container must be blocked against which movement by stops or the lifting device?",
+   "choices": [
+    "Forward",
+    "Upward only",
+    "Downward only",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "It must be secured at the front against lateral and vertical movement.",
+   "source": "49 CFR §393.134(b)(1)"
+  },
+  {
+   "id": "cg-309",
+   "q": "Concrete pipe bundled tightly into one rigid article follows which rules?",
+   "choices": [
+    "Boulder rules",
+    "The general cargo securement rules",
+    "Log rules",
+    "No rules"
+   ],
+   "answer": 1,
+   "explanation": "So does pipe in a sided vehicle.",
+   "source": "49 CFR §393.124(a)(2)"
+  },
+  {
+   "id": "cg-310",
+   "q": "Metal coils with eyes vertical on a flatbed need a tiedown over the eye in which direction?",
+   "choices": [
+    "Only lengthwise",
+    "None",
+    "Transversely",
+    "Only on the rear"
+   ],
+   "answer": 2,
+   "explanation": "Diagonal tiedowns are also required.",
+   "source": "49 CFR §393.120(b)(1)(iii)"
   }
  ]
 }
