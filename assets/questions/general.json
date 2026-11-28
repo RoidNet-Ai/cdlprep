@@ -2301,6 +2301,110 @@
    "answer": 1,
    "explanation": "Without that rear view, buses and trucks need two outside mirrors.",
    "source": "49 CFR §393.80(b)(2)"
+  },
+  {
+   "id": "gk-430",
+   "q": "How long must the periodic (annual) inspection report be retained?",
+   "choices": [
+    "14 months from the date of the report",
+    "3 months",
+    "30 days",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "Keep it where the vehicle is housed or maintained, and show it to officials on demand.",
+   "source": "49 CFR §396.21(b)(1)"
+  },
+  {
+   "id": "gk-431",
+   "q": "Which of these must be on a periodic inspection report?",
+   "choices": [
+    "Only the driver's name",
+    "The inspector's identity, the date, the vehicle and the components inspected",
+    "Only the date of the next inspection",
+    "Only the fuel tax number"
+   ],
+   "answer": 1,
+   "explanation": "The report also names the motor carrier and certifies the inspection is accurate and complete.",
+   "source": "49 CFR §396.21(a)"
+  },
+  {
+   "id": "gk-432",
+   "q": "A decal on a vehicle can show it passed the annual inspection only if it shows what?",
+   "choices": [
+    "Only the vehicle color",
+    "Only the driver's license number",
+    "The inspection date, the carrier's name and address, and a pass certification",
+    "Only the date of the last oil change"
+   ],
+   "answer": 2,
+   "explanation": "The decal also needs information that uniquely identifies the vehicle if it is not marked.",
+   "source": "49 CFR §396.17(c)(2)"
+  },
+  {
+   "id": "gk-433",
+   "q": "Which choice meets the experience route to qualify as an annual inspector?",
+   "choices": [
+    "At least 5 years as a driver",
+    "A CDL held for 3 months",
+    "No experience, only a signed form",
+    "Training or experience totaling at least 1 year"
+   ],
+   "answer": 3,
+   "explanation": "Another route is a federal or State training program or certificate.",
+   "source": "49 CFR §396.19(a)(3)(ii)"
+  },
+  {
+   "id": "gk-434",
+   "q": "Which vehicles are exempt from the DVIR requirement in §396.11?",
+   "choices": [
+    "A carrier running only one CMV, a driveaway-towaway operation, or a private passenger carrier (nonbusiness)",
+    "Any vehicle over 10 years old",
+    "Any vehicle carrying cargo",
+    "Any vehicle driven at night"
+   ],
+   "answer": 0,
+   "explanation": "All other carriers must have a written DVIR for each vehicle each day.",
+   "source": "49 CFR §396.11(a)(5)"
+  },
+  {
+   "id": "gk-435",
+   "q": "On a two-driver operation, how many drivers must sign the DVIR?",
+   "choices": [
+    "Both, each on a separate form",
+    "Only one, if both agree on the defects",
+    "Neither",
+    "Only the driver who drove last"
+   ],
+   "answer": 1,
+   "explanation": "Both drivers must agree on the defects or deficiencies listed.",
+   "source": "49 CFR §396.11(a)(2)(ii)"
+  },
+  {
+   "id": "gk-436",
+   "q": "A driver drives three vehicles in one day. How many DVIRs are needed?",
+   "choices": [
+    "One for the day",
+    "One for the first vehicle only",
+    "One for each vehicle operated",
+    "None if no defects are found on any"
+   ],
+   "answer": 2,
+   "explanation": "The report identifies the vehicle and any defect that affects safe operation.",
+   "source": "49 CFR §396.11(a)(2)(i)"
+  },
+  {
+   "id": "gk-437",
+   "q": "After a driveaway-towaway trip with combination vehicles, what must be done with tow-bars and saddle-mounts before reuse?",
+   "choices": [
+    "Paint them and store them wet",
+    "Leave them attached for the next trip",
+    "Weigh them",
+    "Disassemble them and inspect for worn, bent, cracked, broken or missing parts"
+   ],
+   "answer": 3,
+   "explanation": "Repair or replace any defective part before they are used again.",
+   "source": "49 CFR §396.15(c)"
   }
  ]
 }

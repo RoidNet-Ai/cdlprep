@@ -584,6 +584,71 @@
    "answer": 0,
    "explanation": "Blocking can be a headerboard, a bulkhead or other secured articles.",
    "source": "49 CFR §393.110(c)"
+  },
+  {
+   "id": "cg-210",
+   "q": "What must cargo be secured to prevent while the vehicle is on a public road?",
+   "choices": [
+    "Leaking, spilling, blowing or falling from the vehicle",
+    "Being seen from outside",
+    "Weighing more than the vehicle",
+    "Being counted by officials"
+   ],
+   "answer": 0,
+   "explanation": "It must also not shift enough to harm stability or handling.",
+   "source": "49 CFR §393.100(b)"
+  },
+  {
+   "id": "cg-211",
+   "q": "To which vehicles do the cargo securement rules in Subpart I apply?",
+   "choices": [
+    "Only trucks with open beds",
+    "Trucks, truck tractors, semitrailers, full trailers and pole trailers",
+    "Only flatbed trailers",
+    "Only buses"
+   ],
+   "answer": 1,
+   "explanation": "The rules apply when carrying cargo on public roads.",
+   "source": "49 CFR §393.100(a)"
+  },
+  {
+   "id": "cg-212",
+   "q": "Tiedowns securing a stack of logs on a frame vehicle must have an aggregate working load limit of at least what?",
+   "choices": [
+    "One-half the weight of the stack",
+    "Equal to the weight of the stack",
+    "One-sixth the weight of the stack",
+    "One-tenth the weight of the stack"
+   ],
+   "answer": 2,
+   "explanation": "Logs also need bunks, bolsters or stakes to cradle them.",
+   "source": "49 CFR §393.116(b)(4)"
+  },
+  {
+   "id": "cg-213",
+   "q": "Firewood and other short logs must be hauled how?",
+   "choices": [
+    "Loose on a flatbed",
+    "With one tiedown over the middle",
+    "Stacked above the stakes",
+    "In a vehicle or container enclosed on both sides, front and rear and strong enough to hold them"
+   ],
+   "answer": 3,
+   "explanation": "Longer logs may also be loaded this way.",
+   "source": "49 CFR §393.116(a)(3)"
+  },
+  {
+   "id": "cg-214",
+   "q": "How must bundles of dressed lumber be placed on the deck?",
+   "choices": [
+    "Side by side in direct contact, or with a means to stop them shifting toward each other",
+    "With gaps for ventilation",
+    "One end up on the bundle below",
+    "Only one bundle wide"
+   ],
+   "answer": 0,
+   "explanation": "One-tier loads follow the general securement rules.",
+   "source": "49 CFR §393.118(b)"
   }
  ]
 }
