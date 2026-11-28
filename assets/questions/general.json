@@ -3003,6 +3003,175 @@
    "answer": 1,
    "explanation": "The surface also must not distort the length or width of the vehicle.",
    "source": "49 CFR §393.26(d)(3)"
+  },
+  {
+   "id": "gk-510",
+   "q": "What is the maximum steering wheel lash for a 20-inch wheel with manual steering?",
+   "choices": [
+    "2 1/2 inches",
+    "1 inch",
+    "4 inches",
+    "5 1/4 inches"
+   ],
+   "answer": 0,
+   "explanation": "Power steering allows more lash: 5 1/4 inches at 20 inches.",
+   "source": "49 CFR §393.209(b)(1)"
+  },
+  {
+   "id": "gk-511",
+   "q": "What is the maximum steering wheel lash for a 16-inch wheel with power steering?",
+   "choices": [
+    "2 inches",
+    "4 1/4 inches",
+    "1 inch",
+    "6 inches"
+   ],
+   "answer": 1,
+   "explanation": "With manual steering a 16-inch wheel may have at most 2 inches.",
+   "source": "49 CFR §393.209(b)(1)"
+  },
+  {
+   "id": "gk-512",
+   "q": "For a steering wheel diameter not in the table, how much angular rotation of lash is the limit for power steering?",
+   "choices": [
+    "14 degrees",
+    "45 degrees",
+    "30 degrees",
+    "10 degrees"
+   ],
+   "answer": 2,
+   "explanation": "For manual steering the limit is 14 degrees.",
+   "source": "49 CFR §393.209(b)(2)"
+  },
+  {
+   "id": "gk-513",
+   "q": "For a steering wheel diameter not in the table, how much angular rotation of lash is the limit for manual steering?",
+   "choices": [
+    "30 degrees",
+    "45 degrees",
+    "2 degrees",
+    "14 degrees"
+   ],
+   "answer": 3,
+   "explanation": "Power steering has a higher limit of 30 degrees.",
+   "source": "49 CFR §393.209(b)(2)"
+  },
+  {
+   "id": "gk-514",
+   "q": "Which steering wheel defect is not allowed on a CMV?",
+   "choices": [
+    "Spokes cracked through or missing",
+    "A worn leather cover",
+    "A small paint chip",
+    "A hand-grip sleeve"
+   ],
+   "answer": 0,
+   "explanation": "The steering wheel must also be secured.",
+   "source": "49 CFR §393.209(a)"
+  },
+  {
+   "id": "gk-515",
+   "q": "How may worn universal joints and ball-and-socket joints in the steering system be handled?",
+   "choices": [
+    "They may be repaired by welding",
+    "They must not be worn, faulty or repaired by welding",
+    "They may be greased and used",
+    "They may be used until the next service"
+   ],
+   "answer": 1,
+   "explanation": "Steering wheels must also turn freely through the limit of travel both ways.",
+   "source": "49 CFR §393.209(d)"
+  },
+  {
+   "id": "gk-516",
+   "q": "Which power steering problem is prohibited?",
+   "choices": [
+    "A clean reservoir cap",
+    "A new hose",
+    "Frayed, cracked or slipping belts",
+    "A full reservoir"
+   ],
+   "answer": 2,
+   "explanation": "The power steering system must not leak and needs enough fluid.",
+   "source": "49 CFR §393.209(e)"
+  },
+  {
+   "id": "gk-517",
+   "q": "What must be true of the steering column?",
+   "choices": [
+    "It must be tilted forward",
+    "It must be locked while driving",
+    "It must be padded",
+    "It must be securely fastened"
+   ],
+   "answer": 3,
+   "explanation": "A loose column makes steering unreliable.",
+   "source": "49 CFR §393.209(c)"
+  },
+  {
+   "id": "gk-518",
+   "q": "Who is authorized to enter and inspect a motor carrier's vehicles in operation under the federal inspection rule?",
+   "choices": [
+    "Special agents of the FMCSA",
+    "Any other driver on the road",
+    "Only the carrier's own staff",
+    "Shippers"
+   ],
+   "answer": 0,
+   "explanation": "Inspection results are recorded on the Driver Vehicle Examination Report.",
+   "source": "49 CFR §396.9(a)"
+  },
+  {
+   "id": "gk-519",
+   "q": "Which form records roadside inspection results by authorized FMCSA personnel?",
+   "choices": [
+    "The daily log sheet",
+    "The Driver Vehicle Examination Report",
+    "The bill of lading",
+    "The trip lease form"
+   ],
+   "answer": 1,
+   "explanation": "The driver gives a copy to the carrier at the next terminal.",
+   "source": "49 CFR §396.9(b)"
+  },
+  {
+   "id": "gk-520",
+   "q": "May a CMV marked \"out-of-service\" be towed?",
+   "choices": [
+    "Never under any condition",
+    "Yes, by any truck with a chain",
+    "Yes, by a vehicle using a crane or hoist",
+    "Yes, if the driver is careful"
+   ],
+   "answer": 2,
+   "explanation": "Otherwise, towing counts as operating the vehicle.",
+   "source": "49 CFR §396.9(c)(2)"
+  },
+  {
+   "id": "gk-521",
+   "q": "Which vehicle must an inspector mark \"out-of-service\"?",
+   "choices": [
+    "Any vehicle with a dirty windshield",
+    "Any vehicle over 10 years old",
+    "Any vehicle without a radio",
+    "One whose condition or loading would likely cause an accident or breakdown"
+   ],
+   "answer": 3,
+   "explanation": "The Out-of-Service Vehicle sticker is used to mark it.",
+   "source": "49 CFR §396.9(c)(1)"
+  },
+  {
+   "id": "gk-522",
+   "q": "How long must a carrier keep its copy of a roadside inspection report?",
+   "choices": [
+    "12 months from the inspection date",
+    "30 days",
+    "90 days",
+    "5 years"
+   ],
+   "answer": 0,
+   "explanation": "It is kept at the principal place of business or where the vehicle is housed.",
+   "source": "49 CFR §396.9(d)(3)(ii)"
   }
  ]
 }
