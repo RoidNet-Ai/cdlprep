@@ -2444,6 +2444,162 @@
    "answer": 0,
    "explanation": "It also covers loading passengers, emergency exits and unruly passengers.",
    "source": "49 CFR §383.117(a)(4)"
+  },
+  {
+   "id": "gk-450",
+   "q": "Which driver is ordered out of service under §395.13 for hours violations?",
+   "choices": [
+    "One who drives after exceeding the maximum on-duty periods",
+    "One who drives with a clean log",
+    "One who drives in daylight",
+    "One who drives under 55 mph"
+   ],
+   "answer": 0,
+   "explanation": "A driver without a current record of duty status for the day and prior 7 days can also be ordered out.",
+   "source": "49 CFR §395.13(b)(1)"
+  },
+  {
+   "id": "gk-451",
+   "q": "A driver has completed logs for the previous 6 days but lacks the last day. What may happen at an inspection?",
+   "choices": [
+    "The driver is disqualified for a year",
+    "The driver gets the chance to bring the record up to date",
+    "The vehicle is impounded",
+    "The driver is fined and drives on"
+   ],
+   "answer": 1,
+   "explanation": "The exception applies to a missing record for the day of examination and the prior day.",
+   "source": "49 CFR §395.13(b)(3)"
+  },
+  {
+   "id": "gk-452",
+   "q": "After receiving an out-of-service order form, within how many hours must the driver deliver or mail the copy to the carrier's designated person?",
+   "choices": [
+    "1 hour",
+    "7 days",
+    "24 hours",
+    "30 days"
+   ],
+   "answer": 2,
+   "explanation": "The driver may not drive until lawfully allowed to again.",
+   "source": "49 CFR §395.13(d)(3)"
+  },
+  {
+   "id": "gk-453",
+   "q": "What is the longest an imminent-hazard disqualification may last unless FMCSA follows the extended-hearing steps?",
+   "choices": [
+    "7 days",
+    "1 year",
+    "3 years",
+    "30 days"
+   ],
+   "answer": 3,
+   "explanation": "A driver may get a hearing after a 30-day-or-less disqualification.",
+   "source": "49 CFR §383.52(b)"
+  },
+  {
+   "id": "gk-454",
+   "q": "If a driver is disqualified for an imminent hazard and also under another rule, how are the periods served?",
+   "choices": [
+    "At the same time (concurrently)",
+    "One after the other",
+    "Only the longer one counts after the shorter ends",
+    "Only the state one counts"
+   ],
+   "answer": 0,
+   "explanation": "The disqualification is also reported to the driver's licensing State.",
+   "source": "49 CFR §383.52(e)"
+  },
+  {
+   "id": "gk-455",
+   "q": "May an employer let a driver operate a CMV if the employer knows the driver has more than one CDL?",
+   "choices": [
+    "Yes, if both are current",
+    "No",
+    "Yes, if one is out of state",
+    "Yes, with the carrier's approval"
+   ],
+   "answer": 1,
+   "explanation": "A driver may hold only one CLP or CDL at a time.",
+   "source": "49 CFR §383.37(c)"
+  },
+  {
+   "id": "gk-456",
+   "q": "May an employer let a driver break a restriction on the driver's CDL?",
+   "choices": [
+    "Yes, if the trip is short",
+    "Yes, with a signed note",
+    "No, using a driver who violates a restriction is barred",
+    "Yes, if the driver is experienced"
+   ],
+   "answer": 2,
+   "explanation": "The same applies to a driver without the proper class or endorsements.",
+   "source": "49 CFR §383.37(a)"
+  },
+  {
+   "id": "gk-457",
+   "q": "A driver gets notice that the driver's license was suspended. By when must the driver tell the carrier?",
+   "choices": [
+    "Within 30 days",
+    "Within 1 week",
+    "At the next annual review",
+    "Before the end of the business day after receiving the notice"
+   ],
+   "answer": 3,
+   "explanation": "The driver is disqualified for as long as the loss of privilege lasts.",
+   "source": "49 CFR §391.15(b)(2)"
+  },
+  {
+   "id": "gk-458",
+   "q": "Which offense is a disqualifying offense under §391.15 when committed on duty?",
+   "choices": [
+    "Driving a CMV while under the influence of alcohol",
+    "A parking ticket",
+    "A broken taillight",
+    "Driving without a radio"
+   ],
+   "answer": 0,
+   "explanation": "An alcohol concentration of 0.04 or more counts, and so does refusing a required test.",
+   "source": "49 CFR §391.15(c)(2)(i)"
+  },
+  {
+   "id": "gk-459",
+   "q": "How long is a first-time driver disqualified under §391.15(c) for a disqualifying offense?",
+   "choices": [
+    "90 days",
+    "1 year",
+    "5 years",
+    "Life"
+   ],
+   "answer": 1,
+   "explanation": "A second offense within 3 years brings 3 years.",
+   "source": "49 CFR §391.15(c)(3)(i)"
+  },
+  {
+   "id": "gk-460",
+   "q": "What is the disqualification for a first conviction of violating an out-of-service order?",
+   "choices": [
+    "1 day",
+    "10 years",
+    "Not less than 90 days nor more than 1 year",
+    "Life"
+   ],
+   "answer": 2,
+   "explanation": "Two violations in 10 years bring 1 to 5 years.",
+   "source": "49 CFR §391.15(d)(2)(i)"
+  },
+  {
+   "id": "gk-461",
+   "q": "Under §391.15, which drug use while driving is disqualifying?",
+   "choices": [
+    "Taking vitamins",
+    "Drinking coffee",
+    "Using cough drops",
+    "Driving under the influence of a Schedule I drug, an amphetamine or a narcotic"
+   ],
+   "answer": 3,
+   "explanation": "Possessing or unlawfully using them on duty is also disqualifying.",
+   "source": "49 CFR §391.15(c)(2)(ii)"
   }
  ]
 }

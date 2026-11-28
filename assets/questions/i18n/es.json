@@ -447,5 +447,17 @@
  "cg-230": "El calzo debe sostener al menos tres cuartos de la longitud de la roca.",
  "cg-231": "Una roca con lado plano redondeado necesita una cuna de madera dura.",
  "cg-232": "El contenedor también debe estar bloqueado contra el avance.",
- "cg-233": "El movimiento vertical no puede superar 2.54 cm (1 pulgada)."
+ "cg-233": "El movimiento vertical no puede superar 2.54 cm (1 pulgada).",
+ "gk-450": "Un conductor sin registro vigente del día y los 7 días anteriores también puede ser puesto fuera de servicio.",
+ "gk-451": "La excepción aplica a un registro faltante el día del examen y el día anterior.",
+ "gk-452": "El conductor no puede conducir hasta que esté legalmente autorizado de nuevo.",
+ "gk-453": "El conductor puede tener audiencia tras una descalificación de 30 días o menos.",
+ "gk-454": "La descalificación también se informa al estado que emitió la licencia.",
+ "gk-455": "Un conductor solo puede tener una CLP o CDL a la vez.",
+ "gk-456": "Lo mismo aplica a un conductor sin la clase o endosos adecuados.",
+ "gk-457": "El conductor queda descalificado mientras dure la pérdida del privilegio.",
+ "gk-458": "Una concentración de alcohol de 0.04 o más cuenta, y también rechazar una prueba exigida.",
+ "gk-459": "Una segunda infracción dentro de 3 años conlleva 3 años.",
+ "gk-460": "Dos infracciones en 10 años conllevan de 1 a 5 años.",
+ "gk-461": "Poseerlos o usarlos ilegalmente en servicio también es descalificante."
 }
