@@ -649,6 +649,188 @@
    "answer": 0,
    "explanation": "One-tier loads follow the general securement rules.",
    "source": "49 CFR §393.118(b)"
+  },
+  {
+   "id": "cg-220",
+   "q": "The metal coil securement rules apply to coils that weigh at least how much, alone or grouped?",
+   "choices": [
+    "2,268 kg (5,000 pounds)",
+    "500 pounds",
+    "20,000 pounds",
+    "1,000 kg"
+   ],
+   "answer": 0,
+   "explanation": "Lighter coils may follow the general securement rules.",
+   "source": "49 CFR §393.120(a)"
+  },
+  {
+   "id": "cg-221",
+   "q": "How must a single metal coil with its eye vertical be secured against tipping?",
+   "choices": [
+    "One tiedown across the end",
+    "Two diagonal tiedowns crossing the eye, one transverse tiedown over the eye, and a means against forward movement",
+    "Two tiedowns along the sides only",
+    "No tiedowns if it is heavy"
+   ],
+   "answer": 1,
+   "explanation": "Blocking and bracing, friction mats or tiedowns can stop forward motion.",
+   "source": "49 CFR §393.120(b)(1)"
+  },
+  {
+   "id": "cg-222",
+   "q": "What must keep a coil with its eye crosswise from rolling?",
+   "choices": [
+    "Only a tarp",
+    "A single loose strap",
+    "Timbers, chocks, wedges or a cradle that support it off the deck",
+    "Its own weight"
+   ],
+   "answer": 2,
+   "explanation": "The means used must not be able to come loose in transit.",
+   "source": "49 CFR §393.120(c)(1)(i)"
+  },
+  {
+   "id": "cg-223",
+   "q": "The paper roll securement rules apply to shipments weighing at least how much?",
+   "choices": [
+    "100 pounds",
+    "1,000 pounds",
+    "50,000 pounds",
+    "2,268 kg (5,000 pounds)"
+   ],
+   "answer": 3,
+   "explanation": "Rolls unitized on a pallet may follow the general rules.",
+   "source": "49 CFR §393.122(a)"
+  },
+  {
+   "id": "cg-224",
+   "q": "Paper rolls with eyes vertical in a sided vehicle must be placed how?",
+   "choices": [
+    "Tightly against the walls, other rolls or other cargo",
+    "With gaps of one diameter",
+    "Standing loose in the center",
+    "Stacked on their sides at random"
+   ],
+   "answer": 0,
+   "explanation": "Voids must be filled, blocked, braced or tied.",
+   "source": "49 CFR §393.122(b)(1)"
+  },
+  {
+   "id": "cg-225",
+   "q": "Concrete pipe on a flatbed must have tiedowns with a total working load limit of at least what?",
+   "choices": [
+    "The weight of one pipe",
+    "Half the weight of the pipes in the group",
+    "One-tenth the total weight",
+    "Twice the total weight"
+   ],
+   "answer": 1,
+   "explanation": "This applies to each group of pipes.",
+   "source": "49 CFR §393.124(b)(1)"
+  },
+  {
+   "id": "cg-226",
+   "q": "What are the minimum dimensions of timber blocking for concrete pipe?",
+   "choices": [
+    "2 x 2 inches",
+    "1 x 3 inches",
+    "At least 10 x 15 cm (4 x 6 inches)",
+    "12 x 12 inches"
+   ],
+   "answer": 2,
+   "explanation": "Blocking must be firmly against the pipe and secured so it cannot move.",
+   "source": "49 CFR §393.124(c)(4)"
+  },
+  {
+   "id": "cg-227",
+   "q": "If concrete pipe of different diameters is loaded together, how must it be arranged?",
+   "choices": [
+    "All sizes mixed in one pile",
+    "Large pipes on the outside only",
+    "Small pipes under large ones with no restraint",
+    "In groups of one size, each group secured separately"
+   ],
+   "answer": 3,
+   "explanation": "The bottom tier covers the full vehicle length or one or two groups.",
+   "source": "49 CFR §393.124(d)(1)"
+  },
+  {
+   "id": "cg-228",
+   "q": "Large boulder rules apply to natural rock above what weight, on an open vehicle?",
+   "choices": [
+    "5,000 kg (11,000 pounds), or more than 2 cubic meters",
+    "50 kg (110 pounds)",
+    "500 kg (1,100 pounds)",
+    "100 kg only"
+   ],
+   "answer": 0,
+   "explanation": "Pieces from 100 kg to 5,000 kg follow this section or the general rules.",
+   "source": "49 CFR §393.136(a)(1)"
+  },
+  {
+   "id": "cg-229",
+   "q": "How must a boulder be placed on the vehicle?",
+   "choices": [
+    "On its narrowest point",
+    "With its flattest or largest side down",
+    "Rolled loose on the deck",
+    "On its roundest side"
+   ],
+   "answer": 1,
+   "explanation": "It must be supported on at least two pieces of hardwood blocking.",
+   "source": "49 CFR §393.136(b)(1)"
+  },
+  {
+   "id": "cg-230",
+   "q": "What size is the minimum hardwood blocking under a boulder?",
+   "choices": [
+    "1 x 1 inch",
+    "2 x 4 inches, half width",
+    "At least 10 x 10 cm (4 x 4 inches), full width of the boulder",
+    "Any size"
+   ],
+   "answer": 2,
+   "explanation": "Blocking should support at least three-fourths of the boulder's length.",
+   "source": "49 CFR §393.136(b)(2)"
+  },
+  {
+   "id": "cg-231",
+   "q": "If a boulder is tapered, which end must point forward?",
+   "choices": [
+    "The widest end",
+    "Either end",
+    "The roundest end",
+    "The narrowest end"
+   ],
+   "answer": 3,
+   "explanation": "A boulder with a rounded flat side needs a hardwood crib.",
+   "source": "49 CFR §393.136(b)(5)"
+  },
+  {
+   "id": "cg-232",
+   "q": "How near the rear of a roll-on/roll-off container must its rear securement be installed?",
+   "choices": [
+    "No more than 2 meters (6 ft 7 in) from the rear",
+    "At least 10 meters",
+    "Anywhere on the chassis",
+    "At the front only"
+   ],
+   "answer": 0,
+   "explanation": "The container must also be blocked against forward movement.",
+   "source": "49 CFR §393.134(b)(4)"
+  },
+  {
+   "id": "cg-233",
+   "q": "Intermodal container corners on a container chassis may move no more than how far forward or aft?",
+   "choices": [
+    "10 cm (4 inches)",
+    "1.27 cm (1/2 inch)",
+    "30 cm (12 inches)",
+    "2.54 cm (1 inch) vertically only"
+   ],
+   "answer": 1,
+   "explanation": "Vertical movement may not exceed 2.54 cm (1 inch).",
+   "source": "49 CFR §393.126(b)(2)"
   }
  ]
 }
