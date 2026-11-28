@@ -2613,6 +2613,123 @@
    "answer": 3,
    "explanation": "Tunnels, railroad crossings and accident reporting are also on the list.",
    "source": "49 CFR §383.121(a)"
+  },
+  {
+   "id": "gk-480",
+   "q": "When must a driver NOT dispatch or drive a CMV with passengers because of carbon monoxide?",
+   "choices": [
+    "When an occupant has been affected, CO is detected inside, or a condition likely to cause CO exists, until fixed",
+    "Only on trips over 100 miles",
+    "Only in winter",
+    "Only with the windows closed"
+   ],
+   "answer": 0,
+   "explanation": "The vehicle may go back into service only after the condition is remedied or repaired.",
+   "source": "49 CFR §392.66(a)"
+  },
+  {
+   "id": "gk-481",
+   "q": "Which carbon monoxide condition stops you from driving the CMV?",
+   "choices": [
+    "A dusty dashboard",
+    "Carbon monoxide detected in the interior",
+    "A noisy radio",
+    "A cold cab"
+   ],
+   "answer": 1,
+   "explanation": "An occupant being affected by carbon monoxide also stops dispatch.",
+   "source": "49 CFR §392.66(a)(2)"
+  },
+  {
+   "id": "gk-482",
+   "q": "May an open flame heater used for loading or unloading the commodity operate while the CMV is moving?",
+   "choices": [
+    "Yes, if it is small",
+    "Yes, on highways",
+    "No",
+    "Yes, if the driver is aware"
+   ],
+   "answer": 2,
+   "explanation": "Such a heater may not run while the vehicle is in motion.",
+   "source": "49 CFR §392.67"
+  },
+  {
+   "id": "gk-483",
+   "q": "May a driver use or carry a radar detector in a CMV?",
+   "choices": [
+    "Yes, if it is switched off",
+    "Yes, if it is hidden",
+    "Yes, on interstates",
+    "No, a CMV may not be driven with one in or on it"
+   ],
+   "answer": 3,
+   "explanation": "Carriers may not require or permit a driver to violate this rule.",
+   "source": "49 CFR §392.71(a)"
+  },
+  {
+   "id": "gk-484",
+   "q": "May a driver attach a lighted fusee to a part of the CMV?",
+   "choices": [
+    "No",
+    "Yes, to the rear bumper",
+    "Yes, if the vehicle is stopped",
+    "Yes, in an emergency"
+   ],
+   "answer": 0,
+   "explanation": "Lighted fusees may not be attached to any part of the vehicle.",
+   "source": "49 CFR §392.24"
+  },
+  {
+   "id": "gk-485",
+   "q": "Which load forbids using flame-producing emergency signals to protect the vehicle?",
+   "choices": [
+    "Hay bales",
+    "Division 1.1, 1.2 or 1.3 explosives",
+    "Empty crates",
+    "Furniture"
+   ],
+   "answer": 1,
+   "explanation": "The ban also covers cargo tanks used for Class 3 or Division 2.1 materials.",
+   "source": "49 CFR §392.25"
+  },
+  {
+   "id": "gk-486",
+   "q": "Which people may a driver carry without written carrier permission?",
+   "choices": [
+    "Any friend",
+    "Any child",
+    "Employees or persons assigned by the carrier, people helped in an emergency, and a livestock attendant",
+    "Any hitchhiker"
+   ],
+   "answer": 2,
+   "explanation": "Farmers hauling their own farm products are covered by a separate exception.",
+   "source": "49 CFR §392.60(a)"
+  },
+  {
+   "id": "gk-487",
+   "q": "How must baggage or freight on a bus be stowed regarding the driver?",
+   "choices": [
+    "Next to the pedals",
+    "Over the windshield",
+    "Against the steering wheel",
+    "So the driver has unrestricted freedom of movement and can operate the bus properly"
+   ],
+   "answer": 3,
+   "explanation": "It must also protect occupants from falling or shifting articles.",
+   "source": "49 CFR §392.62(c)(1)"
+  },
+  {
+   "id": "gk-488",
+   "q": "Which items must not be obscured by the load, dirt or a tailboard when driving?",
+   "choices": [
+    "Required lamps and reflective devices or material",
+    "The cargo manifest",
+    "The driver's lunch",
+    "The spare key"
+   ],
+   "answer": 0,
+   "explanation": "Conspicuity on trailer front end protection devices may be hidden by the load.",
+   "source": "49 CFR §392.33(a)"
   }
  ]
 }
