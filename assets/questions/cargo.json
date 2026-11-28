@@ -1377,6 +1377,266 @@
    "answer": 1,
    "explanation": "X patterns when viewed from above are prohibited.",
    "source": "49 CFR §393.120(c)(2)"
+  },
+  {
+   "id": "cg-276",
+   "q": "Cargo securement tiedowns must withstand what forward deceleration, under the breaking-strength criteria?",
+   "choices": [
+    "0.8 g",
+    "0.2 g",
+    "1.5 g",
+    "2.0 g"
+   ],
+   "answer": 0,
+   "explanation": "Rearward and lateral criteria are 0.5 g.",
+   "source": "49 CFR §393.102(a)(1)"
+  },
+  {
+   "id": "cg-277",
+   "q": "What lateral acceleration must securement withstand under the breaking-strength criteria?",
+   "choices": [
+    "0.1 g",
+    "0.5 g",
+    "1.0 g",
+    "2.0 g"
+   ],
+   "answer": 1,
+   "explanation": "It also covers 0.5 g rearward.",
+   "source": "49 CFR §393.102(a)(1)"
+  },
+  {
+   "id": "cg-278",
+   "q": "What forward deceleration applies to the working load limit criteria?",
+   "choices": [
+    "0.8 g",
+    "1.0 g",
+    "0.435 g",
+    "0.1 g"
+   ],
+   "answer": 2,
+   "explanation": "Lateral is 0.25 g and rearward 0.5 g.",
+   "source": "49 CFR §393.102(a)(2)"
+  },
+  {
+   "id": "cg-279",
+   "q": "What downward force must securement give for cargo not fully contained by the vehicle structure?",
+   "choices": [
+    "2 percent",
+    "50 percent",
+    "200 percent",
+    "At least 20 percent of the cargo weight"
+   ],
+   "answer": 3,
+   "explanation": "This prevents vertical movement of the load.",
+   "source": "49 CFR §393.102(b)"
+  },
+  {
+   "id": "cg-280",
+   "q": "May damaged or weakened tiedowns be used to secure cargo?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only for light loads",
+    "Only at low speed"
+   ],
+   "answer": 0,
+   "explanation": "Cracks and cuts are examples of damage.",
+   "source": "49 CFR §393.104(b)"
+  },
+  {
+   "id": "cg-281",
+   "q": "The working load limit of a tiedown is the working load limit of what?",
+   "choices": [
+    "Its strongest component",
+    "Its weakest component or anchor point",
+    "Its average part",
+    "Its color"
+   ],
+   "answer": 1,
+   "explanation": "The lowest value controls.",
+   "source": "49 CFR §393.108(a)"
+  },
+  {
+   "id": "cg-282",
+   "q": "Unmarked welded steel chain is treated as having the working load limit of what?",
+   "choices": [
+    "Grade 100 chain",
+    "Grade 70 chain",
+    "Grade 30 proof coil chain",
+    "Grade 120 chain"
+   ],
+   "answer": 2,
+   "explanation": "It applies when grade is not marked.",
+   "source": "49 CFR §393.108(d)"
+  },
+  {
+   "id": "cg-283",
+   "q": "Unmarked synthetic cordage is treated as having the working load limit of what?",
+   "choices": [
+    "Steel cable",
+    "Nylon webbing",
+    "Chain",
+    "Polypropylene fiber rope"
+   ],
+   "answer": 3,
+   "explanation": "The lowest-rated material is assumed.",
+   "source": "49 CFR §393.108(c)"
+  },
+  {
+   "id": "cg-284",
+   "q": "Unmarked wire rope is treated as having a working load limit of what share of nominal strength?",
+   "choices": [
+    "One-fourth",
+    "One-half",
+    "Equal",
+    "Double"
+   ],
+   "answer": 0,
+   "explanation": "Use the Wire Rope Users Manual value.",
+   "source": "49 CFR §393.108(e)(1)"
+  },
+  {
+   "id": "cg-285",
+   "q": "Unrated friction mats are considered to resist horizontal movement equal to what?",
+   "choices": [
+    "10 percent",
+    "50 percent of the weight on the mat",
+    "100 percent",
+    "200 percent"
+   ],
+   "answer": 1,
+   "explanation": "Rated mats use the maker's value.",
+   "source": "49 CFR §393.108(g)"
+  },
+  {
+   "id": "cg-286",
+   "q": "How many tiedowns for an unblocked article 5 feet or less long and 1,100 pounds or less?",
+   "choices": [
+    "Two",
+    "Three",
+    "One",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Heavier short articles need two.",
+   "source": "49 CFR §393.110(b)(1)"
+  },
+  {
+   "id": "cg-287",
+   "q": "How many tiedowns for an unblocked article 5 feet or less long but over 1,100 pounds?",
+   "choices": [
+    "One",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "answer": 3,
+   "explanation": "Weight over 1,100 pounds raises the count.",
+   "source": "49 CFR §393.110(b)(2)(i)"
+  },
+  {
+   "id": "cg-288",
+   "q": "How many tiedowns for an unblocked article longer than 5 but not over 10 feet?",
+   "choices": [
+    "Two",
+    "One",
+    "Three",
+    "Four"
+   ],
+   "answer": 0,
+   "explanation": "This applies regardless of weight.",
+   "source": "49 CFR §393.110(b)(2)(ii)"
+  },
+  {
+   "id": "cg-289",
+   "q": "For an unblocked article over 10 feet, how many tiedowns are required?",
+   "choices": [
+    "One",
+    "Two, plus one for each additional 10 feet or fraction",
+    "Two total",
+    "One per 20 feet"
+   ],
+   "answer": 1,
+   "explanation": "Count extra feet beyond the first 10.",
+   "source": "49 CFR §393.110(b)(3)"
+  },
+  {
+   "id": "cg-290",
+   "q": "Bundles of dressed lumber must be placed how?",
+   "choices": [
+    "Spaced widely",
+    "Loose",
+    "Side by side in contact, or prevented from shifting toward each other",
+    "Any way"
+   ],
+   "answer": 2,
+   "explanation": "This stops sliding together.",
+   "source": "49 CFR §393.118(b)"
+  },
+  {
+   "id": "cg-291",
+   "q": "Spacers between lumber bundles must be how wide compared to their height?",
+   "choices": [
+    "Half the height",
+    "Any width",
+    "Narrower",
+    "Equal to or greater than the height"
+   ],
+   "answer": 3,
+   "explanation": "They must also support all pieces in the bottom row.",
+   "source": "49 CFR §393.118(d)(3)(ii)"
+  },
+  {
+   "id": "cg-292",
+   "q": "Metal coil rules apply when coils weigh at least how much?",
+   "choices": [
+    "5,000 pounds",
+    "500 pounds",
+    "50 pounds",
+    "50,000 pounds"
+   ],
+   "answer": 0,
+   "explanation": "Lighter coils follow the general rules.",
+   "source": "49 CFR §393.120(a)"
+  },
+  {
+   "id": "cg-293",
+   "q": "Paper roll specific rules apply to shipments weighing at least how much?",
+   "choices": [
+    "100 pounds",
+    "5,000 pounds",
+    "500 pounds",
+    "50,000 pounds"
+   ],
+   "answer": 1,
+   "explanation": "Under that, general rules may apply.",
+   "source": "49 CFR §393.122(a)"
+  },
+  {
+   "id": "cg-294",
+   "q": "How should logs be transported?",
+   "choices": [
+    "On any flatbed with no stakes",
+    "Loose in a box van",
+    "On a vehicle built or adapted for logs, with bunks, stakes or equivalent",
+    "Stacked unsecured"
+   ],
+   "answer": 2,
+   "explanation": "The means must cradle logs and prevent rolling.",
+   "source": "49 CFR §393.116(b)(1)"
+  },
+  {
+   "id": "cg-295",
+   "q": "Firewood and short logs must be hauled in what?",
+   "choices": [
+    "An open flatbed",
+    "A tanker",
+    "Any trailer",
+    "A vehicle enclosed on both sides, front and rear"
+   ],
+   "answer": 3,
+   "explanation": "It must be strong enough to contain them.",
+   "source": "49 CFR §393.116(a)(3)"
   }
  ]
 }
