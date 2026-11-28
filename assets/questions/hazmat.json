@@ -2301,6 +2301,97 @@
    "answer": 2,
    "explanation": "It applies to materials meeting one or more hazard classes.",
    "source": "49 CFR §177.848(a)"
+  },
+  {
+   "id": "hz-356",
+   "q": "Must a vehicle carrying Division 1.1, 1.2 or 1.3 explosives be attended?",
+   "choices": [
+    "Yes, at all times by the driver or a qualified representative",
+    "No",
+    "Only at night",
+    "Only on weekends"
+   ],
+   "answer": 0,
+   "explanation": "Limited exceptions exist on carrier or shipper property.",
+   "source": "49 CFR §397.5(a)"
+  },
+  {
+   "id": "hz-357",
+   "q": "Must a vehicle with other hazmat on a public street be attended by its driver?",
+   "choices": [
+    "No",
+    "Yes, with limited exceptions for duties incident to driving",
+    "Only if loaded fully",
+    "Only on weekends"
+   ],
+   "answer": 1,
+   "explanation": "The driver may leave only for tasks needed for operation.",
+   "source": "49 CFR §397.5(c)"
+  },
+  {
+   "id": "hz-358",
+   "q": "How close to a bridge, tunnel or dwelling may a vehicle with Division 1.1-1.3 explosives be parked, except briefly when necessary?",
+   "choices": [
+    "Not within 5 feet",
+    "Not within 50 feet",
+    "Not within 300 feet",
+    "Any distance"
+   ],
+   "answer": 2,
+   "explanation": "It also may not park within 5 feet of the traveled road.",
+   "source": "49 CFR §397.7(a)(3)"
+  },
+  {
+   "id": "hz-359",
+   "q": "How close to the traveled portion of a road may a vehicle with Division 1.1-1.3 explosives park?",
+   "choices": [
+    "Within 1 foot",
+    "Within 20 feet",
+    "Any distance",
+    "Not on or within 5 feet"
+   ],
+   "answer": 3,
+   "explanation": "Other hazmat has a similar limit with brief exceptions.",
+   "source": "49 CFR §397.7(a)(1)"
+  },
+  {
+   "id": "hz-360",
+   "q": "May explosives be parked on private property without the owner's knowledge?",
+   "choices": [
+    "No, the person in charge must know and consent",
+    "Yes",
+    "Yes, at night",
+    "Yes, at fuel stops always"
+   ],
+   "answer": 0,
+   "explanation": "They must be aware of the nature of the materials.",
+   "source": "49 CFR §397.7(a)(2)"
+  },
+  {
+   "id": "hz-361",
+   "q": "How close may a person smoke or carry a lighted cigarette to a vehicle with Class 1, Class 3 or Division 2.1 materials?",
+   "choices": [
+    "Not within 5 feet",
+    "Not within 25 feet",
+    "Not within 100 feet",
+    "Any distance"
+   ],
+   "answer": 1,
+   "explanation": "This also covers Class 5 and Divisions 4.1 and 4.2.",
+   "source": "49 CFR §397.13"
+  },
+  {
+   "id": "hz-362",
+   "q": "Does the smoking ban apply to an empty tank that carried flammable liquid?",
+   "choices": [
+    "No",
+    "Only when full",
+    "Yes, if it was required to be placarded",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "It covers empty tanks marked per §177.823.",
+   "source": "49 CFR §397.13(b)"
   }
  ]
 }

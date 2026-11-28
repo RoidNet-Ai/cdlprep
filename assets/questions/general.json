@@ -5876,6 +5876,97 @@
    "answer": 2,
    "explanation": "There must be an inside means of exit that works readily.",
    "source": "49 CFR §392.64"
+  },
+  {
+   "id": "gk-735",
+   "q": "Within how many months must a driver have been medically examined, unless a shorter period applies?",
+   "choices": [
+    "24 months",
+    "6 months",
+    "36 months",
+    "60 months"
+   ],
+   "answer": 0,
+   "explanation": "A certificate is valid up to 24 months.",
+   "source": "49 CFR §391.45(b)"
+  },
+  {
+   "id": "gk-737",
+   "q": "What must a driver do after receiving notice that their CMV driving privilege is revoked or suspended?",
+   "choices": [
+    "Wait a month",
+    "Notify the employer before the end of the next business day",
+    "Say nothing",
+    "Tell the employer next year"
+   ],
+   "answer": 1,
+   "explanation": "The notice content must be reported.",
+   "source": "49 CFR §391.15(b)(2)"
+  },
+  {
+   "id": "gk-738",
+   "q": "How long is a driver disqualified after loss of driving privileges?",
+   "choices": [
+    "One day",
+    "Thirty days always",
+    "For the duration of the loss",
+    "Permanently always"
+   ],
+   "answer": 2,
+   "explanation": "It lasts until the privilege is restored.",
+   "source": "49 CFR §391.15(b)(1)"
+  },
+  {
+   "id": "gk-739",
+   "q": "May a motor carrier permit a disqualified driver to drive?",
+   "choices": [
+    "Yes",
+    "Yes, on short trips",
+    "Yes, at night",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "The carrier must not require or permit it.",
+   "source": "49 CFR §391.15(a)"
+  },
+  {
+   "id": "gk-740",
+   "q": "Must a CDL holder still carry a paper medical certificate on or after June 23, 2025?",
+   "choices": [
+    "Yes, always",
+    "Only on weekends",
+    "Only in other states",
+    "No, if the examiner's certificate is on file with the state"
+   ],
+   "answer": 3,
+   "explanation": "Variance documentation must still be carried.",
+   "source": "49 CFR §391.41(a)(2)(i)(B)"
+  },
+  {
+   "id": "gk-741",
+   "q": "If electronic medical records and the paper certificate conflict, which controls?",
+   "choices": [
+    "The FMCSA electronic information",
+    "The paper copy",
+    "The driver's word",
+    "The employer's file"
+   ],
+   "answer": 0,
+   "explanation": "Electronic data prevails in a conflict.",
+   "source": "49 CFR §391.41(a)(2)(iv)"
+  },
+  {
+   "id": "gk-742",
+   "q": "Must a driver with a medical variance carry it on duty?",
+   "choices": [
+    "No",
+    "Yes, a copy of the variance documentation",
+    "Only on weekends",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "This applies to exemption letters and skill performance certificates.",
+   "source": "49 CFR §391.41(a)(1)(ii)"
   }
  ]
 }
