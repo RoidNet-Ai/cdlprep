@@ -548,45 +548,6 @@
    "source": "49 CFR §172.704(c)(1)(ii)"
   },
   {
-   "id": "hz-201",
-   "q": "What must be true of the handbrake while hazmat is loaded onto or unloaded from a motor vehicle?",
-   "choices": [
-    "It must be securely set",
-    "It may be left off if the engine is running",
-    "It is set only for explosives",
-    "It is set only after loading ends"
-   ],
-   "answer": 0,
-   "explanation": "Take other reasonable steps so the vehicle cannot move during loading or unloading.",
-   "source": "49 CFR §177.834(e)"
-  },
-  {
-   "id": "hz-202",
-   "q": "Hazmat packages not permanently attached to the vehicle must be loaded so they do what?",
-   "choices": [
-    "Can slide freely to balance the load",
-    "Do not shift, including against each other, in normal transport",
-    "Rest against the cab only",
-    "Are stacked as high as possible"
-   ],
-   "answer": 1,
-   "explanation": "Packages with valves or fittings need extra care so the fittings are protected.",
-   "source": "49 CFR §177.834(a)"
-  },
-  {
-   "id": "hz-203",
-   "q": "Which class of material is among those for which smoking is forbidden while loading or unloading?",
-   "choices": [
-    "Class 6 poison only",
-    "Class 8 corrosive",
-    "Class 3 flammable liquid",
-    "Class 9 miscellaneous"
-   ],
-   "answer": 2,
-   "explanation": "The rule also covers Class 1, Class 4, Class 5 and Division 2.1.",
-   "source": "49 CFR §177.834(c)"
-  },
-  {
    "id": "hz-204",
    "q": "Who is responsible for making sure its hazmat employees are trained before transporting hazmat by motor vehicle?",
    "choices": [
@@ -663,6 +624,149 @@
    "answer": 0,
    "explanation": "Carry the placards on the vehicle in the way the rules require.",
    "source": "49 CFR §172.506(a)(1)"
+  },
+  {
+   "id": "hz-210",
+   "q": "May Class 1 explosives be loaded onto or unloaded from a motor vehicle with the engine running?",
+   "choices": [
+    "No, with limited exceptions such as certain bulk trucks",
+    "Yes, if the handbrake is set",
+    "Yes, if no one is smoking",
+    "Yes, if the load is under 100 pounds"
+   ],
+   "answer": 0,
+   "explanation": "The rule is meant to cut ignition risk during handling.",
+   "source": "49 CFR §177.835(a)"
+  },
+  {
+   "id": "hz-211",
+   "q": "Which tools must NOT be used to handle Class 1 explosives packages?",
+   "choices": [
+    "Wooden hand trucks",
+    "Bale hooks or other metal tools",
+    "Cloth gloves",
+    "Rubber mats"
+   ],
+   "answer": 1,
+   "explanation": "Packages must not be dropped or thrown either.",
+   "source": "49 CFR §177.835(b)"
+  },
+  {
+   "id": "hz-212",
+   "q": "Division 1.1 or 1.2 explosives may not be carried in a combination with more than how many cargo-carrying vehicles?",
+   "choices": [
+    "Three",
+    "Four",
+    "Two",
+    "One"
+   ],
+   "answer": 2,
+   "explanation": "A full trailer in the combination must also have a wheel base of at least 184 inches.",
+   "source": "49 CFR §177.835(c)(1)"
+  },
+  {
+   "id": "hz-213",
+   "q": "What is the minimum wheel base of a full trailer in a combination carrying Division 1.1 or 1.2 explosives?",
+   "choices": [
+    "60 inches",
+    "120 inches",
+    "240 inches",
+    "184 inches"
+   ],
+   "answer": 3,
+   "explanation": "No more than two cargo-carrying vehicles may be in the combination.",
+   "source": "49 CFR §177.835(c)(2)"
+  },
+  {
+   "id": "hz-214",
+   "q": "When may a cargo tank be loaded with Class 3 flammable liquid with the engine running?",
+   "choices": [
+    "Only if the engine is used to run the pump, under the rule's conditions",
+    "Never under any condition",
+    "Whenever the driver is in the cab",
+    "When the tank is empty"
+   ],
+   "answer": 0,
+   "explanation": "Otherwise the engine must be stopped during loading or unloading.",
+   "source": "49 CFR §177.837(a)"
+  },
+  {
+   "id": "hz-215",
+   "q": "Why are bond wires or ground conductors used when loading Class 3 cargo tanks through an open filling hole?",
+   "choices": [
+    "To lock the tank valve",
+    "To neutralize static charges that could cause a spark",
+    "To measure the fill level",
+    "To cool the liquid"
+   ],
+   "answer": 1,
+   "explanation": "Bonding is not needed when the connection is vapor-tight with no vapor release.",
+   "source": "49 CFR §177.837(c)(1)"
+  },
+  {
+   "id": "hz-216",
+   "q": "While unloading a combustible liquid, the qualified person must stay within how far of the cargo tank?",
+   "choices": [
+    "25 feet of the tank only",
+    "500 feet of the tank",
+    "150 feet (45.72 m) of the tank",
+    "1 mile of the tank"
+   ],
+   "answer": 2,
+   "explanation": "The person must also stay within 25 feet of the unloading connection.",
+   "source": "49 CFR §177.837(d)"
+  },
+  {
+   "id": "hz-217",
+   "q": "Class 4 and Class 5 materials must be carried how in the vehicle?",
+   "choices": [
+    "On an open deck with no cover",
+    "Partly outside the tailgate",
+    "Loose on the cab roof",
+    "Entirely within the body and covered by it"
+   ],
+   "answer": 3,
+   "explanation": "Take special care to keep wet-sensitive materials dry.",
+   "source": "49 CFR §177.838(a)"
+  },
+  {
+   "id": "hz-218",
+   "q": "A motor vehicle may carry no more than what net mass of \"Smokeless powder for small arms, Division 4.1\"?",
+   "choices": [
+    "45.4 kg (100 pounds)",
+    "4.5 kg (10 pounds)",
+    "454 kg (1,000 pounds)",
+    "No limit"
+   ],
+   "answer": 0,
+   "explanation": "The same limit applies to black powder for small arms, Division 4.1.",
+   "source": "49 CFR §177.838(g)"
+  },
+  {
+   "id": "hz-219",
+   "q": "Where must cylinders of Class 2 gases be loaded in a vehicle?",
+   "choices": [
+    "On a sloped floor without racks",
+    "On a floor or platform that is essentially flat, or in racks or boxes",
+    "Only on the cab roof",
+    "Loose in the aisle"
+   ],
+   "answer": 1,
+   "explanation": "Cylinders must be restrained so they cannot shift, tip over or be ejected.",
+   "source": "49 CFR §177.840(a)"
+  },
+  {
+   "id": "hz-220",
+   "q": "A driver of a placarded hazmat load must follow which of these under §177.804(b)?",
+   "choices": [
+    "Only the texting ban, not the phone ban",
+    "Only the rail crossing rule",
+    "No texting and no hand-held phone while driving, and safe clearance at rail crossings",
+    "None, they apply only to buses"
+   ],
+   "answer": 2,
+   "explanation": "The same applies to any quantity of a select agent or toxin.",
+   "source": "49 CFR §177.804(b)"
   }
  ]
 }

@@ -362,9 +362,6 @@
  "gk-426": "Deben estar en soportes que los mantengan verticales.",
  "gk-427": "El conductor también debe usarlo cuando sea necesario.",
  "gk-428": "Sin esa visión trasera, los buses y camiones necesitan dos espejos exteriores.",
- "hz-201": "Tome otras medidas razonables para que el vehículo no se mueva al cargar o descargar.",
- "hz-202": "Los bultos con válvulas o accesorios requieren cuidado para proteger esos accesorios.",
- "hz-203": "La norma también cubre Clase 1, Clase 4, Clase 5 y División 2.1.",
  "hz-204": "Un transportista no puede transportar hazmat si algún empleado involucrado no está capacitado.",
  "hz-205": "La carga peligrosa no debe quedarse parada más de lo necesario.",
  "hz-206": "Esto se llama colocación voluntaria de placas.",
@@ -387,5 +384,16 @@
  "cg-211": "Las reglas se aplican al llevar carga por vías públicas.",
  "cg-212": "Los troncos también necesitan soportes o estacas que los sostengan.",
  "cg-213": "Los troncos más largos también pueden cargarse así.",
- "cg-214": "Las cargas de un solo nivel siguen las reglas generales de sujeción."
+ "cg-214": "Las cargas de un solo nivel siguen las reglas generales de sujeción.",
+ "hz-210": "La norma busca reducir el riesgo de ignición durante la manipulación.",
+ "hz-211": "Los bultos tampoco deben dejarse caer ni lanzarse.",
+ "hz-212": "Un remolque completo de la combinación también debe tener una distancia entre ejes de al menos 184 pulgadas.",
+ "hz-213": "No puede haber más de dos vehículos de carga en la combinación.",
+ "hz-214": "De lo contrario el motor debe estar apagado durante la carga o descarga.",
+ "hz-215": "No se necesita conexión equipotencial si la conexión es hermética sin liberación de vapor.",
+ "hz-216": "La persona también debe estar a menos de 25 pies de la conexión de descarga.",
+ "hz-217": "Tenga especial cuidado de mantener secos los materiales sensibles a la humedad.",
+ "hz-218": "El mismo límite aplica a la pólvora negra para armas pequeñas, División 4.1.",
+ "hz-219": "Los cilindros deben sujetarse para que no se muevan, vuelquen o salgan despedidos.",
+ "hz-220": "Lo mismo aplica a cualquier cantidad de un agente o toxina seleccionado."
 }
