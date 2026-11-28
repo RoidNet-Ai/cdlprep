@@ -884,6 +884,175 @@
    "answer": 2,
    "explanation": "Leaks or constrictions affect brake performance.",
    "source": "49 CFR §393.45(d)"
+  },
+  {
+   "id": "ab-226",
+   "q": "Brake tubing and hoses must not contact what?",
+   "choices": [
+    "The exhaust system or other high-heat sources",
+    "The frame",
+    "The tires",
+    "The cargo"
+   ],
+   "answer": 0,
+   "explanation": "They must also be secured against chafing and kinking.",
+   "source": "49 CFR §393.45(b)(3)"
+  },
+  {
+   "id": "ab-227",
+   "q": "Brake hoses must be long and flexible enough to do what?",
+   "choices": [
+    "Hang loose",
+    "Allow all normal motion without damage",
+    "Touch the ground",
+    "Stretch tight"
+   ],
+   "answer": 1,
+   "explanation": "This avoids strain during turns and suspension travel.",
+   "source": "49 CFR §393.45(b)(1)"
+  },
+  {
+   "id": "ab-228",
+   "q": "Service and spring brake chambers on each end of an axle must be what?",
+   "choices": [
+    "Different sizes",
+    "Any size",
+    "The same size",
+    "Smaller on the left"
+   ],
+   "answer": 2,
+   "explanation": "Mismatch would make braking uneven.",
+   "source": "49 CFR §393.47(b)"
+  },
+  {
+   "id": "ab-229",
+   "q": "The effective slack adjuster length on each end of an axle must be what?",
+   "choices": [
+    "Longer on the right",
+    "Shorter on the left",
+    "Any length",
+    "The same"
+   ],
+   "answer": 3,
+   "explanation": "Equal length keeps brake force balanced.",
+   "source": "49 CFR §393.47(c)"
+  },
+  {
+   "id": "ab-230",
+   "q": "Minimum brake lining thickness on a steering axle with continuous strip lining?",
+   "choices": [
+    "3/16 inch (4.8 mm)",
+    "1/16 inch",
+    "1/2 inch",
+    "1 inch"
+   ],
+   "answer": 0,
+   "explanation": "Measured at the shoe center.",
+   "source": "49 CFR §393.47(d)(1)"
+  },
+  {
+   "id": "ab-231",
+   "q": "Minimum drum brake lining thickness on a non-steering axle of an air-braked CMV?",
+   "choices": [
+    "1/16 inch",
+    "1/4 inch (6.4 mm)",
+    "1/8 inch",
+    "1/2 inch"
+   ],
+   "answer": 1,
+   "explanation": "Or to the wear indicator if marked.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-232",
+   "q": "Minimum disc brake pad thickness on a non-steering axle of an air-braked CMV?",
+   "choices": [
+    "1/4 inch",
+    "1/2 inch",
+    "1/8 inch (3.2 mm)",
+    "1/16 inch"
+   ],
+   "answer": 2,
+   "explanation": "Drum brakes need 1/4 inch.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-233",
+   "q": "Minimum lining thickness on hydraulic-braked CMVs, non-steering axle?",
+   "choices": [
+    "1/4 inch",
+    "1/2 inch",
+    "3/8 inch",
+    "1/16 inch (1.6 mm)"
+   ],
+   "answer": 3,
+   "explanation": "It applies to disc or drum.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-234",
+   "q": "At what air pressure must the low-air warning signal turn on?",
+   "choices": [
+    "55 psi or below, or half the governor cutout pressure if less",
+    "100 psi",
+    "120 psi",
+    "20 psi"
+   ],
+   "answer": 0,
+   "explanation": "It must be audible or visible to the driver.",
+   "source": "49 CFR §393.51(c)(2)"
+  },
+  {
+   "id": "ab-235",
+   "q": "What must an air-braked CMV have that the driver can see while seated?",
+   "choices": [
+    "A fuel gauge only",
+    "An air pressure gauge",
+    "A tachometer only",
+    "A speed limiter"
+   ],
+   "answer": 1,
+   "explanation": "It shows pressure available for braking.",
+   "source": "49 CFR §393.51(c)(1)"
+  },
+  {
+   "id": "ab-236",
+   "q": "Air-braked CMVs built on or after October 20, 1994 need what?",
+   "choices": [
+    "Manual adjusters only",
+    "No adjusters",
+    "Automatic brake adjusters",
+    "Hydraulic boosters"
+   ],
+   "answer": 2,
+   "explanation": "They also need adjustment indicators with exposed pushrods.",
+   "source": "49 CFR §393.53(b)"
+  },
+  {
+   "id": "ab-237",
+   "q": "Truck tractors built on or after March 1, 1997 must have what?",
+   "choices": [
+    "Drum brakes only",
+    "Retarders",
+    "Air dryers only",
+    "Antilock brakes"
+   ],
+   "answer": 3,
+   "explanation": "Other air-braked CMVs follow from March 1, 1998.",
+   "source": "49 CFR §393.55(c)(1)"
+  },
+  {
+   "id": "ab-239",
+   "q": "Brake components must be built and maintained to prevent what?",
+   "choices": [
+    "Excessive fading and grabbing",
+    "Paint wear",
+    "Fuel use",
+    "Noise only"
+   ],
+   "answer": 0,
+   "explanation": "They must give safe and reliable stopping.",
+   "source": "49 CFR §393.47(a)"
   }
  ]
 }
