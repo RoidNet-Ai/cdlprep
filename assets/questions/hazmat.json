@@ -767,6 +767,162 @@
    "answer": 2,
    "explanation": "The same applies to any quantity of a select agent or toxin.",
    "source": "49 CFR §177.804(b)"
+  },
+  {
+   "id": "hz-230",
+   "q": "How close to the traveled part of a public road may a vehicle with Division 1.1, 1.2 or 1.3 explosives be parked?",
+   "choices": [
+    "Not on or within 5 feet of it",
+    "Within 1 foot",
+    "Anywhere on the shoulder",
+    "Within 50 feet only at night"
+   ],
+   "answer": 0,
+   "explanation": "Parking is also restricted near bridges, tunnels and places where people gather.",
+   "source": "49 CFR §397.7(a)(1)"
+  },
+  {
+   "id": "hz-231",
+   "q": "Explosives vehicles may not be parked within what distance of a bridge, tunnel, dwelling or place people gather, except briefly when necessary?",
+   "choices": [
+    "30 feet",
+    "300 feet",
+    "1,000 feet",
+    "5 feet"
+   ],
+   "answer": 1,
+   "explanation": "Brief stops are allowed only when operations require it and no other place is practical.",
+   "source": "49 CFR §397.7(a)(3)"
+  },
+  {
+   "id": "hz-232",
+   "q": "May a vehicle with explosives be parked on private property such as a truck stop without anyone knowing?",
+   "choices": [
+    "Yes, if the engine is off",
+    "Yes, if it is dark",
+    "No, the person in charge must know and consent and be aware of the load",
+    "Yes, if the vehicle is locked"
+   ],
+   "answer": 2,
+   "explanation": "That includes fueling and eating facilities.",
+   "source": "49 CFR §397.7(a)(2)"
+  },
+  {
+   "id": "hz-233",
+   "q": "What is a safe haven for unattended explosives vehicles?",
+   "choices": [
+    "Any rest area",
+    "A truck stop lot",
+    "The driver's home driveway",
+    "An area approved in writing by local, State or Federal authorities for parking them"
+   ],
+   "answer": 3,
+   "explanation": "It applies to Division 1.1, 1.2 and 1.3 materials.",
+   "source": "49 CFR §397.5(d)(3)"
+  },
+  {
+   "id": "hz-234",
+   "q": "Which of these must a carrier's qualified representative attending a hazmat vehicle be?",
+   "choices": [
+    "Aware of the load, instructed in emergency procedures, and able and authorized to move the vehicle",
+    "Only a company manager",
+    "Any passerby",
+    "Only a police officer"
+   ],
+   "answer": 0,
+   "explanation": "The carrier must have designated that person to attend the vehicle.",
+   "source": "49 CFR §397.5(d)(2)"
+  },
+  {
+   "id": "hz-235",
+   "q": "Smoking is banned within 25 feet of which vehicle?",
+   "choices": [
+    "A bus with passengers",
+    "An empty tank vehicle that carried placarded flammable liquid or flammable gas",
+    "A van with office supplies",
+    "A flatbed carrying lumber"
+   ],
+   "answer": 1,
+   "explanation": "The ban also covers loaded vehicles with Class 1, Class 5 and certain flammables.",
+   "source": "49 CFR §397.13(b)"
+  },
+  {
+   "id": "hz-236",
+   "q": "Who must be in control of the fueling process of a vehicle carrying hazardous materials?",
+   "choices": [
+    "Nobody if the nozzle locks",
+    "Only the shipper",
+    "A person, at the point where the fuel tank is filled",
+    "Only a dispatcher by phone"
+   ],
+   "answer": 2,
+   "explanation": "The engine must also be off during fueling.",
+   "source": "49 CFR §397.15(b)"
+  },
+  {
+   "id": "hz-237",
+   "q": "If a shipping paper lists hazmat and non-hazmat items, how can the hazmat entries be made to stand out?",
+   "choices": [
+    "Use smaller print",
+    "Put them last in gray",
+    "Leave them unmarked",
+    "List them first, or use a contrasting color, or mark an X in the HM column"
+   ],
+   "answer": 3,
+   "explanation": "The X may be replaced by \"RQ\" when appropriate.",
+   "source": "49 CFR §172.201(a)(1)"
+  },
+  {
+   "id": "hz-238",
+   "q": "In what language must a hazmat shipping description be printed?",
+   "choices": [
+    "English",
+    "The driver's native language",
+    "Spanish",
+    "Any language the shipper uses"
+   ],
+   "answer": 0,
+   "explanation": "It must also be legible, on the shipping paper and all copies used in transport.",
+   "source": "49 CFR §172.201(a)(2)"
+  },
+  {
+   "id": "hz-239",
+   "q": "May a hazmat shipping description use codes or abbreviations?",
+   "choices": [
+    "Yes, any common abbreviation",
+    "Not unless the rules specifically allow or require them",
+    "Yes, for long names",
+    "Yes, if the carrier agrees"
+   ],
+   "answer": 1,
+   "explanation": "Extra information may follow the basic description if it does not conflict.",
+   "source": "49 CFR §172.201(a)(3)"
+  },
+  {
+   "id": "hz-240",
+   "q": "A shipping paper has several pages. What must it show?",
+   "choices": [
+    "A signature on every page",
+    "A color stripe on each page",
+    "Consecutive page numbers, with the first page stating the total (such as \"Page 1 of 4\")",
+    "Only a total weight"
+   ],
+   "answer": 2,
+   "explanation": "This keeps the paper complete during transport.",
+   "source": "49 CFR §172.201(c)"
+  },
+  {
+   "id": "hz-241",
+   "q": "Which topic is part of hazmat safety training for employees?",
+   "choices": [
+    "Only vehicle sales techniques",
+    "Only fuel tax rules",
+    "Only parking fees",
+    "Emergency response information, protective measures and methods for avoiding accidents"
+   ],
+   "answer": 3,
+   "explanation": "Safety training sits alongside general awareness, function-specific and security awareness training.",
+   "source": "49 CFR §172.704(a)(3)"
   }
  ]
 }
