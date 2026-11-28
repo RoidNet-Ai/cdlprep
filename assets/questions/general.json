@@ -2600,6 +2600,19 @@
    "answer": 3,
    "explanation": "Possessing or unlawfully using them on duty is also disqualifying.",
    "source": "49 CFR §391.15(c)(2)(ii)"
+  },
+  {
+   "id": "gk-470",
+   "q": "Which topic is part of the hazmat endorsement knowledge test?",
+   "choices": [
+    "Tire tread depth",
+    "Parking brake adjustment",
+    "Seat belt design",
+    "Hazardous materials table, shipping papers, marking, labeling and placarding"
+   ],
+   "answer": 3,
+   "explanation": "Tunnels, railroad crossings and accident reporting are also on the list.",
+   "source": "49 CFR §383.121(a)"
   }
  ]
 }

@@ -78,6 +78,110 @@
    "answer": 0,
    "explanation": "Streetcar crossings and tracks used exclusively for industrial switching within a business district are exempt.",
    "source": "49 CFR §392.10(b)(1)"
+  },
+  {
+   "id": "tk-201",
+   "q": "Which handling topic must a tank vehicle endorsement applicant know?",
+   "choices": [
+    "Causes, prevention and effects of cargo surge",
+    "Trip route planning",
+    "Fuel tax filing",
+    "Cab interior cleaning"
+   ],
+   "answer": 0,
+   "explanation": "Surge is the movement of liquid inside a partly filled tank.",
+   "source": "49 CFR §383.119(a)"
+  },
+  {
+   "id": "tk-202",
+   "q": "Which braking knowledge is required for a tank endorsement?",
+   "choices": [
+    "Braking only when empty",
+    "Proper braking when the tank is empty, full and partially full",
+    "Braking only on dry roads",
+    "Braking only with a trailer"
+   ],
+   "answer": 1,
+   "explanation": "Load level changes how the vehicle stops.",
+   "source": "49 CFR §383.119(b)"
+  },
+  {
+   "id": "tk-203",
+   "q": "Which comparison must a tank endorsement applicant understand?",
+   "choices": [
+    "Paint colors of tanks",
+    "Tank brand logos",
+    "Baffled or compartmented tank interiors versus non-baffled tanks",
+    "Hose lengths only"
+   ],
+   "answer": 2,
+   "explanation": "Baffles and compartments reduce how far the liquid can surge.",
+   "source": "49 CFR §383.119(c)"
+  },
+  {
+   "id": "tk-204",
+   "q": "Surge differs for liquids of varying what?",
+   "choices": [
+    "Label colors",
+    "Hose diameters",
+    "Shipping dates",
+    "Product densities"
+   ],
+   "answer": 3,
+   "explanation": "Density changes how the liquid moves and how its weight shifts.",
+   "source": "49 CFR §383.119(e)"
+  },
+  {
+   "id": "tk-205",
+   "q": "Which road conditions must a tank applicant know about for filled, half-filled and empty tanks?",
+   "choices": [
+    "Road grade and curvature",
+    "Radio reception",
+    "Parking lot sizes",
+    "Toll rates"
+   ],
+   "answer": 0,
+   "explanation": "Grades and curves change how the liquid shifts.",
+   "source": "49 CFR §383.119(f)"
+  },
+  {
+   "id": "tk-206",
+   "q": "Drivers of DOT specification tank vehicles must know what additional topic?",
+   "choices": [
+    "Tire brand rankings",
+    "Retest and marking requirements",
+    "Radio call signs",
+    "Menu planning"
+   ],
+   "answer": 1,
+   "explanation": "The topic applies to DOT specification tank vehicles specifically.",
+   "source": "49 CFR §383.119(h)"
+  },
+  {
+   "id": "tk-207",
+   "q": "When must a cargo tank be attended by a qualified person during loading?",
+   "choices": [
+    "Only at the start",
+    "Only at the end",
+    "At all times",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "The person responsible for loading must ensure that it is attended.",
+   "source": "49 CFR §177.834(i)(1)"
+  },
+  {
+   "id": "tk-208",
+   "q": "A qualified person attending loading or unloading of a cargo tank must usually be within how far?",
+   "choices": [
+    "1 mile",
+    "300 feet",
+    "Inside the cab only",
+    "7.62 m (25 feet) of the cargo tank"
+   ],
+   "answer": 3,
+   "explanation": "Some unloading operations follow a different distance in other sections.",
+   "source": "49 CFR §177.834(i)(3)(i)"
   }
  ]
 }

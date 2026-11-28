@@ -26,6 +26,45 @@
    "answer": 1,
    "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
    "source": "49 CFR §383.123(a)(2)"
+  },
+  {
+   "id": "sb-201",
+   "q": "Besides the school bus knowledge test, what must a school bus endorsement applicant also pass?",
+   "choices": [
+    "The passenger endorsement knowledge and skills tests",
+    "The tank vehicle test",
+    "The hazmat test",
+    "The doubles test"
+   ],
+   "answer": 0,
+   "explanation": "The school bus endorsement builds on the passenger endorsement.",
+   "source": "49 CFR §383.123(a)(1)"
+  },
+  {
+   "id": "sb-202",
+   "q": "In what vehicle must the school bus skills test be taken?",
+   "choices": [
+    "Any pickup truck",
+    "A school bus of the same vehicle group as the applicant will drive",
+    "A tractor-trailer",
+    "A passenger car"
+   ],
+   "answer": 1,
+   "explanation": "The group is defined in §383.91(a).",
+   "source": "49 CFR §383.123(a)(3)"
+  },
+  {
+   "id": "sb-203",
+   "q": "Loading children knowledge for the S endorsement includes safe operation of what?",
+   "choices": [
+    "Cruise control",
+    "Cargo winches",
+    "Stop signal devices, external mirror systems and flashing lights",
+    "Trailer landing gear"
+   ],
+   "answer": 2,
+   "explanation": "It covers other warning and passenger safety devices required for school buses.",
+   "source": "49 CFR §383.123(a)(2)(i)"
   }
  ]
 }

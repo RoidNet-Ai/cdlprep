@@ -472,5 +472,17 @@
  "hz-259": "Una placa puede ser de plástico, metal u otro material adecuado.",
  "hz-260": "Los envases a granel menores lo necesitan en dos lados opuestos.",
  "hz-261": "El ancho debe ser de al menos 6.0 mm.",
- "hz-262": "Los tanques vacíos que contuvieron hazmat aún pueden ser peligrosos."
+ "hz-262": "Los tanques vacíos que contuvieron hazmat aún pueden ser peligrosos.",
+ "tk-201": "El oleaje es el movimiento del líquido dentro de un tanque parcialmente lleno.",
+ "tk-202": "El nivel de carga cambia cómo se detiene el vehículo.",
+ "tk-203": "Los deflectores y compartimentos reducen cuánto puede oscilar el líquido.",
+ "tk-204": "La densidad cambia cómo se mueve el líquido y cómo se desplaza su peso.",
+ "tk-205": "Las pendientes y curvas cambian cómo se desplaza el líquido.",
+ "tk-206": "El tema aplica específicamente a los vehículos tanque con especificación DOT.",
+ "tk-207": "La persona responsable de la carga debe asegurar que esté atendido.",
+ "tk-208": "Algunas operaciones de descarga siguen otra distancia en otras secciones.",
+ "sb-201": "El endoso de autobús escolar se basa en el endoso de pasajeros.",
+ "sb-202": "El grupo se define en §383.91(a).",
+ "sb-203": "Cubre otros dispositivos de advertencia y seguridad exigidos a los autobuses escolares.",
+ "gk-470": "Los túneles, cruces ferroviarios y el reporte de accidentes también están en la lista."
 }
