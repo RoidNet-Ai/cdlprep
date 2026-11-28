@@ -1092,6 +1092,474 @@
    "answer": 0,
    "explanation": "Empty tanks that held hazmat can still be dangerous.",
    "source": "49 CFR §172.302(d)"
+  },
+  {
+   "id": "hz-263",
+   "q": "While loading or unloading explosives, flammable liquids, flammable solids, oxidizers or flammable gas, what is forbidden near the vehicle?",
+   "choices": [
+    "Smoking",
+    "Talking",
+    "Using a clipboard",
+    "Wearing gloves"
+   ],
+   "answer": 0,
+   "explanation": "No smoking on or about the vehicle during these operations.",
+   "source": "49 CFR §177.834(c)"
+  },
+  {
+   "id": "hz-264",
+   "q": "What must be done with the handbrake while loading or unloading hazardous materials?",
+   "choices": [
+    "It must be released",
+    "It must be securely set",
+    "It must be set only on slopes",
+    "It must be tested by a mechanic"
+   ],
+   "answer": 1,
+   "explanation": "Take other reasonable steps to prevent motion too.",
+   "source": "49 CFR §177.834(e)"
+  },
+  {
+   "id": "hz-265",
+   "q": "How must hazmat packages with package orientation markings be loaded?",
+   "choices": [
+    "Upside down to save space",
+    "Always on their sides",
+    "In the position the markings indicate, and kept that way",
+    "In any position"
+   ],
+   "answer": 2,
+   "explanation": "Arrows must point up and remain correct in transit.",
+   "source": "49 CFR §177.834(b)"
+  },
+  {
+   "id": "hz-266",
+   "q": "How must hazmat packages be secured in a vehicle?",
+   "choices": [
+    "Loosely to allow airflow",
+    "By gravity alone",
+    "Only with tape",
+    "Against shifting, including movement between packages"
+   ],
+   "answer": 3,
+   "explanation": "Packages with valves or fittings must be loaded to minimize damage.",
+   "source": "49 CFR §177.834(a)"
+  },
+  {
+   "id": "hz-267",
+   "q": "Which tools must not be used when loading explosives?",
+   "choices": [
+    "Tools likely to damage package closures",
+    "Pallet jacks",
+    "Clipboards",
+    "Plastic straps"
+   ],
+   "answer": 0,
+   "explanation": "Damaging a package closure can leak a dangerous article.",
+   "source": "49 CFR §177.834(f)"
+  },
+  {
+   "id": "hz-268",
+   "q": "Should the engine be running when loading or unloading Class 1 explosives?",
+   "choices": [
+    "Yes, to keep the heater on",
+    "No, the engine must be stopped",
+    "Yes, for the lights",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "Exceptions exist for pumping equipment on certain bulk trucks.",
+   "source": "49 CFR §177.835(a)"
+  },
+  {
+   "id": "hz-269",
+   "q": "Which of these is forbidden when handling Class 1 explosives?",
+   "choices": [
+    "Using hand gloves",
+    "Using a wooden pallet",
+    "Using bale hooks or other metal tools",
+    "Using a closed van"
+   ],
+   "answer": 2,
+   "explanation": "Packages must not be thrown or dropped, and none (except barrels or kegs) may be rolled.",
+   "source": "49 CFR §177.835(b)"
+  },
+  {
+   "id": "hz-270",
+   "q": "How may explosives packages be moved during loading?",
+   "choices": [
+    "Rolled onto the truck",
+    "Thrown gently",
+    "Dropped from a short height",
+    "Not rolled, thrown or dropped"
+   ],
+   "answer": 3,
+   "explanation": "Only barrels or kegs may be rolled.",
+   "source": "49 CFR §177.835(b)"
+  },
+  {
+   "id": "hz-271",
+   "q": "What is the maximum number of cargo-carrying vehicles in a combination carrying Division 1.1 or 1.2 explosives?",
+   "choices": [
+    "Two",
+    "Three",
+    "Four",
+    "One"
+   ],
+   "answer": 0,
+   "explanation": "More than two cargo-carrying vehicles is forbidden.",
+   "source": "49 CFR §177.835(c)(1)"
+  },
+  {
+   "id": "hz-272",
+   "q": "What minimum wheelbase must a full trailer have in a combination carrying Division 1.1 or 1.2 explosives?",
+   "choices": [
+    "100 inches",
+    "184 inches",
+    "150 inches",
+    "220 inches"
+   ],
+   "answer": 1,
+   "explanation": "A shorter wheelbase is not allowed.",
+   "source": "49 CFR §177.835(c)(2)"
+  },
+  {
+   "id": "hz-273",
+   "q": "What must the floor of a vehicle carrying Division 1.1, 1.2 or 1.3 explosives be like?",
+   "choices": [
+    "Open and bare steel",
+    "Slotted for drainage",
+    "Tight and lined with non-metallic material or non-ferrous metal",
+    "Wet and painted"
+   ],
+   "answer": 2,
+   "explanation": "The lining prevents sparks and damage.",
+   "source": "49 CFR §177.835(f)"
+  },
+  {
+   "id": "hz-274",
+   "q": "What is not allowed on the inside of the body of a vehicle carrying explosives?",
+   "choices": [
+    "A clean wooden floor",
+    "Smooth walls",
+    "A tailgate",
+    "Inwardly projecting bolts, screws or nails"
+   ],
+   "answer": 3,
+   "explanation": "They could damage packages during loading and unloading.",
+   "source": "49 CFR §177.835(e)"
+  },
+  {
+   "id": "hz-275",
+   "q": "What must be secured by rope, wire or equal tie-downs when covering explosives with a tarpaulin?",
+   "choices": [
+    "The tarpaulin",
+    "The driver's seat belt",
+    "The fuel cap",
+    "The mirror"
+   ],
+   "answer": 0,
+   "explanation": "Required placards must be attached directly to the equipment.",
+   "source": "49 CFR §177.835(b)(1)"
+  },
+  {
+   "id": "hz-276",
+   "q": "May a detonator be carried on the same vehicle as Division 1.1, 1.2 or 1.3 explosives?",
+   "choices": [
+    "Yes, always",
+    "Generally no, unless specific packaging or approved methods are followed",
+    "Yes, if separated by a blanket",
+    "Yes, only in the cab"
+   ],
+   "answer": 1,
+   "explanation": "Exceptions require the packing and separation rules stated in the section.",
+   "source": "49 CFR §177.835(g)"
+  },
+  {
+   "id": "hz-277",
+   "q": "When must the engine of a cargo tank motor vehicle be off when loading or unloading flammable liquid?",
+   "choices": [
+    "Only when raining",
+    "Never",
+    "While loading or unloading, unless it runs the pump",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "A diesel engine may stay on in cold weather, at or below the stated temperature.",
+   "source": "49 CFR §177.837(a)"
+  },
+  {
+   "id": "hz-278",
+   "q": "Why are bonding and grounding used when transferring flammable liquids?",
+   "choices": [
+    "To cool the tank",
+    "To weigh the cargo",
+    "To lock the valves",
+    "To neutralize static charges"
+   ],
+   "answer": 3,
+   "explanation": "Static sparks can ignite flammable vapor.",
+   "source": "49 CFR §177.837(b)"
+  },
+  {
+   "id": "hz-279",
+   "q": "When is bonding or grounding of a cargo tank NOT required?",
+   "choices": [
+    "When loaded or unloaded through a vapor-tight top or bottom connection",
+    "When loaded through an open filling hole",
+    "When the tank is half full",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "The closed connection must be made before flow starts and not broken until after.",
+   "source": "49 CFR §177.837(c)(2)"
+  },
+  {
+   "id": "hz-280",
+   "q": "When loading a cargo tank through an open filling hole, what must be connected before filling?",
+   "choices": [
+    "A hose to the tank vent",
+    "A bond wire between the piping or framing and the tank shell",
+    "A fire blanket",
+    "A ground clip on the tire"
+   ],
+   "answer": 1,
+   "explanation": "The bond must be made before any filling begins.",
+   "source": "49 CFR §177.837(c)(1)"
+  },
+  {
+   "id": "hz-281",
+   "q": "How close must the attendant stay to a cargo tank unloading combustible liquid?",
+   "choices": [
+    "Within 500 feet",
+    "Within 1,000 feet",
+    "Within 150 feet of the tank and 25 feet of the delivery hose",
+    "Within 10 feet of the cab"
+   ],
+   "answer": 2,
+   "explanation": "The attendant must observe the tank and receiving container at least every five minutes.",
+   "source": "49 CFR §177.837(d)"
+  },
+  {
+   "id": "hz-282",
+   "q": "How often must the attendant check the tank and receiving container during combustible liquid unloading?",
+   "choices": [
+    "Once an hour",
+    "Only at the start",
+    "Only at the end",
+    "At least once every five minutes"
+   ],
+   "answer": 3,
+   "explanation": "The attendant must remain within the stated distances.",
+   "source": "49 CFR §177.837(d)"
+  },
+  {
+   "id": "hz-283",
+   "q": "Where must the lading of a vehicle carrying flammable solids or oxidizers be?",
+   "choices": [
+    "Entirely within the body and covered",
+    "Hanging out the back",
+    "Fully exposed to sun",
+    "On the roof only"
+   ],
+   "answer": 0,
+   "explanation": "A tailgate or tailboard must be closed and secured.",
+   "source": "49 CFR §177.838(a)"
+  },
+  {
+   "id": "hz-284",
+   "q": "What special care applies to flammable solids or oxidizers that become hazardous when wet?",
+   "choices": [
+    "Wet them to cool them",
+    "Keep them dry during loading and transit",
+    "Load them in the rain",
+    "Wash them en route"
+   ],
+   "answer": 1,
+   "explanation": "Moisture can make some materials dangerous to transport.",
+   "source": "49 CFR §177.838(b)"
+  },
+  {
+   "id": "hz-285",
+   "q": "Which loads must be ventilated to guard against spontaneous combustion?",
+   "choices": [
+    "Any empty trailer",
+    "Only frozen food",
+    "Articles with known hazards of heating or spontaneous combustion",
+    "Only sealed boxes"
+   ],
+   "answer": 2,
+   "explanation": "The vehicle must also be unloaded as soon as practicable.",
+   "source": "49 CFR §177.838(c)"
+  },
+  {
+   "id": "hz-286",
+   "q": "What is the maximum net mass of smokeless powder or black powder for small arms (Division 4.1) in one vehicle?",
+   "choices": [
+    "10 pounds",
+    "500 pounds",
+    "1,000 pounds",
+    "100 pounds"
+   ],
+   "answer": 3,
+   "explanation": "That is 45.4 kg.",
+   "source": "49 CFR §177.838(g)"
+  },
+  {
+   "id": "hz-287",
+   "q": "Ammonium nitrate with an organic coating must NOT be loaded in what?",
+   "choices": [
+    "All-metal vehicles other than aluminum",
+    "Aluminum vehicles",
+    "Wood-floor vehicles",
+    "Open trailers with tarps"
+   ],
+   "answer": 0,
+   "explanation": "Nitrates must be loaded in vehicles swept clean without bag-damaging projections.",
+   "source": "49 CFR §177.838(f)"
+  },
+  {
+   "id": "hz-288",
+   "q": "How must cylinders with Division 4.2 pyrophoric liquid be loaded if not in a strong box?",
+   "choices": [
+    "Valves pointing down",
+    "With valves and relief devices in the vapor space, and secured",
+    "Loose in the bed",
+    "Stacked three high"
+   ],
+   "answer": 1,
+   "explanation": "All cylinders must be secured so they do not shift.",
+   "source": "49 CFR §177.838(h)"
+  },
+  {
+   "id": "hz-289",
+   "q": "On what kind of floor may Class 2 gas cylinders be loaded?",
+   "choices": [
+    "A sloped floor",
+    "A floor with cracks",
+    "An essentially flat floor or platform",
+    "A roof rack only"
+   ],
+   "answer": 2,
+   "explanation": "Vehicles with no floor need suitable racks for securing cylinders.",
+   "source": "49 CFR §177.840(a)"
+  },
+  {
+   "id": "hz-290",
+   "q": "How must Class 2 gas cylinders be restrained in a vehicle?",
+   "choices": [
+    "Loose in the cargo area",
+    "Hanging from hooks",
+    "Standing on a slope",
+    "Upright or horizontal, in racks, or in boxes or crates so they cannot shift or be ejected"
+   ],
+   "answer": 3,
+   "explanation": "This prevents shifting, overturning or ejection.",
+   "source": "49 CFR §177.840(a)(1)"
+  },
+  {
+   "id": "hz-291",
+   "q": "May a vehicle carrying a DOT-4L hydrogen cryogenic cylinder enter a tunnel?",
+   "choices": [
+    "No",
+    "Yes, at low speed",
+    "Yes, with an escort",
+    "Yes, in daytime"
+   ],
+   "answer": 0,
+   "explanation": "The vehicle must have an open body with a rack holding the cylinder upright.",
+   "source": "49 CFR §177.840(a)(2)(iii)"
+  },
+  {
+   "id": "hz-292",
+   "q": "How must portable tank containers with Class 2 gases be loaded?",
+   "choices": [
+    "Loose on the floor",
+    "Onto a flat floor or suitable frame, blocked or held down",
+    "Hanging from the roof",
+    "Stacked without securing"
+   ],
+   "answer": 1,
+   "explanation": "They must be blocked to prevent shifting, especially in sudden stops.",
+   "source": "49 CFR §177.840(b)"
+  },
+  {
+   "id": "hz-293",
+   "q": "What is the minimum horizontal separation between Division 2.3 Hazard Zone A cylinders and flammable gas packages in the special-case rule?",
+   "choices": [
+    "1 foot",
+    "10 feet",
+    "4 feet",
+    "20 feet"
+   ],
+   "answer": 2,
+   "explanation": "The packages must also be on pallets and overpacked as described.",
+   "source": "49 CFR §177.840(a)(3)(i)(C)"
+  },
+  {
+   "id": "hz-294",
+   "q": "Are Class 4 and Class 5 loads allowed to be loaded so that they will get wet?",
+   "choices": [
+    "Yes, rain is harmless",
+    "Yes, if short trips",
+    "Yes, if tarped lightly",
+    "No, special care keeps them from being wetted"
+   ],
+   "answer": 3,
+   "explanation": "Wet material can become hazardous.",
+   "source": "49 CFR §177.838(b)"
+  },
+  {
+   "id": "hz-295",
+   "q": "What must be avoided in containers during transit between origin and billed destination?",
+   "choices": [
+    "Tampering or discharge of the contents",
+    "Using a GPS",
+    "Driving at night",
+    "Opening the cab window"
+   ],
+   "answer": 0,
+   "explanation": "Reasonable care must prevent undue temperature rise too.",
+   "source": "49 CFR §177.834(h)"
+  },
+  {
+   "id": "hz-296",
+   "q": "How must drums be unloaded during drum product transfer under the special conditions?",
+   "choices": [
+    "Left alone with a timer",
+    "Attended at all times by a qualified person",
+    "Connected by hoses during transit",
+    "Manifolded together"
+   ],
+   "answer": 1,
+   "explanation": "Hoses must not be attached to outlets during transportation.",
+   "source": "49 CFR §177.834(i)(1)(ii)"
+  },
+  {
+   "id": "hz-297",
+   "q": "Under the drum transfer rule, how must drums be handled during transportation?",
+   "choices": [
+    "Manifolded for faster transfer",
+    "Hoses attached for readiness",
+    "Not manifolded together, with no hoses attached to outlets",
+    "Left open for ventilation"
+   ],
+   "answer": 2,
+   "explanation": "Product transfer must use pumps mounted on the vehicle.",
+   "source": "49 CFR §177.834(i)(1)(iii)-(iv)"
+  },
+  {
+   "id": "hz-298",
+   "q": "Who may be allowed to carry IBCs of certain liquids under the special transfer provisions?",
+   "choices": [
+    "For-hire common carriers only",
+    "Any rental truck",
+    "Passenger vehicles",
+    "Private or contract motor vehicle"
+   ],
+   "answer": 3,
+   "explanation": "Transportation is limited to private or contract carriage.",
+   "source": "49 CFR §177.834(i)(2)(i)"
   }
  ]
 }
