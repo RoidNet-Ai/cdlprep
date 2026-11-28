@@ -5044,6 +5044,487 @@
    "answer": 1,
    "explanation": "The certification appears at the end of the form.",
    "source": "49 CFR §391.21(b)(12)"
+  },
+  {
+   "id": "gk-670",
+   "q": "What is a Group B (heavy straight) vehicle?",
+   "choices": [
+    "A combination over 26,001 pounds with heavy trailer",
+    "A single vehicle with GVWR of 26,001 pounds or more, or one towing up to 10,000 pounds",
+    "A van with 10 seats",
+    "A pickup truck"
+   ],
+   "answer": 1,
+   "explanation": "It may tow a vehicle of 10,000 pounds GVWR or less.",
+   "source": "49 CFR §383.91(a)(2)"
+  },
+  {
+   "id": "gk-671",
+   "q": "What is a Group C (small) vehicle?",
+   "choices": [
+    "A pickup",
+    "A van with 5 seats",
+    "One that is not A or B but carries 16 or more people or hazmat requiring placards",
+    "A combination over 26,001 pounds"
+   ],
+   "answer": 2,
+   "explanation": "It includes vehicles designed for 16 or more passengers including the driver.",
+   "source": "49 CFR §383.91(a)(3)"
+  },
+  {
+   "id": "gk-672",
+   "q": "How many passengers, including the driver, make a vehicle a Group C CMV?",
+   "choices": [
+    "8 or more",
+    "10 or more",
+    "30 or more",
+    "16 or more"
+   ],
+   "answer": 3,
+   "explanation": "The vehicle must not meet Group A or B definitions.",
+   "source": "49 CFR §383.91(a)(3)"
+  },
+  {
+   "id": "gk-673",
+   "q": "What GCWR (in pounds) makes a combination a Group A vehicle, provided the towed unit is over 10,000 pounds?",
+   "choices": [
+    "26,001 pounds or more",
+    "10,001 pounds",
+    "16,000 pounds",
+    "50,000 pounds"
+   ],
+   "answer": 0,
+   "explanation": "That is 11,794 kilograms or more.",
+   "source": "49 CFR §383.91(a)(1)"
+  },
+  {
+   "id": "gk-674",
+   "q": "A driver passed Group A tests. Which other groups may be operated with the right endorsements?",
+   "choices": [
+    "None",
+    "Group B and Group C",
+    "Only B",
+    "Only C"
+   ],
+   "answer": 1,
+   "explanation": "The driver must hold the requisite endorsements.",
+   "source": "49 CFR §383.91(c)(1)"
+  },
+  {
+   "id": "gk-675",
+   "q": "A Group B driver may operate which other group with the right endorsements?",
+   "choices": [
+    "Group A",
+    "None",
+    "Group C",
+    "All groups"
+   ],
+   "answer": 2,
+   "explanation": "Group B cannot operate Group A vehicles.",
+   "source": "49 CFR §383.91(c)(2)"
+  },
+  {
+   "id": "gk-676",
+   "q": "A driver wants a different CMV group than their CDL allows. What must they do?",
+   "choices": [
+    "Nothing",
+    "Pay a fee only",
+    "Show a letter",
+    "Retake and pass all related tests, except the allowed lower-group cases"
+   ],
+   "answer": 3,
+   "explanation": "Higher groups cover lower groups under specific rules.",
+   "source": "49 CFR §383.91(c)"
+  },
+  {
+   "id": "gk-677",
+   "q": "A representative vehicle for a driving test is what?",
+   "choices": [
+    "Any CMV that meets the definition of the vehicle group",
+    "Any pickup",
+    "Any bus",
+    "Only a tractor-trailer"
+   ],
+   "answer": 0,
+   "explanation": "The test vehicle must match the group the applicant wants.",
+   "source": "49 CFR §383.91(b)"
+  },
+  {
+   "id": "gk-678",
+   "q": "How many driver's licenses may a CMV driver have at any time?",
+   "choices": [
+    "Two",
+    "One",
+    "Three",
+    "As many as needed"
+   ],
+   "answer": 1,
+   "explanation": "Having more than one is prohibited.",
+   "source": "49 CFR §383.21"
+  },
+  {
+   "id": "gk-679",
+   "q": "Who must a CLP holder be accompanied by during behind-the-wheel training on public roads?",
+   "choices": [
+    "A friend",
+    "A passenger",
+    "A valid CDL holder with the proper group and endorsements, in the front seat",
+    "No one"
+   ],
+   "answer": 2,
+   "explanation": "The CDL holder must be physically present next to the CLP holder.",
+   "source": "49 CFR §383.25(a)(1)"
+  },
+  {
+   "id": "gk-680",
+   "q": "May a CLP holder operate a CMV carrying hazardous materials?",
+   "choices": [
+    "Yes, if empty",
+    "Yes, with an escort",
+    "Yes, in daylight",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "A CLP holder may not drive hazmat transport vehicles.",
+   "source": "49 CFR §383.25(a)(6)"
+  },
+  {
+   "id": "gk-681",
+   "q": "A CLP holder with a tank endorsement may drive which tank vehicle?",
+   "choices": [
+    "Only an empty tank vehicle that never held unpurged hazmat residue",
+    "A full tanker",
+    "A tanker with milk",
+    "Any tanker"
+   ],
+   "answer": 0,
+   "explanation": "The tank must not have contained hazmat unless purged of residue.",
+   "source": "49 CFR §383.25(a)(5)(iii)"
+  },
+  {
+   "id": "gk-682",
+   "q": "How long after getting a CLP must a person wait before taking the CDL skills test?",
+   "choices": [
+    "7 days",
+    "14 days",
+    "30 days",
+    "60 days"
+   ],
+   "answer": 1,
+   "explanation": "The waiting period starts on initial issuance.",
+   "source": "49 CFR §383.25(e)"
+  },
+  {
+   "id": "gk-683",
+   "q": "What is a precondition to the initial issuance of a CDL?",
+   "choices": [
+    "A hazmat endorsement",
+    "A clean record of 10 years",
+    "Holding a CLP",
+    "Owning a truck"
+   ],
+   "answer": 2,
+   "explanation": "It is also a precondition for upgrades needing a skills test.",
+   "source": "49 CFR §383.25(d)"
+  },
+  {
+   "id": "gk-684",
+   "q": "Must a CLP be a separate document from the CDL?",
+   "choices": [
+    "No",
+    "Only for hazmat",
+    "Only for buses",
+    "Yes"
+   ],
+   "answer": 3,
+   "explanation": "It is also separate from a non-CDL license.",
+   "source": "49 CFR §383.25(b)"
+  },
+  {
+   "id": "gk-685",
+   "q": "A CLP holder with a passenger endorsement may carry which passengers?",
+   "choices": [
+    "Only inspectors, examiners, trainees and the accompanying CDL holder",
+    "Any passengers",
+    "School children",
+    "Tour groups"
+   ],
+   "answer": 0,
+   "explanation": "The P endorsement does not allow carrying the public.",
+   "source": "49 CFR §383.25(a)(5)(i)"
+  },
+  {
+   "id": "gk-686",
+   "q": "What must a driver do after being convicted of a traffic violation in any vehicle?",
+   "choices": [
+    "Say nothing",
+    "Notify the employer in writing",
+    "Tell a coworker",
+    "Wait a year"
+   ],
+   "answer": 1,
+   "explanation": "The notice must include date, offense, and location.",
+   "source": "49 CFR §383.31(a)"
+  },
+  {
+   "id": "gk-687",
+   "q": "What must the written conviction notice to the employer include?",
+   "choices": [
+    "Only a phone number",
+    "Only a signature",
+    "Name, license number, conviction date, offense, CMV or not, location and signature",
+    "Only a date"
+   ],
+   "answer": 2,
+   "explanation": "The offense and any resulting suspension must be listed.",
+   "source": "49 CFR §383.31(b)"
+  },
+  {
+   "id": "gk-688",
+   "q": "A driver's license is suspended or revoked. What must the driver do?",
+   "choices": [
+    "Keep driving",
+    "Hide the suspension",
+    "Tell no one",
+    "Notify the current employer"
+   ],
+   "answer": 3,
+   "explanation": "This also applies when the driver is disqualified from driving a CMV.",
+   "source": "49 CFR §383.33"
+  },
+  {
+   "id": "gk-689",
+   "q": "What alcohol concentration bars a driver from performing safety-sensitive functions?",
+   "choices": [
+    "0.04 or greater",
+    "0.02 or greater",
+    "0.08 or greater",
+    "0.10 or greater"
+   ],
+   "answer": 0,
+   "explanation": "The employer may not allow a driver with knowledge of such a reading to work.",
+   "source": "49 CFR §382.201"
+  },
+  {
+   "id": "gk-690",
+   "q": "May an employer let a driver keep working after learning the driver's alcohol concentration is 0.04 or greater?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only if the driver feels fine",
+    "Only for an hour"
+   ],
+   "answer": 1,
+   "explanation": "The driver may not report for duty or remain on duty.",
+   "source": "49 CFR §382.201"
+  },
+  {
+   "id": "gk-691",
+   "q": "Is refusing a required alcohol or drug test treated seriously under the rules?",
+   "choices": [
+    "No",
+    "Only for random tests",
+    "Yes, refusal is prohibited for all required test types",
+    "Only for post-accident tests"
+   ],
+   "answer": 2,
+   "explanation": "The prohibition covers pre-employment, post-accident, random and reasonable suspicion tests.",
+   "source": "49 CFR §382.211"
+  },
+  {
+   "id": "gk-692",
+   "q": "May a driver use a Schedule I drug and still perform safety-sensitive functions?",
+   "choices": [
+    "Yes",
+    "Only off duty",
+    "Only if prescribed",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "Schedule I drugs are not accepted for any use.",
+   "source": "49 CFR §382.213(a)"
+  },
+  {
+   "id": "gk-693",
+   "q": "May a driver use a non-Schedule I drug if prescribed?",
+   "choices": [
+    "Yes, if a licensed practitioner who knows the driver's medical history says it will not affect safe driving",
+    "Never",
+    "Yes, if bought online",
+    "Yes, if borrowed"
+   ],
+   "answer": 0,
+   "explanation": "Use must be consistent with that medical advice.",
+   "source": "49 CFR §382.213(b)"
+  },
+  {
+   "id": "gk-694",
+   "q": "May an employer require a driver to report therapeutic drug use?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only if illegal",
+    "Only on weekends"
+   ],
+   "answer": 1,
+   "explanation": "This helps ensure safe driving.",
+   "source": "49 CFR §382.213(d)"
+  },
+  {
+   "id": "gk-695",
+   "q": "When must post-accident alcohol testing be done on a surviving driver?",
+   "choices": [
+    "After any scratch",
+    "Only when the driver asks",
+    "When there is loss of human life, or a citation within 8 hours with injury or disabling damage",
+    "Never"
+   ],
+   "answer": 2,
+   "explanation": "It must be done as soon as practicable.",
+   "source": "49 CFR §382.303(a)"
+  },
+  {
+   "id": "gk-696",
+   "q": "Within how many hours must a citation be issued for post-accident controlled substance testing?",
+   "choices": [
+    "8 hours",
+    "2 hours",
+    "72 hours",
+    "32 hours"
+   ],
+   "answer": 3,
+   "explanation": "The alcohol test time limit is 8 hours.",
+   "source": "49 CFR §382.303(b)(2)"
+  },
+  {
+   "id": "gk-697",
+   "q": "Within how many hours of a citation does the alcohol test requirement after an accident apply?",
+   "choices": [
+    "8 hours",
+    "32 hours",
+    "24 hours",
+    "2 hours"
+   ],
+   "answer": 0,
+   "explanation": "Injury needing treatment or towing-level damage must be involved.",
+   "source": "49 CFR §382.303(a)(2)"
+  },
+  {
+   "id": "gk-698",
+   "q": "What is the minimum annual random alcohol testing rate?",
+   "choices": [
+    "50 percent",
+    "10 percent of driver positions",
+    "1 percent",
+    "100 percent"
+   ],
+   "answer": 1,
+   "explanation": "The rate may change based on industry violation rates.",
+   "source": "49 CFR §382.305(b)(1)"
+  },
+  {
+   "id": "gk-699",
+   "q": "What is the minimum annual random controlled substance testing rate?",
+   "choices": [
+    "10 percent",
+    "25 percent",
+    "50 percent of driver positions",
+    "1 percent"
+   ],
+   "answer": 2,
+   "explanation": "The rate is based on average driver positions.",
+   "source": "49 CFR §382.305(b)(2)"
+  },
+  {
+   "id": "gk-700",
+   "q": "Who must make the observations for reasonable suspicion testing?",
+   "choices": [
+    "Any coworker",
+    "A passerby",
+    "The driver",
+    "A trained supervisor or company official"
+   ],
+   "answer": 3,
+   "explanation": "The person making the determination must not conduct the alcohol test.",
+   "source": "49 CFR §382.307(c)"
+  },
+  {
+   "id": "gk-701",
+   "q": "How soon should a reasonable suspicion alcohol test be given?",
+   "choices": [
+    "Within two hours, or a record of the reasons must be kept",
+    "Within a week",
+    "Within 24 days",
+    "Whenever convenient"
+   ],
+   "answer": 0,
+   "explanation": "If not tested within 8 hours, attempts stop.",
+   "source": "49 CFR §382.307(e)(1)"
+  },
+  {
+   "id": "gk-702",
+   "q": "A supervisor must write a record of reasonable suspicion observations within how long?",
+   "choices": [
+    "Within 3 months",
+    "24 hours of the observed behavior, or before test results are released",
+    "Within a year",
+    "Within 1 hour"
+   ],
+   "answer": 1,
+   "explanation": "The record must be signed by the supervisor.",
+   "source": "49 CFR §382.307(f)"
+  },
+  {
+   "id": "gk-703",
+   "q": "After a reasonable suspicion alcohol finding, how long is the driver barred without a test below 0.02?",
+   "choices": [
+    "2 hours",
+    "1 week",
+    "24 hours",
+    "8 hours"
+   ],
+   "answer": 2,
+   "explanation": "The driver may return once tested under 0.02 or after 24 hours.",
+   "source": "49 CFR §382.307(e)(2)"
+  },
+  {
+   "id": "gk-704",
+   "q": "What must happen before a driver who violated drug or alcohol rules can return to safety-sensitive work?",
+   "choices": [
+    "Nothing",
+    "A week off",
+    "A signed note",
+    "Evaluation and testing required by the return-to-duty process"
+   ],
+   "answer": 3,
+   "explanation": "The employer may not permit the driver to work before it is complete.",
+   "source": "49 CFR §382.503(a)"
+  },
+  {
+   "id": "gk-705",
+   "q": "What may a driver not do after engaging in conduct prohibited by the alcohol and drug rules?",
+   "choices": [
+    "Perform safety-sensitive functions, including driving a CMV",
+    "Eat lunch",
+    "Walk",
+    "Read a book"
+   ],
+   "answer": 0,
+   "explanation": "The employer may not permit it either.",
+   "source": "49 CFR §382.501(a)"
+  },
+  {
+   "id": "gk-706",
+   "q": "Who must reinstate a CDL privilege after a clearinghouse removal?",
+   "choices": [
+    "The employer",
+    "The State Driver Licensing Agency",
+    "A friend",
+    "The shipper"
+   ],
+   "answer": 1,
+   "explanation": "Driving is barred until it is reinstated.",
+   "source": "49 CFR §382.503(b)"
   }
  ]
 }

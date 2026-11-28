@@ -234,6 +234,19 @@
    "answer": 1,
    "explanation": "Front wheel motion must be restrained if the wheels would project beyond the vehicles.",
    "source": "49 CFR §393.71(f)"
+  },
+  {
+   "id": "cv-208",
+   "q": "What is a Group A (combination) vehicle?",
+   "choices": [
+    "A combination with GCWR of 26,001 pounds or more, towing a unit over 10,000 pounds GVWR",
+    "Any single truck over 26,001 pounds",
+    "Any vehicle with 16 passengers",
+    "Any pickup with a trailer"
+   ],
+   "answer": 0,
+   "explanation": "The towed unit must exceed 10,000 pounds GVWR.",
+   "source": "49 CFR §383.91(a)(1)"
   }
  ]
 }
