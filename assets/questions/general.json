@@ -2730,6 +2730,149 @@
    "answer": 0,
    "explanation": "Conspicuity on trailer front end protection devices may be hidden by the load.",
    "source": "49 CFR §392.33(a)"
+  },
+  {
+   "id": "gk-489",
+   "q": "When approaching a railroad grade crossing where a stop is not required, how fast must a CMV be going?",
+   "choices": [
+    "Slow enough to stop before the nearest rail",
+    "Slow enough to cross in the lowest gear",
+    "The posted limit for the road",
+    "Fast enough to clear the tracks quickly"
+   ],
+   "answer": 0,
+   "explanation": "You also must not cross until you have taken care to see the way is clear.",
+   "source": "49 CFR §392.11"
+  },
+  {
+   "id": "gk-490",
+   "q": "A driver who is barred from driving by the drug and alcohol clearinghouse rules may do what?",
+   "choices": [
+    "Drive only short local trips",
+    "Not operate a CMV while in a prohibited status",
+    "Drive if the carrier approves",
+    "Drive only in daylight hours"
+   ],
+   "answer": 1,
+   "explanation": "Holders of a CDL or CLP are covered by this rule.",
+   "source": "49 CFR §392.15"
+  },
+  {
+   "id": "gk-491",
+   "q": "How often must pushout windows, emergency doors and emergency door marking lights on buses be inspected?",
+   "choices": [
+    "At least once a year",
+    "Only before each trip",
+    "At least every 90 days",
+    "Every 30 days"
+   ],
+   "answer": 2,
+   "explanation": "The carrier must also keep records of tests of these items.",
+   "source": "49 CFR §396.3(a)(2)"
+  },
+  {
+   "id": "gk-492",
+   "q": "What must the inspection, repair and maintenance records for a CMV identify about the vehicle?",
+   "choices": [
+    "Only the license plate number",
+    "Only the driver's name",
+    "Only the date of purchase",
+    "Company number if marked, make, serial number and year"
+   ],
+   "answer": 3,
+   "explanation": "If the vehicle is not owned by the carrier, the record names who furnished it.",
+   "source": "49 CFR §396.3(b)(1)"
+  },
+  {
+   "id": "gk-493",
+   "q": "How long must a carrier keep maintenance records where the vehicle is housed or maintained?",
+   "choices": [
+    "1 year, and 6 months after the vehicle leaves its control",
+    "30 days after each repair",
+    "5 years after purchase",
+    "Until the next annual inspection"
+   ],
+   "answer": 0,
+   "explanation": "Records are kept at the place the vehicle is housed or maintained.",
+   "source": "49 CFR §396.3(c)"
+  },
+  {
+   "id": "gk-494",
+   "q": "What does the lubrication rule require of every motor vehicle under a carrier's control?",
+   "choices": [
+    "Lubricated only at the annual inspection",
+    "Properly lubricated and free of oil and grease leaks",
+    "Free of leaks only on the drive axle",
+    "Greased only after a roadside inspection"
+   ],
+   "answer": 1,
+   "explanation": "Leaking oil or grease can also be a sign of a failing part.",
+   "source": "49 CFR §396.5"
+  },
+  {
+   "id": "gk-495",
+   "q": "A driver finds the CMV unsafe while on the highway. When may it keep going?",
+   "choices": [
+    "Until the end of the trip",
+    "Only if the load is light",
+    "Only to the nearest place repairs can safely be made, if that is less hazardous",
+    "Only if the driver is experienced"
+   ],
+   "answer": 2,
+   "explanation": "It may continue only if that is less hazardous than leaving it on the road.",
+   "source": "49 CFR §396.7(b)"
+  },
+  {
+   "id": "gk-496",
+   "q": "Who may place an \"Out-of-Service Vehicle\" sticker on a CMV?",
+   "choices": [
+    "Any driver on the road",
+    "The carrier's dispatcher",
+    "A tire shop employee",
+    "Authorized inspection personnel"
+   ],
+   "answer": 3,
+   "explanation": "The sticker marks a vehicle likely to cause an accident or breakdown.",
+   "source": "49 CFR §396.9(c)(1)"
+  },
+  {
+   "id": "gk-497",
+   "q": "Who may remove an \"Out-of-Service Vehicle\" sticker?",
+   "choices": [
+    "No one, until all required repairs are completed",
+    "The driver, once on a safe shoulder",
+    "The dispatcher, after a phone call",
+    "The carrier, after 24 hours"
+   ],
+   "answer": 0,
+   "explanation": "Operating a vehicle marked out-of-service before repairs is prohibited.",
+   "source": "49 CFR §396.9(c)(3)"
+  },
+  {
+   "id": "gk-498",
+   "q": "After an inspection report is issued, when must the carrier certify the violations were corrected?",
+   "choices": [
+    "Within 24 hours",
+    "Within 15 days of the inspection",
+    "Within 30 days",
+    "Before the next trip only"
+   ],
+   "answer": 1,
+   "explanation": "A copy is kept at the principal place of business or where the vehicle is housed for 12 months.",
+   "source": "49 CFR §396.9(d)(3)"
+  },
+  {
+   "id": "gk-499",
+   "q": "A driver gets a roadside inspection report. Where must the driver deliver a copy of it?",
+   "choices": [
+    "To the nearest police station",
+    "To the shipper",
+    "To the motor carrier, on arrival at the next terminal",
+    "To the licensing agency only"
+   ],
+   "answer": 2,
+   "explanation": "If no terminal is reached within 24 hours, the report must be sent right away.",
+   "source": "49 CFR §396.9(d)(1)"
   }
  ]
 }
