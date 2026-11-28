@@ -2873,6 +2873,136 @@
    "answer": 2,
    "explanation": "If no terminal is reached within 24 hours, the report must be sent right away.",
    "source": "49 CFR §396.9(d)(1)"
+  },
+  {
+   "id": "gk-500",
+   "q": "What condition of the frame or chassis of a CMV is not allowed?",
+   "choices": [
+    "Cracked, loose, sagging or broken",
+    "Painted a different color",
+    "Covered in road dust",
+    "Fitted with a tow hook"
+   ],
+   "answer": 0,
+   "explanation": "A damaged frame can fail under load without warning.",
+   "source": "49 CFR §393.201(a)"
+  },
+  {
+   "id": "gk-501",
+   "q": "When may holes be drilled in the top or bottom rail flanges of a CMV frame?",
+   "choices": [
+    "Whenever a bracket needs mounting",
+    "Only as the manufacturer specifies",
+    "Only in the rear half",
+    "Only if the holes are small"
+   ],
+   "answer": 1,
+   "explanation": "Frame rail flanges between the axles also must not be bent, cut or notched except as specified.",
+   "source": "49 CFR §393.201(e)"
+  },
+  {
+   "id": "gk-502",
+   "q": "When may parts or accessories be welded to a CMV frame?",
+   "choices": [
+    "Whenever a certified welder does it",
+    "Only on the rear section",
+    "Only as the vehicle manufacturer recommends",
+    "Only on trailers, never on trucks"
+   ],
+   "answer": 2,
+   "explanation": "Welded frame repairs must follow the manufacturer's recommendations too.",
+   "source": "49 CFR §393.201(d)"
+  },
+  {
+   "id": "gk-503",
+   "q": "Which cab door condition is prohibited on a CMV?",
+   "choices": [
+    "A door with a worn handle grip",
+    "A door with a faded paint",
+    "A door with a tinted window",
+    "A door wired shut so it cannot be readily opened"
+   ],
+   "answer": 3,
+   "explanation": "Doors must not be missing, broken or sagging so they cannot open or close.",
+   "source": "49 CFR §393.203(a)"
+  },
+  {
+   "id": "gk-504",
+   "q": "What does the rule on the hood of a CMV require?",
+   "choices": [
+    "The hood must be securely fastened",
+    "The hood must be painted white",
+    "The hood must be removable",
+    "The hood must be latched only at night"
+   ],
+   "answer": 0,
+   "explanation": "A loose hood can fly open and block the driver's view.",
+   "source": "49 CFR §393.203(c)"
+  },
+  {
+   "id": "gk-505",
+   "q": "Which statement about seats in a CMV cab is correct?",
+   "choices": [
+    "Only the driver's seat must be mounted",
+    "All seats must be securely mounted",
+    "Seats may be loose if padded",
+    "Seats need mounting only on buses"
+   ],
+   "answer": 1,
+   "explanation": "The front bumper also must not be missing, loose or protruding to create a hazard.",
+   "source": "49 CFR §393.203(d)"
+  },
+  {
+   "id": "gk-506",
+   "q": "What may be used instead of reflex reflectors on the side of a vehicle, if it meets the performance standards?",
+   "choices": [
+    "Any bright paint on the side",
+    "Ordinary white tape",
+    "Retroreflective material conforming to the cited ASTM specification",
+    "A second set of clearance lamps"
+   ],
+   "answer": 2,
+   "explanation": "The material must meet the performance table in the cited SAE standard.",
+   "source": "49 CFR §393.26(c)"
+  },
+  {
+   "id": "gk-507",
+   "q": "Extra retroreflective designs on a vehicle must not do what?",
+   "choices": [
+    "Appear on the rear of the vehicle",
+    "Cover more than one panel",
+    "Use a straight-edge pattern",
+    "Resemble traffic control signs, lights or devices"
+   ],
+   "answer": 3,
+   "explanation": "Straight-edge striping resembling a barricade pattern is the stated exception.",
+   "source": "49 CFR §393.26(d)(1)"
+  },
+  {
+   "id": "gk-508",
+   "q": "What color must not be used on extra retroreflective surfaces on the front of a CMV?",
+   "choices": [
+    "Red (except required hazmat markings or placards)",
+    "White",
+    "Yellow",
+    "Amber"
+   ],
+   "answer": 0,
+   "explanation": "Extra retroreflective surfaces may be added but not in place of required reflectors.",
+   "source": "49 CFR §393.26(d)(4)"
+  },
+  {
+   "id": "gk-509",
+   "q": "How close to a required lamp or reflector may extra retroreflective surface be placed, unless it is the same color?",
+   "choices": [
+    "At least 1 inch away",
+    "At least 3 inches away",
+    "At least 12 inches away",
+    "Directly touching it"
+   ],
+   "answer": 1,
+   "explanation": "The surface also must not distort the length or width of the vehicle.",
+   "source": "49 CFR §393.26(d)(3)"
   }
  ]
 }

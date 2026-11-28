@@ -247,6 +247,32 @@
    "answer": 0,
    "explanation": "Written carrier authorization is required, except for assigned employees, people helped in an accident or emergency, and an attendant for livestock.",
    "source": "49 CFR §392.60(a)"
+  },
+  {
+   "id": "ps-115",
+   "q": "Which buses are NOT covered by the federal emergency exit requirements for buses?",
+   "choices": [
+    "Buses with more than 40 seats",
+    "Buses on interstate trips",
+    "Buses used only to transport prisoners",
+    "Buses that carry student groups"
+   ],
+   "answer": 2,
+   "explanation": "The exception applies only to buses used exclusively for prisoners.",
+   "source": "49 CFR §393.62(f)"
+  },
+  {
+   "id": "ps-116",
+   "q": "How must the emergency exits and doors on a bus built after September 1, 1973 be marked?",
+   "choices": [
+    "\"Exit Only\" in green letters",
+    "With a red cross on each exit",
+    "No marking is needed if lit",
+    "\"Emergency Exit\" or \"Emergency Door\" plus operating instructions"
+   ],
+   "answer": 3,
+   "explanation": "Markings must follow the applicable federal emergency exit standard.",
+   "source": "49 CFR §393.62(e)"
   }
  ]
 }
