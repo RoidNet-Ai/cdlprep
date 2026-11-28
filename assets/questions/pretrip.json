@@ -169,6 +169,188 @@
    "answer": 0,
    "explanation": "Required lamps and reflective devices must not be hidden by the load, its covering, dirt or added equipment.",
    "source": "49 CFR §393.9(b)"
+  },
+  {
+   "id": "pt-201",
+   "q": "Where must the exhaust of a truck or truck tractor discharge?",
+   "choices": [
+    "To the rear of the cab, or near the rear of the cab if it projects above it",
+    "Directly below the fuel tank",
+    "Under the driver's seat",
+    "Into the cab through the floor"
+   ],
+   "answer": 0,
+   "explanation": "No exhaust may discharge immediately below the fuel tank or filler pipe.",
+   "source": "49 CFR §393.83(e)"
+  },
+  {
+   "id": "pt-202",
+   "q": "How may a part of the exhaust system be repaired temporarily?",
+   "choices": [
+    "With exhaust wrap if it is only a small hole",
+    "It may not be repaired with wrap or patches",
+    "With a clamp and tape",
+    "With a patch for up to 30 days"
+   ],
+   "answer": 1,
+   "explanation": "A proper repair or replacement is required.",
+   "source": "49 CFR §393.83(f)"
+  },
+  {
+   "id": "pt-203",
+   "q": "Where must a gasoline-powered bus exhaust discharge?",
+   "choices": [
+    "Under the front bumper",
+    "Beside the driver's door",
+    "At or within 6 inches forward of the rearmost part of the bus",
+    "At the center of the roof"
+   ],
+   "answer": 2,
+   "explanation": "A bus using other fuels has a 15-inch limit or may discharge behind all openable doors and windows.",
+   "source": "49 CFR §393.83(c)"
+  },
+  {
+   "id": "pt-204",
+   "q": "Which wheel problem does the rule prohibit?",
+   "choices": [
+    "Dirty hub caps",
+    "Faded paint on the rim",
+    "A scratched wheel cover",
+    "Elongated stud or bolt holes, cracks, or missing or loose nuts"
+   ],
+   "answer": 3,
+   "explanation": "Wheels and rims must not be cracked or broken.",
+   "source": "49 CFR §393.205"
+  },
+  {
+   "id": "pt-205",
+   "q": "What air leakage is allowed from an air suspension in 5 minutes with the gauge at normal pressure?",
+   "choices": [
+    "No more than 3 psi",
+    "No more than 15 psi",
+    "No more than 25 psi",
+    "Any amount if the vehicle stays level"
+   ],
+   "answer": 0,
+   "explanation": "The vehicle must also sit level, not tilting left or right.",
+   "source": "49 CFR §393.207(f)"
+  },
+  {
+   "id": "pt-206",
+   "q": "At what braking-system pressure may the air suspension regulator valve begin to let air into the suspension?",
+   "choices": [
+    "At 5 psi",
+    "Not until at least 55 psi is in the braking system",
+    "At 10 psi",
+    "At 120 psi"
+   ],
+   "answer": 1,
+   "explanation": "This protects the brake air supply during buildup.",
+   "source": "49 CFR §393.207(f)"
+  },
+  {
+   "id": "pt-207",
+   "q": "Which suspension part condition is prohibited?",
+   "choices": [
+    "A leaf spring that is clean",
+    "A spring with a small paint chip",
+    "A cracked, broken or missing leaf spring, or one shifted out of position",
+    "A spring that is lightly dusty"
+   ],
+   "answer": 2,
+   "explanation": "Coil springs and torsion bars must not be cracked or broken either.",
+   "source": "49 CFR §393.207(c)"
+  },
+  {
+   "id": "pt-208",
+   "q": "A load extends beyond the rear by more than 4 feet or beyond the sides by more than 4 inches. What must mark its extremities?",
+   "choices": [
+    "White paper tags",
+    "One reflective triangle",
+    "A flashing blue light",
+    "Red or orange fluorescent warning flags at least 18 inches square"
+   ],
+   "answer": 3,
+   "explanation": "Use one flag at the rear if the load is 2 feet wide or less, two if wider.",
+   "source": "49 CFR §393.87(a)"
+  },
+  {
+   "id": "pt-209",
+   "q": "A projecting load is wider than 2 feet. How many warning flags are required?",
+   "choices": [
+    "Two",
+    "One",
+    "Three",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Flags go where they show the maximum width of the load.",
+   "source": "49 CFR §393.87(b)"
+  },
+  {
+   "id": "pt-210",
+   "q": "When the hazard warning flashers are on, what must the signal unit do?",
+   "choices": [
+    "Work only with the key on",
+    "Work independently of the ignition switch and flash all required turn signals together",
+    "Flash only the rear lights",
+    "Flash only the front lights"
+   ],
+   "answer": 1,
+   "explanation": "The flashers must work even with the engine off.",
+   "source": "49 CFR §393.19"
+  },
+  {
+   "id": "pt-211",
+   "q": "Where must a TV screen in a vehicle be located if it is in the driver's compartment?",
+   "choices": [
+    "On the dashboard",
+    "On the windshield",
+    "To the rear of the back of the driver's seat",
+    "Next to the steering wheel"
+   ],
+   "answer": 2,
+   "explanation": "It must not be visible to the driver from the normal seat.",
+   "source": "49 CFR §393.88"
+  },
+  {
+   "id": "pt-212",
+   "q": "Where may a driver mount antennas and similar devices on the inside of the windshield?",
+   "choices": [
+    "In the center of the glass",
+    "Just above the steering wheel",
+    "Anywhere that is convenient",
+    "No more than 6 inches below the upper edge, outside the wiper sweep and sight lines"
+   ],
+   "answer": 3,
+   "explanation": "The rule keeps devices out of the driver's field of view.",
+   "source": "49 CFR §393.60(e)(1)(i)"
+  },
+  {
+   "id": "pt-213",
+   "q": "Which turn signal combination is prohibited?",
+   "choices": [
+    "Optically combining a turn signal with a stop lamp unless the stop function is off when signaling",
+    "A turn signal on the front fender",
+    "A turn signal on a separate bracket",
+    "A turn signal with its own reflector"
+   ],
+   "answer": 0,
+   "explanation": "A clearance lamp also may not be combined with a tail lamp.",
+   "source": "49 CFR §393.22(b)(2)"
+  },
+  {
+   "id": "pt-214",
+   "q": "Which hydraulic-braked CMVs must have automatic brake adjusters?",
+   "choices": [
+    "Those built before 1975",
+    "Those manufactured on or after October 20, 1993",
+    "Only buses",
+    "Only trailers"
+   ],
+   "answer": 1,
+   "explanation": "Air-braked CMVs need them from October 20, 1994.",
+   "source": "49 CFR §393.53(a)"
   }
  ]
 }

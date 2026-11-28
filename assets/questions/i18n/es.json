@@ -353,7 +353,6 @@
  "ab-203": "Otros CMV con frenos de aire fabricados desde el 1 de marzo de 1998 también necesitan ABS.",
  "ab-204": "La luz muestra el estado del ABS del remolque.",
  "ab-205": "También deben tener un indicador de falla del ABS.",
- "gk-420": "Cada extintor debe mostrar su clasificación UL del fabricante.",
  "gk-421": "Las cargas con placas necesitan un extintor de mayor clasificación.",
  "gk-422": "También debe permitir ver si está completamente cargado.",
  "gk-423": "Lleve las bengalas adicionales necesarias para cumplir §392.22.",
@@ -395,5 +394,19 @@
  "hz-217": "Tenga especial cuidado de mantener secos los materiales sensibles a la humedad.",
  "hz-218": "El mismo límite aplica a la pólvora negra para armas pequeñas, División 4.1.",
  "hz-219": "Los cilindros deben sujetarse para que no se muevan, vuelquen o salgan despedidos.",
- "hz-220": "Lo mismo aplica a cualquier cantidad de un agente o toxina seleccionado."
+ "hz-220": "Lo mismo aplica a cualquier cantidad de un agente o toxina seleccionado.",
+ "pt-201": "Ningún escape debe descargar justo debajo del tanque de combustible ni de su boca de llenado.",
+ "pt-202": "Se requiere una reparación o reemplazo adecuado.",
+ "pt-203": "Un bus con otros combustibles tiene un límite de 15 pulgadas o puede descargar detrás de puertas y ventanas.",
+ "pt-204": "Las ruedas y llantas no deben estar agrietadas ni rotas.",
+ "pt-205": "El vehículo también debe estar nivelado, sin inclinarse a la izquierda o derecha.",
+ "pt-206": "Esto protege el suministro de aire de frenos durante el llenado.",
+ "pt-207": "Los resortes helicoidales y barras de torsión tampoco deben estar agrietados ni rotos.",
+ "pt-208": "Use una bandera atrás si la carga mide 2 pies o menos de ancho, dos si es más ancha.",
+ "pt-209": "Las banderas van donde indiquen el ancho máximo de la carga.",
+ "pt-210": "Las luces intermitentes de emergencia deben funcionar incluso con el motor apagado.",
+ "pt-211": "No debe ser visible para el conductor desde su asiento normal.",
+ "pt-212": "La norma mantiene los dispositivos fuera del campo de visión del conductor.",
+ "pt-213": "Una luz de gálibo tampoco puede combinarse con una luz trasera.",
+ "pt-214": "Los CMV con frenos de aire los necesitan desde el 20 de octubre de 1994."
 }

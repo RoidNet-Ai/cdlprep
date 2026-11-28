@@ -2186,19 +2186,6 @@
    "source": "49 CFR §392.4(c)"
   },
   {
-   "id": "gk-420",
-   "q": "A power unit not carrying placarded hazmat must have a fire extinguisher rated at least what?",
-   "choices": [
-    "10 B:C",
-    "5 B:C, or two extinguishers rated 4 B:C each",
-    "2 B:C, or one rated 1 B:C",
-    "20 B:C"
-   ],
-   "answer": 1,
-   "explanation": "Each extinguisher must show its UL rating from the manufacturer.",
-   "source": "49 CFR §393.95(a)(1)(ii)"
-  },
-  {
    "id": "gk-421",
    "q": "A power unit hauling hazmat that requires placarding must have a fire extinguisher rated at least what?",
    "choices": [
