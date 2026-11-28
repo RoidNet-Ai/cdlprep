@@ -3172,6 +3172,708 @@
    "answer": 0,
    "explanation": "It is kept at the principal place of business or where the vehicle is housed.",
    "source": "49 CFR §396.9(d)(3)(ii)"
+  },
+  {
+   "id": "gk-523",
+   "q": "Within how many hours before going on duty is a driver forbidden to use alcohol?",
+   "choices": [
+    "4 hours",
+    "2 hours",
+    "8 hours",
+    "12 hours"
+   ],
+   "answer": 0,
+   "explanation": "Alcohol use within 4 hours before duty is prohibited.",
+   "source": "49 CFR §392.5(a)(1)"
+  },
+  {
+   "id": "gk-524",
+   "q": "A driver is found in violation of the alcohol prohibition. For how long is the driver placed out-of-service?",
+   "choices": [
+    "8 hours",
+    "24 hours",
+    "12 hours",
+    "72 hours"
+   ],
+   "answer": 1,
+   "explanation": "The period starts when the out-of-service order is issued.",
+   "source": "49 CFR §392.5(c)"
+  },
+  {
+   "id": "gk-525",
+   "q": "Which of these is allowed on a driver on duty under the alcohol rule?",
+   "choices": [
+    "Possessing a personal can of beer",
+    "Possessing wine in the cab",
+    "Possessing beer that is manifested and part of a shipment",
+    "Possessing spirits for personal use"
+   ],
+   "answer": 2,
+   "explanation": "Alcohol that is part of a manifested shipment is the exception.",
+   "source": "49 CFR §392.5(a)(3)(i)"
+  },
+  {
+   "id": "gk-526",
+   "q": "Under the alcohol rule, what may bus passengers do that the driver may not?",
+   "choices": [
+    "Drive the bus",
+    "Sit in the front row",
+    "Ride without a ticket",
+    "Possess or use alcohol"
+   ],
+   "answer": 3,
+   "explanation": "The exception covers possession or use by bus passengers only.",
+   "source": "49 CFR §392.5(a)(3)(ii)"
+  },
+  {
+   "id": "gk-527",
+   "q": "Can a motor carrier let a driver on duty who seems to have used alcohol in the last four hours?",
+   "choices": [
+    "No, the carrier may not permit it",
+    "Yes, if the driver says he feels fine",
+    "Yes, for short local trips",
+    "Yes, if a coworker agrees"
+   ],
+   "answer": 0,
+   "explanation": "General appearance, conduct or other evidence can show alcohol use.",
+   "source": "49 CFR §392.5(b)(2)"
+  },
+  {
+   "id": "gk-528",
+   "q": "Which drug may a driver on duty NOT use or possess under the drug rule?",
+   "choices": [
+    "A manifested shipment of medicine",
+    "An amphetamine",
+    "A prescribed drug cleared as safe by a licensed practitioner",
+    "Plain water"
+   ],
+   "answer": 1,
+   "explanation": "Narcotics and any substance that makes you unfit to drive are also barred.",
+   "source": "49 CFR §392.4(a)(2)"
+  },
+  {
+   "id": "gk-529",
+   "q": "When may a driver use a prescribed substance on duty?",
+   "choices": [
+    "When it is a small dose",
+    "When no one is watching",
+    "When a licensed practitioner said it will not affect safe driving",
+    "When it is taken at night only"
+   ],
+   "answer": 2,
+   "explanation": "The practitioner must know the driver's duties and advise it will not affect safe operation.",
+   "source": "49 CFR §392.4(c)"
+  },
+  {
+   "id": "gk-530",
+   "q": "Does the drug rule treat drugs carried as part of a manifested shipment as the driver's possession?",
+   "choices": [
+    "Yes, always",
+    "Yes, if over 10 pounds",
+    "Yes, in the cab only",
+    "No, they are not counted as possession"
+   ],
+   "answer": 3,
+   "explanation": "\"Possession\" excludes substances manifested and transported as a shipment.",
+   "source": "49 CFR §392.4(d)"
+  },
+  {
+   "id": "gk-531",
+   "q": "A driver feels too tired to drive safely. What does the rule say?",
+   "choices": [
+    "The driver must not begin or continue driving",
+    "The driver may drive slowly",
+    "The driver may drive if music is on",
+    "The driver may drive for one more hour"
+   ],
+   "answer": 0,
+   "explanation": "The same applies when impairment is likely to occur, from fatigue, illness or other cause.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-532",
+   "q": "Who is barred from letting a fatigued driver operate a CMV?",
+   "choices": [
+    "Only the driver",
+    "The driver and the motor carrier",
+    "Only the dispatcher",
+    "Only the shipper"
+   ],
+   "answer": 1,
+   "explanation": "Neither may allow driving while alertness is impaired.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-533",
+   "q": "Which parts must a driver be satisfied are in good working order before driving?",
+   "choices": [
+    "Only the radio and heater",
+    "Only the paint and decals",
+    "Service brakes, parking brake, steering and tires",
+    "Only the seat cover"
+   ],
+   "answer": 2,
+   "explanation": "Lights, horn, wipers, mirrors, coupling devices, wheels and emergency equipment are listed too.",
+   "source": "49 CFR §392.7(a)"
+  },
+  {
+   "id": "gk-534",
+   "q": "Before driving, what must a driver be satisfied about regarding emergency equipment?",
+   "choices": [
+    "It is new",
+    "It is stored in the trunk",
+    "It is signed by an inspector",
+    "It is in place and ready for use"
+   ],
+   "answer": 3,
+   "explanation": "The driver must also use it when and as needed.",
+   "source": "49 CFR §392.8"
+  },
+  {
+   "id": "gk-535",
+   "q": "Within how many miles after starting a trip must a truck driver inspect the cargo and its securement?",
+   "choices": [
+    "50 miles",
+    "10 miles",
+    "100 miles",
+    "200 miles"
+   ],
+   "answer": 0,
+   "explanation": "Adjust or add securement devices as needed.",
+   "source": "49 CFR §392.9(b)(2)"
+  },
+  {
+   "id": "gk-536",
+   "q": "After the first inspection, when must a truck driver re-check the cargo and securement?",
+   "choices": [
+    "Only at the end of the trip",
+    "After a duty-status change, 3 hours of driving, or 150 miles, whichever comes first",
+    "Only after a rest stop of 8 hours",
+    "Every 500 miles"
+   ],
+   "answer": 1,
+   "explanation": "This re-check applies during the course of transportation.",
+   "source": "49 CFR §392.9(b)(3)"
+  },
+  {
+   "id": "gk-537",
+   "q": "Which drivers are NOT required to inspect cargo under the 50-mile rule?",
+   "choices": [
+    "Drivers of loaded flatbeds",
+    "Drivers of tank trucks with new drivers",
+    "Drivers of sealed CMVs ordered not to open them",
+    "Drivers under 21"
+   ],
+   "answer": 2,
+   "explanation": "The rule also does not apply if the load makes inspection impracticable.",
+   "source": "49 CFR §392.9(b)(4)"
+  },
+  {
+   "id": "gk-538",
+   "q": "Which of these must NOT be blocked by cargo or any object?",
+   "choices": [
+    "The left mud flap",
+    "The rear bumper sticker",
+    "The roof antenna",
+    "The driver's view ahead and to the sides"
+   ],
+   "answer": 3,
+   "explanation": "Cargo must not interfere with arm and leg movement or exit from the cab.",
+   "source": "49 CFR §392.9(a)(3)"
+  },
+  {
+   "id": "gk-539",
+   "q": "What must be secured, besides the cargo, before driving?",
+   "choices": [
+    "Tailgate, doors, tarps and spare tire",
+    "Only the dashboard",
+    "Only the logbook",
+    "Only the mud flaps"
+   ],
+   "answer": 0,
+   "explanation": "Means of fastening the cargo must be secured too.",
+   "source": "49 CFR §392.9(a)(2)"
+  },
+  {
+   "id": "gk-540",
+   "q": "A driver may not drive onto a highway-rail crossing unless what is true?",
+   "choices": [
+    "The train horn is heard",
+    "There is enough space to drive completely through without stopping",
+    "The gates are half down",
+    "Another truck is ahead"
+   ],
+   "answer": 1,
+   "explanation": "Never stop on the tracks because of traffic ahead.",
+   "source": "49 CFR §392.12"
+  },
+  {
+   "id": "gk-541",
+   "q": "Is texting while driving a CMV allowed to contact police or emergency services?",
+   "choices": [
+    "No, never",
+    "Yes, to a dispatcher",
+    "Yes, when necessary to communicate with them",
+    "Yes, to a family member"
+   ],
+   "answer": 2,
+   "explanation": "The emergency exception covers law enforcement and emergency services only.",
+   "source": "49 CFR §392.80(d)"
+  },
+  {
+   "id": "gk-542",
+   "q": "Who is barred from allowing or requiring drivers to text while driving?",
+   "choices": [
+    "No one, only drivers are covered",
+    "Only dispatchers",
+    "Only the shipper",
+    "The motor carrier"
+   ],
+   "answer": 3,
+   "explanation": "Carriers are prohibited from allowing or requiring texting while driving.",
+   "source": "49 CFR §392.80(b)"
+  },
+  {
+   "id": "gk-543",
+   "q": "Does \"driving\" under the hand-held phone rule include waiting at a red light?",
+   "choices": [
+    "Yes, while temporarily stationary because of traffic",
+    "No, a stopped vehicle is not driving",
+    "Only if the engine is off",
+    "Only if on a highway ramp"
+   ],
+   "answer": 0,
+   "explanation": "Driving includes momentary delays on a highway.",
+   "source": "49 CFR §392.82(b)"
+  },
+  {
+   "id": "gk-544",
+   "q": "When does \"driving\" NOT apply under the hand-held phone rule?",
+   "choices": [
+    "When stopped at a light",
+    "After moving to the side or off the highway and halting where the CMV can safely remain",
+    "When in slow traffic",
+    "When on a bridge"
+   ],
+   "answer": 1,
+   "explanation": "You must have halted in a place where the vehicle can safely stay stationary.",
+   "source": "49 CFR §392.82(b)"
+  },
+  {
+   "id": "gk-545",
+   "q": "What is the total weight limit for all materials of trade on a motor vehicle?",
+   "choices": [
+    "100 pounds",
+    "1,000 pounds",
+    "440 pounds",
+    "2,000 pounds"
+   ],
+   "answer": 2,
+   "explanation": "That is 200 kg in total.",
+   "source": "49 CFR §392.51(a)"
+  },
+  {
+   "id": "gk-546",
+   "q": "What is the largest package of diesel fuel allowed as a material of trade?",
+   "choices": [
+    "8 gallons",
+    "66 gallons",
+    "220 gallons",
+    "119 gallons"
+   ],
+   "answer": 3,
+   "explanation": "That is a 450 L capacity limit.",
+   "source": "49 CFR §392.51(d)"
+  },
+  {
+   "id": "gk-547",
+   "q": "What is the gross weight limit for a flammable gas cylinder as a material of trade?",
+   "choices": [
+    "220 pounds",
+    "66 pounds",
+    "440 pounds",
+    "30 pounds"
+   ],
+   "answer": 0,
+   "explanation": "This applies to Division 2.1 materials such as propane.",
+   "source": "49 CFR §392.51(e)"
+  },
+  {
+   "id": "gk-548",
+   "q": "How much Packing Group II material, such as gasoline, may be carried as a material of trade?",
+   "choices": [
+    "100 kg",
+    "30 kg or 30 L (8 gallons)",
+    "10 gallons",
+    "50 gallons"
+   ],
+   "answer": 1,
+   "explanation": "Packing Group III materials have the same limit.",
+   "source": "49 CFR §392.51(c)"
+  },
+  {
+   "id": "gk-549",
+   "q": "Where is the driver of a vehicle whose emergency brake is partially applied allowed to drive?",
+   "choices": [
+    "Anywhere at low speed",
+    "On city streets only",
+    "Nowhere, brake problems must be fixed first",
+    "Only on highways"
+   ],
+   "answer": 2,
+   "explanation": "Service and parking brakes must be in good working order before driving.",
+   "source": "49 CFR §392.7(a)"
+  },
+  {
+   "id": "gk-550",
+   "q": "Which pre-trip check is part of the driver's duty under the equipment rule?",
+   "choices": [
+    "Checking only the interior color",
+    "Checking the sleeper curtains only",
+    "Checking tire brand names",
+    "Checking tires, horn, wipers and mirrors"
+   ],
+   "answer": 3,
+   "explanation": "The driver must also use the parts and accessories when and as needed.",
+   "source": "49 CFR §392.7(a)"
+  },
+  {
+   "id": "gk-551",
+   "q": "A driver may use a CMV in an emergency while fatigued only when what applies?",
+   "choices": [
+    "A grave emergency where the hazard to occupants is greater than the risk of driving",
+    "A deadline at the dock",
+    "A late delivery",
+    "A request from a shipper"
+   ],
+   "answer": 0,
+   "explanation": "Even then, the driver may drive only to the nearest safe place.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-552",
+   "q": "Is it allowed to drive a CMV while impaired by any cause, not just alcohol?",
+   "choices": [
+    "Yes, if not alcohol",
+    "No, any cause that makes driving unsafe is prohibited",
+    "Yes, for 1 hour",
+    "Yes, with a copilot"
+   ],
+   "answer": 1,
+   "explanation": "Illness, fatigue or any other cause can make driving unsafe.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-553",
+   "q": "What is the disqualification period for a first conviction of driving a CMV under the influence of alcohol?",
+   "choices": [
+    "1 year",
+    "60 days",
+    "120 days",
+    "3 years"
+   ],
+   "answer": 0,
+   "explanation": "A second conviction in a separate incident leads to a lifetime disqualification.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-554",
+   "q": "What is the disqualification for a first conviction for refusing a required alcohol test while operating a CMV?",
+   "choices": [
+    "60 days",
+    "1 year",
+    "6 months",
+    "10 years"
+   ],
+   "answer": 1,
+   "explanation": "Refusing is treated like a conviction for being under the influence.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-555",
+   "q": "What alcohol concentration while operating a CMV can lead to a major-offense disqualification?",
+   "choices": [
+    "0.02 or greater",
+    "0.08 only",
+    "0.04 or greater",
+    "0.10 only"
+   ],
+   "answer": 2,
+   "explanation": "This lower limit applies when operating a CMV.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-556",
+   "q": "How long is a first-offense disqualification for leaving the scene of an accident while operating a CMV?",
+   "choices": [
+    "60 days",
+    "120 days",
+    "3 years",
+    "1 year"
+   ],
+   "answer": 3,
+   "explanation": "It is a major offense, even for non-CMV driving by a CDL holder.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-557",
+   "q": "Using a CMV to commit a felony (other than drug felonies) draws what first-offense disqualification?",
+   "choices": [
+    "1 year",
+    "60 days",
+    "120 days",
+    "10 years"
+   ],
+   "answer": 0,
+   "explanation": "A second such offense means lifetime disqualification.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-558",
+   "q": "What is the penalty for using a CMV in a felony involving making or selling controlled substances?",
+   "choices": [
+    "1 year",
+    "Life, with no eligibility for 10-year reinstatement",
+    "3 years",
+    "Life, with reinstatement after 10 years"
+   ],
+   "answer": 1,
+   "explanation": "This is the strictest disqualification in the table.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-559",
+   "q": "A driver is convicted of causing a fatality through negligent operation of a CMV. What is the first-offense disqualification?",
+   "choices": [
+    "60 days",
+    "120 days",
+    "1 year",
+    "6 months"
+   ],
+   "answer": 2,
+   "explanation": "This includes motor vehicle manslaughter and negligent homicide.",
+   "source": "49 CFR §383.51(b), Table 1"
+  },
+  {
+   "id": "gk-560",
+   "q": "What is the disqualification for a second conviction of a serious traffic violation within 3 years in a CMV?",
+   "choices": [
+    "30 days",
+    "1 year",
+    "10 days",
+    "60 days"
+   ],
+   "answer": 3,
+   "explanation": "A third conviction within 3 years means 120 days.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-561",
+   "q": "What is the disqualification for a third conviction of serious traffic violations within 3 years in a CMV?",
+   "choices": [
+    "120 days",
+    "60 days",
+    "1 year",
+    "3 years"
+   ],
+   "answer": 0,
+   "explanation": "Any combination of listed offenses in separate incidents counts.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-562",
+   "q": "Speeding how many mph or more above the limit is \"excessive speeding\" for disqualification?",
+   "choices": [
+    "5 mph or more",
+    "15 mph or more",
+    "10 mph or more",
+    "25 mph or more"
+   ],
+   "answer": 1,
+   "explanation": "It counts as a serious traffic violation.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-563",
+   "q": "Which of these is a serious traffic violation?",
+   "choices": [
+    "Parking in a loading zone",
+    "A broken tail light",
+    "Following the vehicle ahead too closely",
+    "A late renewal"
+   ],
+   "answer": 2,
+   "explanation": "Improper or erratic lane changes also count.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-564",
+   "q": "Which of these is a serious traffic violation for a CMV driver?",
+   "choices": [
+    "A noisy radio",
+    "An expired parking meter",
+    "A dirty windshield",
+    "Making improper or erratic lane changes"
+   ],
+   "answer": 3,
+   "explanation": "Reckless driving is also on the list.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-565",
+   "q": "Is driving a CMV without having your CDL in possession a serious traffic violation?",
+   "choices": [
+    "Yes",
+    "No, only a warning",
+    "Only on interstate trips",
+    "Only for hazmat"
+   ],
+   "answer": 0,
+   "explanation": "Driving without the proper class or endorsement also counts.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-566",
+   "q": "Is texting while driving a CMV, in violation of State law, a serious traffic violation?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only in school zones",
+    "Only at night"
+   ],
+   "answer": 1,
+   "explanation": "Violating a hand-held phone law counts as well.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-567",
+   "q": "Which violation in a CMV counts as a serious traffic violation arising from a traffic-control law?",
+   "choices": [
+    "A parking ticket",
+    "A weight scale visit",
+    "A violation connected with a fatal accident",
+    "A toll payment"
+   ],
+   "answer": 2,
+   "explanation": "It applies to traffic control violations arising in connection with a fatal accident.",
+   "source": "49 CFR §383.51(c), Table 2"
+  },
+  {
+   "id": "gk-568",
+   "q": "An employer may not knowingly allow a disqualified driver to do what?",
+   "choices": [
+    "Ride as a passenger",
+    "Attend a safety class",
+    "Fill out a form",
+    "Drive a CMV"
+   ],
+   "answer": 3,
+   "explanation": "This covers allowing, requiring, permitting or authorizing it.",
+   "source": "49 CFR §383.51(a)(2)"
+  },
+  {
+   "id": "gk-569",
+   "q": "Can a CDL holder be disqualified for offenses committed in a non-CMV?",
+   "choices": [
+    "Yes, for the listed violations",
+    "No, never",
+    "Only in their home State",
+    "Only for speeding"
+   ],
+   "answer": 0,
+   "explanation": "CDL holders are subject to the sanctions even when driving a non-CMV.",
+   "source": "49 CFR §383.51(a)(3)"
+  },
+  {
+   "id": "gk-570",
+   "q": "After how many years may a State reinstate a driver disqualified for life, if rehabilitation is completed?",
+   "choices": [
+    "3 years",
+    "10 years",
+    "5 years",
+    "20 years"
+   ],
+   "answer": 1,
+   "explanation": "The program must be approved by the State.",
+   "source": "49 CFR §383.51(a)(6)"
+  },
+  {
+   "id": "gk-571",
+   "q": "Which endorsements are the only ones allowed on a commercial learner's permit?",
+   "choices": [
+    "Hazmat and doubles",
+    "Doubles and tank",
+    "Passenger, school bus and tank vehicle",
+    "Hazmat and passenger"
+   ],
+   "answer": 2,
+   "explanation": "All other endorsements need the full CDL.",
+   "source": "49 CFR §383.93(a)(2)"
+  },
+  {
+   "id": "gk-572",
+   "q": "Which endorsement requires both a knowledge test and a skills test?",
+   "choices": [
+    "Hazmat",
+    "Tank vehicle",
+    "Double/triple trailers",
+    "Passenger"
+   ],
+   "answer": 3,
+   "explanation": "School bus also needs both.",
+   "source": "49 CFR §383.93(c)(2)"
+  },
+  {
+   "id": "gk-573",
+   "q": "Which endorsement needs only a knowledge test?",
+   "choices": [
+    "Tank vehicle",
+    "Passenger",
+    "School bus",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Doubles/triples and hazmat are knowledge-only too.",
+   "source": "49 CFR §383.93(c)(3)"
+  },
+  {
+   "id": "gk-574",
+   "q": "What does a driver need to haul double or triple trailers?",
+   "choices": [
+    "A skills test only",
+    "An endorsement with a knowledge test",
+    "A special insurance card",
+    "A two-year clean record"
+   ],
+   "answer": 1,
+   "explanation": "The State issues endorsements only to those who pass the tests.",
+   "source": "49 CFR §383.93(c)(1)"
+  },
+  {
+   "id": "gk-575",
+   "q": "Which five vehicle uses need a CDL endorsement?",
+   "choices": [
+    "Flatbed, reefer, dump, van and tow",
+    "Doubles, dump, tow, van and bus",
+    "Doubles/triples, passenger, tank, hazmat and school bus",
+    "Hazmat, flatbed, tank, bus and van"
+   ],
+   "answer": 2,
+   "explanation": "Each has its own test requirement.",
+   "source": "49 CFR §383.93(b)"
+  },
+  {
+   "id": "gk-576",
+   "q": "When must a driver have a hazmat endorsement?",
+   "choices": [
+    "When hauling any food",
+    "When driving any truck",
+    "When carrying empty pallets",
+    "When transporting materials requiring placards or listed as select agents"
+   ],
+   "answer": 3,
+   "explanation": "Hazmat is a knowledge-test endorsement.",
+   "source": "49 CFR §383.93(b)(4); §383.5"
   }
  ]
 }
