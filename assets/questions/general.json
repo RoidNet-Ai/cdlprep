@@ -5967,6 +5967,162 @@
    "answer": 1,
    "explanation": "This applies to exemption letters and skill performance certificates.",
    "source": "49 CFR §391.41(a)(1)(ii)"
+  },
+  {
+   "id": "gk-743",
+   "q": "When must a driver not operate a CMV because of fatigue or illness?",
+   "choices": [
+    "When ability or alertness is impaired or likely to become impaired, making driving unsafe",
+    "Only after 20 hours awake",
+    "Only at night",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "The carrier may not require or permit it either.",
+   "source": "49 CFR §392.3"
+  },
+  {
+   "id": "gk-744",
+   "q": "May a driver on duty use or possess an amphetamine or a Schedule I substance?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only when tired",
+    "Only off the highway"
+   ],
+   "answer": 1,
+   "explanation": "Narcotic drugs are also covered.",
+   "source": "49 CFR §392.4(a)"
+  },
+  {
+   "id": "gk-745",
+   "q": "How many hours before going on duty is alcohol use prohibited for a CMV driver?",
+   "choices": [
+    "1 hour",
+    "12 hours",
+    "4 hours",
+    "24 hours"
+   ],
+   "answer": 2,
+   "explanation": "No alcohol at all while on duty.",
+   "source": "49 CFR §392.5(a)(1)"
+  },
+  {
+   "id": "gk-746",
+   "q": "May a driver carry an open bottle of beer on duty in a CMV?",
+   "choices": [
+    "Yes",
+    "Yes, if sealed only in cab",
+    "Yes, if it is light",
+    "No, possession is prohibited on duty"
+   ],
+   "answer": 3,
+   "explanation": "Limited exceptions cover cargo and certain medicine.",
+   "source": "49 CFR §392.5(a)(3)"
+  },
+  {
+   "id": "gk-747",
+   "q": "May a carrier schedule a run that requires exceeding speed limits?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only for deliveries",
+    "Only on interstates"
+   ],
+   "answer": 0,
+   "explanation": "Schedules must conform to posted limits.",
+   "source": "49 CFR §392.6"
+  },
+  {
+   "id": "gk-748",
+   "q": "What must a driver be satisfied about before driving?",
+   "choices": [
+    "That the radio works",
+    "That brakes, steering, lights, tires, horn and other listed parts work",
+    "That the cab is clean",
+    "That fuel is cheap"
+   ],
+   "answer": 1,
+   "explanation": "The driver must also use them when needed.",
+   "source": "49 CFR §392.7(a)"
+  },
+  {
+   "id": "gk-749",
+   "q": "What must a driver confirm about emergency equipment before driving?",
+   "choices": [
+    "It is new",
+    "It is hidden",
+    "It is in place and ready for use",
+    "It is unused"
+   ],
+   "answer": 2,
+   "explanation": "The equipment is listed in §393.95.",
+   "source": "49 CFR §392.8"
+  },
+  {
+   "id": "gk-750",
+   "q": "Which must be secured before driving, besides cargo?",
+   "choices": [
+    "Only the tarp",
+    "Only the doors",
+    "Nothing",
+    "Tailgate, doors, tarps and spare tire"
+   ],
+   "answer": 3,
+   "explanation": "Cargo must also be properly distributed.",
+   "source": "49 CFR §392.9(a)(2)"
+  },
+  {
+   "id": "gk-751",
+   "q": "May cargo obscure the driver's view ahead or to the sides?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only partly",
+    "Only at night"
+   ],
+   "answer": 0,
+   "explanation": "It also must not block free movement of arms and legs.",
+   "source": "49 CFR §392.9(a)(3)"
+  },
+  {
+   "id": "gk-752",
+   "q": "May a driver enter a rail crossing without room to clear it completely?",
+   "choices": [
+    "Yes",
+    "No",
+    "Yes, if the light is green",
+    "Yes, if slow"
+   ],
+   "answer": 1,
+   "explanation": "There must be space to drive through without stopping.",
+   "source": "49 CFR §392.12"
+  },
+  {
+   "id": "gk-753",
+   "q": "Must a CMV driver wear a seat belt if one is installed?",
+   "choices": [
+    "No",
+    "Only on highways",
+    "Yes",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "The carrier may not permit driving unbelted.",
+   "source": "49 CFR §392.16(a)"
+  },
+  {
+   "id": "gk-754",
+   "q": "Must passengers in a property-carrying CMV with seat belts be restrained?",
+   "choices": [
+    "No",
+    "Only the driver",
+    "Only in front",
+    "Yes, all occupants properly restrained"
+   ],
+   "answer": 3,
+   "explanation": "The driver may not operate otherwise.",
+   "source": "49 CFR §392.16(b)"
   }
  ]
 }
