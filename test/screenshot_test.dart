@@ -50,6 +50,10 @@ ThemeData _withArabic(ThemeData t) => t.copyWith(
 
 String _lang = 'en';
 Brightness _bright = Brightness.light;
+// Preloaded bank data: provider futures backed by rootBundle never settle
+// in the widget-test environment, so screens are fed through overrides.
+List<QuizCategory> _preCats = const [];
+List<Question> _preAll = const [];
 
 Future<void> _pumpScreen(
   WidgetTester tester,
@@ -63,7 +67,15 @@ Future<void> _pumpScreen(
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     ProviderScope(
-      overrides: [prefsProvider.overrideWithValue(prefs)],
+      overrides: [
+        prefsProvider.overrideWithValue(prefs),
+        categoriesProvider.overrideWith((ref) async => _preCats),
+        allQuestionsProvider.overrideWith((ref) async => _preAll),
+        categoryQuestionsProvider.overrideWith(
+          (ref, id) async =>
+              _preAll.where((q) => q.categoryId == id).toList(),
+        ),
+      ],
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         theme: _withArabic(AppTheme.build(_bright)),
@@ -128,6 +140,8 @@ void main() {
     final repo = QuestionRepository();
     final general = (await tester.runAsync(() => repo.questionsFor('general')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('hazmat')))!;
+    _preCats = (await tester.runAsync(repo.categories))!;
+    _preAll = (await tester.runAsync(repo.allQuestions))!;
 
     Future<void> shot(String name) => expectLater(
           find.byType(MaterialApp),

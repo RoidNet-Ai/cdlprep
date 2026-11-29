@@ -1264,7 +1264,7 @@
   },
   {
    "id": "pt-287",
-   "q": "Which is a listed item on the driver vehicle inspection report?",
+   "q": "Which of these items must the driver vehicle inspection report cover?",
    "choices": [
     "Horn",
     "Dashboard clock",
@@ -1277,7 +1277,7 @@
   },
   {
    "id": "pt-288",
-   "q": "Which is a listed item on the driver vehicle inspection report?",
+   "q": "Which item appears in the list the driver vehicle inspection report must include?",
    "choices": [
     "Sun visor",
     "Paint",
