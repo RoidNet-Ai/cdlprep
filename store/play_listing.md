@@ -146,4 +146,4 @@ None yet (extension points only).
 - Name (27/30): CDL Practice Test Prep 2027 (the Play name stays "CDL Prep: Practice Test 2027"; Apple rejected it as taken)
 - Subtitle (30/30): Class A, B, Air Brakes, Hazmat
 - Keywords (95/100): exam,permit,endorsement,study,guide,driver,license,trucking,commercial,tanker,school bus,manual
-- Promotional text and description: reuse the Play full description honest-note paragraph; no "no ads" claims.
+- Promotional text and description: reuse the Play full description honest-note paragraph; no claims about the absence of advertising.
