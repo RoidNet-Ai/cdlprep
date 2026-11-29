@@ -5,9 +5,9 @@
    "id": "tk-009",
    "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
    "choices": [
-    "119 gallons",
     "500 gallons",
     "5,000 gallons",
+    "119 gallons",
     "1,000 gallons"
    ],
    "answer": 3,
@@ -31,10 +31,10 @@
    "id": "tk-101",
    "q": "A cargo tank motor vehicle used to carry hazardous materials must stop at railroad crossings when?",
    "choices": [
+    "Only at night or when visibility is poor",
     "Only when it is loaded with product",
-    "Only when it is carrying an empty residue",
     "Whether it is loaded or empty",
-    "Only at night or when visibility is poor"
+    "Only when it is carrying an empty residue"
    ],
    "answer": 2,
    "explanation": "Loaded or empty, a cargo tank motor vehicle used for hazardous materials must stop at the crossing.",
@@ -45,9 +45,9 @@
    "q": "A cargo tank carrying a load above its flashpoint at loading must do what at railroad crossings?",
    "choices": [
     "Stop, look and listen before crossing",
+    "Use low gear and cross without stopping",
     "Cross without slowing if the gates are up",
-    "Sound the horn once and then cross",
-    "Use low gear and cross without stopping"
+    "Sound the horn once and then cross"
    ],
    "answer": 0,
    "explanation": "A cargo tank motor vehicle transporting a commodity above its flashpoint at the time of loading must stop at crossings.",
@@ -57,9 +57,9 @@
    "id": "tk-103",
    "q": "A crossing marked with an \"Exempt\" sign needs no stop. Who may erect such signs?",
    "choices": [
-    "Any driver who crosses the track often enough to know it",
     "Any trucking company that regularly uses the rail line",
     "Any railroad worker acting on his or her own authority",
+    "Any driver who crosses the track often enough to know it",
     "Only or with consent of the appropriate State or local authority"
    ],
    "answer": 3,
@@ -70,10 +70,10 @@
    "id": "tk-104",
    "q": "Which crossing needs no stop for a cargo tank vehicle?",
    "choices": [
-    "A main line crossing with working gates and flashing lights",
     "A crossing on a rural road that has only a single track",
+    "A crossing where only freight trains operate each day",
     "Tracks used only for industrial switching within a business district",
-    "A crossing where only freight trains operate each day"
+    "A main line crossing with working gates and flashing lights"
    ],
    "answer": 2,
    "explanation": "Streetcar crossings and tracks used exclusively for industrial switching within a business district are exempt.",
@@ -83,10 +83,10 @@
    "id": "tk-201",
    "q": "Which handling topic must a tank vehicle endorsement applicant know?",
    "choices": [
-    "Trip route planning, fuel tax filing and tire rotation",
+    "Cab interior cleaning, seat adjustment and mirror setup",
     "Causes, prevention and effects of cargo surge",
-    "Brake lining wear, wiper blade care and horn checks",
-    "Cab interior cleaning, seat adjustment and mirror setup"
+    "Trip route planning, fuel tax filing and tire rotation",
+    "Brake lining wear, wiper blade care and horn checks"
    ],
    "answer": 1,
    "explanation": "Surge is the movement of liquid inside a partly filled tank.",
@@ -97,9 +97,9 @@
    "q": "Which braking knowledge is required for a tank endorsement?",
    "choices": [
     "Proper braking when the tank is empty, full and partially full",
-    "Braking only when the tank has been completely emptied",
     "Braking only on dry roads when the tank is lightly loaded",
-    "Braking only when the trailer is attached to a tractor"
+    "Braking only when the trailer is attached to a tractor",
+    "Braking only when the tank has been completely emptied"
    ],
    "answer": 0,
    "explanation": "Load level changes how the vehicle stops.",
@@ -122,10 +122,10 @@
    "id": "tk-204",
    "q": "Surge differs for liquids of varying what?",
    "choices": [
-    "Label colors of the product placards",
-    "Product densities",
     "Hose diameters on the discharge side",
-    "Shipping dates on the load paperwork"
+    "Product densities",
+    "Shipping dates on the load paperwork",
+    "Label colors of the product placards"
    ],
    "answer": 1,
    "explanation": "Density changes how the liquid moves and how its weight shifts.",
@@ -149,9 +149,9 @@
    "q": "Drivers of DOT specification tank vehicles must know what additional topic?",
    "choices": [
     "Retest and marking requirements",
+    "Menu planning for long trips",
     "Tire brand rankings and tread patterns",
-    "Radio call signs used by dispatch",
-    "Menu planning for long trips"
+    "Radio call signs used by dispatch"
    ],
    "answer": 0,
    "explanation": "The topic applies to DOT specification tank vehicles specifically.",
@@ -161,10 +161,10 @@
    "id": "tk-207",
    "q": "When must a cargo tank be attended by a qualified person during loading?",
    "choices": [
-    "Only at the start",
+    "Only at night",
     "At all times",
-    "Only at the end",
-    "Only at night"
+    "Only at the start",
+    "Only at the end"
    ],
    "answer": 1,
    "explanation": "The person responsible for loading must ensure that it is attended.",
@@ -200,10 +200,10 @@
    "id": "tk-210",
    "q": "Which tank types differ in stability, according to the training rule?",
    "choices": [
+    "Only small tanks under 500 gallons and steel tanks",
     "Only newly built tanks that were just delivered",
-    "Only tanks used on short local delivery routes",
     "Baffled, unbaffled and multi-compartmented tanks",
-    "Only small tanks under 500 gallons and steel tanks"
+    "Only tanks used on short local delivery routes"
    ],
    "answer": 2,
    "explanation": "Partial loads also affect stability.",
@@ -213,9 +213,9 @@
    "id": "tk-211",
    "q": "Cargo tank driver training applies to portable tanks of what capacity?",
    "choices": [
-    "10 gallons or more of capacity",
     "100 gallons or more of capacity",
     "50 gallons or more of capacity",
+    "10 gallons or more of capacity",
     "1,000 gallons or more"
    ],
    "answer": 3,
@@ -265,10 +265,10 @@
    "id": "tk-215",
    "q": "How far may a leaking cargo tank be moved?",
    "choices": [
-    "Any distance that the driver personally considers safe",
-    "The minimum distance to reach a place where contents can be safely disposed",
     "To the planned destination of the load so it can be unloaded",
-    "To the carrier's home terminal regardless of distance"
+    "The minimum distance to reach a place where contents can be safely disposed",
+    "To the carrier's home terminal regardless of distance",
+    "Any distance that the driver personally considers safe"
    ],
    "answer": 1,
    "explanation": "Leakage onto the highway must be prevented by every available means.",
