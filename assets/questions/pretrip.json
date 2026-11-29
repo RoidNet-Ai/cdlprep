@@ -5,10 +5,10 @@
    "id": "pt-002",
    "q": "For a 20-inch steering wheel with power steering, steering wheel lash must not exceed:",
    "choices": [
+    "8 inches",
     "12 inches",
-    "1 1/4 inches",
     "5 1/4 inches",
-    "8 inches"
+    "1 1/4 inches"
    ],
    "answer": 2,
    "explanation": "The rule lists 2 1/2 inches for manual steering and 5 1/4 inches for power steering on a 20-inch wheel.",
@@ -18,9 +18,9 @@
    "id": "pt-004",
    "q": "Emergency equipment required on every CMV includes:",
    "choices": [
-    "A spare tire, a jack and a tow rope, kept in the cab so that a driver can fix a flat at the roadside",
     "A CB radio, a compass and a road map",
     "A first-aid kit, a flashlight and a set of tire chains",
+    "A spare tire, a jack and a tow rope, kept in the cab so that a driver can fix a flat at the roadside",
     "A charged fire extinguisher, reflective triangles and spare electrical fuses"
    ],
    "answer": 3,
@@ -83,10 +83,10 @@
    "id": "pt-014",
    "q": "Which of these items must a driver vehicle inspection report cover?",
    "choices": [
-    "Paint color",
+    "Seat covers",
     "Coupling devices",
-    "The radio",
-    "Seat covers"
+    "Paint color",
+    "The radio"
    ],
    "answer": 1,
    "explanation": "The report covers service brakes, parking brake, steering, lighting, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment.",
@@ -96,10 +96,10 @@
    "id": "pt-015",
    "q": "Brake hoses and lines should be checked for:",
    "choices": [
-    "Brand name and size markings",
     "Whether they are the longest allowed length",
+    "Color fading and label wear",
     "Cracks, chafing, kinks and leaks",
-    "Color fading and label wear"
+    "Brand name and size markings"
    ],
    "answer": 2,
    "explanation": "Damaged lines leak air or fluid and can cause brake failure; rubbing hoses must be secured.",
@@ -149,9 +149,9 @@
    "q": "Tires other than front-wheel tires on a truck must have a tread groove depth of at least:",
    "choices": [
     "2/32 inch",
+    "4/32 inch",
     "8/32 inch",
-    "1/32 inch",
-    "4/32 inch"
+    "1/32 inch"
    ],
    "answer": 0,
    "explanation": "Front tires need 4/32 inch. Other tires need at least 2/32 inch measured in a major tread groove.",
@@ -161,10 +161,10 @@
    "id": "pt-023",
    "q": "Lamps and reflectors required on a CMV must NOT be obscured by:",
    "choices": [
-    "The vehicle's own reflector housing",
-    "Dirt or any part of the load or its covering",
     "A properly mounted light bracket",
-    "Clean glass lens covers"
+    "Dirt or any part of the load or its covering",
+    "Clean glass lens covers",
+    "The vehicle's own reflector housing"
    ],
    "answer": 1,
    "explanation": "Required lamps and reflective devices must not be hidden by the load, its covering, dirt or added equipment.",
@@ -187,10 +187,10 @@
    "id": "pt-202",
    "q": "How may a part of the exhaust system be repaired temporarily?",
    "choices": [
-    "With a clamp and tape",
     "With a patch for up to 30 days",
+    "With exhaust wrap if it is only a small hole",
     "It may not be repaired with wrap or patches",
-    "With exhaust wrap if it is only a small hole"
+    "With a clamp and tape"
    ],
    "answer": 2,
    "explanation": "A proper repair or replacement is required.",
@@ -226,9 +226,9 @@
    "id": "pt-205",
    "q": "What air leakage is allowed from an air suspension in 5 minutes with the gauge at normal pressure?",
    "choices": [
+    "No more than 25 psi",
     "Any amount if the vehicle stays level",
     "No more than 15 psi",
-    "No more than 25 psi",
     "No more than 3 psi"
    ],
    "answer": 3,
@@ -240,9 +240,9 @@
    "q": "At what braking-system pressure may the air suspension regulator valve begin to let air into the suspension?",
    "choices": [
     "Not until at least 55 psi is in the braking system",
-    "At 10 psi, since the regulator must open as early as possible to keep the suspension at ride height",
     "At 120 psi",
-    "At 5 psi"
+    "At 5 psi",
+    "At 10 psi, since the regulator must open as early as possible to keep the suspension at ride height"
    ],
    "answer": 0,
    "explanation": "This protects the brake air supply during buildup.",
@@ -252,10 +252,10 @@
    "id": "pt-207",
    "q": "Which suspension part condition is prohibited?",
    "choices": [
-    "A spring with a small paint chip, a light coat of dust, or a leaf that is only slightly out of line",
-    "A cracked, broken or missing leaf spring, or one shifted out of position",
     "A spring that is lightly dusty",
-    "A leaf spring that is clean"
+    "A cracked, broken or missing leaf spring, or one shifted out of position",
+    "A leaf spring that is clean",
+    "A spring with a small paint chip, a light coat of dust, or a leaf that is only slightly out of line"
    ],
    "answer": 1,
    "explanation": "Coil springs and torsion bars must not be cracked or broken either.",
@@ -265,10 +265,10 @@
    "id": "pt-208",
    "q": "A load extends beyond the rear by more than 4 feet or beyond the sides by more than 4 inches. What must mark its extremities?",
    "choices": [
-    "One reflective triangle placed on the load, or a flashing blue light mounted at the rear of the vehicle",
-    "Red or orange fluorescent warning flags at least 18 inches square",
     "A flashing blue light",
-    "White paper tags"
+    "Red or orange fluorescent warning flags at least 18 inches square",
+    "White paper tags",
+    "One reflective triangle placed on the load, or a flashing blue light mounted at the rear of the vehicle"
    ],
    "answer": 1,
    "explanation": "Use one flag at the rear if the load is 2 feet wide or less, two if wider.",
@@ -291,10 +291,10 @@
    "id": "pt-210",
    "q": "When the hazard warning flashers are on, what must the signal unit do?",
    "choices": [
+    "Flash only the rear lights",
     "Work only when the ignition is on, and flash only the front lights so that the rear stays dark at night",
-    "Work only with the key on",
     "Work independently of the ignition switch and flash all required turn signals together",
-    "Flash only the rear lights"
+    "Work only with the key on"
    ],
    "answer": 2,
    "explanation": "The flashers must work even with the engine off.",
@@ -304,9 +304,9 @@
    "id": "pt-211",
    "q": "Where must a TV screen in a vehicle be located if it is in the driver's compartment?",
    "choices": [
-    "On the windshield",
     "Next to the steering wheel",
     "On the dashboard",
+    "On the windshield",
     "To the rear of the back of the driver's seat"
    ],
    "answer": 3,
@@ -357,9 +357,9 @@
    "q": "What is the minimum tread depth on the front tires of a truck, truck tractor or bus?",
    "choices": [
     "4/32 inch",
+    "6/32 inch",
     "1/32 inch",
-    "2/32 inch",
-    "6/32 inch"
+    "2/32 inch"
    ],
    "answer": 0,
    "explanation": "It is measured in a major tread groove, not on tie bars or humps.",
@@ -396,9 +396,9 @@
    "q": "May a vehicle be operated on a flat tire or a tire with an audible leak?",
    "choices": [
     "No",
+    "Yes, if the load is light",
     "Yes, for 10 miles",
-    "Yes, at low speed",
-    "Yes, if the load is light"
+    "Yes, at low speed"
    ],
    "answer": 0,
    "explanation": "A cut exposing ply or belt material also makes the tire unusable.",
@@ -408,10 +408,10 @@
    "id": "pt-219",
    "q": "Which tires may NOT be used on the front wheels of a bus?",
    "choices": [
-    "Radial tires or tubeless tires",
-    "Regrooved, recapped or retreaded tires",
     "Tubeless tires",
-    "New tires"
+    "Regrooved, recapped or retreaded tires",
+    "New tires",
+    "Radial tires or tubeless tires"
    ],
    "answer": 1,
    "explanation": "This rule is for buses specifically.",
@@ -421,9 +421,9 @@
    "id": "pt-220",
    "q": "What regrooved tires may not be used on the front wheels of a truck or tractor?",
    "choices": [
-    "Any size",
     "Dual tires only",
     "Under 1,000 pounds",
+    "Any size",
     "Load capacity of 4,920 pounds or more"
    ],
    "answer": 3,
@@ -434,10 +434,10 @@
    "id": "pt-221",
    "q": "What speed limit applies to a speed-restricted tire labeled 55 mph or less?",
    "choices": [
+    "65 mph",
     "The posted limit on the road",
-    "Any speed",
     "It may not exceed the tire's rated limit",
-    "65 mph"
+    "Any speed"
    ],
    "answer": 2,
    "explanation": "The label shows the tire's maximum speed.",
@@ -461,9 +461,9 @@
    "q": "What cold inflation pressure may a tire have?",
    "choices": [
     "Not less than specified for the load being carried",
-    "Half of the specified pressure, or only the maximum shown on the sidewall, whichever the driver prefers",
     "Only maximum",
-    "Any pressure"
+    "Any pressure",
+    "Half of the specified pressure, or only the maximum shown on the sidewall, whichever the driver prefers"
    ],
    "answer": 0,
    "explanation": "Heat-increased pressure is adjusted by subtracting a buildup factor.",
@@ -473,10 +473,10 @@
    "id": "pt-224",
    "q": "What is the minimum fire extinguisher rating for a power unit carrying placarded hazmat?",
    "choices": [
-    "1 B:C",
+    "2 B:C",
     "10 B:C",
-    "5 B:C",
-    "2 B:C"
+    "1 B:C",
+    "5 B:C"
    ],
    "answer": 1,
    "explanation": "It must be marked with its UL rating.",
@@ -487,9 +487,9 @@
    "q": "A power unit not carrying hazmat needs which fire extinguisher setup?",
    "choices": [
     "One 5 B:C or two 4 B:C",
+    "One 10 B:C only",
     "None",
-    "One 1 B:C",
-    "One 10 B:C only"
+    "One 1 B:C"
    ],
    "answer": 0,
    "explanation": "Each must be labeled with its UL rating.",
@@ -499,10 +499,10 @@
    "id": "pt-226",
    "q": "How must a fire extinguisher be mounted on a CMV?",
    "choices": [
-    "On the floor of the cab, in the trunk, or loose behind the seat so that it can be taken out fast",
     "In the trunk",
+    "Loose in the cab",
     "Securely, so it cannot slide, roll or move vertically",
-    "Loose in the cab"
+    "On the floor of the cab, in the trunk, or loose behind the seat so that it can be taken out fast"
    ],
    "answer": 2,
    "explanation": "It also must be readily accessible.",
@@ -512,9 +512,9 @@
    "id": "pt-227",
    "q": "What must a fire extinguisher show at a glance?",
    "choices": [
-    "Its age",
     "Its brand",
     "Its price",
+    "Its age",
     "Whether it is fully charged"
    ],
    "answer": 3,
@@ -525,9 +525,9 @@
    "id": "pt-228",
    "q": "Which warning devices does a CMV need for stopped-vehicle warnings?",
    "choices": [
-    "Two reflective cones and one flare, with a flashlight that can be waved in the road for stopped vehicles",
     "One flare",
     "One flashlight",
+    "Two reflective cones and one flare, with a flashlight that can be waved in the road for stopped vehicles",
     "Three bidirectional reflective triangles, or at least 6 fusees"
    ],
    "answer": 3,
@@ -539,9 +539,9 @@
    "q": "How long must each fusee burn?",
    "choices": [
     "30 minutes",
+    "10 minutes",
     "2 hours",
-    "5 minutes",
-    "10 minutes"
+    "5 minutes"
    ],
    "answer": 0,
    "explanation": "Fusees must meet the UL standard.",
@@ -551,10 +551,10 @@
    "id": "pt-230",
    "q": "Which vehicles must not carry fusees or flame-producing signals?",
    "choices": [
+    "Passenger buses",
     "Empty tankers, pickup trucks and passenger buses that are not carrying any placarded materials at all",
-    "Pickup trucks",
     "Those carrying Division 1.1, 1.2 or 1.3 explosives",
-    "Passenger buses"
+    "Pickup trucks"
    ],
    "answer": 2,
    "explanation": "Cargo tanks carrying flammable gas or liquid are also restricted.",
@@ -577,10 +577,10 @@
    "id": "pt-232",
    "q": "What is prohibited for wheel studs and nuts?",
    "choices": [
-    "A dust cap",
-    "Missing or loose nuts or bolts",
     "A clean surface",
-    "A thin layer of grease"
+    "Missing or loose nuts or bolts",
+    "A thin layer of grease",
+    "A dust cap"
    ],
    "answer": 1,
    "explanation": "Elongated stud holes are not allowed either.",
@@ -629,9 +629,9 @@
    "id": "pt-236",
    "q": "What is required of axle positioning parts?",
    "choices": [
+    "Greased daily",
     "Replaced yearly, painted with a rust inhibitor and greased every day by the driver at the start of a shift",
     "Painted",
-    "Greased daily",
     "Not cracked, broken, loose or missing, with proper alignment"
    ],
    "answer": 3,
@@ -643,9 +643,9 @@
    "q": "How must the hazard warning signal operate?",
    "choices": [
     "Independent of the ignition switch, flashing all required turn signals together",
-    "Only with the ignition switched on, with only the lamps on one side of the vehicle flashing at night",
     "Only at night",
-    "Only with the ignition on"
+    "Only with the ignition on",
+    "Only with the ignition switched on, with only the lamps on one side of the vehicle flashing at night"
    ],
    "answer": 0,
    "explanation": "It must work on every commercial motor vehicle.",
@@ -668,10 +668,10 @@
    "id": "pt-239",
    "q": "May auxiliary driving lamps replace the required headlamps?",
    "choices": [
-    "Yes, in rain or at night",
+    "Yes, at night",
     "No, they are used in addition to them",
-    "Yes",
-    "Yes, at night"
+    "Yes, in rain or at night",
+    "Yes"
    ],
    "answer": 1,
    "explanation": "Auxiliary or fog lamps are used with, not instead of, headlamps.",
@@ -681,10 +681,10 @@
    "id": "pt-240",
    "q": "May a clearance lamp be combined optically with a tail lamp?",
    "choices": [
+    "Only on trailers",
     "Only at night",
-    "Yes",
     "No",
-    "Only on trailers"
+    "Yes"
    ],
    "answer": 2,
    "explanation": "Nor with an identification lamp.",
@@ -707,9 +707,9 @@
    "id": "pt-242",
    "q": "How many headlamps must a bus, truck or tractor have, and what color?",
    "choices": [
+    "Two, red",
     "Three, white",
     "One, amber",
-    "Two, red",
     "Two, white"
    ],
    "answer": 3,
@@ -720,10 +720,10 @@
    "id": "pt-243",
    "q": "What color are the required front turn signals?",
    "choices": [
-    "Green",
+    "White",
     "Amber",
-    "Red",
-    "White"
+    "Green",
+    "Red"
    ],
    "answer": 1,
    "explanation": "There must be two, one on each side.",
@@ -733,9 +733,9 @@
    "id": "pt-244",
    "q": "How many front identification lamps are required on buses and trucks 80 inches or wider, and what color?",
    "choices": [
+    "Four, white",
     "One, amber",
     "Two, red",
-    "Four, white",
     "Three, amber"
    ],
    "answer": 3,
@@ -747,9 +747,9 @@
    "q": "How many rear identification lamps are required, and what color?",
    "choices": [
     "Three, red",
-    "Three, white",
     "One, red",
-    "Two, amber"
+    "Two, amber",
+    "Three, white"
    ],
    "answer": 0,
    "explanation": "They are spaced 6 to 12 inches apart.",
@@ -772,10 +772,10 @@
    "id": "pt-247",
    "q": "What color are tail lamps?",
    "choices": [
-    "White",
     "Green",
+    "Amber",
     "Red",
-    "Amber"
+    "White"
    ],
    "answer": 2,
    "explanation": "There must be two, mounted at the same height.",
@@ -785,10 +785,10 @@
    "id": "pt-248",
    "q": "At what height range must tail lamps and stop lamps be mounted?",
    "choices": [
-    "Anywhere",
+    "Between 80 and 120 inches",
     "Between 15 and 72 inches",
-    "Between 1 and 5 inches",
-    "Between 80 and 120 inches"
+    "Anywhere",
+    "Between 1 and 5 inches"
    ],
    "answer": 1,
    "explanation": "Both must be at the same level.",
@@ -798,10 +798,10 @@
    "id": "pt-249",
    "q": "What color are stop lamps?",
    "choices": [
-    "White",
     "Blue",
+    "Amber",
     "Red",
-    "Amber"
+    "White"
    ],
    "answer": 2,
    "explanation": "Amber stop lamps are prohibited.",
@@ -811,9 +811,9 @@
    "id": "pt-250",
    "q": "Which color of stop lamp or tail lamp is prohibited on a CMV?",
    "choices": [
+    "White",
     "Clear",
     "Red",
-    "White",
     "Amber"
    ],
    "answer": 3,
@@ -825,9 +825,9 @@
    "q": "What color are the required front clearance lamps?",
    "choices": [
     "Amber",
+    "White",
     "Green",
-    "Red",
-    "White"
+    "Red"
    ],
    "answer": 0,
    "explanation": "Rear clearance lamps are red.",
@@ -851,9 +851,9 @@
    "q": "Where must clearance lamps be mounted vertically?",
    "choices": [
     "As high as practicable, on the same level",
+    "At the axle",
     "Under the cab or at the axle",
-    "At the bumper",
-    "At the axle"
+    "At the bumper"
    ],
    "answer": 0,
    "explanation": "They are placed one on each side of the vertical centerline.",
@@ -876,10 +876,10 @@
    "id": "pt-255",
    "q": "What color are backup lamps?",
    "choices": [
-    "Amber",
     "Blue",
+    "Red",
     "White",
-    "Red"
+    "Amber"
    ],
    "answer": 2,
    "explanation": "One or two are required on buses, trucks and tractors.",
@@ -890,9 +890,9 @@
    "q": "What color are rear turn signals allowed to be?",
    "choices": [
     "Amber or red",
-    "White",
     "Blue",
-    "Green"
+    "Green",
+    "White"
    ],
    "answer": 0,
    "explanation": "Front turn signals must be amber.",
@@ -928,10 +928,10 @@
    "id": "pt-259",
    "q": "When must intermediate side marker lamps and reflectors be used?",
    "choices": [
-    "Only on buses and tractors over 20 feet long",
     "Only on tractors",
+    "On every vehicle",
     "If the vehicle is more than 30 feet long",
-    "On every vehicle"
+    "Only on buses and tractors over 20 feet long"
    ],
    "answer": 2,
    "explanation": "They go near the midpoint between front and rear side marker lamps.",
@@ -942,9 +942,9 @@
    "q": "What color are intermediate side reflex reflectors?",
    "choices": [
     "Amber",
-    "White",
     "Blue",
-    "Red"
+    "Red",
+    "White"
    ],
    "answer": 0,
    "explanation": "Front side reflectors are amber too.",
@@ -954,10 +954,10 @@
    "id": "pt-261",
    "q": "What color are rear reflex reflectors?",
    "choices": [
+    "White",
     "Green",
-    "Amber",
     "Red",
-    "White"
+    "Amber"
    ],
    "answer": 2,
    "explanation": "There are two, as far apart as practicable.",
@@ -967,10 +967,10 @@
    "id": "pt-262",
    "q": "What color are the front hazard warning flasher lamps?",
    "choices": [
-    "White",
-    "Amber",
     "Blue",
-    "Red"
+    "Amber",
+    "Red",
+    "White"
    ],
    "answer": 1,
    "explanation": "Rear hazard flashers may be amber or red.",
@@ -1006,9 +1006,9 @@
    "id": "pt-265",
    "q": "Which trailers must have a conspicuity system?",
    "choices": [
-    "All trailers 96 inches or wider with a GVWR over 26,000 pounds made after the year 2000 only",
     "Only tankers",
     "All pickups",
+    "All trailers 96 inches or wider with a GVWR over 26,000 pounds made after the year 2000 only",
     "Trailers 80 inches or wider with GVWR over 10,000 pounds made on or after December 1, 1993"
    ],
    "answer": 3,
@@ -1033,9 +1033,9 @@
    "q": "Can lamps and reflectors be combined on a CMV?",
    "choices": [
     "Yes, as permitted by §393.22",
-    "Always",
     "Only at night",
-    "Never"
+    "Never",
+    "Always"
    ],
    "answer": 0,
    "explanation": "Combination rules limit certain pairs.",
@@ -1097,10 +1097,10 @@
    "id": "pt-272",
    "q": "A damaged windshield spot is allowed if a disc of what size can cover it?",
    "choices": [
-    "6 inches",
-    "3/4 inch",
     "12 inches",
-    "3 inches"
+    "3/4 inch",
+    "3 inches",
+    "6 inches"
    ],
    "answer": 1,
    "explanation": "It must be at least 3 inches from other damage.",
@@ -1110,10 +1110,10 @@
    "id": "pt-273",
    "q": "Which of these makes a tire unfit for operation?",
    "choices": [
-    "Correct pressure",
     "New sidewall",
+    "A clean tread",
     "Body ply or belt material exposed",
-    "A clean tread"
+    "Correct pressure"
    ],
    "answer": 2,
    "explanation": "Separation of tread or sidewall also bans use.",
@@ -1123,9 +1123,9 @@
    "id": "pt-274",
    "q": "May a vehicle be operated on a tire that is flat or has an audible leak?",
    "choices": [
+    "Only short trips",
     "Only empty",
     "Yes",
-    "Only short trips",
     "No"
    ],
    "answer": 3,
@@ -1188,10 +1188,10 @@
    "id": "pt-280",
    "q": "Where must a TV screen in a CMV be located?",
    "choices": [
-    "Next to the driver, on the dashboard or the windshield, where the picture can be seen on a long trip",
     "On the windshield",
+    "On the dashboard",
     "To the rear of the back of the driver's seat, unless not visible to the driver",
-    "On the dashboard"
+    "Next to the driver, on the dashboard or the windshield, where the picture can be seen on a long trip"
    ],
    "answer": 2,
    "explanation": "It must not distract the driver.",
@@ -1214,10 +1214,10 @@
    "id": "pt-283",
    "q": "How long must the carrier keep driver vehicle inspection reports and repair certifications?",
    "choices": [
-    "One year",
-    "Three months",
     "Five years",
-    "One week"
+    "Three months",
+    "One week",
+    "One year"
    ],
    "answer": 1,
    "explanation": "Counted from the date the report was prepared.",
@@ -1227,10 +1227,10 @@
    "id": "pt-284",
    "q": "What must the driver do before driving, regarding the last inspection report?",
    "choices": [
-    "Destroy it after reading, and mail the signed copy to the carrier at the end of each shift at once",
     "Mail it",
+    "Ignore it",
     "Review it and sign to acknowledge repairs were certified",
-    "Ignore it"
+    "Destroy it after reading, and mail the signed copy to the carrier at the end of each shift at once"
    ],
    "answer": 2,
    "explanation": "The driver must also be satisfied the vehicle is safe.",
@@ -1240,9 +1240,9 @@
    "id": "pt-285",
    "q": "Must a carrier repair defects on the inspection report that affect safety before permitting driving?",
    "choices": [
+    "Only on weekends",
     "Only for buses",
     "No",
-    "Only on weekends",
     "Yes"
    ],
    "answer": 3,
@@ -1253,10 +1253,10 @@
    "id": "pt-286",
    "q": "Which is a listed item on the driver vehicle inspection report?",
    "choices": [
+    "Seat color",
     "Radio",
-    "Floor mats",
     "Service brakes including trailer brake connections",
-    "Seat color"
+    "Floor mats"
    ],
    "answer": 2,
    "explanation": "Parking brake and steering are also listed.",
@@ -1267,9 +1267,9 @@
    "q": "Which of these items must the driver vehicle inspection report cover?",
    "choices": [
     "Horn",
+    "Air freshener",
     "Dashboard clock",
-    "Cup holders",
-    "Air freshener"
+    "Cup holders"
    ],
    "answer": 0,
    "explanation": "Wipers and mirrors are listed as well.",
@@ -1279,9 +1279,9 @@
    "id": "pt-288",
    "q": "Which item appears in the list the driver vehicle inspection report must include?",
    "choices": [
+    "Antenna",
     "Sun visor",
     "Paint",
-    "Antenna",
     "Coupling devices"
    ],
    "answer": 3,
@@ -1305,10 +1305,10 @@
    "id": "pt-290",
    "q": "Who may remove an out-of-service sticker from a vehicle?",
    "choices": [
-    "Any mechanic who has fixed the problem",
-    "No one, until required repairs are completed",
     "Anyone at night",
-    "The driver"
+    "No one, until required repairs are completed",
+    "The driver",
+    "Any mechanic who has fixed the problem"
    ],
    "answer": 1,
    "explanation": "The sticker stays until repairs are done.",
@@ -1318,9 +1318,9 @@
    "id": "pt-291",
    "q": "May a driver operate a vehicle declared out of service?",
    "choices": [
+    "Yes, to the shop only if told",
     "Yes, at night",
     "Yes",
-    "Yes, to the shop only if told",
     "No, not until repairs are made"
    ],
    "answer": 3,
@@ -1331,10 +1331,10 @@
    "id": "pt-292",
    "q": "Within how many days must the carrier certify violations on a roadside inspection were corrected?",
    "choices": [
-    "1 year",
+    "60 days",
     "15 days",
-    "2 days",
-    "60 days"
+    "1 year",
+    "2 days"
    ],
    "answer": 1,
    "explanation": "It signs the inspection form portion.",
@@ -1345,9 +1345,9 @@
    "q": "Before a driveaway-towaway combination trip, the carrier must check what about the tow-bar or saddle mount?",
    "choices": [
     "That connections are secure and work without binding",
-    "That it is new, short and painted in a bright color so that it can be seen by traffic from behind",
     "That it is short",
-    "That it is painted"
+    "That it is painted",
+    "That it is new, short and painted in a bright color so that it can be seen by traffic from behind"
    ],
    "answer": 0,
    "explanation": "The towed vehicle must follow the path without whipping.",
@@ -1371,9 +1371,9 @@
    "q": "What fire extinguisher is needed on a power unit not carrying hazmat?",
    "choices": [
     "One 5 B:C or two 4 B:C",
-    "None",
     "One 20 B:C only",
-    "One 1 B:C"
+    "One 1 B:C",
+    "None"
    ],
    "answer": 0,
    "explanation": "Each must carry the maker's UL rating label.",
@@ -1383,10 +1383,10 @@
    "id": "pt-297",
    "q": "How must a required fire extinguisher be mounted?",
    "choices": [
+    "Under cargo",
     "In the trunk or loose in the cab behind the seat, where the driver can reach it without leaving the seat",
-    "Loose in the cab",
     "Securely, to prevent sliding, rolling or vertical movement",
-    "Under cargo"
+    "Loose in the cab"
    ],
    "answer": 2,
    "explanation": "It must also be readily accessible.",
@@ -1396,10 +1396,10 @@
    "id": "pt-298",
    "q": "What must a fire extinguisher allow you to determine visually?",
    "choices": [
-    "Its price",
-    "Whether it is fully charged",
     "Its color",
-    "Its age"
+    "Whether it is fully charged",
+    "Its age",
+    "Its price"
    ],
    "answer": 1,
    "explanation": "This is a required design feature.",
@@ -1422,10 +1422,10 @@
    "id": "pt-300",
    "q": "How many fusees are required if triangles are not carried?",
    "choices": [
-    "Three",
-    "At least six",
     "Twelve",
-    "One"
+    "At least six",
+    "One",
+    "Three"
    ],
    "answer": 1,
    "explanation": "More may be needed to meet §392.22.",
@@ -1435,9 +1435,9 @@
    "id": "pt-301",
    "q": "How long must a fusee be capable of burning?",
    "choices": [
+    "2 hours",
     "10 seconds",
     "5 minutes",
-    "2 hours",
     "30 minutes"
    ],
    "answer": 3,
@@ -1462,9 +1462,9 @@
    "q": "How wide may a rear impact guard's edges be from the side of the trailer?",
    "choices": [
     "Within 4 inches of the side extremities",
-    "Within 1 foot of the side extremities",
     "Any width",
-    "Within 4 feet"
+    "Within 4 feet",
+    "Within 1 foot of the side extremities"
    ],
    "answer": 0,
    "explanation": "It may not extend beyond the side.",
@@ -1474,10 +1474,10 @@
    "id": "pt-304",
    "q": "What is the maximum ground clearance of a rear impact guard's bottom edge?",
    "choices": [
-    "3 inches",
-    "22 inches",
     "5 feet",
-    "60 inches"
+    "22 inches",
+    "60 inches",
+    "3 inches"
    ],
    "answer": 1,
    "explanation": "It keeps cars from sliding under.",
@@ -1487,10 +1487,10 @@
    "id": "pt-305",
    "q": "What minimum cross-section height must a rear impact guard's horizontal member have?",
    "choices": [
-    "2 feet",
     "1 inch",
+    "At least 10 inches",
     "At least 3.94 inches (100 mm)",
-    "At least 10 inches"
+    "2 feet"
    ],
    "answer": 2,
    "explanation": "It applies across the full guard width.",
@@ -1500,9 +1500,9 @@
    "id": "pt-306",
    "q": "Which trailers must have a rear impact guard?",
    "choices": [
-    "Only tankers and flatbeds with a GVWR over 26,000 pounds that were built after January 1, 2005",
     "None",
     "Only buses",
+    "Only tankers and flatbeds with a GVWR over 26,000 pounds that were built after January 1, 2005",
     "Trailers with GVWR 10,000 pounds or more made on or after January 26, 1998"
    ],
    "answer": 3,
@@ -1513,10 +1513,10 @@
    "id": "pt-307",
    "q": "How must a CMV floor be maintained?",
    "choices": [
-    "Soaked in oil, painted and with open holes cut in it so that fumes can leave the cab with ease",
     "Painted",
+    "With open holes",
     "Free of unnecessary holes, to keep fumes and fire out",
-    "With open holes"
+    "Soaked in oil, painted and with open holes cut in it so that fumes can leave the cab with ease"
    ],
    "answer": 2,
    "explanation": "Oil-soaked floors that cause injury are prohibited.",
@@ -1565,10 +1565,10 @@
    "id": "pt-311",
    "q": "Which vehicles must have a horn?",
    "choices": [
-    "Only trucks over 26,000 pounds that haul hazardous materials",
-    "Every bus, truck and truck-tractor, and driven vehicles in driveaway-towaway operations",
     "Only buses that carry passengers for hire on public roads",
-    "Only vehicles that operate in cities with a posted speed limit"
+    "Every bus, truck and truck-tractor, and driven vehicles in driveaway-towaway operations",
+    "Only vehicles that operate in cities with a posted speed limit",
+    "Only trucks over 26,000 pounds that haul hazardous materials"
    ],
    "answer": 1,
    "explanation": "The horn is a basic warning device.",
@@ -1578,10 +1578,10 @@
    "id": "pt-312",
    "q": "What must a CMV horn give?",
    "choices": [
+    "A musical tone that changes with speed of the engine",
     "A sound that can be turned off by the driver at night",
-    "A signal that works only when the ignition is off",
     "An adequate and reliable warning signal",
-    "A musical tone that changes with speed of the engine"
+    "A signal that works only when the ignition is off"
    ],
    "answer": 2,
    "explanation": "The horn must work reliably when needed.",
@@ -1605,9 +1605,9 @@
    "q": "Which is a purpose of a windshield defogging system?",
    "choices": [
     "To keep condensation from blocking the driver's view",
+    "To cool the engine in summer on long grades",
     "To warm the cargo area when hauling produce",
-    "To reduce noise from the road at highway speed",
-    "To cool the engine in summer on long grades"
+    "To reduce noise from the road at highway speed"
    ],
    "answer": 0,
    "explanation": "Defoggers clear the glass so the driver can see.",
@@ -1617,9 +1617,9 @@
    "id": "pt-315",
    "q": "Which FMVSS standard does the defroster rule refer to for newer vehicles?",
    "choices": [
-    "FMVSS No. 12 for fuel tank guards",
     "FMVSS No. 5 for seat belts and child seats",
     "FMVSS No. 300 for cargo and tie-down systems",
+    "FMVSS No. 12 for fuel tank guards",
     "FMVSS No. 103"
    ],
    "answer": 3,
@@ -1631,9 +1631,9 @@
    "q": "Must every required lamp be able to operate at all times?",
    "choices": [
     "Yes, all lamps required by the rule must be capable of operating at all times",
-    "Only the stop lamps must work, since the others are optional",
     "Only lamps on the rear of the trailer need to be operable",
-    "No, only the headlamps need to work during daylight hours"
+    "No, only the headlamps need to work during daylight hours",
+    "Only the stop lamps must work, since the others are optional"
    ],
    "answer": 0,
    "explanation": "Required lamps must always be able to work.",
@@ -1656,10 +1656,10 @@
    "id": "pt-318",
    "q": "Which of these must NOT obscure a required lamp or reflector?",
    "choices": [
-    "A factory bracket that holds the lamp firmly in place",
-    "The tailboard, any part of the load or its cover, dirt or added equipment",
     "A rubber gasket that seals the lamp against water",
-    "A clean protective lens that was fitted by the manufacturer"
+    "The tailboard, any part of the load or its cover, dirt or added equipment",
+    "A clean protective lens that was fitted by the manufacturer",
+    "A factory bracket that holds the lamp firmly in place"
    ],
    "answer": 1,
    "explanation": "Anything that blocks a required lamp is a violation.",
@@ -1669,10 +1669,10 @@
    "id": "pt-319",
    "q": "A cover or tarp hangs over the tail lamp. What is the problem?",
    "choices": [
+    "It is allowed as long as the flashers are switched on",
     "It is allowed if the tarp is of a bright color",
-    "There is none, since lamps only need to be visible at night",
     "Required lamps and reflectors may not be obscured by the load or its covering",
-    "It is allowed as long as the flashers are switched on"
+    "There is none, since lamps only need to be visible at night"
    ],
    "answer": 2,
    "explanation": "Cover or dirt on a lamp is not allowed.",
@@ -1709,9 +1709,9 @@
    "q": "Must the hazard warning switch work with the ignition off?",
    "choices": [
     "Yes, it must operate independently of the ignition or equivalent switch",
-    "No, it works only when the parking brake is released",
     "Only on buses that carry passengers",
-    "No, it works only while the ignition is on"
+    "No, it works only while the ignition is on",
+    "No, it works only when the parking brake is released"
    ],
    "answer": 0,
    "explanation": "Hazards must work even with the ignition off.",
@@ -1747,10 +1747,10 @@
    "id": "pt-325",
    "q": "Which standard does §393.7 list for sound level meters used to check cab noise?",
    "choices": [
-    "SAE J2261 for stop and turn signal lamps on wide vehicles",
     "ASTM D3953 for flat steel strapping and its seals",
+    "SAE Z26.1 for the safety glazing materials of windows",
     "ANSI S1.4-1983, Specification for Sound Level Meters",
-    "SAE Z26.1 for the safety glazing materials of windows"
+    "SAE J2261 for stop and turn signal lamps on wide vehicles"
    ],
    "answer": 2,
    "explanation": "Noise meters follow ANSI S1.4.",
@@ -1760,10 +1760,10 @@
    "id": "pt-326",
    "q": "Which lamps may NOT be used to satisfy the required headlamp rule?",
    "choices": [
-    "Lamps mounted on the bumper that were fitted by the maker",
+    "Upper and lower beam lamps that the driver can select at will",
     "Auxiliary driving lamps and front fog lamps, which may not replace the headlamps",
-    "Headlamps that are marked as meeting FMVSS No. 108 by the maker",
-    "Upper and lower beam lamps that the driver can select at will"
+    "Lamps mounted on the bumper that were fitted by the maker",
+    "Headlamps that are marked as meeting FMVSS No. 108 by the maker"
    ],
    "answer": 1,
    "explanation": "Fog and auxiliary lamps are only additions.",
@@ -1799,10 +1799,10 @@
    "id": "pt-329",
    "q": "What must front fog lamps meet?",
    "choices": [
-    "SAE Standard J588, the standard for turn signal lamps",
+    "SAE Standard J585, the standard for tail lamps",
     "SAE Standard J583, Front Fog Lamp",
-    "SAE Standard J592, the standard for sidemarker lamps",
-    "SAE Standard J585, the standard for tail lamps"
+    "SAE Standard J588, the standard for turn signal lamps",
+    "SAE Standard J592, the standard for sidemarker lamps"
    ],
    "answer": 1,
    "explanation": "Front fog lamps follow SAE J583.",
@@ -1812,9 +1812,9 @@
    "id": "pt-330",
    "q": "How must auxiliary driving lamps and fog lamps be mounted?",
    "choices": [
+    "So the lamps point straight up when the vehicle is moving",
     "So the lamps are fixed in place and can never be aimed at all",
     "So the lamps swing freely with the road to follow the curves",
-    "So the lamps point straight up when the vehicle is moving",
     "So the beams are aimable and the aim is not disturbed while driving on public roads"
    ],
    "answer": 3,
@@ -1825,10 +1825,10 @@
    "id": "pt-331",
    "q": "What aiming standard applies to headlamps?",
    "choices": [
-    "The aiming rules that the carrier writes for its own fleet",
+    "No aiming standard, since headlamps are set once at the factory",
     "The aiming specifications in FMVSS No. 108",
-    "The aim that the driver chooses before each trip at the yard",
-    "No aiming standard, since headlamps are set once at the factory"
+    "The aiming rules that the carrier writes for its own fleet",
+    "The aim that the driver chooses before each trip at the yard"
    ],
    "answer": 1,
    "explanation": "Headlamps must be aimed to FMVSS No. 108.",
@@ -1851,9 +1851,9 @@
    "id": "pt-333",
    "q": "Where must a storage battery be protected if it is not in the engine compartment?",
    "choices": [
-    "Left in the open so that leaks can be seen from the road",
     "Placed loose under the cargo with a rag around the posts",
     "Tied with a rope to the frame rail in any position",
+    "Left in the open so that leaks can be seen from the road",
     "Covered by a fixed part of the vehicle or a removable cover or enclosure"
    ],
    "answer": 3,
@@ -1877,10 +1877,10 @@
    "id": "pt-335",
    "q": "What must coat a battery compartment and nearby metal parts that might corrode from leakage?",
    "choices": [
-    "Ordinary primer that is left unsealed on the metal",
-    "An acid-resisting paint or coating",
     "A thin layer of grease that is wiped off each month",
-    "Nothing, since corrosion is a cosmetic matter only"
+    "An acid-resisting paint or coating",
+    "Nothing, since corrosion is a cosmetic matter only",
+    "Ordinary primer that is left unsealed on the metal"
    ],
    "answer": 1,
    "explanation": "Acid-resistant coating protects metal parts.",
@@ -1891,9 +1891,9 @@
    "q": "What must a battery compartment have for ventilation and drainage?",
    "choices": [
     "Openings to provide ample battery ventilation and drainage",
+    "A lid that is welded shut when the battery is installed",
     "A fully sealed box that keeps all gas and water inside",
-    "A single tiny hole sized for a wire and nothing else",
-    "A lid that is welded shut when the battery is installed"
+    "A single tiny hole sized for a wire and nothing else"
    ],
    "answer": 0,
    "explanation": "Ventilation prevents gas buildup.",
@@ -1929,10 +1929,10 @@
    "id": "pt-339",
    "q": "Which exterior lamps may flash instead of burning steadily?",
    "choices": [
-    "Any lamp, as long as the driver turns it on by hand",
+    "Clearance lamps and marker lamps on every trailer built",
     "Turn signals, hazard flashers, school bus warning lamps and certain warning lamps on tow trucks or oversize loads",
-    "Headlamps, tail lamps and stop lamps when the road is dark",
-    "Clearance lamps and marker lamps on every trailer built"
+    "Any lamp, as long as the driver turns it on by hand",
+    "Headlamps, tail lamps and stop lamps when the road is dark"
    ],
    "answer": 1,
    "explanation": "Most exterior lamps must be steady-burning.",
@@ -1969,9 +1969,9 @@
    "q": "If a mirror or a wrecker boom blocks a required lamp, what must be done?",
    "choices": [
     "An auxiliary lamp or device must provide the required visibility",
-    "The lamp must be painted over to match the equipment",
     "The driver must tape a reflector over the lamp at the dock",
-    "Nothing, since the lamp may stay blocked on short trips"
+    "Nothing, since the lamp may stay blocked on short trips",
+    "The lamp must be painted over to match the equipment"
    ],
    "answer": 0,
    "explanation": "Blocked lamps must be backed up by an auxiliary lamp.",
@@ -2008,9 +2008,9 @@
    "q": "May extra retroreflective designs replace the required reflex reflectors?",
    "choices": [
     "No, they may be used only in addition to the required reflectors",
-    "Yes, if the carrier approves them in writing",
     "Yes, on trailers built after the year 2000 only",
-    "Yes, if the design is bright and covers a large area"
+    "Yes, if the design is bright and covers a large area",
+    "Yes, if the carrier approves them in writing"
    ],
    "answer": 0,
    "explanation": "Extra surfaces are additions only.",
@@ -2020,9 +2020,9 @@
    "id": "pt-346",
    "q": "What may NOT retroreflective designs on a vehicle resemble?",
    "choices": [
+    "A company name or logo painted in reflective paint",
     "A set of stripes that follow the edge of the trailer",
     "A plain stripe along the side of the body in white or yellow",
-    "A company name or logo painted in reflective paint",
     "Traffic control signs, lights or devices, except straight edge barricade striping"
    ],
    "answer": 3,
@@ -2046,9 +2046,9 @@
    "id": "pt-348",
    "q": "What color may NOT be used on retroreflective surfaces on the front of a vehicle, except for required placards or markings?",
    "choices": [
+    "Amber",
     "Yellow",
     "White",
-    "Amber",
     "Red"
    ],
    "answer": 3,
@@ -2067,6 +2067,162 @@
    "answer": 2,
    "explanation": "Wiring follows SAE J1292.",
    "source": "49 CFR §393.28"
+  },
+  {
+   "id": "pt-350",
+   "q": "Which safety standard must glazing in windshields, windows and doors meet for vehicles made after December 25, 1968?",
+   "choices": [
+    "FMVSS No. 205, with the glazing marked as that standard requires",
+    "FMVSS No. 108, the standard that covers lamps and reflectors",
+    "FMVSS No. 217 alone, the standard that covers bus exits",
+    "SAE J594, the standard that covers reflex reflectors"
+   ],
+   "answer": 0,
+   "explanation": "Glazing must be marked to FMVSS No. 205.",
+   "source": "49 CFR §393.60(a)"
+  },
+  {
+   "id": "pt-351",
+   "q": "How must a windshield be mounted?",
+   "choices": [
+    "By its top edge only, with the sides left free",
+    "With bolts through the glass at each of the four corners",
+    "With tape along the lower edge and nothing at the sides",
+    "Using the full periphery of the glazing material"
+   ],
+   "answer": 3,
+   "explanation": "The glass must be held around its whole edge.",
+   "source": "49 CFR §393.60(b)"
+  },
+  {
+   "id": "pt-352",
+   "q": "Which cracked windshield is allowed in the driver's critical area?",
+   "choices": [
+    "Two cracks that cross each other near the steering wheel",
+    "A crack that is not intersected by any other cracks",
+    "A starburst crack larger than a dinner plate in size",
+    "Any crack longer than a hand, if the glass is still in place"
+   ],
+   "answer": 1,
+   "explanation": "A single crack with no crossing cracks is an exception.",
+   "source": "49 CFR §393.60(c)(2)"
+  },
+  {
+   "id": "pt-353",
+   "q": "What size of damaged area on a windshield is allowed if it is not within 3 inches of another one?",
+   "choices": [
+    "An area that a 6-inch disc is able to cover in full",
+    "Any area, so long as it is below the wiper line",
+    "An area that a 3/4-inch disc can cover",
+    "An area that is as large as a dinner plate in size"
+   ],
+   "answer": 2,
+   "explanation": "Small chips are allowed if spaced apart.",
+   "source": "49 CFR §393.60(c)(3)"
+  },
+  {
+   "id": "pt-354",
+   "q": "What is the minimum light transmittance for tinted windshields and the windows to the immediate right and left of the driver?",
+   "choices": [
+    "Not less than 70 percent",
+    "Not less than 10 percent, so that the cab stays dark",
+    "Not less than 40 percent, as on a rear passenger window",
+    "Not less than 95 percent, which means no tint at all"
+   ],
+   "answer": 0,
+   "explanation": "Tint must pass at least 70 percent of light.",
+   "source": "49 CFR §393.60(d)"
+  },
+  {
+   "id": "pt-355",
+   "q": "How far below the upper edge of the windshield may an antenna or similar device be mounted inside the glass?",
+   "choices": [
+    "Any distance, since the driver can look around it",
+    "Up to 18 inches, in the middle of the driver's view",
+    "Up to 2 feet, as long as it is not at the wiper",
+    "No more than 6 inches"
+   ],
+   "answer": 3,
+   "explanation": "Devices stay near the top of the glass.",
+   "source": "49 CFR §393.60(e)(1)(i)"
+  },
+  {
+   "id": "pt-356",
+   "q": "How far below the upper edge of the wiper-swept area may a vehicle safety technology device be mounted?",
+   "choices": [
+    "Not more than 8.5 inches (216 mm)",
+    "Any distance, if it is below the steering wheel",
+    "Up to 24 inches, in the center of the glass",
+    "Not more than 1 inch, at the top corner only"
+   ],
+   "answer": 0,
+   "explanation": "Safety technology has a slightly larger mounting limit.",
+   "source": "49 CFR §393.60(e)(1)(ii)(A)"
+  },
+  {
+   "id": "pt-357",
+   "q": "Which buses must have a windshield?",
+   "choices": [
+    "Only tractors that are pulling a trailer on the road",
+    "Each bus, truck and truck-tractor",
+    "Only buses that carry more than 15 passengers",
+    "Only trucks that are used in cold weather regions"
+   ],
+   "answer": 1,
+   "explanation": "All of these vehicles need a windshield.",
+   "source": "49 CFR §393.60(b)"
+  },
+  {
+   "id": "pt-358",
+   "q": "What words must mark bus emergency exits and doors?",
+   "choices": [
+    "The name of the manufacturer and the model of the bus",
+    "\"Do Not Use\" followed by the date of the last inspection",
+    "\"Emergency Exit\" or \"Emergency Door\" followed by concise operating instructions",
+    "\"Exit Only\" in small print without any instructions"
+   ],
+   "answer": 2,
+   "explanation": "Exits need clear marks and operating instructions.",
+   "source": "49 CFR §393.62(e)"
+  },
+  {
+   "id": "pt-359",
+   "q": "To which buses do the emergency exit rules of §393.62 NOT apply?",
+   "choices": [
+    "Buses used exclusively for the transportation of prisoners",
+    "Buses with a GVWR over 10,000 pounds in all cases",
+    "Buses that carry more than 50 passengers on a long trip",
+    "Buses that are used in the city for local transit only"
+   ],
+   "answer": 0,
+   "explanation": "Prisoner transport buses are exempt.",
+   "source": "49 CFR §393.62(f)"
+  },
+  {
+   "id": "pt-360",
+   "q": "What emergency exit standard applies to buses made on or after September 1, 1994 with a GVWR over 10,000 pounds?",
+   "choices": [
+    "FMVSS No. 108, which sets rules for lamps and reflectors",
+    "FMVSS No. 205, which sets rules for glazing material only",
+    "FMVSS No. 103, which sets rules for the defroster systems",
+    "FMVSS No. 217 (S5.2.2 or S5.2.3) in effect on the date of manufacture"
+   ],
+   "answer": 3,
+   "explanation": "Newer buses follow FMVSS No. 217.",
+   "source": "49 CFR §393.62(a)"
+  },
+  {
+   "id": "pt-361",
+   "q": "How much force may a push-out window require to release by rotary or straight motion on a bus made before September 1, 1973?",
+   "choices": [
+    "Up to 1,000 pounds, if two persons push together",
+    "No more than 89 newtons (20 pounds)",
+    "No limit, since the window is meant for rare use",
+    "At least 500 newtons, so children cannot open it easily"
+   ],
+   "answer": 1,
+   "explanation": "Push-out windows must be easy to release.",
+   "source": "49 CFR §393.62(d)(2)"
   }
  ]
 }

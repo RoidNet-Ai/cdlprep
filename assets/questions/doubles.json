@@ -5,10 +5,10 @@
    "id": "dt-001",
    "q": "The doubles/triples (T) endorsement allows a driver to:",
    "choices": [
-    "Haul hazardous materials in bulk",
     "Drive tank vehicles over 1,000 gallons",
+    "Carry 16 or more passengers",
     "Pull more than one trailer",
-    "Carry 16 or more passengers"
+    "Haul hazardous materials in bulk"
    ],
    "answer": 2,
    "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
@@ -18,9 +18,9 @@
    "id": "dt-101",
    "q": "In a driveaway-towaway operation, how many saddle-mounts may be used in any combination?",
    "choices": [
+    "No more than one hundred",
     "None may be used",
     "No more than ten",
-    "No more than one hundred",
     "No more than three"
    ],
    "answer": 3,
@@ -44,10 +44,10 @@
    "id": "dt-201",
    "q": "In a driveaway-towaway operation, what is the most tow-bar or ball-and-socket coupling devices allowed in any combination?",
    "choices": [
-    "Four",
+    "Three",
     "One",
-    "Two",
-    "Three"
+    "Four",
+    "Two"
    ],
    "answer": 1,
    "explanation": "Up to three saddle-mounts may be used.",
@@ -70,9 +70,9 @@
    "id": "dt-203",
    "q": "Unless steering is locked straight, a saddle-mounted towed vehicle must be towed how?",
    "choices": [
-    "On its own front wheels with the steering locked",
     "Backward on the road with the front lifted",
     "With its rear end mounted on the tow vehicle",
+    "On its own front wheels with the steering locked",
     "With its front end mounted on the towing vehicle"
    ],
    "answer": 3,
@@ -84,9 +84,9 @@
    "q": "Which topic must a doubles/triples endorsement applicant know?",
    "choices": [
     "Proper placement of the heaviest trailer",
+    "Recipes for meals during long trips",
     "Tire brand ratings and tread depth tables",
-    "Billing methods for freight charges",
-    "Recipes for meals during long trips"
+    "Billing methods for freight charges"
    ],
    "answer": 0,
    "explanation": "Others include assembly and hookup, off-tracking, rollover and sway.",
@@ -96,10 +96,10 @@
    "id": "dt-205",
    "q": "Which topic is on the knowledge list for the doubles/triples endorsement?",
    "choices": [
-    "Public speaking and logbook neatness",
-    "Rollover and oscillatory sway in handling and stability",
     "Fuel brand ratings and pump prices",
-    "Cargo billing rules and invoice formats"
+    "Rollover and oscillatory sway in handling and stability",
+    "Cargo billing rules and invoice formats",
+    "Public speaking and logbook neatness"
    ],
    "answer": 1,
    "explanation": "The list also covers braking and yaw stability in steady turns.",
