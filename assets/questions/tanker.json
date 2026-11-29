@@ -5,12 +5,12 @@
    "id": "tk-009",
    "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
    "choices": [
-    "1,000 gallons",
-    "500 gallons",
     "5,000 gallons",
-    "119 gallons"
+    "119 gallons",
+    "500 gallons",
+    "1,000 gallons"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A tank vehicle has individual tanks over 119 gallons and an aggregate rated capacity of 1,000 gallons or more.",
    "source": "49 CFR §383.5"
   },
@@ -31,12 +31,12 @@
    "id": "tk-101",
    "q": "A cargo tank motor vehicle used to carry hazardous materials must stop at railroad crossings when?",
    "choices": [
-    "Only at night or when visibility is poor",
     "Whether it is loaded or empty",
-    "Only when it is loaded with product",
-    "Only when it is carrying an empty residue"
+    "Only when it is carrying an empty residue",
+    "Only at night or when visibility is poor",
+    "Only when it is loaded with product"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Loaded or empty, a cargo tank motor vehicle used for hazardous materials must stop at the crossing.",
    "source": "49 CFR §392.10(a)(4)"
   },
@@ -44,12 +44,12 @@
    "id": "tk-102",
    "q": "A cargo tank carrying a load above its flashpoint at loading must do what at railroad crossings?",
    "choices": [
-    "Use low gear and cross without stopping",
-    "Cross without slowing if the gates are up",
     "Sound the horn once and then cross",
-    "Stop, look and listen before crossing"
+    "Stop, look and listen before crossing",
+    "Use low gear and cross without stopping",
+    "Cross without slowing if the gates are up"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "A cargo tank motor vehicle transporting a commodity above its flashpoint at the time of loading must stop at crossings.",
    "source": "49 CFR §392.10(a)(5)"
   },
@@ -57,12 +57,12 @@
    "id": "tk-103",
    "q": "A crossing marked with an \"Exempt\" sign needs no stop. Who may erect such signs?",
    "choices": [
-    "Only or with consent of the appropriate State or local authority",
-    "Any trucking company that regularly uses the rail line",
     "Any railroad worker acting on his or her own authority",
-    "Any driver who crosses the track often enough to know it"
+    "Any driver who crosses the track often enough to know it",
+    "Any trucking company that regularly uses the rail line",
+    "Only or with consent of the appropriate State or local authority"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Such signs are erected only by or with the consent of the appropriate State or local authority and apply to industrial or spur line crossings.",
    "source": "49 CFR §392.10(b)(5)"
   },
@@ -70,10 +70,10 @@
    "id": "tk-104",
    "q": "Which crossing needs no stop for a cargo tank vehicle?",
    "choices": [
-    "A crossing on a rural road that has only a single track",
     "A crossing where only freight trains operate each day",
+    "A main line crossing with working gates and flashing lights",
     "Tracks used only for industrial switching within a business district",
-    "A main line crossing with working gates and flashing lights"
+    "A crossing on a rural road that has only a single track"
    ],
    "answer": 2,
    "explanation": "Streetcar crossings and tracks used exclusively for industrial switching within a business district are exempt.",
@@ -83,12 +83,12 @@
    "id": "tk-201",
    "q": "Which handling topic must a tank vehicle endorsement applicant know?",
    "choices": [
-    "Cab interior cleaning, seat adjustment and mirror setup",
     "Causes, prevention and effects of cargo surge",
-    "Trip route planning, fuel tax filing and tire rotation",
-    "Brake lining wear, wiper blade care and horn checks"
+    "Brake lining wear, wiper blade care and horn checks",
+    "Cab interior cleaning, seat adjustment and mirror setup",
+    "Trip route planning, fuel tax filing and tire rotation"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Surge is the movement of liquid inside a partly filled tank.",
    "source": "49 CFR §383.119(a)"
   },
@@ -96,12 +96,12 @@
    "id": "tk-202",
    "q": "Which braking knowledge is required for a tank endorsement?",
    "choices": [
-    "Braking only on dry roads when the tank is lightly loaded",
     "Braking only when the trailer is attached to a tractor",
+    "Proper braking when the tank is empty, full and partially full",
     "Braking only when the tank has been completely emptied",
-    "Proper braking when the tank is empty, full and partially full"
+    "Braking only on dry roads when the tank is lightly loaded"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Load level changes how the vehicle stops.",
    "source": "49 CFR §383.119(b)"
   },
@@ -109,12 +109,12 @@
    "id": "tk-203",
    "q": "Which comparison must a tank endorsement applicant understand?",
    "choices": [
-    "Baffled or compartmented tank interiors versus non-baffled tanks",
     "Paint colors, decals and lettering used on the tank shell",
     "Tank brand logos, owner markings and plate positions",
-    "Hose lengths, coupling thread types and gasket sizes"
+    "Hose lengths, coupling thread types and gasket sizes",
+    "Baffled or compartmented tank interiors versus non-baffled tanks"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Baffles and compartments reduce how far the liquid can surge.",
    "source": "49 CFR §383.119(c)"
   },
@@ -122,10 +122,10 @@
    "id": "tk-204",
    "q": "Surge differs for liquids of varying what?",
    "choices": [
-    "Hose diameters on the discharge side",
     "Shipping dates on the load paperwork",
+    "Label colors of the product placards",
     "Product densities",
-    "Label colors of the product placards"
+    "Hose diameters on the discharge side"
    ],
    "answer": 2,
    "explanation": "Density changes how the liquid moves and how its weight shifts.",
@@ -135,12 +135,12 @@
    "id": "tk-205",
    "q": "Which road conditions must a tank applicant know about for filled, half-filled and empty tanks?",
    "choices": [
-    "Radio reception along the planned route",
     "Road grade and curvature",
+    "Radio reception along the planned route",
     "Parking lot sizes at the delivery site",
     "Toll rates on the intended highway"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Grades and curves change how the liquid shifts.",
    "source": "49 CFR §383.119(f)"
   },
@@ -148,12 +148,12 @@
    "id": "tk-206",
    "q": "Drivers of DOT specification tank vehicles must know what additional topic?",
    "choices": [
-    "Menu planning for long trips",
-    "Tire brand rankings and tread patterns",
     "Radio call signs used by dispatch",
-    "Retest and marking requirements"
+    "Retest and marking requirements",
+    "Menu planning for long trips",
+    "Tire brand rankings and tread patterns"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "The topic applies to DOT specification tank vehicles specifically.",
    "source": "49 CFR §383.119(h)"
   },
@@ -161,10 +161,10 @@
    "id": "tk-207",
    "q": "When must a cargo tank be attended by a qualified person during loading?",
    "choices": [
+    "Only at the end",
     "Only at night",
-    "Only at the start",
     "At all times",
-    "Only at the end"
+    "Only at the start"
    ],
    "answer": 2,
    "explanation": "The person responsible for loading must ensure that it is attended.",
@@ -174,12 +174,12 @@
    "id": "tk-208",
    "q": "A qualified person attending loading or unloading of a cargo tank must usually be within how far?",
    "choices": [
-    "7.62 m (25 feet) of the cargo tank",
     "1 mile from the cargo tank at all times",
     "300 feet from the cargo tank on the ground",
-    "Inside the cab with the engine running"
+    "Inside the cab with the engine running",
+    "7.62 m (25 feet) of the cargo tank"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Some unloading operations follow a different distance in other sections.",
    "source": "49 CFR §177.834(i)(3)(i)"
   },
@@ -187,12 +187,12 @@
    "id": "tk-209",
    "q": "Which cargo tank handling characteristic must tank drivers be trained about?",
    "choices": [
-    "Only the radio and the dashboard layout",
     "High center of gravity and liquid surge",
+    "Only the radio and the dashboard layout",
     "Only the paint color and tire brand",
     "Only the fuel cap type and bumper height"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "It includes the effects of surge on braking.",
    "source": "49 CFR §177.816(b)(2)"
   },
@@ -200,12 +200,12 @@
    "id": "tk-210",
    "q": "Which tank types differ in stability, according to the training rule?",
    "choices": [
-    "Only small tanks under 500 gallons and steel tanks",
-    "Only newly built tanks that were just delivered",
     "Only tanks used on short local delivery routes",
-    "Baffled, unbaffled and multi-compartmented tanks"
+    "Baffled, unbaffled and multi-compartmented tanks",
+    "Only small tanks under 500 gallons and steel tanks",
+    "Only newly built tanks that were just delivered"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Partial loads also affect stability.",
    "source": "49 CFR §177.816(b)(2)"
   },
@@ -213,12 +213,12 @@
    "id": "tk-211",
    "q": "Cargo tank driver training applies to portable tanks of what capacity?",
    "choices": [
-    "1,000 gallons or more",
-    "100 gallons or more of capacity",
     "50 gallons or more of capacity",
-    "10 gallons or more of capacity"
+    "10 gallons or more of capacity",
+    "100 gallons or more of capacity",
+    "1,000 gallons or more"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "It also applies to cargo tanks.",
    "source": "49 CFR §177.816(b)"
   },
@@ -226,12 +226,12 @@
    "id": "tk-212",
    "q": "What must tank drivers know how to operate?",
    "choices": [
+    "Emergency control features of the cargo tank",
     "Only the radio, the cab heater and the CB antenna",
     "Only the windshield wipers, washers and defroster",
-    "Emergency control features of the cargo tank",
     "Only the horn, the dome light and the cup holders"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "They must also know loading and unloading procedures.",
    "source": "49 CFR §177.816(b)(1)"
   },
@@ -240,11 +240,11 @@
    "q": "Which CDL endorsement can satisfy the cargo tank driver training requirement?",
    "choices": [
     "A school bus endorsement issued by the State",
-    "A tank vehicle or hazardous materials endorsement",
     "A passenger endorsement issued by the State",
+    "A tank vehicle or hazardous materials endorsement",
     "No endorsement; training alone is never recognized"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Compliance with current CDL requirements may satisfy it.",
    "source": "49 CFR §177.816(c)"
   },
@@ -253,11 +253,11 @@
    "q": "If a cargo tank leaks and further transport is unsafe, where should the vehicle go?",
    "choices": [
     "Keep driving to the destination at a reduced slow speed",
+    "Off the traveled part of the highway, with the contents safely disposed of",
     "Park in a city center until the leak stops by itself",
-    "Return to the depot at highway speed to unload the product",
-    "Off the traveled part of the highway, with the contents safely disposed of"
+    "Return to the depot at highway speed to unload the product"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Every available means must be used to dispose of the contents safely.",
    "source": "49 CFR §177.823(b)"
   },
@@ -265,10 +265,10 @@
    "id": "tk-215",
    "q": "How far may a leaking cargo tank be moved?",
    "choices": [
-    "To the planned destination of the load so it can be unloaded",
     "To the carrier's home terminal regardless of distance",
+    "Any distance that the driver personally considers safe",
     "The minimum distance to reach a place where contents can be safely disposed",
-    "Any distance that the driver personally considers safe"
+    "To the planned destination of the load so it can be unloaded"
    ],
    "answer": 2,
    "explanation": "Leakage onto the highway must be prevented by every available means.",
