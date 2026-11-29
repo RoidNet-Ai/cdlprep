@@ -1066,6 +1066,149 @@
    "answer": 3,
    "explanation": "All other required lamps and reflectors must stay visible.",
    "source": "49 CFR §392.33(b)"
+  },
+  {
+   "id": "pt-270",
+   "q": "Which vehicles must have a windshield?",
+   "choices": [
+    "Every bus, truck and truck tractor",
+    "Only buses",
+    "Only tractors",
+    "Only pickups"
+   ],
+   "answer": 0,
+   "explanation": "The windshield must be mounted on its full periphery.",
+   "source": "49 CFR §393.60(b)"
+  },
+  {
+   "id": "pt-271",
+   "q": "A windshield crack is allowed in the driver's area only if it is what?",
+   "choices": [
+    "Any size crack",
+    "Not intersected by any other crack",
+    "Longer than 12 inches",
+    "Crossed by many cracks"
+   ],
+   "answer": 1,
+   "explanation": "Other damage must be small and spaced out.",
+   "source": "49 CFR §393.60(c)(2)"
+  },
+  {
+   "id": "pt-272",
+   "q": "A damaged windshield spot is allowed if a disc of what size can cover it?",
+   "choices": [
+    "3 inches",
+    "6 inches",
+    "3/4 inch",
+    "12 inches"
+   ],
+   "answer": 2,
+   "explanation": "It must be at least 3 inches from other damage.",
+   "source": "49 CFR §393.60(c)(3)"
+  },
+  {
+   "id": "pt-273",
+   "q": "Which of these makes a tire unfit for operation?",
+   "choices": [
+    "A clean tread",
+    "Correct pressure",
+    "New sidewall",
+    "Body ply or belt material exposed"
+   ],
+   "answer": 3,
+   "explanation": "Separation of tread or sidewall also bans use.",
+   "source": "49 CFR §393.75(a)(1)"
+  },
+  {
+   "id": "pt-274",
+   "q": "May a vehicle be operated on a tire that is flat or has an audible leak?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only short trips",
+    "Only empty"
+   ],
+   "answer": 0,
+   "explanation": "It is a listed unsafe tire condition.",
+   "source": "49 CFR §393.75(a)(3)"
+  },
+  {
+   "id": "pt-275",
+   "q": "What is the minimum tread depth on front tires of a bus, truck or tractor?",
+   "choices": [
+    "2/32 inch",
+    "4/32 inch",
+    "1/32 inch",
+    "8/32 inch"
+   ],
+   "answer": 1,
+   "explanation": "Measured at a major tread groove.",
+   "source": "49 CFR §393.75(b)"
+  },
+  {
+   "id": "pt-276",
+   "q": "How many rear-vision mirrors must a bus, truck or tractor have?",
+   "choices": [
+    "One inside only",
+    "Three",
+    "Two, one on each side",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "They are firmly attached to the outside.",
+   "source": "49 CFR §393.80(a)"
+  },
+  {
+   "id": "pt-277",
+   "q": "When is only one outside mirror required?",
+   "choices": [
+    "Always",
+    "Never",
+    "Only on buses",
+    "When the driver has a rear view through an interior mirror, on the driver's side"
+   ],
+   "answer": 3,
+   "explanation": "It must be on the driver's side.",
+   "source": "49 CFR §393.80(b)(2)"
+  },
+  {
+   "id": "pt-278",
+   "q": "Where must a bus's gasoline engine exhaust discharge?",
+   "choices": [
+    "At or within 6 inches forward of the rearmost part",
+    "Under the fuel tank",
+    "Beside the doors",
+    "Under the seats"
+   ],
+   "answer": 0,
+   "explanation": "Non-gasoline buses allow 15 inches.",
+   "source": "49 CFR §393.83(c)"
+  },
+  {
+   "id": "pt-280",
+   "q": "Where must a TV screen in a CMV be located?",
+   "choices": [
+    "On the dashboard",
+    "To the rear of the back of the driver's seat, unless not visible to the driver",
+    "Next to the driver",
+    "On the windshield"
+   ],
+   "answer": 1,
+   "explanation": "It must not distract the driver.",
+   "source": "49 CFR §393.88"
+  },
+  {
+   "id": "pt-281",
+   "q": "Exhaust parts must not be located where they would likely cause what?",
+   "choices": [
+    "Cooling",
+    "Noise only",
+    "Burning, charring or damaging the electrical wiring, fuel supply or combustible parts",
+    "Rust"
+   ],
+   "answer": 2,
+   "explanation": "The system must direct fumes safely away.",
+   "source": "49 CFR §393.83(a)"
   }
  ]
 }
