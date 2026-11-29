@@ -5,9 +5,9 @@
    "id": "sb-001",
    "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:",
    "choices": [
-    "A teacher's license from the local school board",
-    "A first aid and CPR certificate only",
-    "A school district employment letter",
+    "A teacher's certificate issued by the local school board, and a written test on the district policy handbook",
+    "A first aid and CPR card plus a clean driving record",
+    "An employment letter from the school district office",
     "A school bus knowledge test and a skills test in a school bus"
    ],
    "answer": 3,
@@ -18,10 +18,10 @@
    "id": "sb-011",
    "q": "The school bus endorsement knowledge test must cover which topics?",
    "choices": [
-    "Only air brake adjustment procedures for buses",
+    "Only cargo securement for classroom supply deliveries",
     "Loading and unloading children, emergency exits and railroad crossing laws",
-    "Only street parking rules in the area around schools",
-    "Only cargo securement for loads of school supplies"
+    "Only air brake adjustment procedures for school routes, plus the safe handling of cargo and load binders in a trailer",
+    "Only parking rules on the streets around school grounds"
    ],
    "answer": 1,
    "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
@@ -31,10 +31,10 @@
    "id": "sb-201",
    "q": "Besides the school bus knowledge test, what must a school bus endorsement applicant also pass?",
    "choices": [
-    "The hazmat test",
-    "The doubles test",
+    "The doubles and triples endorsement knowledge test",
+    "The tank vehicle endorsement knowledge test",
     "The passenger endorsement knowledge and skills tests",
-    "The tank vehicle test"
+    "The hazmat endorsement knowledge test and a skills test"
    ],
    "answer": 2,
    "explanation": "The school bus endorsement builds on the passenger endorsement.",
@@ -45,9 +45,9 @@
    "q": "In what vehicle must the school bus skills test be taken?",
    "choices": [
     "A school bus of the same vehicle group as the applicant will drive",
-    "A tractor-trailer",
-    "A passenger car",
-    "Any pickup truck"
+    "A passenger car with a current inspection sticker",
+    "A pickup truck with a passenger endorsement attached",
+    "A tractor-trailer of the group the applicant will drive, or a pickup of the same group if it seats nine"
    ],
    "answer": 0,
    "explanation": "The group is defined in §383.91(a).",
@@ -57,9 +57,9 @@
    "id": "sb-203",
    "q": "Loading children knowledge for the S endorsement includes safe operation of what?",
    "choices": [
-    "Trailer landing gear",
-    "Cruise control",
-    "Cargo winches",
+    "Cargo winches and load binders for flatbed freight",
+    "Trailer landing gear, fifth wheel locks and the load binders used when hauling steel coils on a flatbed",
+    "Cruise control, hill-hold and speed limiter settings",
     "Stop signal devices, external mirror systems and flashing lights"
    ],
    "answer": 3,
@@ -71,9 +71,9 @@
    "q": "What must an applicant for the school bus endorsement first qualify for?",
    "choices": [
     "The passenger endorsement, knowledge and skills",
-    "The doubles endorsement",
-    "The hazmat endorsement",
-    "The tanker endorsement"
+    "The tanker endorsement, knowledge and skills",
+    "The hazmat endorsement, knowledge and skills",
+    "The doubles endorsement, knowledge and skills"
    ],
    "answer": 0,
    "explanation": "The school bus test then adds its own topics.",
@@ -83,10 +83,10 @@
    "id": "sb-205",
    "q": "Which topics must the school bus knowledge test cover?",
    "choices": [
-    "Only fuel",
-    "Only ticket prices",
+    "Only seat belt law, route maps and hours of service",
+    "Only fare collection, uniform codes and cleaning schedules",
     "Loading children, stop signal devices, emergency exits and railroad crossings",
-    "Only seat belts"
+    "Only fuel economy, tire rotation and ticket price rules, which are set by the school board each year, plus cargo tie-downs"
    ],
    "answer": 2,
    "explanation": "It includes external mirror systems and flashing lights.",
@@ -96,10 +96,10 @@
    "id": "sb-206",
    "q": "In what vehicle must a school bus skills test be taken?",
    "choices": [
-    "Any truck",
+    "A pickup truck that matches the applicant's weight class",
     "A school bus of the same vehicle group the applicant will drive",
-    "A pickup truck",
-    "Any bus"
+    "Any transit bus owned by the school district itself",
+    "Any straight truck of the group the applicant will drive, or a pickup of a similar group with a trailer"
    ],
    "answer": 1,
    "explanation": "The group is defined in §383.91(a).",
@@ -109,9 +109,9 @@
    "id": "sb-207",
    "q": "What must school bus drivers know about the devices on their bus?",
    "choices": [
-    "Only the wipers",
-    "Only the radio",
-    "Only the heater",
+    "Only the dome lights and the driver seat covers",
+    "Only the windshield wipers and the washer fluid level, since stop signal devices are left to the mechanic on duty",
+    "Only the radio, the heater and the rear defroster",
     "Safe operation of stop signal devices and flashing lights"
    ],
    "answer": 3,
@@ -122,10 +122,10 @@
    "id": "sb-208",
    "q": "What emergency knowledge must the school bus test cover?",
    "choices": [
-    "Cargo loading",
+    "Cargo loading procedures, load binders and tie-down limits for steel coils, which are listed in the test outline",
     "Emergency exits and procedures for safely evacuating passengers",
-    "Fuel prices",
-    "Route maps"
+    "Fuel prices, toll roads and route maps for field trips",
+    "Fare collection and ticket sales procedures at stations"
    ],
    "answer": 1,
    "explanation": "Railroad-highway crossing laws must also be known.",

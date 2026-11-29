@@ -5,10 +5,10 @@
    "id": "cv-019",
    "q": "Federal rules require trailers with brakes to:",
    "choices": [
-    "Stay unbraked until the driver applies the hand valve",
-    "Rely on the driver to pull a manual brake handle",
+    "Release their brakes automatically if they break away from the truck",
+    "Stay unbraked until the driver applies the trailer hand valve",
     "Apply their brakes automatically and immediately if they break away from the towing vehicle",
-    "Release their brakes automatically if they break away"
+    "Rely on the driver to pull a manual brake handle on the trailer"
    ],
    "answer": 2,
    "explanation": "Trailers required to have brakes must have brakes that apply automatically and immediately on breakaway.",
@@ -32,9 +32,9 @@
    "q": "Air-braked trailers must be designed so the supply reservoir is protected against backflow of air to the tractor by:",
    "choices": [
     "No-bleed-back relay emergency valves or equivalent",
-    "A tire pressure sensor",
-    "A fuel filter in the supply line",
-    "A fifth wheel locking jaw"
+    "A fifth wheel locking jaw mounted on the tractor frame",
+    "A tire pressure sensor mounted on each trailer axle",
+    "A fuel filter installed in the tractor supply line"
    ],
    "answer": 0,
    "explanation": "No-bleed-back relay emergency valves keep the trailer's reservoir air from flowing back if the tractor loses pressure.",
@@ -44,10 +44,10 @@
    "id": "cv-101",
    "q": "When a combination is driven in a straight line on a level, smooth, paved surface, how far may the towed vehicle's path deviate from the towing vehicle's path?",
    "choices": [
-    "Not more than 3 feet to either side",
+    "There is no limit on deviation for towed units",
     "Not more than 3 inches to either side",
-    "There is no limit on deviation",
-    "Not more than 1 foot to either side"
+    "Not more than 1 foot to either side",
+    "Not more than 3 feet to either side"
    ],
    "answer": 1,
    "explanation": "The coupling devices and vehicles must be designed and installed to meet this tracking limit.",
@@ -57,10 +57,10 @@
    "id": "cv-102",
    "q": "Every fifth wheel assembly must have what?",
    "choices": [
-    "A paint stripe marking the height of the plate",
-    "A spare coupling jaw stored on the frame",
-    "A locking mechanism that prevents separation unless a positive manual release is activated",
-    "A spring-loaded latch that releases when trailer brakes apply"
+    "A spare coupling jaw stored on the tractor frame rail",
+    "A spring latch that opens whenever the trailer brakes apply",
+    "A lock that cannot release without a positive manual release",
+    "A paint stripe marking the right height for the plate"
    ],
    "answer": 2,
    "explanation": "The release may be placed so the driver can operate it from the cab. Readily separable fifth wheels must lock automatically on coupling.",
@@ -70,9 +70,9 @@
    "id": "cv-103",
    "q": "What must a full trailer have for connecting it to the towing vehicle?",
    "choices": [
-    "A tow-bar held on by gravity alone",
-    "A tow-bar held by a rope that the driver ties on",
-    "A tow-bar without a lock if the trailer is empty",
+    "A tow-bar with no lock at all if the trailer is empty",
+    "A tow-bar held on by gravity alone and a safety chain",
+    "A tow-bar tied on by a rope the driver adds on the trip",
     "A tow-bar with a locking device that prevents accidental separation"
    ],
    "answer": 3,
@@ -84,9 +84,9 @@
    "q": "A full trailer or converter dolly must be coupled with a safety device to do what?",
    "choices": [
     "Keep the towed vehicle from breaking loose if the tow-bar fails",
-    "Make the towed vehicle easier to steer",
-    "Reduce fuel use by smoothing the pull",
-    "Increase the allowed speed of the combination"
+    "Make the towed vehicle easier to steer around curves",
+    "Reduce fuel use by smoothing the pull of the combination",
+    "Raise the allowed highway speed of the whole combination"
    ],
    "answer": 0,
    "explanation": "The safety device must not attach to the pintle hook or other device that holds the tow-bar.",
@@ -96,10 +96,10 @@
    "id": "cv-105",
    "q": "What ultimate strength must a tow-bar safety device have?",
    "choices": [
-    "Any strength that the carrier picks",
+    "Ten pounds of strength for every axle in the combination",
     "Not less than the gross weight of the vehicle or vehicles being towed",
-    "Half the gross weight of the towed vehicles",
-    "10 pounds per axle"
+    "Any strength that the motor carrier chooses to set",
+    "Half the gross weight of the vehicles that are towed"
    ],
    "answer": 1,
    "explanation": "The safety device must also have no more slack than is necessary to permit proper turning.",
@@ -109,10 +109,10 @@
    "id": "cv-106",
    "q": "If safety chains or cables are used on a towed vehicle, how many must it have (unless a solid-tongue dolly exception applies)?",
    "choices": [
-    "Three chains or cables, one on each side and one in the center",
     "A single strap rated at half the towed weight",
+    "One chain or cable attached at a single point",
     "Two chains or cables, or one bridle attached at two points",
-    "One chain or cable attached at a single point"
+    "Three chains or cables, one on each side and one in the center"
    ],
    "answer": 2,
    "explanation": "Converter dollies with a solid tongue and no swivel may use a single chain or cable if it is in line with the tongue centerline.",
@@ -123,9 +123,9 @@
    "q": "Where must the lower half of a fifth wheel be located?",
    "choices": [
     "As far forward as possible to shorten the combination",
-    "At the very rear of the tractor frame",
-    "Wherever the driver finds the trailer easiest to couple",
-    "So weight is distributed properly without unduly interfering with steering and braking"
+    "At the very rear of the tractor frame, behind the axles",
+    "Wherever the driver finds coupling the easiest each trip",
+    "Where weight is distributed without hurting steering or braking"
    ],
    "answer": 3,
    "explanation": "This applies regardless of the condition of loading.",
@@ -136,8 +136,8 @@
    "q": "The lower half of a fifth wheel on a tractor must be secured how?",
    "choices": [
     "With welded straps of any steel the carrier has on hand",
-    "To the frame with properly designed brackets and tightened bolts of the right size",
-    "With rope or wire if a bolt is not available",
+    "With brackets and correctly sized, tightened bolts",
+    "With rope or wire if no proper bolt is available",
     "With clamps that the driver tightens by hand each trip"
    ],
    "answer": 1,
@@ -149,9 +149,9 @@
    "q": "May a safety device for a full trailer be attached to the pintle hook that holds the tow-bar?",
    "choices": [
     "No, it must not be attached to the same device the tow-bar uses",
-    "Yes, on trips under 10 miles",
-    "Yes, that is the usual place",
-    "Yes, if it has a lock"
+    "Yes, as long as the device is fitted with its own lock",
+    "Yes, on trips of under 10 miles in total length",
+    "Yes, that is the usual and recommended place for it"
    ],
    "answer": 0,
    "explanation": "Older pintle hooks made before July 1, 1973 have a limited exception.",
@@ -161,10 +161,10 @@
    "id": "cv-202",
    "q": "How much slack may a tow-bar safety device have?",
    "choices": [
-    "At least 3 feet",
-    "None at all",
+    "None at all, under any turning condition on the road",
+    "As much slack as the driver personally prefers to use",
     "No more than needed to let the vehicles turn properly",
-    "As much as the driver likes"
+    "At least 3 feet of slack in every case at all times"
    ],
    "answer": 2,
    "explanation": "Too much slack lets the tow-bar drop or whip when it fails.",
@@ -174,9 +174,9 @@
    "id": "cv-203",
    "q": "How must a tow-bar safety device be connected?",
    "choices": [
-    "Only to the tow-bar",
-    "Only to the trailer axle",
-    "Loosely, with no connection to the tow vehicle",
+    "Only to the tow-bar itself, using the same eye",
+    "Only to the trailer axle housing, using a chain",
+    "Loosely, with no connection to the towing vehicle at all",
     "So the tow-bar cannot drop to the ground if it fails or disconnects"
    ],
    "answer": 3,
@@ -188,9 +188,9 @@
    "q": "What must the tow-bar and its attachment include to prevent accidental separation?",
    "choices": [
     "A locking device",
+    "A warning sticker",
     "A rubber cover",
-    "A paint stripe",
-    "A warning sticker"
+    "A paint stripe"
    ],
    "answer": 0,
    "explanation": "The hitch mounting must also have frame reinforcement or bracing.",
@@ -200,10 +200,10 @@
    "id": "cv-205",
    "q": "How many saddle-mounts may be used in a driveaway-towaway combination?",
    "choices": [
-    "One only",
+    "One saddle-mount only",
     "No more than three",
-    "Five",
-    "No limit"
+    "Five saddle-mounts at most",
+    "There is no limit on saddle-mounts"
    ],
    "answer": 1,
    "explanation": "Only one tow-bar or ball-and-socket coupling may be used.",
@@ -213,10 +213,10 @@
    "id": "cv-206",
    "q": "What weight of vehicle may NOT be towed with a bumper tow-bar?",
    "choices": [
-    "Any weight",
-    "More than 500 pounds",
+    "More than 1,000 pounds of gross weight",
+    "Any weight at all, up to the carrier limit",
     "More than 5,000 pounds",
-    "More than 1,000 pounds"
+    "More than 500 pounds of gross weight"
    ],
    "answer": 2,
    "explanation": "Bumper-dependent tow-bars transmit force through the bumpers.",
@@ -226,9 +226,9 @@
    "id": "cv-207",
    "q": "How must a saddle-mounted vehicle be towed unless its steering is locked straight?",
    "choices": [
-    "Unattended",
-    "With the rear end mounted",
-    "On its side",
+    "Resting on its side on the towing vehicle frame",
+    "Unattended on a flat surface, with no driver aboard",
+    "With the rear end mounted on the towing vehicle",
     "With the front end mounted on the towing vehicle"
    ],
    "answer": 3,
@@ -240,9 +240,9 @@
    "q": "What is a Group A (combination) vehicle?",
    "choices": [
     "A combination with GCWR of 26,001 pounds or more, towing a unit over 10,000 pounds GVWR",
-    "Any vehicle with 16 passengers",
-    "Any pickup with a trailer",
-    "Any single truck over 26,001 pounds"
+    "Any pickup that is pulling a trailer of any weight",
+    "Any single truck that weighs over 26,001 pounds GVWR",
+    "Any vehicle that seats 16 or more passengers in total"
    ],
    "answer": 0,
    "explanation": "The towed unit must exceed 10,000 pounds GVWR.",
