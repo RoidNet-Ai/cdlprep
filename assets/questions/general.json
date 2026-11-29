@@ -6123,6 +6123,175 @@
    "answer": 3,
    "explanation": "The driver may not operate otherwise.",
    "source": "49 CFR §392.16(b)"
+  },
+  {
+   "id": "gk-755",
+   "q": "May a CMV driver text while driving?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only at a red light",
+    "Only on interstates"
+   ],
+   "answer": 0,
+   "explanation": "Motor carriers may not allow or require it.",
+   "source": "49 CFR §392.80(a)"
+  },
+  {
+   "id": "gk-756",
+   "q": "May a CMV driver use a hand-held mobile phone while driving?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only briefly",
+    "Only when stopped in traffic"
+   ],
+   "answer": 1,
+   "explanation": "Carriers may not allow or require it either.",
+   "source": "49 CFR §392.82(a)(1)"
+  },
+  {
+   "id": "gk-757",
+   "q": "Where must a bus with passengers stop before a railroad crossing?",
+   "choices": [
+    "Right on the tracks",
+    "100 feet away",
+    "Within 50 feet but not closer than 15 feet from the nearest rail",
+    "Anywhere"
+   ],
+   "answer": 2,
+   "explanation": "This also applies to many hazmat vehicles.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "gk-758",
+   "q": "Must a cargo tank vehicle carrying hazmat stop at a rail crossing even when empty?",
+   "choices": [
+    "No",
+    "Only when loaded",
+    "Only at night",
+    "Yes, loaded or empty"
+   ],
+   "answer": 3,
+   "explanation": "It must stop within 50 feet and not closer than 15 feet.",
+   "source": "49 CFR §392.10(a)(4)"
+  },
+  {
+   "id": "gk-759",
+   "q": "Which vehicles must stop at every rail crossing?",
+   "choices": [
+    "Buses with passengers and placarded hazmat vehicles",
+    "All pickups",
+    "All empty trucks",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "Other CMVs must slow and check for trains.",
+   "source": "49 CFR §392.10(a)"
+  },
+  {
+   "id": "gk-760",
+   "q": "What must other CMVs do when approaching a rail crossing?",
+   "choices": [
+    "Speed up",
+    "Slow enough to stop before the nearest rail and cross only when safe",
+    "Honk and cross",
+    "Ignore it"
+   ],
+   "answer": 1,
+   "explanation": "They need not stop unless a train is near.",
+   "source": "49 CFR §392.11"
+  },
+  {
+   "id": "gk-761",
+   "q": "What must a driver do in snow, ice, fog or rain that cuts visibility or traction?",
+   "choices": [
+    "Keep speed",
+    "Speed up",
+    "Use extreme caution and reduce speed",
+    "Use cruise control"
+   ],
+   "answer": 2,
+   "explanation": "If it becomes too dangerous, stop driving.",
+   "source": "49 CFR §392.14"
+  },
+  {
+   "id": "gk-762",
+   "q": "Where is the first warning device placed behind a stopped CMV on an undivided road?",
+   "choices": [
+    "40 paces behind",
+    "At the nearest town",
+    "On the roof",
+    "4 paces (about 10 feet) from the vehicle on the traffic side"
+   ],
+   "answer": 3,
+   "explanation": "Two others go 40 paces (100 feet) away.",
+   "source": "49 CFR §392.22(b)(1)(i)"
+  },
+  {
+   "id": "gk-763",
+   "q": "How far are the other two warning devices placed on an undivided road?",
+   "choices": [
+    "40 paces (about 100 feet) ahead and behind",
+    "4 paces",
+    "1 mile",
+    "10 paces"
+   ],
+   "answer": 0,
+   "explanation": "They are placed in the center of the lane or shoulder.",
+   "source": "49 CFR §392.22(b)(1)(ii)-(iii)"
+  },
+  {
+   "id": "gk-764",
+   "q": "How soon must warning devices be placed after a CMV stops on the road?",
+   "choices": [
+    "Within 1 hour",
+    "Within 10 minutes",
+    "Within 3 hours",
+    "Never"
+   ],
+   "answer": 1,
+   "explanation": "Hazard flashers must be on immediately.",
+   "source": "49 CFR §392.22(b)(1)"
+  },
+  {
+   "id": "gk-765",
+   "q": "On a divided highway, where is one warning device placed?",
+   "choices": [
+    "1 foot",
+    "5 feet",
+    "200 feet toward approaching traffic",
+    "10 feet"
+   ],
+   "answer": 2,
+   "explanation": "Another goes at 100 feet and one at 10 feet.",
+   "source": "49 CFR §392.22(b)(2)(v)"
+  },
+  {
+   "id": "gk-766",
+   "q": "If stopped within 500 feet of a curve or hill crest, where must the warning device go?",
+   "choices": [
+    "Beside the truck",
+    "At the nearest exit",
+    "None needed",
+    "Toward the obstruction, 100 to 500 feet from the vehicle"
+   ],
+   "answer": 3,
+   "explanation": "It warns traffic before the blind spot.",
+   "source": "49 CFR §392.22(b)(2)(iv)"
+  },
+  {
+   "id": "gk-767",
+   "q": "What is the total weight limit of materials of trade, including reserve fuel, on a vehicle?",
+   "choices": [
+    "200 kg (440 pounds)",
+    "20 kg",
+    "2,000 kg",
+    "No limit"
+   ],
+   "answer": 0,
+   "explanation": "Gasoline containers must be metal or plastic and approved.",
+   "source": "49 CFR §392.51(a)"
   }
  ]
 }
