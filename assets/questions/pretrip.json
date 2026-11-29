@@ -1352,6 +1352,188 @@
    "answer": 2,
    "explanation": "The towed vehicle must follow the path without whipping.",
    "source": "49 CFR §396.15(b)"
+  },
+  {
+   "id": "pt-295",
+   "q": "What minimum fire extinguisher rating is needed on a power unit carrying placarded hazmat?",
+   "choices": [
+    "10 B:C",
+    "2 B:C",
+    "5 B:C only",
+    "20 A"
+   ],
+   "answer": 0,
+   "explanation": "Non-hazmat units need 5 B:C or two 4 B:C.",
+   "source": "49 CFR §393.95(a)(1)(i)"
+  },
+  {
+   "id": "pt-296",
+   "q": "What fire extinguisher is needed on a power unit not carrying hazmat?",
+   "choices": [
+    "One 1 B:C",
+    "One 5 B:C or two 4 B:C",
+    "None",
+    "One 20 B:C only"
+   ],
+   "answer": 1,
+   "explanation": "Each must carry the maker's UL rating label.",
+   "source": "49 CFR §393.95(a)(1)(ii)"
+  },
+  {
+   "id": "pt-297",
+   "q": "How must a required fire extinguisher be mounted?",
+   "choices": [
+    "Loose in the cab",
+    "Under cargo",
+    "Securely, to prevent sliding, rolling or vertical movement",
+    "In the trunk"
+   ],
+   "answer": 2,
+   "explanation": "It must also be readily accessible.",
+   "source": "49 CFR §393.95(a)(4)"
+  },
+  {
+   "id": "pt-298",
+   "q": "What must a fire extinguisher allow you to determine visually?",
+   "choices": [
+    "Its age",
+    "Its price",
+    "Its color",
+    "Whether it is fully charged"
+   ],
+   "answer": 3,
+   "explanation": "This is a required design feature.",
+   "source": "49 CFR §393.95(a)(3)"
+  },
+  {
+   "id": "pt-299",
+   "q": "How many bidirectional reflective triangles are required as warning devices?",
+   "choices": [
+    "Three",
+    "One",
+    "Six",
+    "Ten"
+   ],
+   "answer": 0,
+   "explanation": "Or at least 6 fusees instead.",
+   "source": "49 CFR §393.95(f)(1)"
+  },
+  {
+   "id": "pt-300",
+   "q": "How many fusees are required if triangles are not carried?",
+   "choices": [
+    "One",
+    "At least six",
+    "Three",
+    "Twelve"
+   ],
+   "answer": 1,
+   "explanation": "More may be needed to meet §392.22.",
+   "source": "49 CFR §393.95(f)(2)"
+  },
+  {
+   "id": "pt-301",
+   "q": "How long must a fusee be capable of burning?",
+   "choices": [
+    "5 minutes",
+    "2 hours",
+    "30 minutes",
+    "10 seconds"
+   ],
+   "answer": 2,
+   "explanation": "They must meet UL standards.",
+   "source": "49 CFR §393.95(j)"
+  },
+  {
+   "id": "pt-302",
+   "q": "What is the minimum size of a red warning flag?",
+   "choices": [
+    "2 inches",
+    "36 inches",
+    "6 inches",
+    "12 inches square"
+   ],
+   "answer": 3,
+   "explanation": "It needs a standard to stay upright.",
+   "source": "49 CFR §393.95(k)"
+  },
+  {
+   "id": "pt-303",
+   "q": "How wide may a rear impact guard's edges be from the side of the trailer?",
+   "choices": [
+    "Within 4 inches of the side extremities",
+    "Within 4 feet",
+    "Within 1 foot",
+    "Any width"
+   ],
+   "answer": 0,
+   "explanation": "It may not extend beyond the side.",
+   "source": "49 CFR §393.86(a)(2)"
+  },
+  {
+   "id": "pt-304",
+   "q": "What is the maximum ground clearance of a rear impact guard's bottom edge?",
+   "choices": [
+    "60 inches",
+    "22 inches",
+    "3 inches",
+    "5 feet"
+   ],
+   "answer": 1,
+   "explanation": "It keeps cars from sliding under.",
+   "source": "49 CFR §393.86(a)(3)"
+  },
+  {
+   "id": "pt-305",
+   "q": "What minimum cross-section height must a rear impact guard's horizontal member have?",
+   "choices": [
+    "1 inch",
+    "10 inches",
+    "At least 3.94 inches (100 mm)",
+    "2 feet"
+   ],
+   "answer": 2,
+   "explanation": "It applies across the full guard width.",
+   "source": "49 CFR §393.86(a)(5)"
+  },
+  {
+   "id": "pt-306",
+   "q": "Which trailers must have a rear impact guard?",
+   "choices": [
+    "Only buses",
+    "Only tankers",
+    "None",
+    "Trailers with GVWR 10,000 pounds or more made on or after January 26, 1998"
+   ],
+   "answer": 3,
+   "explanation": "Older vehicles follow other rules.",
+   "source": "49 CFR §393.86(a)(1)"
+  },
+  {
+   "id": "pt-307",
+   "q": "How must a CMV floor be maintained?",
+   "choices": [
+    "Free of unnecessary holes, to keep fumes and fire out",
+    "With open holes",
+    "Soaked in oil",
+    "Painted"
+   ],
+   "answer": 0,
+   "explanation": "Oil-soaked floors that cause injury are prohibited.",
+   "source": "49 CFR §393.84"
+  },
+  {
+   "id": "pt-308",
+   "q": "What must protect a bus driveshaft running under the passenger floor?",
+   "choices": [
+    "Nothing",
+    "A guard or bracket at the sliding-connection end",
+    "A sticker",
+    "A seat"
+   ],
+   "answer": 1,
+   "explanation": "It prevents the shaft from whipping.",
+   "source": "49 CFR §393.89"
   }
  ]
 }
