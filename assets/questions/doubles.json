@@ -5,10 +5,10 @@
    "id": "dt-001",
    "q": "The doubles/triples (T) endorsement allows a driver to:",
    "choices": [
-    "Drive tank vehicles",
-    "Pull more than one trailer",
     "Carry passengers",
-    "Haul hazardous materials"
+    "Pull more than one trailer",
+    "Haul hazardous materials",
+    "Drive tank vehicles"
    ],
    "answer": 1,
    "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
@@ -18,9 +18,9 @@
    "id": "dt-101",
    "q": "In a driveaway-towaway operation, how many saddle-mounts may be used in any combination?",
    "choices": [
+    "No more than ten",
     "No more than one hundred",
     "None may be used",
-    "No more than ten",
     "No more than three"
    ],
    "answer": 3,
@@ -44,10 +44,10 @@
    "id": "dt-201",
    "q": "In a driveaway-towaway operation, what is the most tow-bar or ball-and-socket coupling devices allowed in any combination?",
    "choices": [
+    "Two",
     "Three",
-    "Four",
     "One",
-    "Two"
+    "Four"
    ],
    "answer": 2,
    "explanation": "Up to three saddle-mounts may be used.",
@@ -70,9 +70,9 @@
    "id": "dt-203",
    "q": "Unless steering is locked straight, a saddle-mounted towed vehicle must be towed how?",
    "choices": [
-    "Backward on the road",
     "With its rear end mounted on the towing vehicle",
     "On its own front wheels",
+    "Backward on the road",
     "With its front end mounted on the towing vehicle"
    ],
    "answer": 3,
@@ -83,10 +83,10 @@
    "id": "dt-204",
    "q": "Which topic must a doubles/triples endorsement applicant know?",
    "choices": [
+    "Billing methods for freight",
     "Recipes for trip meals",
-    "Tire brand ratings",
     "Proper placement of the heaviest trailer",
-    "Billing methods for freight"
+    "Tire brand ratings"
    ],
    "answer": 2,
    "explanation": "Others include assembly and hookup, off-tracking, rollover and sway.",
@@ -97,9 +97,9 @@
    "q": "Which topic is on the knowledge list for the doubles/triples endorsement?",
    "choices": [
     "Rollover and oscillatory sway in handling and stability",
-    "Fuel brand ratings",
     "Cargo billing rules",
-    "Public speaking"
+    "Public speaking",
+    "Fuel brand ratings"
    ],
    "answer": 0,
    "explanation": "The list also covers braking and yaw stability in steady turns.",

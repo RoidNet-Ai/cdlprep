@@ -1145,5 +1145,18 @@
  "hz-416": "No se permiten demoras.",
  "hz-417": "La capacitación se exige según la parte 172 subparte H.",
  "hz-418": "También aplica el espacio seguro en cruces ferroviarios.",
- "hz-419": "Es un envío inaceptable."
+ "hz-419": "Es un envío inaceptable.",
+ "gk-768": "Se cuenta desde la fecha de recepción.",
+ "gk-769": "Los registros manuales se permiten en excepciones listadas.",
+ "gk-770": "Es una excepción listada del ELD.",
+ "gk-771": "Bloquear o reprogramarlo está prohibido.",
+ "gk-772": "Incumplir puede llevar a ser puesto fuera de servicio.",
+ "gk-773": "La copia va a la persona que designe el transportista.",
+ "gk-774": "El transportista tampoco puede permitirlo.",
+ "gk-775": "Lista fecha, lugar y conductor de cada accidente.",
+ "gk-776": "No debe contradecir las reglas.",
+ "gk-777": "También requiere nombre, fecha de nacimiento y firma.",
+ "gk-778": "El transportista o un designado lo administra.",
+ "gk-779": "También evalúa acoplar y desacoplar.",
+ "gk-780": "También registra cuándo fue relevado por última vez."
 }
