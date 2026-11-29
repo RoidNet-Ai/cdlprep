@@ -2392,6 +2392,227 @@
    "answer": 2,
    "explanation": "It covers empty tanks marked per §177.823.",
    "source": "49 CFR §397.13(b)"
+  },
+  {
+   "id": "hz-363",
+   "q": "What placard is required for Division 1.1 explosives in any quantity?",
+   "choices": [
+    "EXPLOSIVES 1.1",
+    "FLAMMABLE",
+    "CORROSIVE",
+    "OXIDIZER"
+   ],
+   "answer": 0,
+   "explanation": "Table 1 materials need placards in any amount.",
+   "source": "49 CFR §172.504(e), Table 1"
+  },
+  {
+   "id": "hz-364",
+   "q": "Which placard is required for Division 2.3 gas in any quantity?",
+   "choices": [
+    "FLAMMABLE GAS",
+    "POISON GAS",
+    "NON-FLAMMABLE GAS",
+    "CORROSIVE"
+   ],
+   "answer": 1,
+   "explanation": "It is a Table 1 material.",
+   "source": "49 CFR §172.504(e), Table 1"
+  },
+  {
+   "id": "hz-365",
+   "q": "Which placard is required for Division 4.3 in any quantity?",
+   "choices": [
+    "FLAMMABLE SOLID",
+    "OXIDIZER",
+    "DANGEROUS WHEN WET",
+    "POISON"
+   ],
+   "answer": 2,
+   "explanation": "It is a Table 1 material.",
+   "source": "49 CFR §172.504(e), Table 1"
+  },
+  {
+   "id": "hz-366",
+   "q": "Which placard is used for a Class 8 material?",
+   "choices": [
+    "FLAMMABLE",
+    "OXIDIZER",
+    "POISON",
+    "CORROSIVE"
+   ],
+   "answer": 3,
+   "explanation": "Table 2 materials follow the 1,001 pound rule.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-367",
+   "q": "Which placard is used for Division 5.1?",
+   "choices": [
+    "OXIDIZER",
+    "FLAMMABLE",
+    "CORROSIVE",
+    "POISON"
+   ],
+   "answer": 0,
+   "explanation": "It is a Table 2 material.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-368",
+   "q": "Which placard is used for Division 4.1?",
+   "choices": [
+    "OXIDIZER",
+    "FLAMMABLE SOLID",
+    "COMBUSTIBLE",
+    "CORROSIVE"
+   ],
+   "answer": 1,
+   "explanation": "Division 4.2 uses SPONTANEOUSLY COMBUSTIBLE.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-369",
+   "q": "Which placard is used for Division 4.2?",
+   "choices": [
+    "FLAMMABLE SOLID",
+    "DANGEROUS WHEN WET",
+    "SPONTANEOUSLY COMBUSTIBLE",
+    "OXIDIZER"
+   ],
+   "answer": 2,
+   "explanation": "It is a Table 2 material.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-370",
+   "q": "Which placard is used for Division 2.2?",
+   "choices": [
+    "FLAMMABLE GAS",
+    "POISON GAS",
+    "CORROSIVE",
+    "NON-FLAMMABLE GAS"
+   ],
+   "answer": 3,
+   "explanation": "Division 2.1 uses FLAMMABLE GAS.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-371",
+   "q": "Which placard is used for Division 2.1?",
+   "choices": [
+    "FLAMMABLE GAS",
+    "NON-FLAMMABLE GAS",
+    "POISON GAS",
+    "OXIDIZER"
+   ],
+   "answer": 0,
+   "explanation": "It is a Table 2 material.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-372",
+   "q": "Which placard is used for a combustible liquid?",
+   "choices": [
+    "FLAMMABLE GAS",
+    "COMBUSTIBLE",
+    "OXIDIZER",
+    "CORROSIVE"
+   ],
+   "answer": 1,
+   "explanation": "A FLAMMABLE placard may replace it on cargo tanks.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-373",
+   "q": "Which placard is used for Division 6.1 poison, other than inhalation hazard?",
+   "choices": [
+    "POISON GAS",
+    "CORROSIVE",
+    "POISON",
+    "OXIDIZER"
+   ],
+   "answer": 2,
+   "explanation": "Inhalation hazard materials use a different placard.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-374",
+   "q": "Which Class needs no placard under Table 2?",
+   "choices": [
+    "Class 8",
+    "Class 3",
+    "Division 5.1",
+    "Division 6.2"
+   ],
+   "answer": 3,
+   "explanation": "Its placard column says NONE.",
+   "source": "49 CFR §172.504(e), Table 2"
+  },
+  {
+   "id": "hz-375",
+   "q": "When may a transport vehicle carrying Table 2 materials skip placards?",
+   "choices": [
+    "If it carries under 1,001 pounds total",
+    "If it is empty only",
+    "Never",
+    "If it is new"
+   ],
+   "answer": 0,
+   "explanation": "Bulk packagings and some materials are excepted from this.",
+   "source": "49 CFR §172.504(c)"
+  },
+  {
+   "id": "hz-376",
+   "q": "What placard is used for mixed non-bulk loads of two or more Table 2 categories?",
+   "choices": [
+    "CORROSIVE",
+    "DANGEROUS",
+    "FLAMMABLE",
+    "OXIDIZER"
+   ],
+   "answer": 1,
+   "explanation": "It may replace separate placards for each category.",
+   "source": "49 CFR §172.504(b)"
+  },
+  {
+   "id": "hz-377",
+   "q": "A flammable liquid has a flash point of not more than what?",
+   "choices": [
+    "40 °F",
+    "200 °F",
+    "140 °F (60 °C)",
+    "300 °F"
+   ],
+   "answer": 2,
+   "explanation": "Heated liquids from 100 °F can also qualify.",
+   "source": "49 CFR §173.120(a)"
+  },
+  {
+   "id": "hz-378",
+   "q": "A combustible liquid has a flash point in what range?",
+   "choices": [
+    "Below 100 °F",
+    "Above 300 °F",
+    "Exactly 32 °F",
+    "Above 140 °F and below 200 °F"
+   ],
+   "answer": 3,
+   "explanation": "It must not meet another hazard class.",
+   "source": "49 CFR §173.120(b)(1)"
+  },
+  {
+   "id": "hz-379",
+   "q": "What does flash point mean?",
+   "choices": [
+    "The lowest temperature at which vapor can form an ignitable mixture with air",
+    "The boiling point",
+    "The freezing point",
+    "The highest temperature"
+   ],
+   "answer": 0,
+   "explanation": "It is measured near the liquid surface.",
+   "source": "49 CFR §173.120(c)(1)"
   }
  ]
 }
