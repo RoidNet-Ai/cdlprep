@@ -18,12 +18,12 @@
    "id": "sb-011",
    "q": "The school bus endorsement knowledge test must cover which topics?",
    "choices": [
-    "Only air brake adjustment procedures for buses",
-    "Only street parking rules in the area around schools",
     "Only cargo securement for loads of school supplies",
-    "Loading and unloading children, emergency exits and railroad crossing laws"
+    "Only air brake adjustment procedures for buses",
+    "Loading and unloading children, emergency exits and railroad crossing laws",
+    "Only street parking rules in the area around schools"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
    "source": "49 CFR §383.123(a)(2)"
   },
@@ -31,12 +31,12 @@
    "id": "sb-201",
    "q": "Besides the school bus knowledge test, what must a school bus endorsement applicant also pass?",
    "choices": [
-    "The hazmat test",
     "The doubles test",
-    "The passenger endorsement knowledge and skills tests",
-    "The tank vehicle test"
+    "The tank vehicle test",
+    "The hazmat test",
+    "The passenger endorsement knowledge and skills tests"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The school bus endorsement builds on the passenger endorsement.",
    "source": "49 CFR §383.123(a)(1)"
   },
@@ -45,9 +45,9 @@
    "q": "In what vehicle must the school bus skills test be taken?",
    "choices": [
     "A school bus of the same vehicle group as the applicant will drive",
-    "A tractor-trailer",
     "A passenger car",
-    "Any pickup truck"
+    "Any pickup truck",
+    "A tractor-trailer"
    ],
    "answer": 0,
    "explanation": "The group is defined in §383.91(a).",
@@ -57,9 +57,9 @@
    "id": "sb-203",
    "q": "Loading children knowledge for the S endorsement includes safe operation of what?",
    "choices": [
+    "Cargo winches",
     "Trailer landing gear",
     "Cruise control",
-    "Cargo winches",
     "Stop signal devices, external mirror systems and flashing lights"
    ],
    "answer": 3,
@@ -70,12 +70,12 @@
    "id": "sb-204",
    "q": "What must an applicant for the school bus endorsement first qualify for?",
    "choices": [
-    "The doubles endorsement",
     "The passenger endorsement, knowledge and skills",
-    "The hazmat endorsement",
-    "The tanker endorsement"
+    "The tanker endorsement",
+    "The doubles endorsement",
+    "The hazmat endorsement"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The school bus test then adds its own topics.",
    "source": "49 CFR §383.123(a)(1)"
   },
@@ -83,10 +83,10 @@
    "id": "sb-205",
    "q": "Which topics must the school bus knowledge test cover?",
    "choices": [
-    "Only fuel",
     "Only ticket prices",
+    "Only seat belts",
     "Loading children, stop signal devices, emergency exits and railroad crossings",
-    "Only seat belts"
+    "Only fuel"
    ],
    "answer": 2,
    "explanation": "It includes external mirror systems and flashing lights.",
@@ -96,12 +96,12 @@
    "id": "sb-206",
    "q": "In what vehicle must a school bus skills test be taken?",
    "choices": [
-    "A school bus of the same vehicle group the applicant will drive",
-    "Any truck",
     "A pickup truck",
-    "Any bus"
+    "A school bus of the same vehicle group the applicant will drive",
+    "Any bus",
+    "Any truck"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The group is defined in §383.91(a).",
    "source": "49 CFR §383.123(a)(3)"
   },
@@ -109,9 +109,9 @@
    "id": "sb-207",
    "q": "What must school bus drivers know about the devices on their bus?",
    "choices": [
+    "Only the heater",
     "Only the wipers",
     "Only the radio",
-    "Only the heater",
     "Safe operation of stop signal devices and flashing lights"
    ],
    "answer": 3,

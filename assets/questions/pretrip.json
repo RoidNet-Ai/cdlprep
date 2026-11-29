@@ -5,10 +5,10 @@
    "id": "pt-002",
    "q": "For a 20-inch steering wheel with power steering, steering wheel lash must not exceed:",
    "choices": [
+    "8 inches",
     "12 inches",
-    "1 1/4 inches",
     "5 1/4 inches",
-    "8 inches"
+    "1 1/4 inches"
    ],
    "answer": 2,
    "explanation": "The rule lists 2 1/2 inches for manual steering and 5 1/4 inches for power steering on a 20-inch wheel.",
@@ -18,12 +18,12 @@
    "id": "pt-004",
    "q": "Emergency equipment required on every CMV includes:",
    "choices": [
-    "A spare tire, a jack and a tow rope",
+    "A charged fire extinguisher, reflective triangles and spare electrical fuses",
     "A CB radio, a compass and a road map",
     "A first-aid kit, a flashlight and a set of tire chains",
-    "A charged fire extinguisher, reflective triangles and spare electrical fuses"
+    "A spare tire, a jack and a tow rope"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Required: fire extinguisher, warning devices for stopped vehicles (triangles), and spare fuses for each kind used.",
    "source": "49 CFR §393.95"
   },
@@ -44,12 +44,12 @@
    "id": "pt-006",
    "q": "Which lights should you check in a pre-trip walk-around?",
    "choices": [
-    "Headlights, turn signals, flashers, clearance, brake and tail lights",
     "Headlights only, since the rest are optional",
     "Headlights and the dome light only",
-    "Fog lights and the dome light only"
+    "Fog lights and the dome light only",
+    "Headlights, turn signals, flashers, clearance, brake and tail lights"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "All required lamps must work: head, tail, brake, turn, clearance, marker and hazard flashers.",
    "source": "49 CFR §393.11; §393.24"
   },
@@ -72,10 +72,10 @@
    "choices": [
     "Only one, on the left side",
     "None, if the vehicle has a rear camera",
-    "One, on the roof center",
-    "Two, one on each side, firmly attached outside"
+    "Two, one on each side, firmly attached outside",
+    "One, on the roof center"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Two mirrors, one at each side, must show the highway to the rear along both sides of the vehicle.",
    "source": "49 CFR §393.80(a)"
   },
@@ -83,12 +83,12 @@
    "id": "pt-014",
    "q": "Which of these items must a driver vehicle inspection report cover?",
    "choices": [
+    "Seat covers",
     "Paint color",
-    "Coupling devices",
     "The radio",
-    "Seat covers"
+    "Coupling devices"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The report covers service brakes, parking brake, steering, lighting, tires, horn, wipers, mirrors, coupling devices, wheels and rims, and emergency equipment.",
    "source": "49 CFR §396.11(a)(1)"
   },
@@ -96,12 +96,12 @@
    "id": "pt-015",
    "q": "Brake hoses and lines should be checked for:",
    "choices": [
-    "Brand name and size markings",
     "Whether they are the longest allowed length",
     "Cracks, chafing, kinks and leaks",
-    "Color fading and label wear"
+    "Color fading and label wear",
+    "Brand name and size markings"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Damaged lines leak air or fluid and can cause brake failure; rubbing hoses must be secured.",
    "source": "49 CFR §393.45(b)"
   },
@@ -122,12 +122,12 @@
    "id": "pt-020",
    "q": "Cargo doors and tie-downs are checked to make sure:",
    "choices": [
-    "They look clean and freshly painted",
     "They close, latch and hold the load securely",
+    "They look clean and freshly painted",
     "They open as quickly as possible",
     "They are the same color as the cab"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Loose doors and failed securement drop cargo on the road; the driver is responsible for a secure load.",
    "source": "49 CFR §392.9(a)(2)"
   },
@@ -148,12 +148,12 @@
    "id": "pt-022",
    "q": "Tires other than front-wheel tires on a truck must have a tread groove depth of at least:",
    "choices": [
+    "4/32 inch",
     "2/32 inch",
     "8/32 inch",
-    "1/32 inch",
-    "4/32 inch"
+    "1/32 inch"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Front tires need 4/32 inch. Other tires need at least 2/32 inch measured in a major tread groove.",
    "source": "49 CFR §393.75(b)-(c)"
   },
@@ -161,12 +161,12 @@
    "id": "pt-023",
    "q": "Lamps and reflectors required on a CMV must NOT be obscured by:",
    "choices": [
-    "The vehicle's own reflector housing",
-    "Dirt or any part of the load or its covering",
     "A properly mounted light bracket",
-    "Clean glass lens covers"
+    "Clean glass lens covers",
+    "Dirt or any part of the load or its covering",
+    "The vehicle's own reflector housing"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Required lamps and reflective devices must not be hidden by the load, its covering, dirt or added equipment.",
    "source": "49 CFR §393.9(b)"
   },
@@ -187,12 +187,12 @@
    "id": "pt-202",
    "q": "How may a part of the exhaust system be repaired temporarily?",
    "choices": [
-    "With a clamp and tape",
     "With a patch for up to 30 days",
     "It may not be repaired with wrap or patches",
-    "With exhaust wrap if it is only a small hole"
+    "With exhaust wrap if it is only a small hole",
+    "With a clamp and tape"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "A proper repair or replacement is required.",
    "source": "49 CFR §393.83(f)"
   },
@@ -213,10 +213,10 @@
    "id": "pt-204",
    "q": "Which wheel problem does the rule prohibit?",
    "choices": [
+    "Faded paint on the rim",
     "A scratched wheel cover",
-    "Dirty hub caps",
     "Elongated stud or bolt holes, cracks, or missing or loose nuts",
-    "Faded paint on the rim"
+    "Dirty hub caps"
    ],
    "answer": 2,
    "explanation": "Wheels and rims must not be cracked or broken.",
@@ -226,12 +226,12 @@
    "id": "pt-205",
    "q": "What air leakage is allowed from an air suspension in 5 minutes with the gauge at normal pressure?",
    "choices": [
-    "Any amount if the vehicle stays level",
-    "No more than 15 psi",
+    "No more than 3 psi",
     "No more than 25 psi",
-    "No more than 3 psi"
+    "Any amount if the vehicle stays level",
+    "No more than 15 psi"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The vehicle must also sit level, not tilting left or right.",
    "source": "49 CFR §393.207(f)"
   },
@@ -239,12 +239,12 @@
    "id": "pt-206",
    "q": "At what braking-system pressure may the air suspension regulator valve begin to let air into the suspension?",
    "choices": [
-    "Not until at least 55 psi is in the braking system",
-    "At 10 psi",
     "At 120 psi",
-    "At 5 psi"
+    "Not until at least 55 psi is in the braking system",
+    "At 5 psi",
+    "At 10 psi"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "This protects the brake air supply during buildup.",
    "source": "49 CFR §393.207(f)"
   },
@@ -252,12 +252,12 @@
    "id": "pt-207",
    "q": "Which suspension part condition is prohibited?",
    "choices": [
-    "A spring with a small paint chip",
-    "A cracked, broken or missing leaf spring, or one shifted out of position",
     "A spring that is lightly dusty",
-    "A leaf spring that is clean"
+    "A leaf spring that is clean",
+    "A spring with a small paint chip",
+    "A cracked, broken or missing leaf spring, or one shifted out of position"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Coil springs and torsion bars must not be cracked or broken either.",
    "source": "49 CFR §393.207(c)"
   },
@@ -265,12 +265,12 @@
    "id": "pt-208",
    "q": "A load extends beyond the rear by more than 4 feet or beyond the sides by more than 4 inches. What must mark its extremities?",
    "choices": [
-    "One reflective triangle",
-    "Red or orange fluorescent warning flags at least 18 inches square",
     "A flashing blue light",
-    "White paper tags"
+    "White paper tags",
+    "Red or orange fluorescent warning flags at least 18 inches square",
+    "One reflective triangle"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Use one flag at the rear if the load is 2 feet wide or less, two if wider.",
    "source": "49 CFR §393.87(a)"
   },
@@ -291,12 +291,12 @@
    "id": "pt-210",
    "q": "When the hazard warning flashers are on, what must the signal unit do?",
    "choices": [
-    "Flash only the front lights",
-    "Work only with the key on",
+    "Flash only the rear lights",
     "Work independently of the ignition switch and flash all required turn signals together",
-    "Flash only the rear lights"
+    "Flash only the front lights",
+    "Work only with the key on"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The flashers must work even with the engine off.",
    "source": "49 CFR §393.19"
   },
@@ -304,9 +304,9 @@
    "id": "pt-211",
    "q": "Where must a TV screen in a vehicle be located if it is in the driver's compartment?",
    "choices": [
-    "On the windshield",
     "Next to the steering wheel",
     "On the dashboard",
+    "On the windshield",
     "To the rear of the back of the driver's seat"
    ],
    "answer": 3,
@@ -330,10 +330,10 @@
    "id": "pt-213",
    "q": "Which turn signal combination is prohibited?",
    "choices": [
-    "A turn signal on a separate bracket",
     "A turn signal with its own reflector",
+    "A turn signal on the front fender",
     "Optically combining a turn signal with a stop lamp unless the stop function is off when signaling",
-    "A turn signal on the front fender"
+    "A turn signal on a separate bracket"
    ],
    "answer": 2,
    "explanation": "A clearance lamp also may not be combined with a tail lamp.",
@@ -343,12 +343,12 @@
    "id": "pt-214",
    "q": "Which hydraulic-braked CMVs must have automatic brake adjusters?",
    "choices": [
-    "Those built before 1975",
     "Those manufactured on or after October 20, 1993",
+    "Those built before 1975",
     "Only buses",
     "Only trailers"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Air-braked CMVs need them from October 20, 1994.",
    "source": "49 CFR §393.53(a)"
   },
@@ -356,12 +356,12 @@
    "id": "pt-215",
    "q": "What is the minimum tread depth on the front tires of a truck, truck tractor or bus?",
    "choices": [
+    "6/32 inch",
     "4/32 inch",
     "1/32 inch",
-    "2/32 inch",
-    "6/32 inch"
+    "2/32 inch"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "It is measured in a major tread groove, not on tie bars or humps.",
    "source": "49 CFR §393.75(b)"
   },
@@ -369,12 +369,12 @@
    "id": "pt-216",
    "q": "What is the minimum tread depth on other tires of a CMV?",
    "choices": [
+    "2/32 inch",
     "4/32 inch",
     "1/32 inch",
-    "6/32 inch",
-    "2/32 inch"
+    "6/32 inch"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "It is measured in a major tread groove.",
    "source": "49 CFR §393.75(c)"
   },
@@ -382,12 +382,12 @@
    "id": "pt-217",
    "q": "Which tire condition makes it illegal to drive?",
    "choices": [
+    "A slightly worn logo",
     "A clean tread",
     "Body ply or belt material exposed through the tread or sidewall",
-    "A dusty sidewall",
-    "A slightly worn logo"
+    "A dusty sidewall"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Tread or sidewall separation also bars use.",
    "source": "49 CFR §393.75(a)(1)"
   },
@@ -395,12 +395,12 @@
    "id": "pt-218",
    "q": "May a vehicle be operated on a flat tire or a tire with an audible leak?",
    "choices": [
-    "No",
+    "Yes, if the load is light",
     "Yes, for 10 miles",
     "Yes, at low speed",
-    "Yes, if the load is light"
+    "No"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "A cut exposing ply or belt material also makes the tire unusable.",
    "source": "49 CFR §393.75(a)(3)"
   },
@@ -408,12 +408,12 @@
    "id": "pt-219",
    "q": "Which tires may NOT be used on the front wheels of a bus?",
    "choices": [
-    "Radial tires",
     "Tubeless tires",
     "Regrooved, recapped or retreaded tires",
-    "New tires"
+    "New tires",
+    "Radial tires"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "This rule is for buses specifically.",
    "source": "49 CFR §393.75(d)"
   },
@@ -421,12 +421,12 @@
    "id": "pt-220",
    "q": "What regrooved tires may not be used on the front wheels of a truck or tractor?",
    "choices": [
-    "Any size",
+    "Load capacity of 4,920 pounds or more",
     "Dual tires only",
     "Under 1,000 pounds",
-    "Load capacity of 4,920 pounds or more"
+    "Any size"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The rule limits heavy regrooved tires on front wheels.",
    "source": "49 CFR §393.75(e)"
   },
@@ -434,10 +434,10 @@
    "id": "pt-221",
    "q": "What speed limit applies to a speed-restricted tire labeled 55 mph or less?",
    "choices": [
+    "65 mph",
     "The posted limit",
-    "Any speed",
     "It may not exceed the tire's rated limit",
-    "65 mph"
+    "Any speed"
    ],
    "answer": 2,
    "explanation": "The label shows the tire's maximum speed.",
@@ -460,12 +460,12 @@
    "id": "pt-223",
    "q": "What cold inflation pressure may a tire have?",
    "choices": [
-    "Not less than specified for the load being carried",
-    "Half of specified",
     "Only maximum",
-    "Any pressure"
+    "Any pressure",
+    "Half of specified",
+    "Not less than specified for the load being carried"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Heat-increased pressure is adjusted by subtracting a buildup factor.",
    "source": "49 CFR §393.75(i)(1)"
   },
@@ -473,12 +473,12 @@
    "id": "pt-224",
    "q": "What is the minimum fire extinguisher rating for a power unit carrying placarded hazmat?",
    "choices": [
+    "2 B:C",
     "1 B:C",
     "10 B:C",
-    "5 B:C",
-    "2 B:C"
+    "5 B:C"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "It must be marked with its UL rating.",
    "source": "49 CFR §393.95(a)(1)(i)"
   },
@@ -487,9 +487,9 @@
    "q": "A power unit not carrying hazmat needs which fire extinguisher setup?",
    "choices": [
     "One 5 B:C or two 4 B:C",
+    "One 10 B:C only",
     "None",
-    "One 1 B:C",
-    "One 10 B:C only"
+    "One 1 B:C"
    ],
    "answer": 0,
    "explanation": "Each must be labeled with its UL rating.",
@@ -499,12 +499,12 @@
    "id": "pt-226",
    "q": "How must a fire extinguisher be mounted on a CMV?",
    "choices": [
-    "On the floor",
     "In the trunk",
-    "Securely, so it cannot slide, roll or move vertically",
-    "Loose in the cab"
+    "Loose in the cab",
+    "On the floor",
+    "Securely, so it cannot slide, roll or move vertically"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "It also must be readily accessible.",
    "source": "49 CFR §393.95(a)(4)"
   },
@@ -512,12 +512,12 @@
    "id": "pt-227",
    "q": "What must a fire extinguisher show at a glance?",
    "choices": [
-    "Its age",
     "Its brand",
+    "Whether it is fully charged",
     "Its price",
-    "Whether it is fully charged"
+    "Its age"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "It must permit visual determination of charge.",
    "source": "49 CFR §393.95(a)(3)"
   },
@@ -525,12 +525,12 @@
    "id": "pt-228",
    "q": "Which warning devices does a CMV need for stopped-vehicle warnings?",
    "choices": [
-    "Two cones",
+    "Three bidirectional reflective triangles, or at least 6 fusees",
     "One flare",
     "One flashlight",
-    "Three bidirectional reflective triangles, or at least 6 fusees"
+    "Two cones"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Other devices may be used in addition, not in place of them.",
    "source": "49 CFR §393.95(f)"
   },
@@ -538,12 +538,12 @@
    "id": "pt-229",
    "q": "How long must each fusee burn?",
    "choices": [
-    "30 minutes",
+    "10 minutes",
     "2 hours",
-    "5 minutes",
-    "10 minutes"
+    "30 minutes",
+    "5 minutes"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Fusees must meet the UL standard.",
    "source": "49 CFR §393.95(j)"
   },
@@ -551,12 +551,12 @@
    "id": "pt-230",
    "q": "Which vehicles must not carry fusees or flame-producing signals?",
    "choices": [
+    "Passenger buses",
     "Empty tankers",
     "Pickup trucks",
-    "Those carrying Division 1.1, 1.2 or 1.3 explosives",
-    "Passenger buses"
+    "Those carrying Division 1.1, 1.2 or 1.3 explosives"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Cargo tanks carrying flammable gas or liquid are also restricted.",
    "source": "49 CFR §393.95(g)"
   },
@@ -577,12 +577,12 @@
    "id": "pt-232",
    "q": "What is prohibited for wheel studs and nuts?",
    "choices": [
-    "A dust cap",
-    "Missing or loose nuts or bolts",
     "A clean surface",
-    "A thin layer of grease"
+    "A thin layer of grease",
+    "Missing or loose nuts or bolts",
+    "A dust cap"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Elongated stud holes are not allowed either.",
    "source": "49 CFR §393.205(c)"
   },
@@ -604,11 +604,11 @@
    "q": "What is the maximum air leakage from an air suspension in a 5-minute period?",
    "choices": [
     "10 psi",
-    "20 psi",
     "3 psi",
+    "20 psi",
     "0 psi"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The vehicle must also be level.",
    "source": "49 CFR §393.207(f)"
   },
@@ -629,12 +629,12 @@
    "id": "pt-236",
    "q": "What is required of axle positioning parts?",
    "choices": [
-    "Replaced yearly",
-    "Painted",
+    "Not cracked, broken, loose or missing, with proper alignment",
     "Greased daily",
-    "Not cracked, broken, loose or missing, with proper alignment"
+    "Replaced yearly",
+    "Painted"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Adjustable axle locking pins must not be missing or disengaged.",
    "source": "49 CFR §393.207(a)"
   },
@@ -642,12 +642,12 @@
    "id": "pt-237",
    "q": "How must the hazard warning signal operate?",
    "choices": [
-    "Independent of the ignition switch, flashing all required turn signals together",
-    "Only one side",
     "Only at night",
-    "Only with the ignition on"
+    "Only with the ignition on",
+    "Independent of the ignition switch, flashing all required turn signals together",
+    "Only one side"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "It must work on every commercial motor vehicle.",
    "source": "49 CFR §393.19"
   },
@@ -657,10 +657,10 @@
    "choices": [
     "Only a flashing beam",
     "Only a high beam",
-    "Upper and lower beams, selectable by the driver and steady-burning",
-    "Only a low beam"
+    "Only a low beam",
+    "Upper and lower beams, selectable by the driver and steady-burning"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "They must be marked and aimed per FMVSS 108.",
    "source": "49 CFR §393.24(a)"
   },
@@ -668,10 +668,10 @@
    "id": "pt-239",
    "q": "May auxiliary driving lamps replace the required headlamps?",
    "choices": [
-    "Yes, in rain",
+    "Yes, at night",
     "No, they are used in addition to them",
-    "Yes",
-    "Yes, at night"
+    "Yes, in rain",
+    "Yes"
    ],
    "answer": 1,
    "explanation": "Auxiliary or fog lamps are used with, not instead of, headlamps.",
@@ -681,10 +681,10 @@
    "id": "pt-240",
    "q": "May a clearance lamp be combined optically with a tail lamp?",
    "choices": [
+    "Only on trailers",
     "Only at night",
-    "Yes",
     "No",
-    "Only on trailers"
+    "Yes"
    ],
    "answer": 2,
    "explanation": "Nor with an identification lamp.",
@@ -695,9 +695,9 @@
    "q": "When may a turn signal lamp be combined with a stop lamp?",
    "choices": [
     "Only if the stop lamp function is deactivated when the turn signal is on",
-    "Never",
     "Only on trucks",
-    "Always"
+    "Always",
+    "Never"
    ],
    "answer": 0,
    "explanation": "Otherwise the combination is prohibited.",
@@ -707,9 +707,9 @@
    "id": "pt-242",
    "q": "How many headlamps must a bus, truck or tractor have, and what color?",
    "choices": [
+    "Two, red",
     "Three, white",
     "One, amber",
-    "Two, red",
     "Two, white"
    ],
    "answer": 3,
@@ -720,10 +720,10 @@
    "id": "pt-243",
    "q": "What color are the required front turn signals?",
    "choices": [
-    "Green",
+    "White",
     "Amber",
-    "Red",
-    "White"
+    "Green",
+    "Red"
    ],
    "answer": 1,
    "explanation": "There must be two, one on each side.",
@@ -733,12 +733,12 @@
    "id": "pt-244",
    "q": "How many front identification lamps are required on buses and trucks 80 inches or wider, and what color?",
    "choices": [
-    "One, amber",
-    "Two, red",
+    "Three, amber",
     "Four, white",
-    "Three, amber"
+    "One, amber",
+    "Two, red"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "They go as close to the top of the vehicle as practicable.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -746,12 +746,12 @@
    "id": "pt-245",
    "q": "How many rear identification lamps are required, and what color?",
    "choices": [
-    "Three, red",
-    "Three, white",
     "One, red",
-    "Two, amber"
+    "Two, amber",
+    "Three, red",
+    "Three, white"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "They are spaced 6 to 12 inches apart.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -772,12 +772,12 @@
    "id": "pt-247",
    "q": "What color are tail lamps?",
    "choices": [
-    "White",
     "Green",
-    "Red",
-    "Amber"
+    "Amber",
+    "White",
+    "Red"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "There must be two, mounted at the same height.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -785,12 +785,12 @@
    "id": "pt-248",
    "q": "At what height range must tail lamps and stop lamps be mounted?",
    "choices": [
+    "Between 80 and 120 inches",
     "Anywhere",
     "Between 15 and 72 inches",
-    "Between 1 and 5 inches",
-    "Between 80 and 120 inches"
+    "Between 1 and 5 inches"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Both must be at the same level.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -798,12 +798,12 @@
    "id": "pt-249",
    "q": "What color are stop lamps?",
    "choices": [
-    "White",
-    "Blue",
     "Red",
-    "Amber"
+    "Blue",
+    "Amber",
+    "White"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Amber stop lamps are prohibited.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -811,9 +811,9 @@
    "id": "pt-250",
    "q": "Which color of stop lamp or tail lamp is prohibited on a CMV?",
    "choices": [
+    "White",
     "Clear",
     "Red",
-    "White",
     "Amber"
    ],
    "answer": 3,
@@ -824,12 +824,12 @@
    "id": "pt-251",
    "q": "What color are the required front clearance lamps?",
    "choices": [
+    "White",
     "Amber",
     "Green",
-    "Red",
-    "White"
+    "Red"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Rear clearance lamps are red.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -837,12 +837,12 @@
    "id": "pt-252",
    "q": "What color are the required rear clearance lamps?",
    "choices": [
+    "Red",
     "Amber",
     "White",
-    "Yellow",
-    "Red"
+    "Yellow"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "They indicate overall width.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -850,12 +850,12 @@
    "id": "pt-253",
    "q": "Where must clearance lamps be mounted vertically?",
    "choices": [
-    "As high as practicable, on the same level",
+    "At the axle",
     "Under the cab",
-    "At the bumper",
-    "At the axle"
+    "As high as practicable, on the same level",
+    "At the bumper"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "They are placed one on each side of the vertical centerline.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -864,11 +864,11 @@
    "q": "What color is the rear license plate lamp?",
    "choices": [
     "Red",
-    "White",
     "Amber",
-    "Green"
+    "Green",
+    "White"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "It must illuminate the plate from the top or sides.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -876,12 +876,12 @@
    "id": "pt-255",
    "q": "What color are backup lamps?",
    "choices": [
-    "Amber",
     "Blue",
     "White",
-    "Red"
+    "Red",
+    "Amber"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "One or two are required on buses, trucks and tractors.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -890,9 +890,9 @@
    "q": "What color are rear turn signals allowed to be?",
    "choices": [
     "Amber or red",
-    "White",
     "Blue",
-    "Green"
+    "Green",
+    "White"
    ],
    "answer": 0,
    "explanation": "Front turn signals must be amber.",
@@ -904,10 +904,10 @@
    "choices": [
     "Red",
     "White",
-    "Blue",
-    "Amber"
+    "Amber",
+    "Blue"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Rear side marker lamps are red.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -916,11 +916,11 @@
    "q": "What color are rear side marker lamps?",
    "choices": [
     "Amber",
-    "Red",
     "White",
-    "Green"
+    "Green",
+    "Red"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "They go as far to the rear as practicable.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -928,12 +928,12 @@
    "id": "pt-259",
    "q": "When must intermediate side marker lamps and reflectors be used?",
    "choices": [
-    "Only on buses",
     "Only on tractors",
     "If the vehicle is more than 30 feet long",
-    "On every vehicle"
+    "On every vehicle",
+    "Only on buses"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "They go near the midpoint between front and rear side marker lamps.",
    "source": "49 CFR §393.11, Table 1"
   },
@@ -942,9 +942,9 @@
    "q": "What color are intermediate side reflex reflectors?",
    "choices": [
     "Amber",
-    "White",
     "Blue",
-    "Red"
+    "Red",
+    "White"
    ],
    "answer": 0,
    "explanation": "Front side reflectors are amber too.",
@@ -954,10 +954,10 @@
    "id": "pt-261",
    "q": "What color are rear reflex reflectors?",
    "choices": [
+    "White",
     "Green",
-    "Amber",
     "Red",
-    "White"
+    "Amber"
    ],
    "answer": 2,
    "explanation": "There are two, as far apart as practicable.",
@@ -967,10 +967,10 @@
    "id": "pt-262",
    "q": "What color are the front hazard warning flasher lamps?",
    "choices": [
-    "White",
-    "Amber",
     "Blue",
-    "Red"
+    "Amber",
+    "Red",
+    "White"
    ],
    "answer": 1,
    "explanation": "Rear hazard flashers may be amber or red.",
@@ -1006,12 +1006,12 @@
    "id": "pt-265",
    "q": "Which trailers must have a conspicuity system?",
    "choices": [
-    "All buses",
+    "Trailers 80 inches or wider with GVWR over 10,000 pounds made on or after December 1, 1993",
     "Only tankers",
     "All pickups",
-    "Trailers 80 inches or wider with GVWR over 10,000 pounds made on or after December 1, 1993"
+    "All buses"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "It uses retroreflective sheeting or reflectors.",
    "source": "49 CFR §393.11(b)"
   },
@@ -1032,12 +1032,12 @@
    "id": "pt-267",
    "q": "Can lamps and reflectors be combined on a CMV?",
    "choices": [
-    "Yes, as permitted by §393.22",
-    "Always",
     "Only at night",
-    "Never"
+    "Never",
+    "Always",
+    "Yes, as permitted by §393.22"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Combination rules limit certain pairs.",
    "source": "49 CFR §393.11, Table 1 note"
   },
@@ -1045,12 +1045,12 @@
    "id": "pt-268",
    "q": "When must a CMV not be driven because of lamps or reflectors?",
    "choices": [
+    "When they are obscured by the tailboard, load, cover or dirt",
     "When they are new",
     "When they are clean",
-    "When they are bright",
-    "When they are obscured by the tailboard, load, cover or dirt"
+    "When they are bright"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Lamps and reflective devices required by part 393 must be visible.",
    "source": "49 CFR §392.33(a)"
   },
@@ -1058,12 +1058,12 @@
    "id": "pt-269",
    "q": "May the conspicuity treatment on a trailer's front end protection device be obscured by the load?",
    "choices": [
-    "Yes, that is the stated exception",
     "No",
     "Only at night",
+    "Yes, that is the stated exception",
     "Only on tankers"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "All other required lamps and reflectors must stay visible.",
    "source": "49 CFR §392.33(b)"
   },
@@ -1072,11 +1072,11 @@
    "q": "Which vehicles must have a windshield?",
    "choices": [
     "Only buses",
-    "Every bus, truck and truck tractor",
     "Only tractors",
-    "Only pickups"
+    "Only pickups",
+    "Every bus, truck and truck tractor"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The windshield must be mounted on its full periphery.",
    "source": "49 CFR §393.60(b)"
   },
@@ -1085,11 +1085,11 @@
    "q": "A windshield crack is allowed in the driver's area only if it is what?",
    "choices": [
     "Any size crack",
-    "Longer than 12 inches",
     "Not intersected by any other crack",
+    "Longer than 12 inches",
     "Crossed by many cracks"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Other damage must be small and spaced out.",
    "source": "49 CFR §393.60(c)(2)"
   },
@@ -1097,12 +1097,12 @@
    "id": "pt-272",
    "q": "A damaged windshield spot is allowed if a disc of what size can cover it?",
    "choices": [
-    "6 inches",
-    "3/4 inch",
     "12 inches",
-    "3 inches"
+    "3 inches",
+    "3/4 inch",
+    "6 inches"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "It must be at least 3 inches from other damage.",
    "source": "49 CFR §393.60(c)(3)"
   },
@@ -1110,12 +1110,12 @@
    "id": "pt-273",
    "q": "Which of these makes a tire unfit for operation?",
    "choices": [
-    "Correct pressure",
-    "New sidewall",
     "Body ply or belt material exposed",
-    "A clean tread"
+    "New sidewall",
+    "A clean tread",
+    "Correct pressure"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Separation of tread or sidewall also bans use.",
    "source": "49 CFR §393.75(a)(1)"
   },
@@ -1123,9 +1123,9 @@
    "id": "pt-274",
    "q": "May a vehicle be operated on a tire that is flat or has an audible leak?",
    "choices": [
+    "Only short trips",
     "Only empty",
     "Yes",
-    "Only short trips",
     "No"
    ],
    "answer": 3,
@@ -1136,12 +1136,12 @@
    "id": "pt-275",
    "q": "What is the minimum tread depth on front tires of a bus, truck or tractor?",
    "choices": [
-    "4/32 inch",
     "2/32 inch",
+    "4/32 inch",
     "1/32 inch",
     "8/32 inch"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Measured at a major tread groove.",
    "source": "49 CFR §393.75(b)"
   },
@@ -1150,11 +1150,11 @@
    "q": "How many rear-vision mirrors must a bus, truck or tractor have?",
    "choices": [
     "One inside only",
-    "Two, one on each side",
     "Three",
+    "Two, one on each side",
     "None"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "They are firmly attached to the outside.",
    "source": "49 CFR §393.80(a)"
   },
@@ -1162,12 +1162,12 @@
    "id": "pt-277",
    "q": "When is only one outside mirror required?",
    "choices": [
+    "When the driver has a rear view through an interior mirror, on the driver's side",
     "Always",
     "Never",
-    "Only on buses",
-    "When the driver has a rear view through an interior mirror, on the driver's side"
+    "Only on buses"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "It must be on the driver's side.",
    "source": "49 CFR §393.80(b)(2)"
   },
@@ -1175,12 +1175,12 @@
    "id": "pt-278",
    "q": "Where must a bus's gasoline engine exhaust discharge?",
    "choices": [
-    "At or within 6 inches forward of the rearmost part",
     "Under the fuel tank",
     "Beside the doors",
-    "Under the seats"
+    "Under the seats",
+    "At or within 6 inches forward of the rearmost part"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Non-gasoline buses allow 15 inches.",
    "source": "49 CFR §393.83(c)"
   },
@@ -1188,12 +1188,12 @@
    "id": "pt-280",
    "q": "Where must a TV screen in a CMV be located?",
    "choices": [
-    "Next to the driver",
     "On the windshield",
     "To the rear of the back of the driver's seat, unless not visible to the driver",
-    "On the dashboard"
+    "On the dashboard",
+    "Next to the driver"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "It must not distract the driver.",
    "source": "49 CFR §393.88"
   },
@@ -1214,12 +1214,12 @@
    "id": "pt-283",
    "q": "How long must the carrier keep driver vehicle inspection reports and repair certifications?",
    "choices": [
-    "One year",
-    "Three months",
     "Five years",
-    "One week"
+    "One week",
+    "Three months",
+    "One year"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Counted from the date the report was prepared.",
    "source": "49 CFR §396.11(a)(4)"
   },
@@ -1227,12 +1227,12 @@
    "id": "pt-284",
    "q": "What must the driver do before driving, regarding the last inspection report?",
    "choices": [
-    "Destroy it",
     "Mail it",
-    "Review it and sign to acknowledge repairs were certified",
-    "Ignore it"
+    "Ignore it",
+    "Destroy it",
+    "Review it and sign to acknowledge repairs were certified"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The driver must also be satisfied the vehicle is safe.",
    "source": "49 CFR §396.13(b)-(c)"
   },
@@ -1240,12 +1240,12 @@
    "id": "pt-285",
    "q": "Must a carrier repair defects on the inspection report that affect safety before permitting driving?",
    "choices": [
-    "Only for buses",
-    "No",
     "Only on weekends",
-    "Yes"
+    "Yes",
+    "Only for buses",
+    "No"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "It must also certify repair or that none is needed.",
    "source": "49 CFR §396.11(a)(3)(i)"
   },
@@ -1253,10 +1253,10 @@
    "id": "pt-286",
    "q": "Which is a listed item on the driver vehicle inspection report?",
    "choices": [
+    "Radio",
     "Floor mats",
-    "Seat color",
     "Service brakes including trailer brake connections",
-    "Radio"
+    "Seat color"
    ],
    "answer": 2,
    "explanation": "Parking brake and steering are also listed.",
@@ -1267,9 +1267,9 @@
    "q": "Which is a listed item on the driver vehicle inspection report?",
    "choices": [
     "Horn",
+    "Air freshener",
     "Dashboard clock",
-    "Cup holders",
-    "Air freshener"
+    "Cup holders"
    ],
    "answer": 0,
    "explanation": "Wipers and mirrors are listed as well.",
@@ -1279,9 +1279,9 @@
    "id": "pt-288",
    "q": "Which is a listed item on the driver vehicle inspection report?",
    "choices": [
+    "Antenna",
     "Sun visor",
     "Paint",
-    "Antenna",
     "Coupling devices"
    ],
    "answer": 3,
@@ -1305,10 +1305,10 @@
    "id": "pt-290",
    "q": "Who may remove an out-of-service sticker from a vehicle?",
    "choices": [
-    "Any mechanic",
-    "No one, until required repairs are completed",
     "Anyone at night",
-    "The driver"
+    "No one, until required repairs are completed",
+    "The driver",
+    "Any mechanic"
    ],
    "answer": 1,
    "explanation": "The sticker stays until repairs are done.",
@@ -1318,12 +1318,12 @@
    "id": "pt-291",
    "q": "May a driver operate a vehicle declared out of service?",
    "choices": [
-    "Yes, at night",
-    "Yes",
+    "No, not until repairs are made",
     "Yes, to the shop only if told",
-    "No, not until repairs are made"
+    "Yes, at night",
+    "Yes"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The carrier cannot require or permit it either.",
    "source": "49 CFR §396.9(c)(2)"
   },
@@ -1331,10 +1331,10 @@
    "id": "pt-292",
    "q": "Within how many days must the carrier certify violations on a roadside inspection were corrected?",
    "choices": [
-    "1 year",
+    "60 days",
     "15 days",
-    "2 days",
-    "60 days"
+    "1 year",
+    "2 days"
    ],
    "answer": 1,
    "explanation": "It signs the inspection form portion.",
@@ -1344,12 +1344,12 @@
    "id": "pt-294",
    "q": "Before a driveaway-towaway combination trip, the carrier must check what about the tow-bar or saddle mount?",
    "choices": [
-    "That connections are secure and work without binding",
-    "That it is new",
     "That it is short",
-    "That it is painted"
+    "That it is painted",
+    "That it is new",
+    "That connections are secure and work without binding"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The towed vehicle must follow the path without whipping.",
    "source": "49 CFR §396.15(b)"
   },
@@ -1357,12 +1357,12 @@
    "id": "pt-295",
    "q": "What minimum fire extinguisher rating is needed on a power unit carrying placarded hazmat?",
    "choices": [
+    "10 B:C",
     "2 B:C",
     "5 B:C only",
-    "20 A",
-    "10 B:C"
+    "20 A"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Non-hazmat units need 5 B:C or two 4 B:C.",
    "source": "49 CFR §393.95(a)(1)(i)"
   },
@@ -1370,12 +1370,12 @@
    "id": "pt-296",
    "q": "What fire extinguisher is needed on a power unit not carrying hazmat?",
    "choices": [
-    "One 5 B:C or two 4 B:C",
-    "None",
     "One 20 B:C only",
-    "One 1 B:C"
+    "One 1 B:C",
+    "One 5 B:C or two 4 B:C",
+    "None"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Each must carry the maker's UL rating label.",
    "source": "49 CFR §393.95(a)(1)(ii)"
   },
@@ -1383,12 +1383,12 @@
    "id": "pt-297",
    "q": "How must a required fire extinguisher be mounted?",
    "choices": [
+    "Under cargo",
     "In the trunk",
     "Loose in the cab",
-    "Securely, to prevent sliding, rolling or vertical movement",
-    "Under cargo"
+    "Securely, to prevent sliding, rolling or vertical movement"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "It must also be readily accessible.",
    "source": "49 CFR §393.95(a)(4)"
   },
@@ -1396,10 +1396,10 @@
    "id": "pt-298",
    "q": "What must a fire extinguisher allow you to determine visually?",
    "choices": [
-    "Its price",
-    "Whether it is fully charged",
     "Its color",
-    "Its age"
+    "Whether it is fully charged",
+    "Its age",
+    "Its price"
    ],
    "answer": 1,
    "explanation": "This is a required design feature.",
@@ -1422,12 +1422,12 @@
    "id": "pt-300",
    "q": "How many fusees are required if triangles are not carried?",
    "choices": [
-    "Three",
     "At least six",
     "Twelve",
-    "One"
+    "One",
+    "Three"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "More may be needed to meet §392.22.",
    "source": "49 CFR §393.95(f)(2)"
   },
@@ -1435,9 +1435,9 @@
    "id": "pt-301",
    "q": "How long must a fusee be capable of burning?",
    "choices": [
+    "2 hours",
     "10 seconds",
     "5 minutes",
-    "2 hours",
     "30 minutes"
    ],
    "answer": 3,
@@ -1448,12 +1448,12 @@
    "id": "pt-302",
    "q": "What is the minimum size of a red warning flag?",
    "choices": [
-    "12 inches square",
     "2 inches",
+    "12 inches square",
     "36 inches",
     "6 inches"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "It needs a standard to stay upright.",
    "source": "49 CFR §393.95(k)"
   },
@@ -1462,9 +1462,9 @@
    "q": "How wide may a rear impact guard's edges be from the side of the trailer?",
    "choices": [
     "Within 4 inches of the side extremities",
-    "Within 1 foot",
     "Any width",
-    "Within 4 feet"
+    "Within 4 feet",
+    "Within 1 foot"
    ],
    "answer": 0,
    "explanation": "It may not extend beyond the side.",
@@ -1474,12 +1474,12 @@
    "id": "pt-304",
    "q": "What is the maximum ground clearance of a rear impact guard's bottom edge?",
    "choices": [
-    "3 inches",
-    "22 inches",
     "5 feet",
-    "60 inches"
+    "60 inches",
+    "22 inches",
+    "3 inches"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "It keeps cars from sliding under.",
    "source": "49 CFR §393.86(a)(3)"
   },
@@ -1487,12 +1487,12 @@
    "id": "pt-305",
    "q": "What minimum cross-section height must a rear impact guard's horizontal member have?",
    "choices": [
-    "10 inches",
     "2 feet",
     "At least 3.94 inches (100 mm)",
-    "1 inch"
+    "1 inch",
+    "10 inches"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "It applies across the full guard width.",
    "source": "49 CFR §393.86(a)(5)"
   },
@@ -1500,9 +1500,9 @@
    "id": "pt-306",
    "q": "Which trailers must have a rear impact guard?",
    "choices": [
-    "Only tankers",
     "None",
     "Only buses",
+    "Only tankers",
     "Trailers with GVWR 10,000 pounds or more made on or after January 26, 1998"
    ],
    "answer": 3,
@@ -1513,10 +1513,10 @@
    "id": "pt-307",
    "q": "How must a CMV floor be maintained?",
    "choices": [
-    "Soaked in oil",
     "Painted",
+    "With open holes",
     "Free of unnecessary holes, to keep fumes and fire out",
-    "With open holes"
+    "Soaked in oil"
    ],
    "answer": 2,
    "explanation": "Oil-soaked floors that cause injury are prohibited.",
