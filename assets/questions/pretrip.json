@@ -344,7 +344,7 @@
    "q": "Which hydraulic-braked CMVs must have automatic brake adjusters?",
    "choices": [
     "Those manufactured on or after October 20, 1993",
-    "Those built before 1975 and only buses, since trailers and newer trucks are not covered by the rule at all",
+    "Those built before 1975 and only buses",
     "Only buses",
     "Only trailers"
    ],
@@ -410,7 +410,7 @@
    "choices": [
     "New tires",
     "Regrooved, recapped or retreaded tires",
-    "Radial tires, tubeless tires or any new tires that are rated for the load on the front axle of the bus",
+    "Radial tires or tubeless tires",
     "Tubeless tires"
    ],
    "answer": 1,
@@ -437,7 +437,7 @@
     "Any speed",
     "65 mph",
     "It may not exceed the tire's rated limit",
-    "The posted limit on the road, or any speed the driver feels is safe for the tire in dry weather"
+    "The posted limit on the road"
    ],
    "answer": 2,
    "explanation": "The label shows the tire's maximum speed.",
@@ -671,7 +671,7 @@
     "Yes",
     "No, they are used in addition to them",
     "Yes, at night",
-    "Yes, in rain or at night, since auxiliary lamps count as headlamps whenever they are switched on by the driver"
+    "Yes, in rain or at night"
    ],
    "answer": 1,
    "explanation": "Auxiliary or fog lamps are used with, not instead of, headlamps.",
@@ -853,7 +853,7 @@
     "At the bumper",
     "At the axle",
     "As high as practicable, on the same level",
-    "Under the cab, at the bumper or at the axle, wherever the lamp can be wired in the easiest way"
+    "Under the cab or at the axle"
    ],
    "answer": 2,
    "explanation": "They are placed one on each side of the vertical centerline.",
@@ -930,7 +930,7 @@
    "choices": [
     "On every vehicle",
     "If the vehicle is more than 30 feet long",
-    "Only on buses and tractors over 20 feet long, since trailers and straight trucks do not need them",
+    "Only on buses and tractors over 20 feet long",
     "Only on tractors"
    ],
    "answer": 1,
@@ -1071,7 +1071,7 @@
    "id": "pt-270",
    "q": "Which vehicles must have a windshield?",
    "choices": [
-    "Only buses and tractors, and only if they are driven on a public road in cold weather months of the year",
+    "Only buses and tractors",
     "Only tractors",
     "Only pickups",
     "Every bus, truck and truck tractor"
@@ -1253,7 +1253,7 @@
    "id": "pt-286",
    "q": "Which is a listed item on the driver vehicle inspection report?",
    "choices": [
-    "Floor mats and seat color, which the report lists with the radio, none of which affect safe operation",
+    "Floor mats",
     "Seat color",
     "Service brakes including trailer brake connections",
     "Radio"
@@ -1292,7 +1292,7 @@
    "id": "pt-289",
    "q": "On a two-driver operation, how many drivers must sign the inspection report?",
    "choices": [
-    "Both drivers always, and each must write a separate report on the same vehicle at the end of the shift",
+    "Both drivers always, each on a separate report",
     "None",
     "Only one, if both agree on the defects",
     "Three"
@@ -1307,7 +1307,7 @@
    "choices": [
     "The driver",
     "No one, until required repairs are completed",
-    "Any mechanic who has fixed the problem, or anyone at night when the vehicle is parked in the yard",
+    "Any mechanic who has fixed the problem",
     "Anyone at night"
    ],
    "answer": 1,
@@ -1463,7 +1463,7 @@
    "choices": [
     "Within 4 inches of the side extremities",
     "Within 4 feet",
-    "Within 1 foot of the side extremities, or any width the maker chooses to build the guard on the trailer",
+    "Within 1 foot of the side extremities",
     "Any width"
    ],
    "answer": 0,
@@ -1487,7 +1487,7 @@
    "id": "pt-305",
    "q": "What minimum cross-section height must a rear impact guard's horizontal member have?",
    "choices": [
-    "At least 10 inches, so the guard sits well above the road and has the room to take the force of an impact",
+    "At least 10 inches",
     "2 feet",
     "1 inch",
     "At least 3.94 inches (100 mm)"

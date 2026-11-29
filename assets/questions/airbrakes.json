@@ -83,7 +83,7 @@
    "id": "ab-027",
    "q": "Federal rules require a CMV to have brakes that act on:",
    "choices": [
-    "Only the rear wheels, only the drive axle, or only the front wheels, depending on the unit that is used",
+    "Only the rear wheels",
     "Only the drive axle",
     "Only the front wheels",
     "All wheels, with a few listed exceptions"
@@ -408,7 +408,7 @@
    "id": "ab-125",
    "q": "What protects a service reservoir system from losing air if there is a leak between the reservoir and the air source?",
    "choices": [
-    "A longer supply hose, a larger pressure gauge or a second compressor mounted on the engine to keep air",
+    "A longer supply hose",
     "A larger pressure gauge",
     "Check valves or equivalent devices",
     "A second compressor"
@@ -564,7 +564,7 @@
    "id": "ab-137",
    "q": "Every CMV must be equipped with brakes adequate to do what?",
    "choices": [
-    "Stop only in dry weather, only when the vehicle is empty, and hold only when parked on flat roads",
+    "Stop only in dry weather when empty",
     "Stop only when empty",
     "Stop and hold the vehicle or combination",
     "Hold only on flat roads"
@@ -618,7 +618,7 @@
    "choices": [
     "A brake wear gauge",
     "An ABS malfunction indicator lamp",
-    "A tire pressure display, a second air gauge or a brake wear gauge, any of which will meet the rule",
+    "A tire pressure display",
     "A second air gauge"
    ],
    "answer": 1,
@@ -681,7 +681,7 @@
    "id": "ab-210",
    "q": "What must be true of slack adjuster length on each end of an axle?",
    "choices": [
-    "The left must be longer than the right, or they may differ by up to one inch on a steer axle",
+    "The left must be longer than the right",
     "The effective length must be the same",
     "They must differ by 1 inch",
     "They may be any length"
@@ -773,7 +773,7 @@
    "q": "At what vacuum level must a vacuum brake warning signal come on?",
    "choices": [
     "Less than 8 inches of mercury",
-    "Less than 20 inches of mercury, or less than 1 inch, or less than 30 inches, depending on the vehicle",
+    "Less than 20 inches of mercury",
     "Less than 1 inch",
     "Less than 30 inches"
    ],
@@ -801,7 +801,7 @@
     "Only after 2010",
     "On or after October 20, 1994",
     "Only after 2000",
-    "Only after the year 2000 for buses, or only after the year 2010 for trucks and tractors of any kind"
+    "Only after the year 2000 for buses"
    ],
    "answer": 1,
    "explanation": "Hydraulic systems have an October 20, 1993 date.",
@@ -814,7 +814,7 @@
     "A speed display",
     "A fuel gauge",
     "A brake adjustment indicator",
-    "A tire monitor, a speed display or a fuel gauge that the driver can see while seated behind the wheel"
+    "A tire monitor visible to the driver"
    ],
    "answer": 2,
    "explanation": "It displays under-adjustment of the service brake.",
@@ -826,7 +826,7 @@
    "choices": [
     "Those made on or after March 1, 1997",
     "Only those made after 2010",
-    "Those made before 1990 and hazmat tractors only, with no antilock needed on tractors built after the year 2010",
+    "Only those made before 1990",
     "Only hazmat tractors"
    ],
    "answer": 0,
@@ -877,7 +877,7 @@
    "q": "What must be true of brake connections for air, vacuum or hydraulic systems?",
    "choices": [
     "Free of leaks and constrictions",
-    "Wrapped with tape and painted yellow so that any leak can be seen, and oversized to allow flow of air",
+    "Wrapped with tape and painted yellow",
     "Painted yellow",
     "Oversized"
    ],
@@ -892,7 +892,7 @@
     "The frame",
     "The tires",
     "The exhaust system or other high-heat sources",
-    "The cargo, the frame or the tires, which are all away from the area where the hose is routed on the unit"
+    "The cargo, the frame or the tires"
    ],
    "answer": 2,
    "explanation": "They must also be secured against chafing and kinking.",
@@ -902,7 +902,7 @@
    "id": "ab-227",
    "q": "Brake hoses must be long and flexible enough to do what?",
    "choices": [
-    "Hang loose and touch the ground as the suspension moves, or stretch tight along the frame without any slack",
+    "Hang loose and touch the ground",
     "Touch the ground",
     "Stretch tight",
     "Allow all normal motion without damage"
@@ -1048,7 +1048,7 @@
     "Excessive fading and grabbing",
     "Paint wear",
     "Fuel use",
-    "Noise only, or paint wear on the drums, and loss of fuel from the lines that run along the frame rail"
+    "Noise and paint wear on the drums"
    ],
    "answer": 0,
    "explanation": "They must give safe and reliable stopping.",

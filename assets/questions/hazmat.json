@@ -1748,7 +1748,7 @@
    "q": "How long must placard material withstand open weather exposure?",
    "choices": [
     "1 day",
-    "7 days without a significant loss, which is enough since placards are meant to be changed with each trip for each load",
+    "7 days without significant loss",
     "1 year",
     "30 days without substantial loss of effectiveness"
    ],
@@ -2153,7 +2153,7 @@
     "Always",
     "At night",
     "Not allowed generally, with limited exceptions",
-    "On the highway whenever it is raining, always at night, or any time that a driver needs to make a quick repair"
+    "On the highway whenever it is raining"
    ],
    "answer": 2,
    "explanation": "Combustible-only placarded vehicles are excepted.",
@@ -2241,7 +2241,7 @@
    "id": "hz-351",
    "q": "How far apart must separate groups of Class 7 packages in a storage location be?",
    "choices": [
-    "At least 1 foot, measured edge to edge, since the groups need only be kept apart by a single line painted on the floor",
+    "At least 1 foot, measured edge to edge",
     "At least 20 feet, measured edge to edge",
     "3 feet",
     "100 feet"
@@ -2255,7 +2255,7 @@
    "q": "How should low specific activity Class 7 materials be loaded?",
    "choices": [
     "Loose",
-    "Tipped on their sides under tarps only, so that loose materials may spill and scatter along the sides of the vehicle",
+    "Tipped on their sides under tarps only",
     "To avoid spillage and scattering of loose materials",
     "Under tarps only"
    ],
@@ -2283,7 +2283,7 @@
     "Which classes may or may not be loaded together",
     "The route",
     "The speed",
-    "The cost of each load, the route for the trip, and the top speed that is allowed for each class of materials"
+    "The cost, route and top speed for each class"
    ],
    "answer": 0,
    "explanation": "Follow it for packages that must be labeled or placarded.",
@@ -2683,7 +2683,7 @@
    "id": "hz-387",
    "q": "What must a placard's background provide?",
    "choices": [
-    "A color that matches the placard, with no border, so that the diamond blends into the vehicle and is not hard to see",
+    "A color matching the placard, with no border",
     "Black only",
     "Contrasting color, or a contrasting outer border",
     "No border"
@@ -2761,7 +2761,7 @@
    "id": "hz-393",
    "q": "In what order does a shipping description start, per the basic items listed first?",
    "choices": [
-    "Driver name, load weight and trip miles, with the hazard class number written last on the paper, if it is shown at all",
+    "Driver name, load weight and trip miles",
     "ID number, proper shipping name, hazard class",
     "Weight only",
     "Driver name"

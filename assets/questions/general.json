@@ -2294,7 +2294,7 @@
    "q": "How long must the periodic (annual) inspection report be retained?",
    "choices": [
     "3 months",
-    "30 days from the date of the report, or 5 years if the vehicle is used to haul hazmat",
+    "30 days from the date of the report",
     "5 years",
     "14 months from the date of the report"
    ],
@@ -2580,7 +2580,7 @@
    "q": "What is the disqualification for a first conviction of violating an out-of-service order?",
    "choices": [
     "1 day",
-    "Not less than 10 years nor more than a lifetime ban, which may be served in any state of the driver",
+    "Not less than 10 years nor more than a lifetime ban",
     "Not less than 90 days nor more than 1 year",
     "Life"
    ],
@@ -3165,7 +3165,7 @@
    "q": "How long must a carrier keep its copy of a roadside inspection report?",
    "choices": [
     "12 months from the inspection date",
-    "30 days from the inspection date, or 90 days if the report shows that no defects were found",
+    "30 days from the inspection date",
     "90 days",
     "5 years"
    ],
@@ -3971,7 +3971,7 @@
    "q": "How may an exhaust system be repaired?",
    "choices": [
     "With tape",
-    "With a wrap of cloth tape or rags, so long as the leak stays outside of the cab area",
+    "With cloth tape or rags outside the cab",
     "With rags",
     "Not temporarily with wrap or patches"
    ],
@@ -4178,7 +4178,7 @@
    "id": "gk-602",
    "q": "How long must periodic inspection reports be kept?",
    "choices": [
-    "1 month from the inspection date, or 3 years if the vehicle is a bus used by a school",
+    "1 month from the inspection date",
     "3 years",
     "5 years",
     "14 months from the inspection date"
@@ -5442,7 +5442,7 @@
     "Any coworker",
     "A trained supervisor or company official",
     "A passerby",
-    "The driver, who makes notes after a trip, or any coworker who rides along on the same run"
+    "The driver, who makes notes after the trip"
    ],
    "answer": 1,
    "explanation": "The person making the determination must not conduct the alcohol test.",
@@ -5492,7 +5492,7 @@
    "q": "What must happen before a driver who violated drug or alcohol rules can return to safety-sensitive work?",
    "choices": [
     "Nothing, the driver may return to duty on the next shift",
-    "A week off duty and a signed note from the doctor on file, and the carrier then takes the driver back on the next regular shift at once",
+    "A week off duty and a note from the doctor",
     "A signed note from the supervisor saying the driver is fit",
     "Evaluation and testing required by the return-to-duty process"
    ],
@@ -5506,7 +5506,7 @@
    "choices": [
     "Perform safety-sensitive functions, including driving a CMV",
     "Take a nap in the sleeper berth while off duty hours",
-    "Walk around the yard or read a book during the break time, as these are the only things the rule forbids a driver to do during a break",
+    "Walk around the yard or read a book",
     "Eat lunch with other drivers in the carrier's break room"
    ],
    "answer": 0,
@@ -6233,7 +6233,7 @@
    "q": "How far are the other two warning devices placed on an undivided road?",
    "choices": [
     "40 paces (about 100 feet) ahead and behind",
-    "4 paces ahead and behind, so that all three devices sit close together near the rear of the unit",
+    "4 paces ahead and behind",
     "1 mile",
     "10 paces"
    ],
@@ -6258,7 +6258,7 @@
    "id": "gk-765",
    "q": "On a divided highway, where is one warning device placed?",
    "choices": [
-    "1 foot behind the vehicle, or 5 feet beside the cab on the side facing the traffic",
+    "1 foot behind the vehicle",
     "200 feet toward approaching traffic",
     "5 feet",
     "10 feet"
@@ -6442,7 +6442,7 @@
    "choices": [
     "The pretrip inspection required by §392.7",
     "Coffee choice",
-    "Paint, radio setup and the coffee choice of the driver, along with the mirror cleaning times",
+    "Paint, radio setup and the driver's coffee choice",
     "Radio setup"
    ],
    "answer": 0,
@@ -6609,7 +6609,7 @@
    "id": "gk-792",
    "q": "What tank interior difference must a tank endorsement applicant know?",
    "choices": [
-    "Color only, or the brand of the manufacturer, which the applicant reads from the plate on the tank",
+    "Color only, or the maker's brand",
     "Baffled or compartmented versus non-baffled",
     "Brand only",
     "Paint only"

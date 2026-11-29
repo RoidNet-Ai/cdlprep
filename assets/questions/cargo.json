@@ -82,7 +82,7 @@
    "id": "cg-041",
    "q": "A webbing tiedown has a cut that reduces its working load limit. May it be used to secure cargo?",
    "choices": [
-    "Yes, if a second tiedown is added next to it, so that the pair together exceed the load needed for the cargo",
+    "Yes, if a second tiedown is added beside it",
     "Yes, for light cargo",
     "No, damaged or weakened tiedowns must not be used",
     "Yes, if the cut is under one inch"
@@ -134,7 +134,7 @@
    "id": "cg-010",
    "q": "A friction mat with no manufacturer rating is treated as resisting horizontal movement equal to what?",
    "choices": [
-    "10 percent of the weight on the mat",
+    "10 percent",
     "25 percent",
     "100 percent",
     "50 percent"
@@ -342,7 +342,7 @@
    "id": "cg-026",
    "q": "Before hauling a hydraulic shovel, what must be done with its accessory equipment?",
    "choices": [
-    "Left raised for better balance and held with a single chain so that the arm does not drop in transit",
+    "Left raised and held with one chain",
     "Removed and left behind",
     "Covered with a tarp only",
     "Completely lowered and secured to the vehicle"
@@ -721,7 +721,7 @@
    "choices": [
     "Half the weight of the pipes in the group",
     "The weight of one pipe",
-    "One-tenth of the total weight of the pipes, so that the straps are only needed to stop the pipe from sliding",
+    "One-tenth of the weight of the pipes",
     "Twice the total weight"
    ],
    "answer": 0,
@@ -734,7 +734,7 @@
    "choices": [
     "2 x 2 inches",
     "At least 10 x 15 cm (4 x 6 inches)",
-    "At least 12 x 12 inches in size, so that the blocks are as large as the pipe diameter they hold back",
+    "At least 12 x 12 inches in size",
     "12 x 12 inches"
    ],
    "answer": 1,
@@ -811,7 +811,7 @@
    "q": "How near the rear of a roll-on/roll-off container must its rear securement be installed?",
    "choices": [
     "At least 10 meters",
-    "Anywhere along the chassis that the driver finds convenient, since the rear point is not set by the rule",
+    "Anywhere along the chassis",
     "At the front only",
     "No more than 2 meters (6 ft 7 in) from the rear"
    ],
@@ -851,7 +851,7 @@
    "choices": [
     "Only leaking",
     "Leaking, spilling, blowing or falling off",
-    "Only noise from the load and theft of the load by others, since spilling is a matter for the shipper to handle",
+    "Only noise and theft of the load",
     "Only theft"
    ],
    "answer": 1,
@@ -914,7 +914,7 @@
    "id": "cg-240",
    "q": "For cargo not fully contained, how much downward force must vertical securement provide?",
    "choices": [
-    "At least 5 percent of the cargo's weight, since the load is already pressed down by gravity on the deck",
+    "At least 5 percent of the cargo's weight",
     "At least 20 percent of the cargo's weight",
     "50 percent",
     "100 percent"
@@ -954,7 +954,7 @@
    "q": "What must vehicle structures and anchor points used to secure cargo be?",
    "choices": [
     "Painted",
-    "New and freshly painted, so that the carrier can show an inspector that the parts have not been used before",
+    "New and freshly painted",
     "Light",
     "Strong enough to meet the performance criteria"
    ],
@@ -969,7 +969,7 @@
     "Equal to breaking strength",
     "Half the strength",
     "One-fourth of the listed breaking strength",
-    "Three-fourths of the listed breaking strength, which is nearly as much as the strapping was built to hold"
+    "Three-fourths of the listed breaking strength"
    ],
    "answer": 2,
    "explanation": "It is based on ASTM D3953-97 values.",
@@ -1033,7 +1033,7 @@
    "choices": [
     "50 percent of the weight on the mat",
     "10 percent",
-    "100 percent of the weight that is placed on the mat, since friction is held to be equal to the load itself",
+    "100 percent of the weight on the mat",
     "25 percent"
    ],
    "answer": 0,
@@ -1174,7 +1174,7 @@
    "id": "cg-260",
    "q": "What is the minimum aggregate WLL of tiedowns for a stack of logs on a bunk or stake vehicle?",
    "choices": [
-    "At least one-half the weight of the stack, since two-thirds of each log is not supported by the bunk or stake",
+    "At least one-half the weight of the stack",
     "At least one-sixth the weight of the stack",
     "Equal to the weight",
     "One-twentieth the weight"
@@ -1203,7 +1203,7 @@
     "One-half",
     "No more than one-third of the log's length",
     "The whole length",
-    "Two-thirds of the log's length, so that the stack is allowed to overhang a good deal at each end"
+    "Two-thirds of the log's length"
    ],
    "answer": 1,
    "explanation": "Stacks need tiedowns as the rule describes.",
@@ -1291,7 +1291,7 @@
    "id": "cg-269",
    "q": "How wide must dunnage spacers between lumber bundles be compared with their height?",
    "choices": [
-    "Half the height of the bundles, since a narrow spacer leaves more room for air to pass through the stack",
+    "Half the height of the bundles",
     "Any width",
     "Less than the height",
     "Width equal to or greater than height"
@@ -1304,7 +1304,7 @@
    "id": "cg-270",
    "q": "What is the minimum weight of metal coils for the special metal coil rules to apply?",
    "choices": [
-    "500 pounds individually or grouped, as any coil above that weight must follow the special rules for metal coils",
+    "500 pounds individually or grouped",
     "1,000 pounds",
     "10,000 pounds",
     "5,000 pounds individually or grouped"
@@ -1424,7 +1424,7 @@
     "2 percent",
     "50 percent",
     "At least 20 percent of the cargo weight",
-    "At least 200 percent of the weight of the cargo, which is twice what the load weighs when it is at rest"
+    "At least 200 percent of the cargo weight"
    ],
    "answer": 2,
    "explanation": "This prevents vertical movement of the load.",
@@ -1500,7 +1500,7 @@
    "q": "Unrated friction mats are considered to resist horizontal movement equal to what?",
    "choices": [
     "50 percent of the weight on the mat",
-    "10 percent of the weight placed on the mat, since friction is held to be low when the mat is not rated",
+    "10 percent of the weight on the mat",
     "100 percent",
     "200 percent"
    ],
@@ -1578,7 +1578,7 @@
    "q": "Spacers between lumber bundles must be how wide compared to their height?",
    "choices": [
     "Half the height",
-    "Any width that the loader finds handy, as long as the spacer is made of wood and is not cracked at the ends",
+    "Any width the loader finds handy",
     "Narrower",
     "Equal to or greater than the height"
    ],
@@ -1629,7 +1629,7 @@
    "id": "cg-295",
    "q": "Firewood and short logs must be hauled in what?",
    "choices": [
-    "An open flatbed fitted with a single strap around the middle, or any trailer that has a tarp over the load",
+    "An open flatbed with one strap",
     "A tanker",
     "Any trailer",
     "A vehicle enclosed on both sides, front and rear"
@@ -1720,7 +1720,7 @@
    "id": "cg-302",
    "q": "How should accessory equipment such as a hydraulic shovel be carried?",
    "choices": [
-    "Raised and locked so that it clears the deck, which is thought to be the best way to improve balance for the trip",
+    "Raised and locked above the deck",
     "Completely lowered and secured",
     "Loose",
     "Hanging free"
@@ -1734,7 +1734,7 @@
    "q": "What must be done about articulated equipment in transit?",
    "choices": [
     "Left free to swing",
-    "Locked open only, so that the arms are free to move a short distance as the vehicle travels over bumps",
+    "Locked open so the arms move freely",
     "Restrained to prevent articulation",
     "Ignored"
    ],
@@ -1746,7 +1746,7 @@
    "id": "cg-304",
    "q": "Boulder rules apply to rock weighing more than what?",
    "choices": [
-    "50 kg (110 lb) or a volume of more than a half cubic meter, which includes most small rocks hauled to a site",
+    "50 kg (110 lb) or over half a cubic meter",
     "100 lb",
     "1,000 lb",
     "5,000 kg (11,000 lb) or over 2 cubic meters"
@@ -1761,7 +1761,7 @@
    "choices": [
     "Leaking, spilling, blowing or falling off",
     "Only theft",
-    "Only noise from the load, or wear on the paint of the trailer, since the rule is about the look of the cargo",
+    "Only noise and paint wear on the trailer",
     "Only fuel use"
    ],
    "answer": 0,
@@ -1785,7 +1785,7 @@
    "id": "cg-307",
    "q": "What may a shifting load not adversely affect?",
    "choices": [
-    "The paint color of the cargo, or the signal of the radio in the cab, or the brand of the tires",
+    "The paint color of the cargo",
     "Radio signal",
     "Vehicle stability or maneuverability",
     "Tire brand"
@@ -1813,7 +1813,7 @@
    "choices": [
     "The general cargo securement rules",
     "Boulder rules",
-    "The log rules, since pipe is round and rolls in the same way that logs roll when on a flatbed trailer",
+    "The log securement rules",
     "No rules"
    ],
    "answer": 0,
