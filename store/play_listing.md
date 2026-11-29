@@ -3,7 +3,7 @@
 ## Keyword research (US, keywords.roidnet.com intent API; volume/mo, competition)
 cdl class a 49,500 LOW 29 | cdl practice test 33,100 LOW 24 (primary) | cdl permit test 9,900 LOW 21 | cdl exam 9,900 LOW 18 | cdl prep 8,100 LOW 26 | hazmat practice test 6,600 LOW 20 | cdl class b 5,400 LOW 13 | cdl study guide 3,600 MED 65 | cdl practice test free 3,600 LOW 29 | air brakes test 1,900 LOW 6 | cdl pre trip inspection 1,900 LOW 5 | tanker endorsement test 1,600 LOW 21 | cdl written test 1,300 LOW 16 | cdl general knowledge 480 LOW 17 | cdl endorsement test 390 LOW 13 | cdl passenger test 320 LOW 9
 Arabic: the tool returned no volume data for the Arabic queries tried; Arabic text keeps "CDL" in Latin script plus natural Arabic phrasing.
-"Free" variants not used in the text (monetization planned). No "no ads" claim anywhere.
+"Free" variants not used in the text (monetization planned). No claims about the absence of advertising anywhere.
 
 ## 1. Title EN (28/30)
 CDL Prep: Practice Test 2027
