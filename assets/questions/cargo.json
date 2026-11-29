@@ -4,12 +4,12 @@
    "id": "cg-001",
    "q": "Cargo tiedowns and securement devices must withstand which forward deceleration without exceeding their breaking strength?",
    "choices": [
+    "1.0 g",
     "0.435 g",
     "0.5 g",
-    "0.8 g",
-    "1.0 g"
+    "0.8 g"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The breaking-strength criterion is 0.8 g deceleration forward, applied separately from the rearward and lateral criteria.",
    "source": "49 CFR §393.102(a)(1)(i)"
   },
@@ -17,10 +17,10 @@
    "id": "cg-002",
    "q": "For working load limit (WLL) purposes, tiedowns must handle how much forward deceleration?",
    "choices": [
-    "0.25 g",
-    "0.435 g",
     "0.5 g",
-    "0.8 g"
+    "0.435 g",
+    "0.8 g",
+    "0.25 g"
    ],
    "answer": 1,
    "explanation": "The WLL criteria are 0.435 g forward, 0.5 g rearward and 0.25 g lateral.",
@@ -30,12 +30,12 @@
    "id": "cg-003",
    "q": "For working load limit purposes, what lateral (sideways) acceleration must tiedowns withstand?",
    "choices": [
-    "0.10 g",
-    "0.25 g",
     "0.5 g",
-    "0.8 g"
+    "0.8 g",
+    "0.25 g",
+    "0.10 g"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The lateral WLL criterion is 0.25 g. The breaking-strength criterion for lateral is 0.5 g.",
    "source": "49 CFR §393.102(a)(2)(iii)"
   },
@@ -43,12 +43,12 @@
    "id": "cg-004",
    "q": "If an article is not fully contained within the vehicle's structure, the securement system must provide a downward force of at least what share of the article's weight?",
    "choices": [
-    "5 percent",
-    "10 percent",
     "20 percent",
-    "50 percent"
+    "10 percent",
+    "50 percent",
+    "5 percent"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The rule requires a downward force equal to at least 20 percent of the article's weight to prevent vertical movement.",
    "source": "49 CFR §393.102(b)"
   },
@@ -56,12 +56,12 @@
    "id": "cg-005",
    "q": "Which statement about tiedowns is correct under the cargo securement rules?",
    "choices": [
-    "Knots are fine if the tiedown is pulled tight",
-    "Tiedowns and securing devices must not contain knots",
     "Knots are allowed only on synthetic rope",
-    "Knots are allowed on chains"
+    "Knots are allowed on chains",
+    "Knots are fine if the tiedown is pulled tight",
+    "Tiedowns and securing devices must not contain knots"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Tiedowns and securing devices must not contain knots, because a knot weakens the line.",
    "source": "49 CFR §393.104(f)(1)"
   },
@@ -69,10 +69,10 @@
    "id": "cg-006",
    "q": "When must edge protection be used with a tiedown?",
    "choices": [
-    "Only when the tiedown is a chain on a flatbed",
-    "Whenever the tiedown would be abraded or cut where it touches cargo",
     "Only when the cargo weighs under 1,000 pounds",
-    "Never, as long as the tiedown is new"
+    "Whenever the tiedown would be abraded or cut where it touches cargo",
+    "Never, as long as the tiedown is new",
+    "Only when the tiedown is a chain on a flatbed"
    ],
    "answer": 1,
    "explanation": "Edge protection must resist abrasion, cutting and crushing wherever a tiedown could be abraded or cut by the cargo.",
@@ -96,9 +96,9 @@
    "q": "Steel strapping that is not marked with a working load limit is treated as having a WLL equal to what?",
    "choices": [
     "One-fourth of the breaking strength listed in the standard",
+    "The full breaking strength",
     "One-half of the breaking strength",
-    "Three-fourths of the breaking strength",
-    "The full breaking strength"
+    "Three-fourths of the breaking strength"
    ],
    "answer": 0,
    "explanation": "Unmarked steel strapping is rated at one-fourth of the breaking strength listed in ASTM D3953-97.",
@@ -108,12 +108,12 @@
    "id": "cg-008",
    "q": "Wire rope with no manufacturer marking for its working load limit is treated as having a WLL equal to what?",
    "choices": [
-    "Its full nominal strength",
-    "One-half of nominal strength",
+    "One-tenth of nominal strength",
     "One-fourth of nominal strength",
-    "One-tenth of nominal strength"
+    "Its full nominal strength",
+    "One-half of nominal strength"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Unmarked wire rope is rated at one-fourth of the nominal strength listed in the Wire Rope Users Manual.",
    "source": "49 CFR §393.108(e)(1)"
   },
@@ -136,10 +136,10 @@
    "choices": [
     "10 percent of the weight on the mat",
     "25 percent",
-    "50 percent",
-    "100 percent"
+    "100 percent",
+    "50 percent"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Unrated friction mats are credited with resistance equal to 50 percent of the weight placed on them.",
    "source": "49 CFR §393.108(g)"
   },
@@ -147,12 +147,12 @@
    "id": "cg-011",
    "q": "What is the working load limit of a tiedown assembly?",
    "choices": [
+    "The lowest WLL of any component or of the anchor points, whichever is less",
     "The highest WLL of any single component",
     "The average WLL of all the components",
-    "The lowest WLL of any component or of the anchor points, whichever is less",
     "The WLL of the strap alone, ignoring hardware"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A tiedown is only as strong as its weakest part, including the tensioner, connectors and the anchor points.",
    "source": "49 CFR §393.108(a)"
   },
@@ -173,12 +173,12 @@
    "id": "cg-013",
    "q": "Unmarked synthetic cordage (nylon, polypropylene, polyester) is treated as having the working load limit of which rope?",
    "choices": [
-    "Nylon rope",
     "Polyester fiber rope",
     "Polypropylene fiber rope",
-    "Manila rope"
+    "Manila rope",
+    "Nylon rope"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "If the material cannot be identified, the lowest comparable synthetic value, polypropylene, applies.",
    "source": "49 CFR §393.108(c)"
   },
@@ -186,12 +186,12 @@
    "id": "cg-014",
    "q": "An article 5 feet or less long and 1,100 lb or less, not blocked from forward movement, needs at least how many tiedowns?",
    "choices": [
-    "One",
-    "Two",
     "Three",
-    "None"
+    "None",
+    "Two",
+    "One"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Small, light articles need at least one tiedown when nothing blocks them from moving forward.",
    "source": "49 CFR §393.110(b)(1)"
   },
@@ -199,12 +199,12 @@
    "id": "cg-015",
    "q": "An unblocked article 8 feet long, of any weight, needs at least how many tiedowns?",
    "choices": [
-    "One",
     "Two",
-    "Three",
-    "Four"
+    "Four",
+    "One",
+    "Three"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "An article longer than 5 feet but not more than 10 feet needs at least two tiedowns, whatever its weight.",
    "source": "49 CFR §393.110(b)(2)(ii)"
   },
@@ -212,12 +212,12 @@
    "id": "cg-016",
    "q": "What is the minimum number of tiedowns for an unblocked 25-foot article?",
    "choices": [
-    "Two",
     "Three",
     "Four",
-    "Five"
+    "Five",
+    "Two"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Two tiedowns for the first 10 feet, plus one more for every 10 feet or fraction beyond that: 15 extra feet adds two, for a total of four.",
    "source": "49 CFR §393.110(b)(3)"
   },
@@ -225,12 +225,12 @@
    "id": "cg-017",
    "q": "An article is blocked against forward movement by a headerboard. The minimum number of tiedowns is based on what?",
    "choices": [
-    "One tiedown for every 10 feet of article length or fraction",
+    "No tiedown is needed for a blocked article",
     "Always four tiedowns, whatever the length",
-    "The weight of the article only",
-    "No tiedown is needed for a blocked article"
+    "One tiedown for every 10 feet of article length or fraction",
+    "The weight of the article only"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "A blocked article needs at least one tiedown for every 10 feet of length, or fraction of 10 feet.",
    "source": "49 CFR §393.110(c)"
   },
@@ -238,12 +238,12 @@
    "id": "cg-018",
    "q": "The driver of an in-transit CMV must be able to do what with each tiedown, except steel strapping?",
    "choices": [
-    "Replace it",
-    "Tighten it",
     "Cut it",
-    "Weigh it"
+    "Weigh it",
+    "Replace it",
+    "Tighten it"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Tiedowns and their connectors must be designed so the driver can tighten them while the vehicle is in transit.",
    "source": "49 CFR §393.112"
   },
@@ -264,12 +264,12 @@
    "id": "cg-020",
    "q": "A front end structure 6 feet or higher must withstand a horizontal forward static load of what fraction of the cargo weight?",
    "choices": [
-    "0.1",
     "0.4",
-    "0.5",
-    "1.0"
+    "1.0",
+    "0.1",
+    "0.5"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Structures under 6 feet must handle 0.5 of the cargo weight, and 6 feet or higher must handle 0.4.",
    "source": "49 CFR §393.114(c)(2)"
   },
@@ -277,12 +277,12 @@
    "id": "cg-021",
    "q": "Securement devices for an intermodal container on a container chassis must keep the container from moving more than how far vertically?",
    "choices": [
-    "1/2 inch",
-    "1 inch",
     "3 inches",
-    "6 inches"
+    "6 inches",
+    "1/2 inch",
+    "1 inch"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Movement limits are 1/2 inch forward, aft or sideways, and 1 inch vertically.",
    "source": "49 CFR §393.126(b)(2)"
   },
@@ -291,11 +291,11 @@
    "q": "On a container chassis, how must the front and rear of an intermodal container be secured?",
    "choices": [
     "Together with one device",
-    "Independently of each other",
     "Only at the rear",
+    "Independently of each other",
     "By the driver's weight"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The front and the rear of the container must each have their own securement.",
    "source": "49 CFR §393.126(b)(3)"
   },
@@ -303,12 +303,12 @@
    "id": "cg-023",
    "q": "An empty intermodal container carried on a non-chassis vehicle may overhang the trailer by no more than how much?",
    "choices": [
-    "1 foot",
-    "3 feet",
     "5 feet",
-    "10 feet"
+    "10 feet",
+    "1 foot",
+    "3 feet"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Overhang cannot exceed 5 feet at the front or rear, and the container must be balanced and secured against shifting.",
    "source": "49 CFR §393.126(d)(2)"
   },
@@ -343,11 +343,11 @@
    "q": "Before hauling a hydraulic shovel, what must be done with its accessory equipment?",
    "choices": [
     "Left raised for better balance",
-    "Completely lowered and secured to the vehicle",
     "Removed and left behind",
-    "Covered with a tarp only"
+    "Covered with a tarp only",
+    "Completely lowered and secured to the vehicle"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Accessory equipment must be fully lowered and secured, and articulated machines must be restrained from articulating.",
    "source": "49 CFR §393.130(b)(1)"
   },
@@ -355,12 +355,12 @@
    "id": "cg-027",
    "q": "Which tiedown material is prohibited for securing flattened or crushed vehicles, except to connect chain or wire rope to anchor points?",
    "choices": [
+    "Synthetic webbing",
     "Chain",
     "Wire rope",
-    "Synthetic webbing",
     "Steel strapping"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Synthetic webbing must not touch the flattened cars, and can only link chain or wire rope to the vehicle's anchor points.",
    "source": "49 CFR §393.132(b)"
   },
@@ -368,12 +368,12 @@
    "id": "cg-028",
    "q": "A flattened car stack has no containment walls. What is the minimum number of tiedowns for each vehicle stack?",
    "choices": [
-    "One",
     "Two",
+    "Four",
     "Three",
-    "Four"
+    "One"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "With no containment walls, at least four tiedowns are needed per stack. Three walls need two, and two walls need three.",
    "source": "49 CFR §393.132(c)(4)"
   },
@@ -382,11 +382,11 @@
    "q": "A roll-on/roll-off container's rear securement must be installed within what distance of the container's rear?",
    "choices": [
     "1 meter (3 ft 3 in)",
-    "2 meters (6 ft 7 in)",
     "5 meters (16 ft 5 in)",
+    "2 meters (6 ft 7 in)",
     "There is no distance limit"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The rear securement mechanisms must be no more than two meters (6 ft 7 in) from the rear of the container.",
    "source": "49 CFR §393.134(b)(4)"
   },
@@ -394,12 +394,12 @@
    "id": "cg-030",
    "q": "Bundles of dressed lumber longer than 5 feet in more than one tier on spacers need at least how many tiedowns over the top tier?",
    "choices": [
+    "Five",
     "One",
-    "Two",
     "Three",
-    "Five"
+    "Two"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "A minimum of two tiedowns must go over the top tier for bundles longer than 1.52 m (5 ft).",
    "source": "49 CFR §393.118(d)(3)(iv)(A)"
   },
@@ -408,9 +408,9 @@
    "q": "What must be true of spacers used between bundles of dressed lumber?",
    "choices": [
     "The width must be equal to or greater than the height",
+    "They must be shorter than the bundles' bottom row",
     "They must be round",
-    "They must be made of steel",
-    "They must be shorter than the bundles' bottom row"
+    "They must be made of steel"
    ],
    "answer": 0,
    "explanation": "Spacer width must be at least its height, and spacers must support every piece in the bottom row of the bundle.",
@@ -420,12 +420,12 @@
    "id": "cg-032",
    "q": "Cargo that is likely to roll must be restrained by what?",
    "choices": [
+    "A warning sign on the load",
     "Chocks, wedges, a cradle or an equivalent means",
     "One tiedown placed over the top",
-    "Its own weight and friction alone",
-    "A warning sign on the load"
+    "Its own weight and friction alone"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The means of preventing rolling must not be able to come loose by itself while the vehicle is moving.",
    "source": "49 CFR §393.106(c)(1)"
   },
@@ -433,12 +433,12 @@
    "id": "cg-033",
    "q": "Articles placed side by side and secured with transverse tiedowns must do what?",
    "choices": [
-    "Touch each other, or be prevented from shifting toward each other",
+    "Be covered by a tarp before tying down",
     "Be at least one foot apart from each other",
-    "Be of different weights to balance the load",
-    "Be covered by a tarp before tying down"
+    "Touch each other, or be prevented from shifting toward each other",
+    "Be of different weights to balance the load"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Items must be in direct contact or blocked so they cannot slide together while in transit.",
    "source": "49 CFR §393.106(c)(2)"
   },
@@ -448,10 +448,10 @@
    "choices": [
     "One-fourth of its WLL",
     "One-half of its WLL",
-    "Its full WLL",
-    "Nothing"
+    "Nothing",
+    "Its full WLL"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "A tiedown that crosses the cargo to the other side counts at full WLL. A tiedown attached directly to the cargo counts at half.",
    "source": "49 CFR §393.106(d)(3)"
   },
@@ -459,12 +459,12 @@
    "id": "cg-035",
    "q": "The cargo securement rules in §393.106 do NOT apply to which kind of load?",
    "choices": [
-    "Pallets of boxed goods strapped on a flatbed",
     "Bulk liquids, grain or sand in a tank or hopper that is part of the vehicle",
     "Steel coils loaded on a trailer",
-    "A bulldozer carried on a lowboy trailer"
+    "A bulldozer carried on a lowboy trailer",
+    "Pallets of boxed goods strapped on a flatbed"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Commodities in bulk that lack fixed shape, carried in a tank, hopper or similar part of the vehicle, are outside that section.",
    "source": "49 CFR §393.106(a)"
   },
@@ -472,10 +472,10 @@
    "id": "cg-036",
    "q": "Cargo is considered adequately secured if it is carried in what kind of vehicle?",
    "choices": [
-    "An open truck with the cargo piled to the cab roof",
-    "A sided vehicle with strong enough walls that each article cannot shift or tip enough to affect stability",
     "Any vehicle with tiedowns that are not marked",
-    "Any enclosed vehicle with unlocked doors"
+    "A sided vehicle with strong enough walls that each article cannot shift or tip enough to affect stability",
+    "Any enclosed vehicle with unlocked doors",
+    "An open truck with the cargo piled to the cab roof"
    ],
    "answer": 1,
    "explanation": "Each article must touch, or be close enough to, a wall or other article so it cannot shift or tip enough to affect handling.",
@@ -485,12 +485,12 @@
    "id": "cg-037",
    "q": "A tiedown must be attached and secured so that it cannot do what while the vehicle is in transit?",
    "choices": [
-    "Become loose, unfasten, open or release in transit",
+    "Get wet in the rain",
     "Be seen by the driver",
-    "Be adjusted by the driver",
-    "Get wet in the rain"
+    "Become loose, unfasten, open or release in transit",
+    "Be adjusted by the driver"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Tiedowns must stay fastened. The driver must check them, since vibration can loosen them.",
    "source": "49 CFR §393.104(f)(3)"
   },
@@ -499,11 +499,11 @@
    "q": "If a tiedown is repaired, how must the repair be made?",
    "choices": [
     "With any available tape or wire",
-    "As the standards or the manufacturer's instructions require",
     "By tying a knot at the damaged point",
-    "A tiedown can never be repaired by anyone"
+    "A tiedown can never be repaired by anyone",
+    "As the standards or the manufacturer's instructions require"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Repairs must follow the standard for the material or the manufacturer's instructions.",
    "source": "49 CFR §393.104(f)(2)"
   },
@@ -511,12 +511,12 @@
    "id": "cg-039",
    "q": "Steel strapping 1 inch or wider needs how many pairs of crimps in each seal?",
    "choices": [
-    "At least one",
     "At least two",
     "At least four",
-    "None, if the strap is new"
+    "None, if the strap is new",
+    "At least one"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Wide steel strapping needs at least two pairs of crimps per seal, and an end-over-end lap joint needs at least two seals.",
    "source": "49 CFR §393.104(e), note 2"
   },
@@ -524,12 +524,12 @@
    "id": "cg-040",
    "q": "The aggregate working load limit of the tiedowns holding an article must be at least what?",
    "choices": [
-    "The weight of the article",
-    "One-half times the weight of the article",
     "Twice the weight of the article",
-    "One-tenth of the weight of the article"
+    "One-tenth of the weight of the article",
+    "The weight of the article",
+    "One-half times the weight of the article"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Add the credited WLL of every tiedown. The total must reach at least half the weight of the load.",
    "source": "49 CFR §393.106(d)"
   },
@@ -537,10 +537,10 @@
    "id": "cg-201",
    "q": "An unblocked article is 5 feet or less long and weighs 1,100 pounds or less. How many tiedowns are required at minimum?",
    "choices": [
-    "Two",
-    "One",
     "Three",
-    "None"
+    "One",
+    "None",
+    "Two"
    ],
    "answer": 1,
    "explanation": "Heavier or longer articles need more tiedowns.",
@@ -550,10 +550,10 @@
    "id": "cg-202",
    "q": "An unblocked article is 5 feet or less long but weighs more than 1,100 pounds. What is the minimum number of tiedowns?",
    "choices": [
+    "Four",
     "One",
-    "Three",
     "Two",
-    "Four"
+    "Three"
    ],
    "answer": 2,
    "explanation": "Two are also needed for articles over 5 and up to 10 feet, at any weight.",
@@ -563,12 +563,12 @@
    "id": "cg-203",
    "q": "An unblocked article is 12 feet long. What is the minimum number of tiedowns?",
    "choices": [
+    "Three",
     "Two",
     "Four",
-    "One",
-    "Three"
+    "One"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Two for the first 10 feet, plus one more for each additional 10 feet or fraction.",
    "source": "49 CFR §393.110(b)(3)"
   },
@@ -576,12 +576,12 @@
    "id": "cg-204",
    "q": "An article is blocked against forward movement. How many tiedowns does it need at minimum?",
    "choices": [
-    "One for every 10 feet of length, or fraction thereof",
     "None",
+    "One for every 10 feet of length, or fraction thereof",
     "Two for every article",
     "One for every 5 feet"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Blocking can be a headerboard, a bulkhead or other secured articles.",
    "source": "49 CFR §393.110(c)"
   },
@@ -589,12 +589,12 @@
    "id": "cg-210",
    "q": "What must cargo be secured to prevent while the vehicle is on a public road?",
    "choices": [
-    "Leaking, spilling, blowing or falling from the vehicle",
+    "Being counted by officials",
     "Being seen from outside",
-    "Weighing more than the vehicle",
-    "Being counted by officials"
+    "Leaking, spilling, blowing or falling from the vehicle",
+    "Weighing more than the vehicle"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "It must also not shift enough to harm stability or handling.",
    "source": "49 CFR §393.100(b)"
   },
@@ -603,11 +603,11 @@
    "q": "To which vehicles do the cargo securement rules in Subpart I apply?",
    "choices": [
     "Only trucks with open beds",
-    "Trucks, truck tractors, semitrailers, full trailers and pole trailers",
     "Only flatbed trailers",
-    "Only buses"
+    "Only buses",
+    "Trucks, truck tractors, semitrailers, full trailers and pole trailers"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The rules apply when carrying cargo on public roads.",
    "source": "49 CFR §393.100(a)"
   },
@@ -615,12 +615,12 @@
    "id": "cg-212",
    "q": "Tiedowns securing a stack of logs on a frame vehicle must have an aggregate working load limit of at least what?",
    "choices": [
-    "One-half the weight of the stack",
-    "Equal to the weight of the stack",
     "One-sixth the weight of the stack",
-    "One-tenth the weight of the stack"
+    "One-tenth the weight of the stack",
+    "One-half the weight of the stack",
+    "Equal to the weight of the stack"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Logs also need bunks, bolsters or stakes to cradle them.",
    "source": "49 CFR §393.116(b)(4)"
   },
@@ -641,12 +641,12 @@
    "id": "cg-214",
    "q": "How must bundles of dressed lumber be placed on the deck?",
    "choices": [
-    "Side by side in direct contact, or with a means to stop them shifting toward each other",
-    "With gaps for ventilation",
     "One end up on the bundle below",
-    "Only one bundle wide"
+    "Side by side in direct contact, or with a means to stop them shifting toward each other",
+    "Only one bundle wide",
+    "With gaps for ventilation"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "One-tier loads follow the general securement rules.",
    "source": "49 CFR §393.118(b)"
   },
@@ -654,12 +654,12 @@
    "id": "cg-220",
    "q": "The metal coil securement rules apply to coils that weigh at least how much, alone or grouped?",
    "choices": [
-    "2,268 kg (5,000 pounds)",
     "500 pounds",
     "20,000 pounds",
+    "2,268 kg (5,000 pounds)",
     "1,000 kg"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Lighter coils may follow the general securement rules.",
    "source": "49 CFR §393.120(a)"
   },
@@ -667,12 +667,12 @@
    "id": "cg-221",
    "q": "How must a single metal coil with its eye vertical be secured against tipping?",
    "choices": [
-    "One tiedown across the end",
     "Two diagonal tiedowns crossing the eye, one transverse tiedown over the eye, and a means against forward movement",
+    "One tiedown across the end",
     "Two tiedowns along the sides only",
     "No tiedowns if it is heavy"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Blocking and bracing, friction mats or tiedowns can stop forward motion.",
    "source": "49 CFR §393.120(b)(1)"
   },
@@ -680,12 +680,12 @@
    "id": "cg-222",
    "q": "What must keep a coil with its eye crosswise from rolling?",
    "choices": [
-    "Only a tarp",
     "A single loose strap",
     "Timbers, chocks, wedges or a cradle that support it off the deck",
-    "Its own weight"
+    "Its own weight",
+    "Only a tarp"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The means used must not be able to come loose in transit.",
    "source": "49 CFR §393.120(c)(1)(i)"
   },
@@ -693,12 +693,12 @@
    "id": "cg-223",
    "q": "The paper roll securement rules apply to shipments weighing at least how much?",
    "choices": [
-    "100 pounds",
-    "1,000 pounds",
     "50,000 pounds",
-    "2,268 kg (5,000 pounds)"
+    "100 pounds",
+    "2,268 kg (5,000 pounds)",
+    "1,000 pounds"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Rolls unitized on a pallet may follow the general rules.",
    "source": "49 CFR §393.122(a)"
   },
@@ -706,12 +706,12 @@
    "id": "cg-224",
    "q": "Paper rolls with eyes vertical in a sided vehicle must be placed how?",
    "choices": [
-    "Tightly against the walls, other rolls or other cargo",
-    "With gaps of one diameter",
     "Standing loose in the center",
-    "Stacked on their sides at random"
+    "Stacked on their sides at random",
+    "With gaps of one diameter",
+    "Tightly against the walls, other rolls or other cargo"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Voids must be filled, blocked, braced or tied.",
    "source": "49 CFR §393.122(b)(1)"
   },
@@ -719,12 +719,12 @@
    "id": "cg-225",
    "q": "Concrete pipe on a flatbed must have tiedowns with a total working load limit of at least what?",
    "choices": [
-    "The weight of one pipe",
     "Half the weight of the pipes in the group",
     "One-tenth the total weight",
-    "Twice the total weight"
+    "Twice the total weight",
+    "The weight of one pipe"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "This applies to each group of pipes.",
    "source": "49 CFR §393.124(b)(1)"
   },
@@ -732,12 +732,12 @@
    "id": "cg-226",
    "q": "What are the minimum dimensions of timber blocking for concrete pipe?",
    "choices": [
-    "2 x 2 inches",
     "1 x 3 inches",
     "At least 10 x 15 cm (4 x 6 inches)",
-    "12 x 12 inches"
+    "12 x 12 inches",
+    "2 x 2 inches"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Blocking must be firmly against the pipe and secured so it cannot move.",
    "source": "49 CFR §393.124(c)(4)"
   },
@@ -758,12 +758,12 @@
    "id": "cg-228",
    "q": "Large boulder rules apply to natural rock above what weight, on an open vehicle?",
    "choices": [
-    "5,000 kg (11,000 pounds), or more than 2 cubic meters",
+    "100 kg only",
     "50 kg (110 pounds)",
-    "500 kg (1,100 pounds)",
-    "100 kg only"
+    "5,000 kg (11,000 pounds), or more than 2 cubic meters",
+    "500 kg (1,100 pounds)"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Pieces from 100 kg to 5,000 kg follow this section or the general rules.",
    "source": "49 CFR §393.136(a)(1)"
   },
@@ -771,12 +771,12 @@
    "id": "cg-229",
    "q": "How must a boulder be placed on the vehicle?",
    "choices": [
-    "On its narrowest point",
     "With its flattest or largest side down",
+    "On its narrowest point",
     "Rolled loose on the deck",
     "On its roundest side"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "It must be supported on at least two pieces of hardwood blocking.",
    "source": "49 CFR §393.136(b)(1)"
   },
@@ -784,12 +784,12 @@
    "id": "cg-230",
    "q": "What size is the minimum hardwood blocking under a boulder?",
    "choices": [
-    "1 x 1 inch",
-    "2 x 4 inches, half width",
+    "Any size",
     "At least 10 x 10 cm (4 x 4 inches), full width of the boulder",
-    "Any size"
+    "1 x 1 inch",
+    "2 x 4 inches, half width"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Blocking should support at least three-fourths of the boulder's length.",
    "source": "49 CFR §393.136(b)(2)"
   },
@@ -797,12 +797,12 @@
    "id": "cg-231",
    "q": "If a boulder is tapered, which end must point forward?",
    "choices": [
-    "The widest end",
     "Either end",
     "The roundest end",
-    "The narrowest end"
+    "The narrowest end",
+    "The widest end"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "A boulder with a rounded flat side needs a hardwood crib.",
    "source": "49 CFR §393.136(b)(5)"
   },
@@ -810,12 +810,12 @@
    "id": "cg-232",
    "q": "How near the rear of a roll-on/roll-off container must its rear securement be installed?",
    "choices": [
-    "No more than 2 meters (6 ft 7 in) from the rear",
-    "At least 10 meters",
     "Anywhere on the chassis",
-    "At the front only"
+    "At the front only",
+    "At least 10 meters",
+    "No more than 2 meters (6 ft 7 in) from the rear"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "The container must also be blocked against forward movement.",
    "source": "49 CFR §393.134(b)(4)"
   },
@@ -823,12 +823,12 @@
    "id": "cg-233",
    "q": "Intermodal container corners on a container chassis may move no more than how far forward or aft?",
    "choices": [
-    "10 cm (4 inches)",
     "1.27 cm (1/2 inch)",
     "30 cm (12 inches)",
-    "2.54 cm (1 inch) vertically only"
+    "2.54 cm (1 inch) vertically only",
+    "10 cm (4 inches)"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Vertical movement may not exceed 2.54 cm (1 inch).",
    "source": "49 CFR §393.126(b)(2)"
   },
@@ -836,12 +836,12 @@
    "id": "cg-234",
    "q": "The cargo securement rules apply to which vehicles?",
    "choices": [
-    "Trucks, truck tractors, semitrailers, full trailers and pole trailers",
     "Only buses",
     "Only cars",
+    "Trucks, truck tractors, semitrailers, full trailers and pole trailers",
     "Only motorcycles"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "They apply when carrying cargo on public roads.",
    "source": "49 CFR §393.100(a)"
   },
@@ -849,10 +849,10 @@
    "id": "cg-235",
    "q": "Cargo must be secured to prevent which events?",
    "choices": [
-    "Only leaking",
-    "Leaking, spilling, blowing or falling off",
     "Only noise",
-    "Only theft"
+    "Leaking, spilling, blowing or falling off",
+    "Only theft",
+    "Only leaking"
    ],
    "answer": 1,
    "explanation": "Cargo must also be kept from shifting enough to affect stability.",
@@ -864,10 +864,10 @@
    "choices": [
     "0.2 g",
     "0.5 g",
-    "0.8 g",
-    "1.5 g"
+    "1.5 g",
+    "0.8 g"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Rearward and lateral are 0.5 g each.",
    "source": "49 CFR §393.102(a)(1)(i)"
   },
@@ -875,12 +875,12 @@
    "id": "cg-237",
    "q": "What rearward acceleration must securement devices withstand for breaking strength?",
    "choices": [
-    "0.8 g",
+    "0.5 g",
     "0.25 g",
     "0.1 g",
-    "0.5 g"
+    "0.8 g"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Lateral acceleration is also 0.5 g.",
    "source": "49 CFR §393.102(a)(1)(ii)"
   },
@@ -888,12 +888,12 @@
    "id": "cg-238",
    "q": "What forward deceleration is used for working load limit criteria?",
    "choices": [
-    "0.435 g",
     "0.8 g",
     "0.5 g",
+    "0.435 g",
     "1.0 g"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Lateral working load limit uses 0.25 g.",
    "source": "49 CFR §393.102(a)(2)(i)"
   },
@@ -902,11 +902,11 @@
    "q": "What lateral acceleration is used for working load limit criteria?",
    "choices": [
     "0.5 g",
-    "0.25 g",
     "0.8 g",
-    "1.0 g"
+    "1.0 g",
+    "0.25 g"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Rearward working load criterion is 0.5 g.",
    "source": "49 CFR §393.102(a)(2)(iii)"
   },
@@ -915,11 +915,11 @@
    "q": "For cargo not fully contained, how much downward force must vertical securement provide?",
    "choices": [
     "5 percent",
-    "50 percent",
     "At least 20 percent of the cargo's weight",
+    "50 percent",
     "100 percent"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "This prevents vertical movement of loads not contained by the vehicle structure.",
    "source": "49 CFR §393.102(b)"
   },
@@ -927,12 +927,12 @@
    "id": "cg-241",
    "q": "Which is an acceptable equivalent means of securing cargo?",
    "choices": [
-    "Leaving it loose",
-    "Covering it with paper",
+    "Immobilizing it so it cannot shift or tip enough to affect stability",
     "Painting it",
-    "Immobilizing it so it cannot shift or tip enough to affect stability"
+    "Leaving it loose",
+    "Covering it with paper"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "A sided vehicle with strong walls may also contain the cargo.",
    "source": "49 CFR §393.102(c)(1)"
   },
@@ -940,12 +940,12 @@
    "id": "cg-242",
    "q": "May damaged tiedowns be used to secure cargo?",
    "choices": [
+    "Yes, if cleaned",
     "No, they must have no damaged or weakened components",
     "Yes, if the damage is small",
-    "Yes, if doubled",
-    "Yes, if cleaned"
+    "Yes, if doubled"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Cracks, cuts and similar damage make them unsafe.",
    "source": "49 CFR §393.104(b)"
   },
@@ -953,12 +953,12 @@
    "id": "cg-243",
    "q": "What must vehicle structures and anchor points used to secure cargo be?",
    "choices": [
-    "Painted",
-    "Strong enough to meet the performance criteria",
     "New",
-    "Light"
+    "Light",
+    "Painted",
+    "Strong enough to meet the performance criteria"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "This includes floors, walls, headerboards and bulkheads.",
    "source": "49 CFR §393.104(c)"
   },
@@ -966,10 +966,10 @@
    "id": "cg-244",
    "q": "What working load limit applies to steel strapping not marked by the maker?",
    "choices": [
+    "Three-fourths",
     "Equal to breaking strength",
-    "Half the strength",
     "One-fourth of the listed breaking strength",
-    "Three-fourths"
+    "Half the strength"
    ],
    "answer": 2,
    "explanation": "It is based on ASTM D3953-97 values.",
@@ -979,12 +979,12 @@
    "id": "cg-245",
    "q": "How many pairs of crimps are needed in each seal of steel strapping 1 inch or wider?",
    "choices": [
-    "One",
-    "Three",
+    "At least two pairs",
     "None",
-    "At least two pairs"
+    "One",
+    "Three"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "An end-over-end lap joint needs at least two seals.",
    "source": "49 CFR §393.104(e), note 2"
   },
@@ -992,12 +992,12 @@
    "id": "cg-246",
    "q": "What working load limit applies to wire rope not marked by the maker?",
    "choices": [
-    "One-fourth of the nominal strength in the manual",
-    "Equal to nominal strength",
     "Half of it",
-    "Twice it"
+    "One-fourth of the nominal strength in the manual",
+    "Twice it",
+    "Equal to nominal strength"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Unmarked wire is treated as 6 x 37 fiber core rope.",
    "source": "49 CFR §393.108(e)(1)"
   },
@@ -1005,12 +1005,12 @@
    "id": "cg-247",
    "q": "What WLL applies to unmarked welded steel chain?",
    "choices": [
+    "That of grade 43",
     "That of grade 100 alloy",
     "That of grade 30 proof coil chain",
-    "That of grade 70",
-    "That of grade 43"
+    "That of grade 70"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The lowest grade applies when it is unidentified.",
    "source": "49 CFR §393.108(d)"
   },
@@ -1020,10 +1020,10 @@
    "choices": [
     "That of nylon",
     "That of polyester",
-    "That of polypropylene fiber rope",
-    "That of steel"
+    "That of steel",
+    "That of polypropylene fiber rope"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "The lowest rating is assumed when composition cannot be identified.",
    "source": "49 CFR §393.108(c)"
   },
@@ -1031,12 +1031,12 @@
    "id": "cg-249",
    "q": "What resistance to horizontal movement does an unrated friction mat provide?",
    "choices": [
-    "10 percent",
+    "50 percent of the weight on the mat",
     "100 percent",
     "25 percent",
-    "50 percent of the weight on the mat"
+    "10 percent"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Rated friction mats use the manufacturer's value.",
    "source": "49 CFR §393.108(g)"
   },
@@ -1044,12 +1044,12 @@
    "id": "cg-250",
    "q": "What is the WLL of a tiedown made of several components?",
    "choices": [
-    "The lowest WLL of any component or anchor point",
-    "The highest component",
     "The average",
-    "The sum"
+    "The lowest WLL of any component or anchor point",
+    "The sum",
+    "The highest component"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "The weakest part limits the whole assembly.",
    "source": "49 CFR §393.108(a)"
   },
@@ -1057,12 +1057,12 @@
    "id": "cg-251",
    "q": "What is the WLL of 3/8-inch grade 70 transport chain?",
    "choices": [
+    "8,800 pounds",
     "2,650 pounds",
-    "6,600 pounds",
     "7,100 pounds",
-    "8,800 pounds"
+    "6,600 pounds"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Grade 30 of the same size is 2,650 pounds.",
    "source": "49 CFR §393.108 table"
   },
@@ -1083,12 +1083,12 @@
    "id": "cg-253",
    "q": "What is the WLL of 1/2-inch grade 80 alloy chain?",
    "choices": [
+    "12,000 pounds",
     "4,500 pounds",
     "15,000 pounds",
-    "9,200 pounds",
-    "12,000 pounds"
+    "9,200 pounds"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Grade 100 of the same size is 15,000 pounds.",
    "source": "49 CFR §393.108 table"
   },
@@ -1096,12 +1096,12 @@
    "id": "cg-254",
    "q": "How many tiedowns are needed for an unblocked article 5 feet or shorter and 1,100 pounds or less?",
    "choices": [
-    "One",
     "Two",
+    "One",
     "Three",
     "None"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Heavier ones of the same length need two.",
    "source": "49 CFR §393.110(b)(1)"
   },
@@ -1109,12 +1109,12 @@
    "id": "cg-255",
    "q": "How many tiedowns for an unblocked article 5 feet or shorter weighing over 1,100 pounds?",
    "choices": [
-    "One",
-    "Two",
     "Three",
-    "Four"
+    "Four",
+    "Two",
+    "One"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Weight over 1,100 pounds raises the minimum to two.",
    "source": "49 CFR §393.110(b)(2)(i)"
   },
@@ -1122,12 +1122,12 @@
    "id": "cg-256",
    "q": "How many tiedowns for an unblocked article between 5 and 10 feet long, any weight?",
    "choices": [
+    "Four",
     "One",
     "Three",
-    "Two",
-    "Four"
+    "Two"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Length determines the minimum for longer articles.",
    "source": "49 CFR §393.110(b)(2)(ii)"
   },
@@ -1135,12 +1135,12 @@
    "id": "cg-257",
    "q": "How many tiedowns for an unblocked 12-foot article?",
    "choices": [
-    "Two",
-    "Four",
+    "Three",
     "One",
-    "Three"
+    "Two",
+    "Four"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Two for the first 10 feet, plus one for each additional 10 feet or fraction.",
    "source": "49 CFR §393.110(b)(3)"
   },
@@ -1148,12 +1148,12 @@
    "id": "cg-258",
    "q": "How many tiedowns for an unblocked 25-foot article?",
    "choices": [
-    "Four",
+    "Five",
     "Two",
     "Three",
-    "Five"
+    "Four"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Two for the first 10 feet, then one per extra 10 feet or fraction.",
    "source": "49 CFR §393.110(b)(3)"
   },
@@ -1161,12 +1161,12 @@
    "id": "cg-259",
    "q": "If an article is blocked against forward movement, what is the minimum tiedown rule?",
    "choices": [
-    "None",
-    "At least one tiedown for each 10 feet or fraction",
     "Two at any length",
-    "Five at any length"
+    "Five at any length",
+    "At least one tiedown for each 10 feet or fraction",
+    "None"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The article must be blocked by a headerboard, bulkhead or similar.",
    "source": "49 CFR §393.110(c)"
   },
@@ -1175,11 +1175,11 @@
    "q": "What is the minimum aggregate WLL of tiedowns for a stack of logs on a bunk or stake vehicle?",
    "choices": [
     "One-half the weight",
-    "Equal to the weight",
     "At least one-sixth the weight of the stack",
+    "Equal to the weight",
     "One-twentieth the weight"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Logs must also be solidly packed against the bunks or stakes.",
    "source": "49 CFR §393.116(b)(4)"
   },
@@ -1187,12 +1187,12 @@
    "id": "cg-261",
    "q": "How many stakes must each outside log on the side of a log stack touch?",
    "choices": [
+    "At least two",
     "One",
     "Three",
-    "None",
-    "At least two"
+    "None"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Otherwise it must rest stably on other logs and extend beyond the stake.",
    "source": "49 CFR §393.116(c)(2)"
   },
@@ -1200,12 +1200,12 @@
    "id": "cg-262",
    "q": "In a shortwood stack loaded crosswise, how far may the end of a lower-tier log extend past the nearest support?",
    "choices": [
+    "Two-thirds",
     "No more than one-third of the log's length",
     "One-half",
-    "The whole length",
-    "Two-thirds"
+    "The whole length"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Stacks need tiedowns as the rule describes.",
    "source": "49 CFR §393.116(d)(1)"
   },
@@ -1214,11 +1214,11 @@
    "q": "How many tiedowns must a single stack of crosswise shortwood have, at minimum?",
    "choices": [
     "One",
-    "Two",
     "Three",
-    "Five"
+    "Five",
+    "Two"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "They attach to the frame at the front and rear of the load.",
    "source": "49 CFR §393.116(d)(2)"
   },
@@ -1239,12 +1239,12 @@
    "id": "cg-265",
    "q": "How long must a vehicle be to require center stakes for crosswise shortwood?",
    "choices": [
+    "More than 33 feet (10 meters)",
     "More than 10 feet",
     "More than 20 feet",
-    "More than 50 feet",
-    "More than 33 feet (10 meters)"
+    "More than 50 feet"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "The stakes divide the vehicle into roughly equal sections.",
    "source": "49 CFR §393.116(d)(4)"
   },
@@ -1265,12 +1265,12 @@
    "id": "cg-267",
    "q": "How must bundles of dressed lumber be positioned?",
    "choices": [
-    "Far apart",
-    "Side by side in contact, or prevented from shifting toward each other",
     "Loosely",
-    "Randomly"
+    "Randomly",
+    "Side by side in contact, or prevented from shifting toward each other",
+    "Far apart"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "Single-tier bundles follow the general securement rules.",
    "source": "49 CFR §393.118(b)"
   },
@@ -1278,12 +1278,12 @@
    "id": "cg-268",
    "q": "How many tiedowns are needed over the top tier for bundles longer than 5 feet in multiple tiers on spacers?",
    "choices": [
-    "One",
-    "Three",
+    "None",
     "At least two",
-    "None"
+    "One",
+    "Three"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Spacers must support all pieces in the bottom row.",
    "source": "49 CFR §393.118(d)(3)(iv)(A)"
   },
@@ -1304,12 +1304,12 @@
    "id": "cg-270",
    "q": "What is the minimum weight of metal coils for the special metal coil rules to apply?",
    "choices": [
-    "5,000 pounds individually or grouped",
     "500 pounds",
     "1,000 pounds",
-    "10,000 pounds"
+    "10,000 pounds",
+    "5,000 pounds individually or grouped"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Lighter shipments follow the general rules.",
    "source": "49 CFR §393.120(a)"
   },
@@ -1317,10 +1317,10 @@
    "id": "cg-271",
    "q": "With coil eyes vertical, how must each individual coil be secured against tipping?",
    "choices": [
-    "One strap at the rim",
+    "A chain on the floor",
     "Diagonal tiedowns across the eye plus a transverse tiedown",
-    "No tiedown",
-    "A chain on the floor"
+    "One strap at the rim",
+    "No tiedown"
    ],
    "answer": 1,
    "explanation": "It also needs blocking, friction mats or tiedowns against forward movement.",
@@ -1343,12 +1343,12 @@
    "id": "cg-273",
    "q": "What angle should the front and rear tiedowns on coil rows make with the floor whenever practicable?",
    "choices": [
-    "At least 80 degrees",
+    "No more than 45 degrees",
     "Exactly 90 degrees",
     "At least 60 degrees",
-    "No more than 45 degrees"
+    "At least 80 degrees"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "This is viewed from the side of the vehicle.",
    "source": "49 CFR §393.120(b)(2)(i)"
   },
@@ -1356,12 +1356,12 @@
    "id": "cg-274",
    "q": "What must prevent a coil with its eye crosswise from rolling?",
    "choices": [
-    "Timbers, chocks, wedges or a cradle supporting it off the deck",
-    "Nothing",
     "A single rope",
-    "Its own weight"
+    "Timbers, chocks, wedges or a cradle supporting it off the deck",
+    "Its own weight",
+    "Nothing"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "It also needs forward and rearward tiedowns through the eye.",
    "source": "49 CFR §393.120(c)(1)(i)"
   },
@@ -1369,12 +1369,12 @@
    "id": "cg-275",
    "q": "Which tiedown pattern is prohibited for coils with eyes crosswise?",
    "choices": [
+    "A rearward tiedown",
     "A straight tiedown through the eye",
     "An X-pattern diagonally through the eye",
-    "A forward tiedown",
-    "A rearward tiedown"
+    "A forward tiedown"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "X patterns when viewed from above are prohibited.",
    "source": "49 CFR §393.120(c)(2)"
   },
@@ -1382,12 +1382,12 @@
    "id": "cg-276",
    "q": "Cargo securement tiedowns must withstand what forward deceleration, under the breaking-strength criteria?",
    "choices": [
-    "0.8 g",
+    "2.0 g",
     "0.2 g",
     "1.5 g",
-    "2.0 g"
+    "0.8 g"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Rearward and lateral criteria are 0.5 g.",
    "source": "49 CFR §393.102(a)(1)"
   },
@@ -1395,12 +1395,12 @@
    "id": "cg-277",
    "q": "What lateral acceleration must securement withstand under the breaking-strength criteria?",
    "choices": [
-    "0.1 g",
     "0.5 g",
-    "1.0 g",
-    "2.0 g"
+    "2.0 g",
+    "0.1 g",
+    "1.0 g"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "It also covers 0.5 g rearward.",
    "source": "49 CFR §393.102(a)(1)"
   },
@@ -1408,12 +1408,12 @@
    "id": "cg-278",
    "q": "What forward deceleration applies to the working load limit criteria?",
    "choices": [
-    "0.8 g",
     "1.0 g",
-    "0.435 g",
-    "0.1 g"
+    "0.1 g",
+    "0.8 g",
+    "0.435 g"
    ],
-   "answer": 2,
+   "answer": 3,
    "explanation": "Lateral is 0.25 g and rearward 0.5 g.",
    "source": "49 CFR §393.102(a)(2)"
   },
@@ -1421,12 +1421,12 @@
    "id": "cg-279",
    "q": "What downward force must securement give for cargo not fully contained by the vehicle structure?",
    "choices": [
-    "2 percent",
-    "50 percent",
     "200 percent",
-    "At least 20 percent of the cargo weight"
+    "2 percent",
+    "At least 20 percent of the cargo weight",
+    "50 percent"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "This prevents vertical movement of the load.",
    "source": "49 CFR §393.102(b)"
   },
@@ -1434,12 +1434,12 @@
    "id": "cg-280",
    "q": "May damaged or weakened tiedowns be used to secure cargo?",
    "choices": [
-    "No",
     "Yes",
+    "No",
     "Only for light loads",
     "Only at low speed"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Cracks and cuts are examples of damage.",
    "source": "49 CFR §393.104(b)"
   },
@@ -1447,12 +1447,12 @@
    "id": "cg-281",
    "q": "The working load limit of a tiedown is the working load limit of what?",
    "choices": [
-    "Its strongest component",
     "Its weakest component or anchor point",
     "Its average part",
-    "Its color"
+    "Its color",
+    "Its strongest component"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "The lowest value controls.",
    "source": "49 CFR §393.108(a)"
   },
@@ -1460,10 +1460,10 @@
    "id": "cg-282",
    "q": "Unmarked welded steel chain is treated as having the working load limit of what?",
    "choices": [
-    "Grade 100 chain",
     "Grade 70 chain",
+    "Grade 120 chain",
     "Grade 30 proof coil chain",
-    "Grade 120 chain"
+    "Grade 100 chain"
    ],
    "answer": 2,
    "explanation": "It applies when grade is not marked.",
@@ -1473,9 +1473,9 @@
    "id": "cg-283",
    "q": "Unmarked synthetic cordage is treated as having the working load limit of what?",
    "choices": [
+    "Chain",
     "Steel cable",
     "Nylon webbing",
-    "Chain",
     "Polypropylene fiber rope"
    ],
    "answer": 3,
@@ -1486,12 +1486,12 @@
    "id": "cg-284",
    "q": "Unmarked wire rope is treated as having a working load limit of what share of nominal strength?",
    "choices": [
-    "One-fourth",
     "One-half",
+    "One-fourth",
     "Equal",
     "Double"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "Use the Wire Rope Users Manual value.",
    "source": "49 CFR §393.108(e)(1)"
   },
@@ -1499,12 +1499,12 @@
    "id": "cg-285",
    "q": "Unrated friction mats are considered to resist horizontal movement equal to what?",
    "choices": [
-    "10 percent",
     "50 percent of the weight on the mat",
+    "10 percent",
     "100 percent",
     "200 percent"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Rated mats use the maker's value.",
    "source": "49 CFR §393.108(g)"
   },
@@ -1513,11 +1513,11 @@
    "q": "How many tiedowns for an unblocked article 5 feet or less long and 1,100 pounds or less?",
    "choices": [
     "Two",
-    "Three",
     "One",
+    "Three",
     "None"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Heavier short articles need two.",
    "source": "49 CFR §393.110(b)(1)"
   },
@@ -1525,12 +1525,12 @@
    "id": "cg-287",
    "q": "How many tiedowns for an unblocked article 5 feet or less long but over 1,100 pounds?",
    "choices": [
-    "One",
     "Three",
     "Four",
-    "Two"
+    "Two",
+    "One"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Weight over 1,100 pounds raises the count.",
    "source": "49 CFR §393.110(b)(2)(i)"
   },
@@ -1538,12 +1538,12 @@
    "id": "cg-288",
    "q": "How many tiedowns for an unblocked article longer than 5 but not over 10 feet?",
    "choices": [
-    "Two",
     "One",
     "Three",
-    "Four"
+    "Four",
+    "Two"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "This applies regardless of weight.",
    "source": "49 CFR §393.110(b)(2)(ii)"
   },
@@ -1551,12 +1551,12 @@
    "id": "cg-289",
    "q": "For an unblocked article over 10 feet, how many tiedowns are required?",
    "choices": [
-    "One",
     "Two, plus one for each additional 10 feet or fraction",
     "Two total",
-    "One per 20 feet"
+    "One per 20 feet",
+    "One"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Count extra feet beyond the first 10.",
    "source": "49 CFR §393.110(b)(3)"
   },
@@ -1564,12 +1564,12 @@
    "id": "cg-290",
    "q": "Bundles of dressed lumber must be placed how?",
    "choices": [
-    "Spaced widely",
-    "Loose",
+    "Any way",
     "Side by side in contact, or prevented from shifting toward each other",
-    "Any way"
+    "Spaced widely",
+    "Loose"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "This stops sliding together.",
    "source": "49 CFR §393.118(b)"
   },
@@ -1577,9 +1577,9 @@
    "id": "cg-291",
    "q": "Spacers between lumber bundles must be how wide compared to their height?",
    "choices": [
-    "Half the height",
     "Any width",
     "Narrower",
+    "Half the height",
     "Equal to or greater than the height"
    ],
    "answer": 3,
@@ -1590,12 +1590,12 @@
    "id": "cg-292",
    "q": "Metal coil rules apply when coils weigh at least how much?",
    "choices": [
-    "5,000 pounds",
+    "50,000 pounds",
     "500 pounds",
-    "50 pounds",
-    "50,000 pounds"
+    "5,000 pounds",
+    "50 pounds"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "Lighter coils follow the general rules.",
    "source": "49 CFR §393.120(a)"
   },
@@ -1603,12 +1603,12 @@
    "id": "cg-293",
    "q": "Paper roll specific rules apply to shipments weighing at least how much?",
    "choices": [
-    "100 pounds",
     "5,000 pounds",
+    "100 pounds",
     "500 pounds",
     "50,000 pounds"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Under that, general rules may apply.",
    "source": "49 CFR §393.122(a)"
   },
@@ -1616,12 +1616,12 @@
    "id": "cg-294",
    "q": "How should logs be transported?",
    "choices": [
-    "On any flatbed with no stakes",
-    "Loose in a box van",
+    "Stacked unsecured",
     "On a vehicle built or adapted for logs, with bunks, stakes or equivalent",
-    "Stacked unsecured"
+    "On any flatbed with no stakes",
+    "Loose in a box van"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "The means must cradle logs and prevent rolling.",
    "source": "49 CFR §393.116(b)(1)"
   },
@@ -1642,12 +1642,12 @@
    "id": "cg-296",
    "q": "The aggregate working load limit of tiedowns on a group of concrete pipes must be at least what?",
    "choices": [
-    "Half the total weight of the pipes",
+    "Twice the weight",
     "The weight of one pipe",
-    "One-tenth of the weight",
-    "Twice the weight"
+    "Half the total weight of the pipes",
+    "One-tenth of the weight"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "This applies on flatbeds and lowboys.",
    "source": "49 CFR §393.124(b)(1)"
   },
@@ -1655,12 +1655,12 @@
    "id": "cg-297",
    "q": "How far may an intermodal container move forward, aft or sideways when secured on a chassis?",
    "choices": [
-    "No more than 6 inches",
     "No more than 1/2 inch",
-    "No more than 2 feet",
-    "Any distance"
+    "Any distance",
+    "No more than 6 inches",
+    "No more than 2 feet"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Vertical movement is limited to 1 inch.",
    "source": "49 CFR §393.126(b)(2)"
   },
@@ -1694,12 +1694,12 @@
    "id": "cg-300",
    "q": "Must the front and rear of an intermodal container be secured independently?",
    "choices": [
-    "Yes",
-    "No",
     "Only when loaded",
-    "Only at night"
+    "Yes",
+    "Only at night",
+    "No"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "This applies on container chassis.",
    "source": "49 CFR §393.126(b)(3)"
   },
@@ -1707,12 +1707,12 @@
    "id": "cg-301",
    "q": "Minimum tiedowns for tracked or wheeled heavy equipment of 10,000 pounds or more?",
    "choices": [
-    "One",
     "Four",
     "Two",
-    "Six"
+    "Six",
+    "One"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "They restrain lateral, forward, rearward and vertical movement.",
    "source": "49 CFR §393.130(c)(1)"
   },
@@ -1721,11 +1721,11 @@
    "q": "How should accessory equipment such as a hydraulic shovel be carried?",
    "choices": [
     "Raised",
-    "Loose",
     "Completely lowered and secured",
+    "Loose",
     "Hanging free"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "This is part of preparing heavy equipment.",
    "source": "49 CFR §393.130(b)(1)"
   },
@@ -1733,12 +1733,12 @@
    "id": "cg-303",
    "q": "What must be done about articulated equipment in transit?",
    "choices": [
-    "Left free to swing",
     "Locked open only",
     "Ignored",
-    "Restrained to prevent articulation"
+    "Restrained to prevent articulation",
+    "Left free to swing"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Articulation can shift the load.",
    "source": "49 CFR §393.130(b)(2)"
   },
@@ -1746,12 +1746,12 @@
    "id": "cg-304",
    "q": "Boulder rules apply to rock weighing more than what?",
    "choices": [
-    "5,000 kg (11,000 lb) or over 2 cubic meters",
     "50 kg",
     "100 lb",
-    "1,000 lb"
+    "1,000 lb",
+    "5,000 kg (11,000 lb) or over 2 cubic meters"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "This is for open vehicles or ones not designed for the rock.",
    "source": "49 CFR §393.136(a)(1)"
   },
@@ -1759,12 +1759,12 @@
    "id": "cg-305",
    "q": "Cargo must be secured to prevent what according to the general rule?",
    "choices": [
-    "Only theft",
     "Leaking, spilling, blowing or falling off",
     "Only noise",
-    "Only fuel use"
+    "Only fuel use",
+    "Only theft"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "Cargo must also not shift to affect stability.",
    "source": "49 CFR §393.100(b)"
   },
@@ -1772,12 +1772,12 @@
    "id": "cg-306",
    "q": "Cargo rules apply to which vehicles?",
    "choices": [
-    "Only buses",
-    "Only tankers",
+    "Only pickups",
     "Trucks, tractors, semitrailers, full trailers and pole trailers",
-    "Only pickups"
+    "Only buses",
+    "Only tankers"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "This is the subpart applicability.",
    "source": "49 CFR §393.100(a)"
   },
@@ -1787,10 +1787,10 @@
    "choices": [
     "Paint color",
     "Radio signal",
-    "Tire brand",
-    "Vehicle stability or maneuverability"
+    "Vehicle stability or maneuverability",
+    "Tire brand"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Cargo must be immobilized or secured.",
    "source": "49 CFR §393.100(c)"
   },
@@ -1798,12 +1798,12 @@
    "id": "cg-308",
    "q": "A roll-on/roll-off container must be blocked against which movement by stops or the lifting device?",
    "choices": [
-    "Forward",
     "Upward only",
     "Downward only",
-    "None"
+    "None",
+    "Forward"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "It must be secured at the front against lateral and vertical movement.",
    "source": "49 CFR §393.134(b)(1)"
   },
@@ -1811,12 +1811,12 @@
    "id": "cg-309",
    "q": "Concrete pipe bundled tightly into one rigid article follows which rules?",
    "choices": [
-    "Boulder rules",
     "The general cargo securement rules",
     "Log rules",
-    "No rules"
+    "No rules",
+    "Boulder rules"
    ],
-   "answer": 1,
+   "answer": 0,
    "explanation": "So does pipe in a sided vehicle.",
    "source": "49 CFR §393.124(a)(2)"
   },
@@ -1824,12 +1824,12 @@
    "id": "cg-310",
    "q": "Metal coils with eyes vertical on a flatbed need a tiedown over the eye in which direction?",
    "choices": [
-    "Only lengthwise",
-    "None",
+    "Only on the rear",
     "Transversely",
-    "Only on the rear"
+    "Only lengthwise",
+    "None"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "Diagonal tiedowns are also required.",
    "source": "49 CFR §393.120(b)(1)(iii)"
   }
