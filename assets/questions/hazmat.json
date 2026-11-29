@@ -3263,6 +3263,162 @@
    "answer": 3,
    "explanation": "The bailee must be informed and instructed.",
    "source": "49 CFR §397.5(b)(2)"
+  },
+  {
+   "id": "hz-432",
+   "q": "How close to an open fire may a vehicle carrying hazardous materials be parked?",
+   "choices": [
+    "It must not be parked within 300 feet of an open fire",
+    "It may park 100 feet away if the driver stays aboard",
+    "It may park next to the fire if the engine is off",
+    "It may park 50 feet away if the wind blows away from it"
+   ],
+   "answer": 0,
+   "explanation": "Keep hazmat vehicles at least 300 feet from open fires.",
+   "source": "49 CFR §397.11(b)"
+  },
+  {
+   "id": "hz-433",
+   "q": "What must a hazmat driver do before operating near an open fire?",
+   "choices": [
+    "Ask the fire crew to move the vehicle past the fire",
+    "Take precautions to ascertain the vehicle can safely pass the fire without stopping",
+    "Slow to a crawl and stop beside the fire to watch it burn",
+    "Turn off the engine and coast past the fire at low speed"
+   ],
+   "answer": 1,
+   "explanation": "Check that you can pass without stopping.",
+   "source": "49 CFR §397.11(a)"
+  },
+  {
+   "id": "hz-434",
+   "q": "Within what distance of a vehicle carrying flammable liquids may no one smoke?",
+   "choices": [
+    "300 feet, which is about the length of a football field",
+    "5 feet, which is about the length of the cab door",
+    "25 feet",
+    "100 feet, which is about the length of a tractor-trailer"
+   ],
+   "answer": 2,
+   "explanation": "No smoking within 25 feet.",
+   "source": "49 CFR §397.13"
+  },
+  {
+   "id": "hz-435",
+   "q": "Which loads does the smoking ban in §397.13 cover?",
+   "choices": [
+    "Only loads that are carried by a bus on a public road",
+    "Only poisons that are carried in drums on an open flatbed",
+    "Only explosives that are loaded on a vehicle in a yard",
+    "Class 1, Class 5, Class 3 flammable liquids and Divisions 2.1, 4.1 and 4.2 materials"
+   ],
+   "answer": 3,
+   "explanation": "The ban covers explosives, oxidizers and flammables.",
+   "source": "49 CFR §397.13(a)"
+  },
+  {
+   "id": "hz-436",
+   "q": "Does the smoking ban apply to an empty tank that carried placarded flammable liquid?",
+   "choices": [
+    "Yes, if it was required to be marked or placarded when it carried the flammable liquid",
+    "Only if the tank is parked at a terminal at night",
+    "Only if the tank still has its cargo hoses attached to it",
+    "No, since an empty tank has no flammable product in it"
+   ],
+   "answer": 0,
+   "explanation": "Vapors remain in an empty tank.",
+   "source": "49 CFR §397.13(b)"
+  },
+  {
+   "id": "hz-437",
+   "q": "May the engine run while a hazmat vehicle is being fueled?",
+   "choices": [
+    "Yes, if the nozzle is locked in place by its latch",
+    "No, the engine must not be operating",
+    "Yes, in cold weather, to keep the heater going for the driver",
+    "Yes, if the driver stays in the cab with the door shut"
+   ],
+   "answer": 1,
+   "explanation": "The engine must be off during fueling.",
+   "source": "49 CFR §397.15(a)"
+  },
+  {
+   "id": "hz-438",
+   "q": "Who must control fueling of a vehicle that contains hazardous materials?",
+   "choices": [
+    "Nobody, if the pump has an automatic shut-off valve",
+    "A dispatcher who watches the pump by phone from the office",
+    "A person at the point where the fuel tank is filled",
+    "The shipper, who must be present at the fuel island"
+   ],
+   "answer": 2,
+   "explanation": "Someone must be at the tank opening.",
+   "source": "49 CFR §397.15(b)"
+  },
+  {
+   "id": "hz-439",
+   "q": "Under which condition is a hazmat vehicle allowed to pass an open fire?",
+   "choices": [
+    "The driver has called the carrier to ask for permission",
+    "The driver has placed a flag at the front of the vehicle",
+    "The driver has turned on the hazard flashers on the vehicle",
+    "The driver has first ascertained that it can safely pass without stopping"
+   ],
+   "answer": 3,
+   "explanation": "Passing is allowed only if no stop is needed.",
+   "source": "49 CFR §397.11(a)"
+  },
+  {
+   "id": "hz-440",
+   "q": "What must not be done within 25 feet of a vehicle carrying Class 5 oxidizing materials?",
+   "choices": [
+    "Smoke or carry a lighted cigarette, cigar or pipe",
+    "Speak to the driver about the delivery route",
+    "Walk around the vehicle to inspect the tires and lights",
+    "Drive past the vehicle at a slow speed on the road"
+   ],
+   "answer": 0,
+   "explanation": "A lit smoking item must stay away.",
+   "source": "49 CFR §397.13(a)"
+  },
+  {
+   "id": "hz-441",
+   "q": "What is the rule when a hazmat vehicle is fueled and the driver steps away from the pump?",
+   "choices": [
+    "The driver may go inside to pay, if the engine is turned off",
+    "A person must still be in control of the fueling at the tank, so the driver may not leave it unattended",
+    "The nozzle may be locked and left alone, since fueling is automatic",
+    "The driver may leave if another vehicle is parked nearby"
+   ],
+   "answer": 1,
+   "explanation": "Fueling cannot be left unattended.",
+   "source": "49 CFR §397.15(b)"
+  },
+  {
+   "id": "hz-442",
+   "q": "Which rule keeps a hazmat vehicle from stopping next to a roadside brush fire?",
+   "choices": [
+    "It must not be driven faster than 55 mph near the fire",
+    "It must not be fueled for 24 hours after it passes",
+    "It must not be parked within 300 feet of an open fire",
+    "It must not use its flashers when it passes the fire"
+   ],
+   "answer": 2,
+   "explanation": "Do not park near a fire.",
+   "source": "49 CFR §397.11(b)"
+  },
+  {
+   "id": "hz-443",
+   "q": "The smoking rule covers a vehicle with which fire hazard class marked Division 4.2?",
+   "choices": [
+    "Radioactive material, where smoking is allowed in the yard",
+    "Flammable gas only, where smoking is allowed in the cab",
+    "Poison gas only, where smoking is allowed outdoors",
+    "Spontaneously combustible material, where no smoking is allowed within 25 feet"
+   ],
+   "answer": 3,
+   "explanation": "Divisions 4.1 and 4.2 are covered.",
+   "source": "49 CFR §397.13(a)"
   }
  ]
 }
