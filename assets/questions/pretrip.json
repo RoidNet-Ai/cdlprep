@@ -1209,6 +1209,149 @@
    "answer": 2,
    "explanation": "The system must direct fumes safely away.",
    "source": "49 CFR §393.83(a)"
+  },
+  {
+   "id": "pt-283",
+   "q": "How long must the carrier keep driver vehicle inspection reports and repair certifications?",
+   "choices": [
+    "Three months",
+    "One week",
+    "One year",
+    "Five years"
+   ],
+   "answer": 0,
+   "explanation": "Counted from the date the report was prepared.",
+   "source": "49 CFR §396.11(a)(4)"
+  },
+  {
+   "id": "pt-284",
+   "q": "What must the driver do before driving, regarding the last inspection report?",
+   "choices": [
+    "Ignore it",
+    "Review it and sign to acknowledge repairs were certified",
+    "Destroy it",
+    "Mail it"
+   ],
+   "answer": 1,
+   "explanation": "The driver must also be satisfied the vehicle is safe.",
+   "source": "49 CFR §396.13(b)-(c)"
+  },
+  {
+   "id": "pt-285",
+   "q": "Must a carrier repair defects on the inspection report that affect safety before permitting driving?",
+   "choices": [
+    "No",
+    "Only on weekends",
+    "Yes",
+    "Only for buses"
+   ],
+   "answer": 2,
+   "explanation": "It must also certify repair or that none is needed.",
+   "source": "49 CFR §396.11(a)(3)(i)"
+  },
+  {
+   "id": "pt-286",
+   "q": "Which is a listed item on the driver vehicle inspection report?",
+   "choices": [
+    "Seat color",
+    "Radio",
+    "Floor mats",
+    "Service brakes including trailer brake connections"
+   ],
+   "answer": 3,
+   "explanation": "Parking brake and steering are also listed.",
+   "source": "49 CFR §396.11(a)(1)"
+  },
+  {
+   "id": "pt-287",
+   "q": "Which is a listed item on the driver vehicle inspection report?",
+   "choices": [
+    "Horn",
+    "Cup holders",
+    "Air freshener",
+    "Dashboard clock"
+   ],
+   "answer": 0,
+   "explanation": "Wipers and mirrors are listed as well.",
+   "source": "49 CFR §396.11(a)(1)(vi)"
+  },
+  {
+   "id": "pt-288",
+   "q": "Which is a listed item on the driver vehicle inspection report?",
+   "choices": [
+    "Paint",
+    "Coupling devices",
+    "Antenna",
+    "Sun visor"
+   ],
+   "answer": 1,
+   "explanation": "Wheels, rims and emergency equipment are too.",
+   "source": "49 CFR §396.11(a)(1)(ix)"
+  },
+  {
+   "id": "pt-289",
+   "q": "On a two-driver operation, how many drivers must sign the inspection report?",
+   "choices": [
+    "Both always",
+    "None",
+    "Only one, if both agree on the defects",
+    "Three"
+   ],
+   "answer": 2,
+   "explanation": "They must agree on the defects found.",
+   "source": "49 CFR §396.11(a)(2)(ii)"
+  },
+  {
+   "id": "pt-290",
+   "q": "Who may remove an out-of-service sticker from a vehicle?",
+   "choices": [
+    "The driver",
+    "Any mechanic",
+    "Anyone at night",
+    "No one, until required repairs are completed"
+   ],
+   "answer": 3,
+   "explanation": "The sticker stays until repairs are done.",
+   "source": "49 CFR §396.9(c)(3)"
+  },
+  {
+   "id": "pt-291",
+   "q": "May a driver operate a vehicle declared out of service?",
+   "choices": [
+    "No, not until repairs are made",
+    "Yes",
+    "Yes, to the shop only if told",
+    "Yes, at night"
+   ],
+   "answer": 0,
+   "explanation": "The carrier cannot require or permit it either.",
+   "source": "49 CFR §396.9(c)(2)"
+  },
+  {
+   "id": "pt-292",
+   "q": "Within how many days must the carrier certify violations on a roadside inspection were corrected?",
+   "choices": [
+    "2 days",
+    "15 days",
+    "60 days",
+    "1 year"
+   ],
+   "answer": 1,
+   "explanation": "It signs the inspection form portion.",
+   "source": "49 CFR §396.9(d)(3)"
+  },
+  {
+   "id": "pt-294",
+   "q": "Before a driveaway-towaway combination trip, the carrier must check what about the tow-bar or saddle mount?",
+   "choices": [
+    "That it is painted",
+    "That it is new",
+    "That connections are secure and work without binding",
+    "That it is short"
+   ],
+   "answer": 2,
+   "explanation": "The towed vehicle must follow the path without whipping.",
+   "source": "49 CFR §396.15(b)"
   }
  ]
 }
