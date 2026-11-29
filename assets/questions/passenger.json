@@ -5,12 +5,12 @@
    "id": "ps-004",
    "q": "A bus transporting passengers must stop at railroad grade crossings:",
    "choices": [
-    "Only when a train can be seen",
-    "Only when the bus is full of passengers",
     "Yes, at every crossing unless a listed exception applies",
-    "No, a bus never needs to stop at a crossing"
+    "No, a bus never needs to stop at a crossing",
+    "Only when a train can be seen",
+    "Only when the bus is full of passengers"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Every bus transporting passengers must stop, look and listen before crossing, except where §392.10(b) lists an exception.",
    "source": "49 CFR §392.10(a)(1), (b)"
   },
@@ -18,12 +18,12 @@
    "id": "ps-007",
    "q": "Baggage and freight on a bus must be stowed so that:",
    "choices": [
-    "Low bags may be placed in the aisle",
-    "Bags may rest against an exit door if they are not heavy",
     "Light bags may be left loose on the floor",
-    "Every occupant has unobstructed access to all exits and the driver can operate freely"
+    "Low bags may be placed in the aisle",
+    "Every occupant has unobstructed access to all exits and the driver can operate freely",
+    "Bags may rest against an exit door if they are not heavy"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "Baggage must be secured to give the driver free movement, give occupants unobstructed access to exits, and protect against falling articles.",
    "source": "49 CFR §392.62(c)"
   },
@@ -31,12 +31,12 @@
    "id": "ps-008",
    "q": "The driver of a CMV that has a seat belt at the driver seat must:",
    "choices": [
+    "Wear it only with passengers",
     "Be properly restrained by it",
     "Wear it only on highways",
-    "Wear it only at night",
-    "Wear it only with passengers"
+    "Wear it only at night"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "No driver may operate a CMV with a driver seat belt installed unless properly restrained.",
    "source": "49 CFR §392.16(a)"
   },
@@ -45,11 +45,11 @@
    "q": "At a railroad crossing where a bus carrying passengers must stop, after stopping the driver must:",
    "choices": [
     "Keep going at once without stopping",
-    "Listen and look in each direction for a train",
     "Switch off the headlights and cross",
-    "Honk twice and then cross"
+    "Honk twice and then cross",
+    "Listen and look in each direction for a train"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The driver stops, listens and looks in each direction, and makes sure no train is approaching.",
    "source": "49 CFR §392.10(a)"
   },
@@ -57,12 +57,12 @@
    "id": "ps-012",
    "q": "When crossing railroad tracks in a vehicle that must stop first, the driver:",
    "choices": [
+    "Must not shift gears while crossing",
     "Should shift gears on the tracks",
     "Should stop on the tracks",
-    "Must not shift gears while crossing",
     "Should race across"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "The driver crosses in a gear that completes the crossing without a gear change and must not shift while crossing.",
    "source": "49 CFR §392.10(a)"
   },
@@ -70,12 +70,12 @@
    "id": "ps-101",
    "q": "Where must standees on a bus be?",
    "choices": [
-    "Forward of the driver's seat",
-    "On the entrance steps by the door",
     "Anywhere that has open floor space",
-    "Rearward of the standee line or other prescribed means"
+    "Forward of the driver's seat",
+    "Rearward of the standee line or other prescribed means",
+    "On the entrance steps by the door"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "A bus designed for standees must be marked with a contrasting line at least 2 inches wide or other means to show the area where standing is prohibited.",
    "source": "49 CFR §392.62(a), §393.90"
   },
@@ -83,12 +83,12 @@
    "id": "ps-102",
    "q": "Aisle seats in a bus must be designed to do what when unoccupied?",
    "choices": [
-    "Fold automatically and leave a clear aisle",
-    "Stay down so they are easy to sit on",
     "Be locked in the down position",
-    "Be removed when the bus is empty"
+    "Be removed when the bus is empty",
+    "Stay down so they are easy to sit on",
+    "Fold automatically and leave a clear aisle"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "No bus may be operated if any seat is not securely fastened to the vehicle.",
    "source": "49 CFR §393.91"
   },
@@ -109,12 +109,12 @@
    "id": "ps-104",
    "q": "May a disabled bus with passengers aboard be towed or pushed?",
    "choices": [
+    "No, unless the hazard to passengers would be greater otherwise",
     "Yes, at any speed to the next terminal",
     "Yes, but only on interstate highways",
-    "No, unless the hazard to passengers would be greater otherwise",
     "Yes, if all the passengers agree"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "A bus with passengers aboard also may not be used to tow or push a disabled vehicle, with the same exception.",
    "source": "49 CFR §392.63"
   },
@@ -122,12 +122,12 @@
    "id": "ps-105",
    "q": "May a person ride inside the closed body of a CMV with no means of exit from the inside?",
    "choices": [
-    "Yes, if the trip is shorter than an hour",
-    "Yes, if a window is cracked open",
     "Yes, if the door can be locked from outside",
-    "No, there must be an inside exit that is readily operable"
+    "Yes, if the trip is shorter than an hour",
+    "No, there must be an inside exit that is readily operable",
+    "Yes, if a window is cracked open"
    ],
-   "answer": 3,
+   "answer": 2,
    "explanation": "The inside means of exit must be in a condition that permits ready operation by the occupant.",
    "source": "49 CFR §392.64"
   },
@@ -135,12 +135,12 @@
    "id": "ps-106",
    "q": "How often must pushout windows, emergency doors and emergency door marking lights in buses be inspected?",
    "choices": [
-    "At least every 90 days",
-    "Every 5 years",
     "Never",
-    "Every 10 years"
+    "Every 10 years",
+    "Every 5 years",
+    "At least every 90 days"
    ],
-   "answer": 0,
+   "answer": 3,
    "explanation": "Buses must meet emergency exit requirements of FMVSS No. 217 depending on the manufacture date, as stated in §393.62.",
    "source": "49 CFR §396.3(a)(2)"
   },
@@ -161,12 +161,12 @@
    "id": "ps-108",
    "q": "Which of these must stop, look and listen at a railroad grade crossing (unless an exception applies)?",
    "choices": [
-    "Only school buses",
-    "Only buses that are full",
     "Every bus transporting passengers",
-    "Only buses carrying more than 30 people"
+    "Only buses that are full",
+    "Only buses carrying more than 30 people",
+    "Only school buses"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Every bus transporting passengers must stop at railroad grade crossings unless a listed exception applies.",
    "source": "49 CFR §392.10(a)(1)"
   },
@@ -187,9 +187,9 @@
    "id": "ps-110",
    "q": "At which railroad crossing is a stop NOT required?",
    "choices": [
+    "Any crossing when the driver is running late",
     "A rural crossing with a single track",
     "A crossing without gates or lights",
-    "Any crossing when the driver is running late",
     "One where a police officer or flagman directs traffic to proceed"
    ],
    "answer": 3,
@@ -201,11 +201,11 @@
    "q": "A stop at a railroad crossing is not required when the crossing is controlled by what?",
    "choices": [
     "A working highway signal showing flashing yellow lights",
-    "A working highway signal showing green that allows crossing without stopping",
     "A crossing gate that is raised with no train in view",
+    "A working highway signal showing green that allows crossing without stopping",
     "A stop sign placed by the railroad company"
    ],
-   "answer": 1,
+   "answer": 2,
    "explanation": "The exception applies to a crossing controlled by a functioning highway traffic signal transmitting a green indication that, under local law, permits proceeding without slowing or stopping.",
    "source": "49 CFR §392.10(b)(3)"
   },
@@ -213,12 +213,12 @@
    "id": "ps-112",
    "q": "A stop is not required at an abandoned railroad crossing if it is marked how?",
    "choices": [
-    "With a sign indicating the rail line is abandoned",
-    "With a yellow stripe painted across the tracks",
     "With a flashing light that is turned off",
-    "It is never exempt, even if the line is abandoned"
+    "With a sign indicating the rail line is abandoned",
+    "It is never exempt, even if the line is abandoned",
+    "With a yellow stripe painted across the tracks"
    ],
-   "answer": 0,
+   "answer": 1,
    "explanation": "An abandoned crossing marked with a sign indicating that the rail line is abandoned is exempt from the stop.",
    "source": "49 CFR §392.10(b)(4)"
   },
@@ -226,10 +226,10 @@
    "id": "ps-113",
    "q": "When fog, ice, rain or smoke reduces visibility or traction, what must a CMV driver do?",
    "choices": [
+    "Turn off the headlights to reduce glare in fog",
     "Keep speed to stay on schedule and turn on the flashers",
-    "Speed up to clear the area before conditions get worse",
     "Use extreme caution, reduce speed and stop if conditions get too dangerous",
-    "Turn off the headlights to reduce glare in fog"
+    "Speed up to clear the area before conditions get worse"
    ],
    "answer": 2,
    "explanation": "Speed must be reduced, and operation must stop until the vehicle can be operated safely if conditions become sufficiently dangerous.",
@@ -239,12 +239,12 @@
    "id": "ps-114",
    "q": "Can a driver of a CMV other than a bus carry an unauthorized rider?",
    "choices": [
-    "Yes, any friend of the driver who asks",
-    "Yes, any child who rides with a parent present",
     "Yes, anyone who pays the driver in cash",
-    "Only with written permission from the carrier, with some exceptions"
+    "Only with written permission from the carrier, with some exceptions",
+    "Yes, any friend of the driver who asks",
+    "Yes, any child who rides with a parent present"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "Written carrier authorization is required, except for assigned employees, people helped in an accident or emergency, and an attendant for livestock.",
    "source": "49 CFR §392.60(a)"
   },
@@ -252,12 +252,12 @@
    "id": "ps-115",
    "q": "Which buses are NOT covered by the federal emergency exit requirements for buses?",
    "choices": [
-    "Buses with more than 40 seats",
-    "Buses used only to transport prisoners",
     "Buses on interstate trips",
-    "Buses that carry student groups"
+    "Buses that carry student groups",
+    "Buses with more than 40 seats",
+    "Buses used only to transport prisoners"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "The exception applies only to buses used exclusively for prisoners.",
    "source": "49 CFR §393.62(f)"
   },
@@ -265,12 +265,12 @@
    "id": "ps-116",
    "q": "How must the emergency exits and doors on a bus built after September 1, 1973 be marked?",
    "choices": [
-    "\"Exit Only\" in green letters",
-    "With a red cross on each exit",
     "\"Emergency Exit\" or \"Emergency Door\" plus operating instructions",
-    "No marking is needed if lit"
+    "No marking is needed if lit",
+    "\"Exit Only\" in green letters",
+    "With a red cross on each exit"
    ],
-   "answer": 2,
+   "answer": 0,
    "explanation": "Markings must follow the applicable federal emergency exit standard.",
    "source": "49 CFR §393.62(e)"
   },
@@ -278,12 +278,12 @@
    "id": "ps-117",
    "q": "What topics are covered by the passenger endorsement knowledge test?",
    "choices": [
-    "Only ticket sales",
     "Only cleaning",
+    "Loading and unloading passengers, emergency exits, emergencies, crossings and braking",
     "Only route planning",
-    "Loading and unloading passengers, emergency exits, emergencies, crossings and braking"
+    "Only ticket sales"
    ],
-   "answer": 3,
+   "answer": 1,
    "explanation": "It also covers operating practices not otherwise specified.",
    "source": "49 CFR §383.117(a)"
   },
@@ -291,12 +291,12 @@
    "id": "ps-118",
    "q": "In what vehicle must the passenger endorsement skills test be taken?",
    "choices": [
-    "A passenger vehicle of the applicable vehicle group",
-    "Any truck",
     "A tank truck",
-    "A van with cargo"
+    "A van with cargo",
+    "A passenger vehicle of the applicable vehicle group",
+    "Any truck"
    ],
-   "answer": 0,
+   "answer": 2,
    "explanation": "The vehicle must satisfy the group requirements in §383.91.",
    "source": "49 CFR §383.117(b)"
   },
@@ -304,12 +304,12 @@
    "id": "ps-119",
    "q": "Which emergency topics are on the passenger knowledge test?",
    "choices": [
+    "Route maps",
     "Fuel pricing",
-    "Fires and unruly passengers",
     "Weather forecasting",
-    "Route maps"
+    "Fires and unruly passengers"
    ],
-   "answer": 1,
+   "answer": 3,
    "explanation": "Proper use of emergency exits including push-out windows is included too.",
    "source": "49 CFR §383.117(a)(3)"
   },
@@ -317,12 +317,12 @@
    "id": "ps-120",
    "q": "Which procedures must a passenger endorsement applicant know at crossings?",
    "choices": [
+    "Railroad-highway grade crossings and drawbridges",
     "Only toll booths",
     "Only parking lots",
-    "Only gas stations",
-    "Railroad-highway grade crossings and drawbridges"
+    "Only gas stations"
    ],
-   "answer": 3,
+   "answer": 0,
    "explanation": "Proper braking procedures are covered as well.",
    "source": "49 CFR §383.117(a)(4)"
   },
@@ -331,11 +331,11 @@
    "q": "What must baggage or freight on a bus not interfere with?",
    "choices": [
     "The window color",
-    "The seat covers",
     "The driver's movement and access to all exits",
+    "The seat covers",
     "The ticket price"
    ],
-   "answer": 2,
+   "answer": 1,
    "explanation": "It must also protect occupants from falling items.",
    "source": "49 CFR §392.62(c)"
   }

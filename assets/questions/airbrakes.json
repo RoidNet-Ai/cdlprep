@@ -18,9 +18,9 @@
    "id": "ab-004",
    "q": "The air compressor governor cut-in pressure on a truck must be at least:",
    "choices": [
+    "150 psi",
     "40 psi",
     "70 psi",
-    "150 psi",
     "100 psi"
    ],
    "answer": 3,
@@ -44,10 +44,10 @@
    "id": "ab-006",
    "q": "An air-braked CMV must have a pressure gauge that:",
    "choices": [
-    "Is mounted on the trailer and shows brake temperature",
     "Is visible to the driver and shows engine oil pressure",
+    "Is required only on vehicles built before 1975",
     "Is visible to the driver and shows the air pressure available for braking",
-    "Is required only on vehicles built before 1975"
+    "Is mounted on the trailer and shows brake temperature"
    ],
    "answer": 2,
    "explanation": "Air-braked vehicles need a gauge visible to the driver in the normal seat position showing the pressure available for braking.",
@@ -58,9 +58,9 @@
    "q": "A tractor that tows an air-braked trailer must have a system that:",
    "choices": [
     "Protects the tractor air pressure if the trailer loses air or breaks away",
-    "Applies the trailer brakes whenever the tractor is parked",
     "Keeps trailer pressure at 100 psi no matter what",
-    "Releases the trailer spring brakes if pressure drops"
+    "Releases the trailer spring brakes if pressure drops",
+    "Applies the trailer brakes whenever the tractor is parked"
    ],
    "answer": 0,
    "explanation": "The towing vehicle protection system keeps the tractor service brakes able to stop it if the trailer breaks away.",
@@ -70,10 +70,10 @@
    "id": "ab-014",
    "q": "Which of these must be fitted with an antilock brake system (ABS) that controls at least one front and one rear axle?",
    "choices": [
+    "Hydraulic-braked buses built before 1980",
     "Truck tractors built before March 1, 1995",
-    "Straight trucks built before January 1, 1990",
     "Truck tractors built on or after March 1, 1997",
-    "Hydraulic-braked buses built before 1980"
+    "Straight trucks built before January 1, 1990"
    ],
    "answer": 2,
    "explanation": "Air-braked truck tractors built on or after March 1, 1997 must have ABS and an indicator lamp for the driver.",
@@ -96,10 +96,10 @@
    "id": "ab-101",
    "q": "How many general areas of air brake knowledge must a driver of an air-braked CMV have under the CDL knowledge rule?",
    "choices": [
-    "3",
-    "7",
     "5",
-    "10"
+    "7",
+    "10",
+    "3"
    ],
    "answer": 1,
    "explanation": "The rule lists 7 areas, from air brake nomenclature and contaminated air to inspections and general operating practices.",
@@ -122,9 +122,9 @@
    "id": "ab-103",
    "q": "Which air brake inspection tests must a driver know how to perform for en route and post-trip checks?",
    "choices": [
+    "Tests of tire pressure and wheel torque at each axle",
     "Tests of engine compression and turbocharger pressure",
     "Tests of compressor drive belt tension and oil pressure",
-    "Tests of tire pressure and wheel torque at each axle",
     "Air loss rate tests and the pressures that trigger the low-pressure warning and tractor protection valve"
    ],
    "answer": 3,
@@ -135,10 +135,10 @@
    "id": "ab-104",
    "q": "Which brake controls may be combined into one control on a vehicle with emergency brakes?",
    "choices": [
-    "All three may be combined into one control",
+    "Emergency and parking controls only, never with service",
     "The emergency control may be combined with the service or the parking control, but not all three",
-    "Only the service and parking controls may be combined",
-    "Emergency and parking controls only, never with service"
+    "All three may be combined into one control",
+    "Only the service and parking controls may be combined"
    ],
    "answer": 1,
    "explanation": "The driver must be able to reach the emergency control from the seat, belted. All three controls cannot be one.",
@@ -149,9 +149,9 @@
    "q": "Service brakes on buses, trucks and truck-tractors with air brakes built on or after March 1, 1975 must at a minimum meet which federal standard?",
    "choices": [
     "FMVSS No. 121",
+    "FMVSS No. 222",
     "FMVSS No. 105",
-    "FMVSS No. 106",
-    "FMVSS No. 222"
+    "FMVSS No. 106"
    ],
    "answer": 0,
    "explanation": "FMVSS No. 121 is the air brake systems standard. FMVSS No. 105 covers hydraulic brakes.",
@@ -187,10 +187,10 @@
    "id": "ab-108",
    "q": "A semitrailer with a gross weight of 3,000 lb or less may be without brakes only if its axle weight does not exceed what share of the towing vehicle's axle weights?",
    "choices": [
-    "10 percent",
     "25 percent",
+    "75 percent",
     "40 percent",
-    "75 percent"
+    "10 percent"
    ],
    "answer": 2,
    "explanation": "The towed axle weight must not exceed 40 percent of the sum of the towing vehicle's axle weights.",
@@ -201,9 +201,9 @@
    "q": "A truck-tractor with air brakes that tows an air-braked trailer needs two means of activating the trailer's emergency brakes. What must one of them do?",
    "choices": [
     "Work automatically when the tractor's air supply drops to a fixed pressure between 20 and 45 psi",
-    "Work only when the driver sets the parking brake by hand",
     "Work automatically at a fixed pressure between 60 and 80 psi",
-    "Work only if the trailer supply line is disconnected by hand"
+    "Work only if the trailer supply line is disconnected by hand",
+    "Work only when the driver sets the parking brake by hand"
    ],
    "answer": 0,
    "explanation": "The automatic means acts when supply pressure falls to a fixed value of not less than 20 psi and not more than 45 psi. The other is a manual control the driver can reach from the seat.",
@@ -214,9 +214,9 @@
    "q": "After a trailer breakaway, how long must the trailer's brakes remain applied?",
    "choices": [
     "At least 15 minutes",
+    "At least 24 hours",
     "At least 1 minute",
-    "Until the driver returns",
-    "At least 24 hours"
+    "Until the driver returns"
    ],
    "answer": 0,
    "explanation": "Trailer brakes must apply automatically and immediately on breakaway and stay applied for at least 15 minutes.",
@@ -226,10 +226,10 @@
    "id": "ab-111",
    "q": "On an air-braked bus, what must happen if a brake line to a front wheel breaks?",
    "choices": [
-    "All brakes fail together",
-    "The driver can still apply the rear wheel brakes",
     "The bus must be abandoned at once",
-    "The parking brake releases automatically"
+    "The driver can still apply the rear wheel brakes",
+    "The parking brake releases automatically",
+    "All brakes fail together"
    ],
    "answer": 1,
    "explanation": "The system must be built so the driver can still apply the brakes on the rear wheels despite the broken line.",
@@ -252,9 +252,9 @@
    "id": "ab-113",
    "q": "Coiled nonmetallic brake tubing between a tractor and trailer needs a straight segment at each end of at least how long?",
    "choices": [
-    "10 inches",
     "1 foot",
     "6 inches",
+    "10 inches",
     "2 inches"
    ],
    "answer": 3,
@@ -266,9 +266,9 @@
    "q": "What must be true of the brake chambers on each end of an axle?",
    "choices": [
     "They must be the same size",
+    "They must be removed",
     "They must differ in size",
-    "They must be painted red",
-    "They must be removed"
+    "They must be painted red"
    ],
    "answer": 0,
    "explanation": "Service brake chambers and spring brake chambers on each end of an axle must match in size. Slack adjusters on each end must have the same effective length.",
@@ -318,9 +318,9 @@
    "q": "For a clamp-type type 30 brake chamber with a standard stroke, the brake readjustment limit (pushrod stroke) is what?",
    "choices": [
     "2 inches",
-    "1 1/4 inches",
     "1 3/4 inches",
-    "2 1/2 inches"
+    "2 1/2 inches",
+    "1 1/4 inches"
    ],
    "answer": 0,
    "explanation": "The table gives 2 inches (50.8 mm) for a type 30 standard-stroke clamp chamber. A longer stroke means the brake needs adjustment.",
@@ -383,9 +383,9 @@
    "q": "With a power-braked vehicle, how must the service brakes be arranged?",
    "choices": [
     "One application valve must operate all service brakes of the vehicle or combination",
+    "The driver must pump each brake chamber in turn",
     "Each axle brake is applied by its own separate pedal",
-    "Only the front brakes are on the service system",
-    "The driver must pump each brake chamber in turn"
+    "Only the front brakes are on the service system"
    ],
    "answer": 0,
    "explanation": "A single application valve must cause all service brakes on the vehicle or combination to operate.",
@@ -395,9 +395,9 @@
    "id": "ab-124",
    "q": "An air or vacuum braked vehicle not subject to FMVSS No. 121 must have enough reserve to make a full service brake application with the engine stopped without dropping pressure below what share of the gauge reading?",
    "choices": [
+    "100 percent",
     "10 percent",
     "30 percent",
-    "100 percent",
     "70 percent"
    ],
    "answer": 3,
@@ -435,9 +435,9 @@
    "q": "A vacuum brake system must warn the driver continuously when the vacuum in the supply reservoir falls below what?",
    "choices": [
     "8 inches of mercury",
-    "1 inch of mercury",
     "20 inches of mercury",
-    "50 psi"
+    "50 psi",
+    "1 inch of mercury"
    ],
    "answer": 0,
    "explanation": "The signal must be visible or audible from the normal driving position, below 203 mm (8 inches) of mercury.",
@@ -460,9 +460,9 @@
    "id": "ab-129",
    "q": "Air-braked CMVs built on or after which date must have automatic brake adjusters?",
    "choices": [
+    "March 1, 2001",
     "March 1, 1975",
     "January 1, 1990",
-    "March 1, 2001",
     "October 20, 1994"
    ],
    "answer": 3,
@@ -473,9 +473,9 @@
    "id": "ab-130",
    "q": "Air-braked CMVs other than truck tractors, built on or after March 1, 1998, must have what?",
    "choices": [
-    "A manual slack adjuster only",
     "A vacuum booster",
     "A second steering wheel",
+    "A manual slack adjuster only",
     "An antilock brake system"
    ],
    "answer": 3,
@@ -499,10 +499,10 @@
    "id": "ab-132",
    "q": "Trailers built on or after March 1, 1998 and required to have ABS must also have what?",
    "choices": [
-    "An interior cab warning buzzer only",
+    "A sleeper berth warning lamp",
     "An exterior ABS malfunction indicator lamp",
-    "A second air tank with a separate gauge",
-    "A sleeper berth warning lamp"
+    "An interior cab warning buzzer only",
+    "A second air tank with a separate gauge"
    ],
    "answer": 1,
    "explanation": "The lamp lets inspectors and drivers see an ABS fault from outside the trailer.",
@@ -512,10 +512,10 @@
    "id": "ab-133",
    "q": "A tractor-trailer must be able to stop from 20 mph with its service brakes within what distance, measured from when the brake control starts to move?",
    "choices": [
+    "150 feet",
     "20 feet",
-    "90 feet",
     "40 feet",
-    "150 feet"
+    "90 feet"
    ],
    "answer": 2,
    "explanation": "For property-carrying combinations the service brake limit is 40 feet from 20 mph. The emergency brake limit is 90 feet.",
@@ -539,9 +539,9 @@
    "q": "Under the brake performance table, service brakes on most heavy property-carrying vehicles must decelerate at no less than what rate?",
    "choices": [
     "14 feet per second per second",
+    "100 feet per second per second",
     "5 feet per second per second",
-    "40 feet per second per second",
-    "100 feet per second per second"
+    "40 feet per second per second"
    ],
    "answer": 0,
    "explanation": "The table gives 14 ft/s², which equals 43.5 percent of gravity (14 divided by 32.2).",
@@ -551,9 +551,9 @@
    "id": "ab-136",
    "q": "The brake stopping tests in the federal rule are done on what kind of surface and in what kind of lane?",
    "choices": [
-    "A wet gravel surface, in a 6-foot lane",
     "A snowy surface, in a 20-foot lane",
     "Any road surface, at any speed",
+    "A wet gravel surface, in a 6-foot lane",
     "A hard, level, dry, smooth surface, in a 12-foot lane"
    ],
    "answer": 3,
@@ -577,10 +577,10 @@
    "id": "ab-201",
    "q": "What must an air-braked vehicle have that the driver can see from the normal driving position?",
    "choices": [
-    "A gauge showing the tire tread depth",
     "A light showing the brake lining thickness",
+    "A meter showing the compressor oil level",
     "A gauge showing the air pressure available for braking",
-    "A meter showing the compressor oil level"
+    "A gauge showing the tire tread depth"
    ],
    "answer": 2,
    "explanation": "The gauge reads in kPa or psi. A warning signal is also required.",
@@ -604,9 +604,9 @@
    "q": "Truck tractors manufactured on or after which date must have an antilock brake system (air brakes)?",
    "choices": [
     "March 1, 1997",
+    "March 1, 2005",
     "March 1, 1975",
-    "January 1, 1990",
-    "March 1, 2005"
+    "January 1, 1990"
    ],
    "answer": 0,
    "explanation": "Other air-braked CMVs made on or after March 1, 1998 also need ABS.",
@@ -616,10 +616,10 @@
    "id": "ab-204",
    "q": "Air-braked trailers manufactured on or after March 1, 1998 must have what on the outside?",
    "choices": [
-    "A brake wear gauge",
-    "An ABS malfunction indicator lamp",
     "A tire pressure display",
-    "A second air gauge"
+    "An ABS malfunction indicator lamp",
+    "A second air gauge",
+    "A brake wear gauge"
    ],
    "answer": 1,
    "explanation": "The lamp shows the ABS status of the trailer.",
@@ -629,10 +629,10 @@
    "id": "ab-205",
    "q": "Trucks and buses with hydraulic brakes manufactured on or after March 1, 1999 must be equipped with what?",
    "choices": [
-    "A dual air brake system",
     "A spring brake chamber",
+    "A slack adjuster",
     "An antilock brake system",
-    "A slack adjuster"
+    "A dual air brake system"
    ],
    "answer": 2,
    "explanation": "They must also have an ABS malfunction indicator.",
@@ -642,10 +642,10 @@
    "id": "ab-206",
    "q": "What is the minimum brake lining thickness on a steering axle of a truck or bus with a continuous lining strip?",
    "choices": [
-    "1/8 inch",
+    "1/2 inch",
     "3/16 inch",
-    "1/4 inch",
-    "1/2 inch"
+    "1/8 inch",
+    "1/4 inch"
    ],
    "answer": 1,
    "explanation": "Shoes with two pads need at least 1/4 inch at the shoe center.",
@@ -694,9 +694,9 @@
    "id": "ab-211",
    "q": "What is the pushrod stroke readjustment limit for a Type 30 clamp-type standard stroke chamber?",
    "choices": [
-    "1 1/4 inches",
     "1 3/4 inches",
     "2 1/2 inches",
+    "1 1/4 inches",
     "2 inches"
    ],
    "answer": 3,
@@ -708,9 +708,9 @@
    "q": "What is the pushrod stroke readjustment limit for a Type 20 clamp-type standard stroke chamber?",
    "choices": [
     "1 3/4 inches",
-    "1 1/4 inches",
     "2 1/2 inches",
-    "3 inches"
+    "3 inches",
+    "1 1/4 inches"
    ],
    "answer": 0,
    "explanation": "The long stroke Type 20 limit is 2 inches.",
@@ -733,10 +733,10 @@
    "id": "ab-214",
    "q": "What must brake components prevent, according to the general rule?",
    "choices": [
-    "Any use of the pedal",
     "All noise",
+    "Any heat",
     "Excessive fading and grabbing",
-    "Any heat"
+    "Any use of the pedal"
    ],
    "answer": 2,
    "explanation": "They must give safe and reliable stopping.",
@@ -798,10 +798,10 @@
    "id": "ab-219",
    "q": "When must an air-braked CMV made after October 1994 have automatic brake adjusters?",
    "choices": [
-    "Only after 2010",
+    "Only for buses",
     "On or after October 20, 1994",
-    "Only after 2000",
-    "Only for buses"
+    "Only after 2010",
+    "Only after 2000"
    ],
    "answer": 1,
    "explanation": "Hydraulic systems have an October 20, 1993 date.",
@@ -811,10 +811,10 @@
    "id": "ab-220",
    "q": "What must an air-braked CMV with exposed pushrods and external automatic adjusters show?",
    "choices": [
+    "A tire monitor",
     "A speed display",
-    "A fuel gauge",
     "A brake adjustment indicator",
-    "A tire monitor"
+    "A fuel gauge"
    ],
    "answer": 2,
    "explanation": "It displays under-adjustment of the service brake.",
@@ -825,9 +825,9 @@
    "q": "Which truck tractors must have ABS?",
    "choices": [
     "Those made on or after March 1, 1997",
-    "Only those made after 2010",
     "Those made before 1990",
-    "Only hazmat tractors"
+    "Only hazmat tractors",
+    "Only those made after 2010"
    ],
    "answer": 0,
    "explanation": "Other air-braked vehicles need ABS if made on or after March 1, 1998.",
@@ -850,10 +850,10 @@
    "id": "ab-223",
    "q": "Which trailers made on or after March 1, 1998 need an external ABS malfunction lamp?",
    "choices": [
-    "Only box trailers",
+    "Only tankers",
     "Trailers, including converter dollies, with air-brake ABS",
-    "Only flatbeds",
-    "Only tankers"
+    "Only box trailers",
+    "Only flatbeds"
    ],
    "answer": 1,
    "explanation": "The lamp shows a malfunction of the trailer ABS.",
@@ -863,9 +863,9 @@
    "id": "ab-224",
    "q": "What do brake tubing and hoses need to be protected from?",
    "choices": [
+    "Rain",
     "Daylight",
     "Cold air",
-    "Rain",
     "Chafing, kinking and contact with the exhaust or high heat"
    ],
    "answer": 3,
@@ -889,10 +889,10 @@
    "id": "ab-226",
    "q": "Brake tubing and hoses must not contact what?",
    "choices": [
+    "The cargo",
     "The frame",
-    "The tires",
     "The exhaust system or other high-heat sources",
-    "The cargo"
+    "The tires"
    ],
    "answer": 2,
    "explanation": "They must also be secured against chafing and kinking.",
@@ -916,9 +916,9 @@
    "q": "Service and spring brake chambers on each end of an axle must be what?",
    "choices": [
     "The same size",
-    "Different sizes",
     "Any size",
-    "Smaller on the left"
+    "Smaller on the left",
+    "Different sizes"
    ],
    "answer": 0,
    "explanation": "Mismatch would make braking uneven.",
@@ -928,10 +928,10 @@
    "id": "ab-229",
    "q": "The effective slack adjuster length on each end of an axle must be what?",
    "choices": [
-    "Longer on the right",
-    "The same",
     "Shorter on the left",
-    "Any length"
+    "The same",
+    "Any length",
+    "Longer on the right"
    ],
    "answer": 1,
    "explanation": "Equal length keeps brake force balanced.",
@@ -941,9 +941,9 @@
    "id": "ab-230",
    "q": "Minimum brake lining thickness on a steering axle with continuous strip lining?",
    "choices": [
-    "1/16 inch",
     "1/2 inch",
     "1 inch",
+    "1/16 inch",
     "3/16 inch (4.8 mm)"
    ],
    "answer": 3,
@@ -955,9 +955,9 @@
    "q": "Minimum drum brake lining thickness on a non-steering axle of an air-braked CMV?",
    "choices": [
     "1/4 inch (6.4 mm)",
-    "1/16 inch",
     "1/8 inch",
-    "1/2 inch"
+    "1/2 inch",
+    "1/16 inch"
    ],
    "answer": 0,
    "explanation": "Or to the wear indicator if marked.",
@@ -967,10 +967,10 @@
    "id": "ab-232",
    "q": "Minimum disc brake pad thickness on a non-steering axle of an air-braked CMV?",
    "choices": [
-    "1/4 inch",
+    "1/16 inch",
     "1/8 inch (3.2 mm)",
-    "1/2 inch",
-    "1/16 inch"
+    "1/4 inch",
+    "1/2 inch"
    ],
    "answer": 1,
    "explanation": "Drum brakes need 1/4 inch.",
@@ -980,10 +980,10 @@
    "id": "ab-233",
    "q": "Minimum lining thickness on hydraulic-braked CMVs, non-steering axle?",
    "choices": [
+    "3/8 inch",
     "1/4 inch",
-    "1/2 inch",
     "1/16 inch (1.6 mm)",
-    "3/8 inch"
+    "1/2 inch"
    ],
    "answer": 2,
    "explanation": "It applies to disc or drum.",
@@ -993,10 +993,10 @@
    "id": "ab-234",
    "q": "At what air pressure must the low-air warning signal turn on?",
    "choices": [
-    "100 psi",
     "120 psi",
+    "20 psi",
     "55 psi or below, or half the governor cutout pressure if less",
-    "20 psi"
+    "100 psi"
    ],
    "answer": 2,
    "explanation": "It must be audible or visible to the driver.",
@@ -1046,9 +1046,9 @@
    "q": "Brake components must be built and maintained to prevent what?",
    "choices": [
     "Excessive fading and grabbing",
+    "Noise only",
     "Paint wear",
-    "Fuel use",
-    "Noise only"
+    "Fuel use"
    ],
    "answer": 0,
    "explanation": "They must give safe and reliable stopping.",
