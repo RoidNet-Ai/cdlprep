@@ -1118,5 +1118,18 @@
  "hz-389": "Tiene un borde interior sólido.",
  "hz-390": "Puede ser plástico, metal u otro material.",
  "hz-391": "Incluye un número de teléfono de respuesta a emergencias.",
- "hz-392": "Debe incluir el número de emergencia."
+ "hz-392": "Debe incluir el número de emergencia.",
+ "hz-393": "El grupo de embalaje y la cantidad siguen.",
+ "hz-394": "El nombre apropiado está en la columna 2.",
+ "hz-395": "Su uso es opcional.",
+ "hz-396": "Es una excepción indicada.",
+ "hz-397": "Es una certificación impresa o firmada.",
+ "hz-398": "Los más pequeños necesitan dos lados opuestos.",
+ "hz-399": "Los más grandes necesitan los cuatro lados.",
+ "hz-400": "El ancho debe ser al menos 6 mm.",
+ "hz-401": "También deben ser duraderos.",
+ "hz-402": "No deben quedar ocultos por etiquetas.",
+ "hz-403": "También se debe mostrar el nombre del propietario.",
+ "hz-404": "También puede estar en una exhibición blanca en rombo.",
+ "hz-405": "La exhibición tiene el mismo tamaño exterior que un cartel."
 }

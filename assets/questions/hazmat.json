@@ -2756,6 +2756,175 @@
    "answer": 2,
    "explanation": "It must include the emergency phone number.",
    "source": "49 CFR §172.600(c)(2)"
+  },
+  {
+   "id": "hz-393",
+   "q": "In what order does a shipping description start, per the basic items listed first?",
+   "choices": [
+    "ID number, proper shipping name, hazard class",
+    "Class only",
+    "Weight only",
+    "Driver name"
+   ],
+   "answer": 0,
+   "explanation": "Packing group and quantity follow.",
+   "source": "49 CFR §172.202(a)"
+  },
+  {
+   "id": "hz-394",
+   "q": "Where is the identification number for a shipping description found?",
+   "choices": [
+    "The driver's log",
+    "Column 4 of the §172.101 table",
+    "The bill of sale",
+    "The fuel receipt"
+   ],
+   "answer": 1,
+   "explanation": "The proper name is in column 2.",
+   "source": "49 CFR §172.202(a)(1)"
+  },
+  {
+   "id": "hz-395",
+   "q": "What words may precede the class or division number in the description?",
+   "choices": [
+    "\"Level\"",
+    "\"Type\"",
+    "\"Class\" or \"Division\"",
+    "\"Grade\""
+   ],
+   "answer": 2,
+   "explanation": "Their use is optional.",
+   "source": "49 CFR §172.202(a)(3)(i)"
+  },
+  {
+   "id": "hz-396",
+   "q": "Must the hazard class appear for the entry Combustible liquid, n.o.s.?",
+   "choices": [
+    "Yes",
+    "Only at night",
+    "Only on tankers",
+    "No"
+   ],
+   "answer": 3,
+   "explanation": "It is a stated exception.",
+   "source": "49 CFR §172.202(a)(3)(ii)"
+  },
+  {
+   "id": "hz-397",
+   "q": "Who must certify that hazmat is properly classified, packaged, marked and labeled?",
+   "choices": [
+    "The person who offers it for transportation",
+    "The driver",
+    "The receiver",
+    "The tire shop"
+   ],
+   "answer": 0,
+   "explanation": "It is a printed or signed certification.",
+   "source": "49 CFR §172.204(a)"
+  },
+  {
+   "id": "hz-398",
+   "q": "On how many sides must ID numbers be on a bulk packaging of 1,000 gallons or more?",
+   "choices": [
+    "Two sides only",
+    "Each side and each end",
+    "One side only",
+    "Front only"
+   ],
+   "answer": 1,
+   "explanation": "Smaller packagings need two opposing sides.",
+   "source": "49 CFR §172.302(a)(1)"
+  },
+  {
+   "id": "hz-399",
+   "q": "On how many sides must ID numbers be on a bulk packaging under 1,000 gallons?",
+   "choices": [
+    "Each side and end",
+    "Rear only",
+    "Two opposing sides",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Larger packagings need all four sides.",
+   "source": "49 CFR §172.302(a)(2)"
+  },
+  {
+   "id": "hz-400",
+   "q": "What minimum character height applies to markings on cargo tanks?",
+   "choices": [
+    "5 mm",
+    "1 inch",
+    "12 inches",
+    "50 mm (2 inches)"
+   ],
+   "answer": 3,
+   "explanation": "Width must be at least 6 mm.",
+   "source": "49 CFR §172.302(b)(3)"
+  },
+  {
+   "id": "hz-401",
+   "q": "What language must hazmat markings be in?",
+   "choices": [
+    "English",
+    "Any language",
+    "Spanish only",
+    "Code only"
+   ],
+   "answer": 0,
+   "explanation": "They must also be durable.",
+   "source": "49 CFR §172.304(a)(1)"
+  },
+  {
+   "id": "hz-402",
+   "q": "What must markings be displayed against?",
+   "choices": [
+    "The same color",
+    "A sharply contrasting background",
+    "No background",
+    "Clear glass"
+   ],
+   "answer": 1,
+   "explanation": "They must not be obscured by labels.",
+   "source": "49 CFR §172.304(a)(2)"
+  },
+  {
+   "id": "hz-403",
+   "q": "Where must a portable tank's proper shipping name be marked?",
+   "choices": [
+    "On one side",
+    "On the bottom",
+    "On two opposing sides",
+    "Nowhere"
+   ],
+   "answer": 2,
+   "explanation": "The owner's name must also be shown.",
+   "source": "49 CFR §172.326(a)"
+  },
+  {
+   "id": "hz-404",
+   "q": "What size is the orange panel area holding an identification number?",
+   "choices": [
+    "10 mm by 20 mm",
+    "1 foot by 4 feet",
+    "2 inches by 2 inches",
+    "100 mm by 215 mm (3.9 by 8.5 inches)"
+   ],
+   "answer": 3,
+   "explanation": "It may also be on a white square-on-point display.",
+   "source": "49 CFR §172.336(b)(1)"
+  },
+  {
+   "id": "hz-405",
+   "q": "How may identification numbers be shown on a transport vehicle?",
+   "choices": [
+    "On orange panels or a white square-on-point display",
+    "In pencil",
+    "Only by sticker on glass",
+    "Only in the manifest"
+   ],
+   "answer": 0,
+   "explanation": "The display has the same outer size as a placard.",
+   "source": "49 CFR §172.336(b)"
   }
  ]
 }
