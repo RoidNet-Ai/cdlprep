@@ -2613,6 +2613,149 @@
    "answer": 0,
    "explanation": "It is measured near the liquid surface.",
    "source": "49 CFR §173.120(c)(1)"
+  },
+  {
+   "id": "hz-380",
+   "q": "May a person display a hazmat placard on a vehicle that carries no hazardous material?",
+   "choices": [
+    "No",
+    "Yes",
+    "Only for advertising",
+    "Only at night"
+   ],
+   "answer": 0,
+   "explanation": "The placard must match a hazard being transported.",
+   "source": "49 CFR §172.502(a)(1)"
+  },
+  {
+   "id": "hz-381",
+   "q": "May a sign or slogan that looks like a placard be displayed on a vehicle?",
+   "choices": [
+    "Yes",
+    "No",
+    "Only small ones",
+    "Only in daylight"
+   ],
+   "answer": 1,
+   "explanation": "Slogans such as \"Drive Safely\" are an example if confusable.",
+   "source": "49 CFR §172.502(a)(2)"
+  },
+  {
+   "id": "hz-383",
+   "q": "Which end of a tractor-trailer may carry the required front placard?",
+   "choices": [
+    "Only the trailer rear",
+    "Only the side",
+    "The front of the truck tractor, instead of or in addition to the cargo body",
+    "None"
+   ],
+   "answer": 2,
+   "explanation": "Placards must be clearly visible.",
+   "source": "49 CFR §172.516(b)"
+  },
+  {
+   "id": "hz-385",
+   "q": "How must placard words read?",
+   "choices": [
+    "Vertically",
+    "Right to left",
+    "Diagonally",
+    "Horizontally, left to right"
+   ],
+   "answer": 3,
+   "explanation": "The same applies to ID numbers.",
+   "source": "49 CFR §172.516(c)(5)"
+  },
+  {
+   "id": "hz-386",
+   "q": "Where must a placard not be located?",
+   "choices": [
+    "Behind ladders, pipes, doors or tarps",
+    "On the side",
+    "On the front",
+    "On the rear"
+   ],
+   "answer": 0,
+   "explanation": "It must be clear of appurtenances.",
+   "source": "49 CFR §172.516(c)(2)"
+  },
+  {
+   "id": "hz-387",
+   "q": "What must a placard's background provide?",
+   "choices": [
+    "Matching color",
+    "Contrasting color, or a contrasting outer border",
+    "Black only",
+    "No border"
+   ],
+   "answer": 1,
+   "explanation": "This keeps it readable.",
+   "source": "49 CFR §172.516(c)(7)"
+  },
+  {
+   "id": "hz-388",
+   "q": "Who must keep placards in readable condition?",
+   "choices": [
+    "The shipper only",
+    "The customer",
+    "The carrier",
+    "Nobody"
+   ],
+   "answer": 2,
+   "explanation": "Damage and dirt must not reduce legibility.",
+   "source": "49 CFR §172.516(c)(6)"
+  },
+  {
+   "id": "hz-389",
+   "q": "What minimum size is a diamond placard?",
+   "choices": [
+    "50 mm",
+    "100 mm",
+    "1 meter",
+    "250 mm (9.84 inches) per side"
+   ],
+   "answer": 3,
+   "explanation": "It has a solid inner border.",
+   "source": "49 CFR §172.519(c)(1)"
+  },
+  {
+   "id": "hz-390",
+   "q": "What must a placard withstand?",
+   "choices": [
+    "30 days of open weather exposure",
+    "1 hour of sun",
+    "1 day of rain",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "It may be plastic, metal or other material.",
+   "source": "49 CFR §172.519(a)(1)"
+  },
+  {
+   "id": "hz-391",
+   "q": "What must be immediately available whenever hazmat is present?",
+   "choices": [
+    "A fuel receipt",
+    "Emergency response information",
+    "A lunch menu",
+    "A map only"
+   ],
+   "answer": 1,
+   "explanation": "It includes an emergency response phone number.",
+   "source": "49 CFR §172.600(c)(1)"
+  },
+  {
+   "id": "hz-392",
+   "q": "To whom must emergency response information be available?",
+   "choices": [
+    "Only the driver",
+    "Only the shipper",
+    "Responders from government agencies",
+    "No one"
+   ],
+   "answer": 2,
+   "explanation": "It must include the emergency phone number.",
+   "source": "49 CFR §172.600(c)(2)"
   }
  ]
 }
