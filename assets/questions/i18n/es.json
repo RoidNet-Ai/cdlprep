@@ -1458,5 +1458,17 @@
  "hz-580": "El expedidor proporciona los números de ID.",
  "hz-581": "El marcado de gas mide al menos 2 pulgadas.",
  "hz-582": "Los tanques portátiles muestran el nombre de envío.",
- "hz-583": "Los tanques de GLP sin olor dicen NON-ODORIZED."
+ "hz-583": "Los tanques de GLP sin olor dicen NON-ODORIZED.",
+ "hz-584": "La información de emergencia debe estar siempre disponible.",
+ "hz-585": "La información va a los funcionarios que responden.",
+ "hz-586": "La información cubre peligros, fuego, derrames y primeros auxilios.",
+ "hz-587": "Cubre riesgo de fuego y métodos contra incendios.",
+ "hz-588": "El número debe ser numérico con código de área.",
+ "hz-589": "La línea se monitorea todo el tiempo.",
+ "hz-590": "Un número con devolución de llamada no cumple.",
+ "hz-591": "El número va en el documento de embarque.",
+ "hz-592": "La descripción incluye ID, nombre, clase y grupo.",
+ "hz-593": "Las descripciones están en inglés.",
+ "hz-594": "No se permiten códigos salvo autorización.",
+ "hz-595": "Las entradas de HM van primero o con una X."
 }

@@ -5239,6 +5239,162 @@
    "answer": 3,
    "explanation": "Unodorized LPG tanks say NON-ODORIZED.",
    "source": "49 CFR §172.326(d)"
+  },
+  {
+   "id": "hz-584",
+   "q": "When must emergency response information be available while hazardous material is present?",
+   "choices": [
+    "Immediately, at all times the material is present",
+    "Only after an incident has been reported",
+    "Only during business hours, on weekdays",
+    "Only when the vehicle is parked at a dock"
+   ],
+   "answer": 0,
+   "explanation": "ERI must always be immediately available.",
+   "source": "49 CFR §172.600(c)(1)"
+  },
+  {
+   "id": "hz-585",
+   "q": "Who must emergency response information be immediately available to?",
+   "choices": [
+    "Only the news reporters who arrive at the scene",
+    "Any government representative responding to or investigating an incident",
+    "Only the driver of the vehicle and no one else",
+    "Only the owner of the company and its lawyers"
+   ],
+   "answer": 1,
+   "explanation": "ERI goes to responding officials.",
+   "source": "49 CFR §172.600(c)(2)"
+  },
+  {
+   "id": "hz-586",
+   "q": "Which of these must emergency response information contain?",
+   "choices": [
+    "Only the color of the vehicle and the license plate of it",
+    "Only the price of the material and the name of the buyer",
+    "Immediate health hazards, fire risks, spill methods and first aid",
+    "Only the name of the driver and the date of the trip"
+   ],
+   "answer": 2,
+   "explanation": "ERI covers hazards, fire, spills and first aid.",
+   "source": "49 CFR §172.602(a)"
+  },
+  {
+   "id": "hz-587",
+   "q": "Which fire-related items must emergency response information include?",
+   "choices": [
+    "Only the year the fire code was written in the state",
+    "Only the brand of the fire extinguisher on the vehicle",
+    "Only the phone number of the local fire station nearby",
+    "Risks of fire or explosion and immediate methods for handling fires"
+   ],
+   "answer": 3,
+   "explanation": "ERI covers fire risk and fire methods.",
+   "source": "49 CFR §172.602(a)(3),(5)"
+  },
+  {
+   "id": "hz-588",
+   "q": "What must the emergency response telephone number include?",
+   "choices": [
+    "The area code, as a numeric number",
+    "Only the name of the carrier, with no number",
+    "Only a web address, with no number at all",
+    "Only the first three digits, for a short call"
+   ],
+   "answer": 0,
+   "explanation": "The number must be numeric with area code.",
+   "source": "49 CFR §172.604(a)"
+  },
+  {
+   "id": "hz-589",
+   "q": "When must the emergency response phone number be monitored?",
+   "choices": [
+    "Only when the vehicle is moving on a highway",
+    "At all times the material is in transportation, including incidental storage",
+    "Only once a day, at noon in local time",
+    "Only from 9 to 5, on weekdays only"
+   ],
+   "answer": 1,
+   "explanation": "The line is monitored the whole time.",
+   "source": "49 CFR §172.604(a)(1)"
+  },
+  {
+   "id": "hz-590",
+   "q": "May the emergency response number be an answering machine that requires a call back?",
+   "choices": [
+    "Yes, if the call is returned within one week",
+    "Yes, if the number is printed in a large font",
+    "No, a call-back number does not meet the requirement",
+    "Yes, if the machine has a long recorded message"
+   ],
+   "answer": 2,
+   "explanation": "Call-back numbers do not qualify.",
+   "source": "49 CFR §172.604(a)(2)"
+  },
+  {
+   "id": "hz-591",
+   "q": "Where must the emergency response number appear?",
+   "choices": [
+    "On the driver's license only, in a small box",
+    "On the dashboard only, near the speedometer",
+    "On the fuel cap only, near the fuel tank",
+    "On the shipping paper, after the description or once in a prominent place"
+   ],
+   "answer": 3,
+   "explanation": "The number goes on the shipping paper.",
+   "source": "49 CFR §172.604(a)(3)"
+  },
+  {
+   "id": "hz-592",
+   "q": "Which items must the shipping description of a hazardous material include?",
+   "choices": [
+    "ID number, proper shipping name, hazard class and packing group",
+    "Only the weight of the load and the name of the buyer",
+    "Only the color of the placard and the size of the tank",
+    "Only the license of the driver and the date of the trip"
+   ],
+   "answer": 0,
+   "explanation": "Description has ID, name, class and packing group.",
+   "source": "49 CFR §172.202(a)"
+  },
+  {
+   "id": "hz-593",
+   "q": "In what language must the shipping description be printed?",
+   "choices": [
+    "Spanish, since many drivers read it",
+    "English, legibly",
+    "Code, to keep the load details private",
+    "Any language the shipper prefers to use"
+   ],
+   "answer": 1,
+   "explanation": "Shipping descriptions are in English.",
+   "source": "49 CFR §172.201(a)(2)"
+  },
+  {
+   "id": "hz-594",
+   "q": "May the required shipping description use codes or abbreviations?",
+   "choices": [
+    "Yes, if the carrier has a code book on file",
+    "Yes, but only on the back of the paper",
+    "No, unless specifically authorized in the rules",
+    "Yes, any code the shipper likes will do"
+   ],
+   "answer": 2,
+   "explanation": "No codes unless the rules allow.",
+   "source": "49 CFR §172.201(a)(3)"
+  },
+  {
+   "id": "hz-595",
+   "q": "On a paper listing hazardous and non-hazardous items, how must the hazmat entries stand out?",
+   "choices": [
+    "Written in pencil, so they can be changed later",
+    "Entered last, in the same color as the other items",
+    "Hidden in a note, written at the bottom of the page",
+    "Entered first, in a contrasting color, or marked with an X in an HM column"
+   ],
+   "answer": 3,
+   "explanation": "Hazmat entries go first, contrast, or get an X.",
+   "source": "49 CFR §172.201(a)(1)"
   }
  ]
 }
