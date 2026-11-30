@@ -3705,6 +3705,162 @@
    "answer": 1,
    "explanation": "Older designations can be preempted too.",
    "source": "49 CFR §397.69(c)"
+  },
+  {
+   "id": "hz-466",
+   "q": "What must be done with hazmat packages orientation markings such as arrows when loading?",
+   "choices": [
+    "Lay every package flat, whatever the arrows show",
+    "Stack the packages with the arrows pointing down",
+    "Load the package so it stays in the position the markings show during transportation",
+    "Ignore the arrows, since they apply only to rail cars"
+   ],
+   "answer": 2,
+   "explanation": "Arrows mean the package must stay upright.",
+   "source": "49 CFR §177.834(b)"
+  },
+  {
+   "id": "hz-467",
+   "q": "Which loads make smoking forbidden on or about the vehicle while loading or unloading?",
+   "choices": [
+    "Only poisons that are carried in bottles on a flatbed",
+    "Only radioactive loads that are carried in a lead box",
+    "Only corrosives that are kept in plastic drums on a pallet",
+    "Class 1 explosives, Class 3, Class 4 and Class 5 materials and Division 2.1 flammable gas"
+   ],
+   "answer": 3,
+   "explanation": "No smoking when handling flammables, explosives or oxidizers.",
+   "source": "49 CFR §177.834(c)"
+  },
+  {
+   "id": "hz-468",
+   "q": "What must be true of the handbrake when hazmat is loaded or unloaded?",
+   "choices": [
+    "It must be securely set, with other reasonable precautions against motion",
+    "It may be left off if the wheels are turned toward the curb",
+    "It may be left off if the engine is turned off by the driver",
+    "It must be released so the vehicle can be moved if needed"
+   ],
+   "answer": 0,
+   "explanation": "The handbrake must be set.",
+   "source": "49 CFR §177.834(e)"
+  },
+  {
+   "id": "hz-469",
+   "q": "What tools must not be used to load or unload explosives?",
+   "choices": [
+    "Hand trucks that are made of aluminum with rubber wheels",
+    "Tools likely to damage the effectiveness of a package closure",
+    "Clipboards that are used to check the load list",
+    "Plastic straps that hold a pallet of cartons together"
+   ],
+   "answer": 1,
+   "explanation": "Tools must not damage closures.",
+   "source": "49 CFR §177.834(f)"
+  },
+  {
+   "id": "hz-470",
+   "q": "May Class 1 explosives be loaded or unloaded while the vehicle's engine is running?",
+   "choices": [
+    "Yes, in cold weather, so the heater can be kept on",
+    "Yes, if the driver stays in the cab with the doors shut",
+    "No, with limited exceptions such as pumping equipment on special bulk trucks",
+    "Yes, if the vehicle is parked at a terminal or a dock"
+   ],
+   "answer": 2,
+   "explanation": "The engine must be stopped, with narrow pump exceptions.",
+   "source": "49 CFR §177.835(a)"
+  },
+  {
+   "id": "hz-471",
+   "q": "What may NOT be used for handling explosives packages?",
+   "choices": [
+    "Rope slings that are used to lift the packages with care",
+    "Gloves made of cloth that are worn by the workers",
+    "Wooden hand carts that are padded with a layer of foam",
+    "Bale hooks or other metal tools, and packages other than barrels or kegs must not be rolled"
+   ],
+   "answer": 3,
+   "explanation": "No metal hooks, no rolling packages.",
+   "source": "49 CFR §177.835(b)"
+  },
+  {
+   "id": "hz-472",
+   "q": "What is the greatest number of cargo-carrying vehicles in a combination carrying Division 1.1 or 1.2 explosives?",
+   "choices": [
+    "Two",
+    "Any number, if the route does not go through a city",
+    "Four, if the vehicles have the same weight rating",
+    "Three, if the trailers have the brakes working"
+   ],
+   "answer": 0,
+   "explanation": "No more than two cargo vehicles.",
+   "source": "49 CFR §177.835(c)(1)"
+  },
+  {
+   "id": "hz-473",
+   "q": "What minimum wheel base must a full trailer have in a combination carrying Division 1.1 or 1.2 explosives?",
+   "choices": [
+    "100 inches, which is the length of a pickup bed",
+    "184 inches",
+    "60 inches, which is the width of many trailers",
+    "300 inches, which is the length of a straight truck"
+   ],
+   "answer": 1,
+   "explanation": "The full trailer needs at least 184 inches.",
+   "source": "49 CFR §177.835(c)(2)"
+  },
+  {
+   "id": "hz-474",
+   "q": "May Class 3 flammable liquid be loaded into a cargo tank while the engine runs?",
+   "choices": [
+    "Yes, if the tank is less than half full at the time",
+    "Yes, as long as the driver stays near the nozzle",
+    "Not, unless the engine is used to operate a pump, with a diesel exception at very low temperatures",
+    "Yes, always, since engines are kept running for safety"
+   ],
+   "answer": 2,
+   "explanation": "The engine is stopped unless used for the pump.",
+   "source": "49 CFR §177.837(a)"
+  },
+  {
+   "id": "hz-475",
+   "q": "What is the purpose of bonding wires when loading a cargo tank through an open filling hole?",
+   "choices": [
+    "To keep the liquid cool while it is moving into the tank",
+    "To lock the tank valves so that they cannot be opened",
+    "To measure the amount of liquid that goes into the tank",
+    "To neutralize static charges that could cause a spark"
+   ],
+   "answer": 3,
+   "explanation": "Bonding prevents static sparks.",
+   "source": "49 CFR §177.837(c)(1)"
+  },
+  {
+   "id": "hz-476",
+   "q": "How far must the person attending the unloading of a combustible liquid remain from the cargo tank?",
+   "choices": [
+    "Within 150 feet of the cargo tank and 25 feet of the delivery hose",
+    "Within 500 feet of the tank, with no limit for the hose",
+    "Within 5 feet of the tank, with no limit for the hose",
+    "Within 1,000 feet of the tank and 100 feet of the hose"
+   ],
+   "answer": 0,
+   "explanation": "The attendant must stay close and watch.",
+   "source": "49 CFR §177.837(d)"
+  },
+  {
+   "id": "hz-477",
+   "q": "How often must the attendant observe the cargo tank and the receiving container when unloading combustible liquid?",
+   "choices": [
+    "Once at the start and once at the end of unloading",
+    "At least once every five minutes",
+    "Only when the pump makes an unusual noise",
+    "Once every hour, as long as the pump is running"
+   ],
+   "answer": 1,
+   "explanation": "Check at least every five minutes.",
+   "source": "49 CFR §177.837(d)"
   }
  ]
 }
