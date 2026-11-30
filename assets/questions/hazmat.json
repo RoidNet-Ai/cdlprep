@@ -4316,6 +4316,136 @@
    "answer": 0,
    "explanation": "Safety comes first.",
    "source": "49 CFR §177.854(b)"
+  },
+  {
+   "id": "hz-513",
+   "q": "On how many sides of a vehicle must required placards be displayed?",
+   "choices": [
+    "On the front and rear only, since the sides are narrow",
+    "On each side and each end",
+    "On the left side only, where the driver can see it",
+    "On the cab door only, with a copy in the cab"
+   ],
+   "answer": 1,
+   "explanation": "Placards go on all four sides.",
+   "source": "49 CFR §172.504(a)"
+  },
+  {
+   "id": "hz-514",
+   "q": "When may a DANGEROUS placard be used instead of separate placards?",
+   "choices": [
+    "For any bulk tank that holds a single flammable liquid",
+    "For a vehicle that carries only one class of material",
+    "For non-bulk packages with two or more categories of materials needing different Table 2 placards",
+    "For any vehicle that carries explosives of Division 1.1"
+   ],
+   "answer": 2,
+   "explanation": "DANGEROUS can replace several Table 2 placards.",
+   "source": "49 CFR §172.504(b)"
+  },
+  {
+   "id": "hz-515",
+   "q": "What aggregate weight of Table 2 materials on a vehicle lets a carrier skip placards, in most cases?",
+   "choices": [
+    "Any weight, if the materials are in boxes",
+    "Less than 4,540 kg (10,001 pounds), a heavy quantity",
+    "Less than 45 kg (100 pounds), a very small quantity",
+    "Less than 454 kg (1,001 pounds)"
+   ],
+   "answer": 3,
+   "explanation": "Under 1,001 pounds of Table 2 materials needs no placard.",
+   "source": "49 CFR §172.504(c)"
+  },
+  {
+   "id": "hz-516",
+   "q": "Must a non-bulk packaging holding only the residue of a Table 2 material be counted toward placarding?",
+   "choices": [
+    "No, such residue packagings need not be included, except for materials under §172.505",
+    "Yes, but only if it is stored in the cab",
+    "Yes, always, at its full weight in all cases",
+    "Yes, but only at half of its full weight"
+   ],
+   "answer": 0,
+   "explanation": "Residue packages are not counted, with an exception.",
+   "source": "49 CFR §172.504(d)(1)"
+  },
+  {
+   "id": "hz-517",
+   "q": "From where must a placard be clearly visible?",
+   "choices": [
+    "Only from the front of the vehicle, by oncoming traffic",
+    "From the direction it faces, except toward a vehicle it is coupled to",
+    "From above, by anyone who is flying over the vehicle",
+    "Only from inside the cab, by the driver of the vehicle"
+   ],
+   "answer": 1,
+   "explanation": "Placards must be visible from their direction.",
+   "source": "49 CFR §172.516(a)"
+  },
+  {
+   "id": "hz-518",
+   "q": "May the front placard be on the truck-tractor instead of on the front of the cargo body?",
+   "choices": [
+    "No, it must always be on the front of the trailer",
+    "No, it must be on the door of the cab only",
+    "Yes, the front placard may be on the truck-tractor instead of or in addition to the cargo body",
+    "No, it must be on the bumper of the tractor only"
+   ],
+   "answer": 2,
+   "explanation": "The tractor front may carry the front placard.",
+   "source": "49 CFR §172.516(b)"
+  },
+  {
+   "id": "hz-519",
+   "q": "What distance must a placard keep from other markings such as advertising?",
+   "choices": [
+    "At least 1 inch away, if the colors differ",
+    "No distance, since markings may touch it",
+    "At least 3 feet away, to avoid confusion",
+    "At least 3 inches away"
+   ],
+   "answer": 3,
+   "explanation": "Keep placards 3 inches from other markings.",
+   "source": "49 CFR §172.516(c)(4)"
+  },
+  {
+   "id": "hz-520",
+   "q": "How long must a placard material withstand open weather without deterioration?",
+   "choices": [
+    "A 30-day exposure",
+    "A 24-hour exposure",
+    "A 5-minute exposure",
+    "A 1-year exposure"
+   ],
+   "answer": 0,
+   "explanation": "Placards must last 30 days in the weather.",
+   "source": "49 CFR §172.519(a)(1)"
+  },
+  {
+   "id": "hz-521",
+   "q": "How tall must the hazard class number on a placard be, at minimum?",
+   "choices": [
+    "10 mm (0.4 inches), the size of fine print",
+    "41 mm (1.6 inches)",
+    "100 mm (3.9 inches), the size of a large sign",
+    "5 mm (0.2 inches), the size of a dot"
+   ],
+   "answer": 1,
+   "explanation": "Class numerals are at least 41 mm tall.",
+   "source": "49 CFR §172.519(c)(2)"
+  },
+  {
+   "id": "hz-522",
+   "q": "Which placard does NOT need its hazard text to appear on it?",
+   "choices": [
+    "All of them, since every placard needs the text of its hazard",
+    "The Class 7 placard, which must always have its text",
+    "Placards other than Class 7 and DANGEROUS, because the text is not required",
+    "The DANGEROUS placard, which must always have its text"
+   ],
+   "answer": 2,
+   "explanation": "Text is optional except for Class 7 and DANGEROUS.",
+   "source": "49 CFR §172.519(b)(3)"
   }
  ]
 }
