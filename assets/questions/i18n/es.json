@@ -1352,5 +1352,17 @@
  "hz-474": "El motor se apaga salvo para la bomba.",
  "hz-475": "La unión evita chispas estáticas.",
  "hz-476": "El encargado debe permanecer cerca y vigilar.",
- "hz-477": "Revise al menos cada cinco minutos."
+ "hz-477": "Revise al menos cada cinco minutos.",
+ "hz-478": "Mantenga la carga dentro y cubierta.",
+ "hz-479": "Mantenga secos los materiales sensibles a la humedad.",
+ "hz-480": "Ventile la carga contra el fuego.",
+ "hz-481": "El límite es 100 libras de masa neta.",
+ "hz-482": "Las válvulas van en el espacio de vapor.",
+ "hz-483": "Los cilindros necesitan piso plano o soportes.",
+ "hz-484": "Los cilindros deben quedar sujetos.",
+ "hz-485": "Estos cilindros no pueden entrar en túneles.",
+ "hz-486": "No se permiten interconexiones entre envases.",
+ "hz-487": "Los venenos no deben ir con alimentos, salvo excepciones.",
+ "hz-488": "El arsénico a granel necesita cajas selladas.",
+ "hz-489": "Los vehículos deben estar limpios, lisos y cubiertos."
 }

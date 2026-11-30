@@ -3861,6 +3861,162 @@
    "answer": 1,
    "explanation": "Check at least every five minutes.",
    "source": "49 CFR §177.837(d)"
+  },
+  {
+   "id": "hz-478",
+   "q": "Where must the load of Class 4 or Class 5 materials be contained?",
+   "choices": [
+    "Partly on the roof of the cab, tied down with a rope",
+    "In the sleeper berth, where the driver can watch it",
+    "Entirely within the body of the vehicle, covered by the body, tarps or other suitable means",
+    "On an open deck with no cover, so that air can reach it"
+   ],
+   "answer": 2,
+   "explanation": "Keep the load inside and covered.",
+   "source": "49 CFR §177.838(a)"
+  },
+  {
+   "id": "hz-479",
+   "q": "What must be done with Class 4 or Class 5 materials that become hazardous when wet?",
+   "choices": [
+    "Leave them uncovered in the rain so they can air out",
+    "Load them last, so they are the first to be unloaded",
+    "Soak them at the start of the trip to keep the dust down",
+    "Keep them from getting wet during loading and keep them dry in transit"
+   ],
+   "answer": 3,
+   "explanation": "Keep wet-sensitive materials dry.",
+   "source": "49 CFR §177.838(b)"
+  },
+  {
+   "id": "hz-480",
+   "q": "What must a carrier do about a load with a known hazard of spontaneous combustion or heating?",
+   "choices": [
+    "Load it so it has enough ventilation, and unload it as soon as practicable",
+    "Keep it in a closed trailer for as long as the trip lasts",
+    "Cover it with extra tarps to hold the heat inside",
+    "Pack it tightly so no air can get into the load"
+   ],
+   "answer": 0,
+   "explanation": "Ventilate the load against fire.",
+   "source": "49 CFR §177.838(c)"
+  },
+  {
+   "id": "hz-481",
+   "q": "What is the most smokeless powder or black powder for small arms, Division 4.1, that one vehicle may carry under this rule?",
+   "choices": [
+    "4.5 kg (10 pounds) net mass",
+    "45.4 kg (100 pounds) net mass",
+    "No limit, if the powder is in sealed cans",
+    "454 kg (1,000 pounds) net mass"
+   ],
+   "answer": 1,
+   "explanation": "The limit is 100 pounds net mass.",
+   "source": "49 CFR §177.838(g)"
+  },
+  {
+   "id": "hz-482",
+   "q": "Where must valves and safety relief devices be on cylinders of Division 4.2 pyrophoric liquid not packed in a strong box?",
+   "choices": [
+    "Pointed toward the front of the vehicle at all times",
+    "Removed and carried separately in the cab",
+    "In the vapor space of the cylinder",
+    "Under the liquid level, at the bottom of the cylinder"
+   ],
+   "answer": 2,
+   "explanation": "Valves belong in the vapor space.",
+   "source": "49 CFR §177.838(h)"
+  },
+  {
+   "id": "hz-483",
+   "q": "How must cylinders containing Class 2 gases be loaded onto a vehicle floor?",
+   "choices": [
+    "Onto the roof of the vehicle, in rows",
+    "Onto a floor that is slick, to let them slide to the back",
+    "Onto any floor, even a sloped or ribbed one, if they are tied",
+    "Onto a floor or platform that is essentially flat, or into suitable racks if there is no floor"
+   ],
+   "answer": 3,
+   "explanation": "Cylinders need a flat floor or racks.",
+   "source": "49 CFR §177.840(a)"
+  },
+  {
+   "id": "hz-484",
+   "q": "How must Class 2 cylinders be restrained in a vehicle?",
+   "choices": [
+    "Securely, upright or horizontal, in racks or boxes, so they cannot shift, overturn or be ejected",
+    "Stacked as high as the roof, with nothing holding the top",
+    "Loosely, so they can roll and settle while the vehicle moves",
+    "Lying on a slope, so the gas can drain into the valve"
+   ],
+   "answer": 0,
+   "explanation": "Cylinders must be held in place.",
+   "source": "49 CFR §177.840(a)(1)"
+  },
+  {
+   "id": "hz-485",
+   "q": "May a vehicle carrying hydrogen cryogenic liquid cylinders (DOT-4L) enter a tunnel?",
+   "choices": [
+    "Yes, if the vehicle's flashers are turned on",
+    "No, it may not enter a tunnel",
+    "Yes, if the vehicle carries only one cylinder",
+    "Yes, if the tunnel is shorter than one mile"
+   ],
+   "answer": 1,
+   "explanation": "These cylinders may not enter tunnels.",
+   "source": "49 CFR §177.840(a)(2)(iii)"
+  },
+  {
+   "id": "hz-486",
+   "q": "Is interconnection between packagings allowed when transporting Division 6.1 poisons or Division 2.3 poison gas?",
+   "choices": [
+    "Yes, if a valve is placed between the containers",
+    "Yes, if the packages are made of the same material",
+    "No, it is not permitted if there is any interconnection between packagings",
+    "Yes, if the driver checks the connections at each stop"
+   ],
+   "answer": 2,
+   "explanation": "No interconnections between packagings.",
+   "source": "49 CFR §177.841(c)"
+  },
+  {
+   "id": "hz-487",
+   "q": "May a package bearing a POISON label travel in the same vehicle as foodstuffs?",
+   "choices": [
+    "Yes, if the food is wrapped in plastic bags",
+    "Yes, if the trip is shorter than 100 miles in the daytime",
+    "Yes, if the poison is stowed at the rear of the vehicle",
+    "Not, unless it is packaged as the rules require, such as overpacked in a metal drum or in separate closed unit load devices"
+   ],
+   "answer": 3,
+   "explanation": "Poisons must not ride with food, with narrow exceptions.",
+   "source": "49 CFR §177.841(e)(1)"
+  },
+  {
+   "id": "hz-488",
+   "q": "How must arsenical dust in bulk be loaded?",
+   "choices": [
+    "Into sift-proof steel hopper or dump bodies with dust-proof covers secured on all openings",
+    "Into the cab, near the driver, where it can be watched",
+    "Into any body, so long as the floor is swept first",
+    "Into an open body, with a light cloth on the top"
+   ],
+   "answer": 0,
+   "explanation": "Bulk arsenic needs sift-proof closed bodies.",
+   "source": "49 CFR §177.841(a)"
+  },
+  {
+   "id": "hz-489",
+   "q": "How must nitrates be loaded in a motor vehicle?",
+   "choices": [
+    "In vehicles that still hold sharp scrap from the last load",
+    "In vehicles swept clean and free of projections that could injure bags, covered if the vehicle is open",
+    "In vehicles with a wet floor, to keep the dust down",
+    "In vehicles with open sides and no cover, even in rain"
+   ],
+   "answer": 1,
+   "explanation": "Vehicles must be clean, smooth and covered.",
+   "source": "49 CFR §177.838(f)"
   }
  ]
 }
