@@ -1,1461 +1,2245 @@
 {
- "category": "airbrakes",
- "questions": [
-  {
-   "id": "ab-001",
-   "q": "A CMV with air brakes must have a continuous warning signal whenever service-reservoir pressure is at or below:",
-   "choices": [
-    "30 psi",
-    "55 psi",
-    "45 psi",
-    "80 psi"
-   ],
-   "answer": 1,
-   "explanation": "The warning must run at 55 psi and below (or half the governor cutout, whichever is less). Newer trucks are built to warn below 60 psi.",
-   "source": "49 CFR §393.51(c)(2); §571.121 S5.1.5"
-  },
-  {
-   "id": "ab-004",
-   "q": "The air compressor governor cut-in pressure on a truck must be at least:",
-   "choices": [
-    "40 psi",
-    "70 psi",
-    "150 psi",
-    "100 psi"
-   ],
-   "answer": 3,
-   "explanation": "For trucks the governor cut-in pressure must be 100 psi or greater (85 psi or greater for buses).",
-   "source": "49 CFR §571.121 S5.1.1.1"
-  },
-  {
-   "id": "ab-005",
-   "q": "Why must air tanks be drained regularly?",
-   "choices": [
-    "To remove water and oil that can damage the system and freeze",
-    "To raise system pressure faster in cold weather, and to reset the low-pressure warning after each stop",
-    "To reset the low-pressure warning after a stop",
-    "To keep the compressor governor from cutting in"
-   ],
-   "answer": 0,
-   "explanation": "Air reservoirs must have a manually operated condensate drain valve. Draining removes the water and oil that collect in the tanks.",
-   "source": "49 CFR §571.121 S5.1.2.4 (the reason is general practice)"
-  },
-  {
-   "id": "ab-006",
-   "q": "An air-braked CMV must have a pressure gauge that:",
-   "choices": [
-    "Is mounted on the trailer and shows brake temperature",
-    "Is visible to the driver and shows engine oil pressure, which is the number that the rule asks to be shown",
-    "Is visible to the driver and shows the air pressure available for braking",
-    "Is required only on vehicles built before 1975"
-   ],
-   "answer": 2,
-   "explanation": "Air-braked vehicles need a gauge visible to the driver in the normal seat position showing the pressure available for braking.",
-   "source": "49 CFR §393.51(c)(1)"
-  },
-  {
-   "id": "ab-008",
-   "q": "A tractor that tows an air-braked trailer must have a system that:",
-   "choices": [
-    "Protects the tractor air pressure if the trailer loses air or breaks away",
-    "Applies the trailer brakes whenever the tractor is parked",
-    "Keeps trailer pressure at 100 psi no matter what the tractor does, and holds the brakes on while parked",
-    "Releases the trailer spring brakes if pressure drops"
-   ],
-   "answer": 0,
-   "explanation": "The towing vehicle protection system keeps the tractor service brakes able to stop it if the trailer breaks away.",
-   "source": "49 CFR §393.43(a); §571.121 S5.1.3"
-  },
-  {
-   "id": "ab-014",
-   "q": "Which of these must be fitted with an antilock brake system (ABS) that controls at least one front and one rear axle?",
-   "choices": [
-    "Truck tractors built before March 1, 1995",
-    "Straight trucks built before January 1, 1990",
-    "Truck tractors built on or after March 1, 1997",
-    "Hydraulic-braked buses built before 1980"
-   ],
-   "answer": 2,
-   "explanation": "Air-braked truck tractors built on or after March 1, 1997 must have ABS and an indicator lamp for the driver.",
-   "source": "49 CFR §571.121 S5.1.6.1(b), S5.1.6.2"
-  },
-  {
-   "id": "ab-027",
-   "q": "Federal rules require a CMV to have brakes that act on:",
-   "choices": [
-    "Only the rear wheels",
-    "Only the drive axle",
-    "Only the front wheels",
-    "All wheels, with a few listed exceptions"
-   ],
-   "answer": 3,
-   "explanation": "Every CMV must have brakes acting on all wheels, with limited exceptions such as some older trucks and small trailers.",
-   "source": "49 CFR §393.42(a)-(b)"
-  },
-  {
-   "id": "ab-101",
-   "q": "How many general areas of air brake knowledge must a driver of an air-braked CMV have under the CDL knowledge rule?",
-   "choices": [
-    "3",
-    "7",
-    "5",
-    "10"
-   ],
-   "answer": 1,
-   "explanation": "The rule lists 7 areas, from air brake nomenclature and contaminated air to inspections and general operating practices.",
-   "source": "49 CFR §383.111(b)"
-  },
-  {
-   "id": "ab-102",
-   "q": "Which of these is one of the air brake knowledge areas a CDL applicant must know?",
-   "choices": [
-    "How to rebuild a compressor with shop tools and how to replace a brake chamber at the roadside by hand",
-    "How to calibrate the speedometer by road test",
-    "The dangers of a contaminated air supply (dirt, moisture and oil)",
-    "How to set the trailer axle to a lower height"
-   ],
-   "answer": 2,
-   "explanation": "Dirt, water and oil in the air supply can damage valves and cause brake failure, so drivers must know the dangers.",
-   "source": "49 CFR §383.111(b)(2)"
-  },
-  {
-   "id": "ab-103",
-   "q": "Which air brake inspection tests must a driver know how to perform for en route and post-trip checks?",
-   "choices": [
-    "Tests of engine compression and turbocharger pressure",
-    "Tests of compressor drive belt tension and oil pressure",
-    "Tests of tire pressure, wheel lug torque and the level of fluid in the brake reservoir at each stop made",
-    "Air loss rate tests and the pressures that trigger the low-pressure warning and tractor protection valve"
-   ],
-   "answer": 3,
-   "explanation": "The rule names air-loss tests and checks of the pressure levels where the warning device and tractor protection valve act.",
-   "source": "49 CFR §383.111(b)(6)"
-  },
-  {
-   "id": "ab-104",
-   "q": "Which brake controls may be combined into one control on a vehicle with emergency brakes?",
-   "choices": [
-    "All three may be combined into one control",
-    "The emergency control may be combined with the service or the parking control, but not all three",
-    "Only the service and parking controls may be combined",
-    "Emergency and parking controls only, but never the service control, and all three may be combined when towing"
-   ],
-   "answer": 1,
-   "explanation": "The driver must be able to reach the emergency control from the seat, belted. All three controls cannot be one.",
-   "source": "49 CFR §393.40(e)(2)"
-  },
-  {
-   "id": "ab-105",
-   "q": "Service brakes on buses, trucks and truck-tractors with air brakes built on or after March 1, 1975 must at a minimum meet which federal standard?",
-   "choices": [
-    "FMVSS No. 121",
-    "FMVSS No. 105",
-    "FMVSS No. 106",
-    "FMVSS No. 222"
-   ],
-   "answer": 0,
-   "explanation": "FMVSS No. 121 is the air brake systems standard. FMVSS No. 105 covers hydraulic brakes.",
-   "source": "49 CFR §393.40(b)(2)"
-  },
-  {
-   "id": "ab-106",
-   "q": "Hydraulic brake systems on vehicles built on or after September 2, 1983 must meet which federal standard?",
-   "choices": [
-    "FMVSS No. 121",
-    "FMVSS No. 106",
-    "FMVSS No. 217",
-    "FMVSS No. 105"
-   ],
-   "answer": 3,
-   "explanation": "FMVSS No. 105 sets the hydraulic brake system requirements in effect on the date of manufacture.",
-   "source": "49 CFR §393.40(b)(1)"
-  },
-  {
-   "id": "ab-107",
-   "q": "Trucks or truck-tractors with three or more axles built before which date are not required to have brakes on the front wheels?",
-   "choices": [
-    "January 1, 1990",
-    "July 25, 1980",
-    "March 1, 1997",
-    "January 1, 2000"
-   ],
-   "answer": 1,
-   "explanation": "This is a limited exception for older vehicles. They must still meet the brake performance rule.",
-   "source": "49 CFR §393.42(b)(1)"
-  },
-  {
-   "id": "ab-108",
-   "q": "A semitrailer with a gross weight of 3,000 lb or less may be without brakes only if its axle weight does not exceed what share of the towing vehicle's axle weights?",
-   "choices": [
-    "10 percent",
-    "25 percent",
-    "40 percent",
-    "75 percent"
-   ],
-   "answer": 2,
-   "explanation": "The towed axle weight must not exceed 40 percent of the sum of the towing vehicle's axle weights.",
-   "source": "49 CFR §393.42(b)(3)"
-  },
-  {
-   "id": "ab-109",
-   "q": "A truck-tractor with air brakes that tows an air-braked trailer needs two means of activating the trailer's emergency brakes. What must one of them do?",
-   "choices": [
-    "Work automatically when the tractor's air supply drops to a fixed pressure between 20 and 45 psi",
-    "Work only when the driver sets the parking brake by hand",
-    "Work automatically at any pressure between 60 and 90 psi, and only when the driver pulls the trailer air supply valve",
-    "Work only if the trailer supply line is disconnected by hand"
-   ],
-   "answer": 0,
-   "explanation": "The automatic means acts when supply pressure falls to a fixed value of not less than 20 psi and not more than 45 psi. The other is a manual control the driver can reach from the seat.",
-   "source": "49 CFR §393.43(b)"
-  },
-  {
-   "id": "ab-110",
-   "q": "After a trailer breakaway, how long must the trailer's brakes remain applied?",
-   "choices": [
-    "At least 15 minutes",
-    "At least 1 minute",
-    "Until the driver returns",
-    "At least 24 hours"
-   ],
-   "answer": 0,
-   "explanation": "Trailer brakes must apply automatically and immediately on breakaway and stay applied for at least 15 minutes.",
-   "source": "49 CFR §393.43(d)"
-  },
-  {
-   "id": "ab-111",
-   "q": "On an air-braked bus, what must happen if a brake line to a front wheel breaks?",
-   "choices": [
-    "All brakes fail together",
-    "The driver can still apply the rear wheel brakes",
-    "The bus must be abandoned at once",
-    "The parking brake releases automatically"
-   ],
-   "answer": 1,
-   "explanation": "The system must be built so the driver can still apply the brakes on the rear wheels despite the broken line.",
-   "source": "49 CFR §393.44"
-  },
-  {
-   "id": "ab-112",
-   "q": "Brake tubing and hoses must be installed so they do what?",
-   "choices": [
-    "Are clamped tight against the frame to stop any motion, and kept in contact with the exhaust to stay warm",
-    "Are routed along the exhaust so they stay warm",
-    "Are secured against chafing and kinking and kept away from the exhaust and other heat",
-    "Are left slack so they can hang as low as possible"
-   ],
-   "answer": 2,
-   "explanation": "Brake lines must be flexible enough for normal motion, secured against damage and kept away from high temperatures.",
-   "source": "49 CFR §393.45(b)"
-  },
-  {
-   "id": "ab-113",
-   "q": "Coiled nonmetallic brake tubing between a tractor and trailer needs a straight segment at each end of at least how long?",
-   "choices": [
-    "10 inches",
-    "1 foot",
-    "6 inches",
-    "2 inches"
-   ],
-   "answer": 3,
-   "explanation": "Each end needs a pigtail of at least 2 inches (51 mm), in a spring guard that stops kinking at the fitting.",
-   "source": "49 CFR §393.45(c)(1)"
-  },
-  {
-   "id": "ab-114",
-   "q": "What must be true of the brake chambers on each end of an axle?",
-   "choices": [
-    "They must be the same size",
-    "They must differ in size",
-    "They must be painted red",
-    "They must be removed"
-   ],
-   "answer": 0,
-   "explanation": "Service brake chambers and spring brake chambers on each end of an axle must match in size. Slack adjusters on each end must have the same effective length.",
-   "source": "49 CFR §393.47(b)"
-  },
-  {
-   "id": "ab-115",
-   "q": "On a truck steering axle with air drum brakes and a continuous strip of lining, lining thickness must not be less than what at the shoe center?",
-   "choices": [
-    "1/16 inch",
-    "1/2 inch",
-    "3/16 inch",
-    "1 inch"
-   ],
-   "answer": 2,
-   "explanation": "Steering axle lining must be at least 3/16 inch (4.8 mm) for a continuous strip, or 1/4 inch for a shoe with two pads, or worn only to the wear indicator.",
-   "source": "49 CFR §393.47(d)(1)"
-  },
-  {
-   "id": "ab-116",
-   "q": "An air-braked CMV must not be operated on non-steering drum axles with brake lining thinner than what, or worn past the wear indicator?",
-   "choices": [
-    "1/16 inch",
-    "1/4 inch",
-    "1/8 inch",
-    "1/2 inch"
-   ],
-   "answer": 1,
-   "explanation": "The minimum is 1/4 inch (6.4 mm) for air drum brakes, measured at the shoe center. For disc brakes it is 1/8 inch.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-117",
-   "q": "What is the minimum lining or pad thickness for air disc brakes on a non-steering axle?",
-   "choices": [
-    "1/16 inch",
-    "1/4 inch",
-    "3/8 inch",
-    "1/8 inch"
-   ],
-   "answer": 3,
-   "explanation": "Air disc brake pads must be at least 3.2 mm (1/8 inch) thick.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-118",
-   "q": "For a clamp-type type 30 brake chamber with a standard stroke, the brake readjustment limit (pushrod stroke) is what?",
-   "choices": [
-    "2 inches",
-    "1 1/4 inches",
-    "1 3/4 inches",
-    "2 1/2 inches"
-   ],
-   "answer": 0,
-   "explanation": "The table gives 2 inches (50.8 mm) for a type 30 standard-stroke clamp chamber. A longer stroke means the brake needs adjustment.",
-   "source": "49 CFR §393.47(e)(1)"
-  },
-  {
-   "id": "ab-119",
-   "q": "For a clamp-type type 20 brake chamber with a standard stroke, the readjustment limit is what?",
-   "choices": [
-    "1 1/4 inches",
-    "1 3/4 inches",
-    "1 3/8 inches",
-    "2 1/2 inches"
-   ],
-   "answer": 1,
-   "explanation": "Type 20 standard-stroke chambers have a limit of 1 3/4 inches (44.5 mm).",
-   "source": "49 CFR §393.47(e)(1)"
-  },
-  {
-   "id": "ab-120",
-   "q": "A manual device that reduces front-wheel braking effort may be used only under what conditions?",
-   "choices": [
-    "On any vehicle, whenever the driver wants to ease front braking on dry roads at a speed over 40 mph",
-    "Only on vehicles built after March 1, 1975, on dry roads",
-    "Only on vehicles carrying hazardous materials",
-    "Only on vehicles built before March 1, 1975, and only in adverse conditions like ice"
-   ],
-   "answer": 3,
-   "explanation": "Manual front-brake limiting valves are allowed only on older vehicles and only in poor traction conditions.",
-   "source": "49 CFR §393.48(b)(1)"
-  },
-  {
-   "id": "ab-121",
-   "q": "Brakes on a lift axle must be capable of operating when?",
-   "choices": [
-    "Only when the axle is raised off the road, since a lift axle is not used for braking when it is down",
-    "Whenever the lift axle is lowered and its tires contact the road",
-    "Only when the vehicle is loaded above 50 percent",
-    "Only when the vehicle is traveling under 20 mph"
-   ],
-   "answer": 1,
-   "explanation": "Lift axle brakes need not work while the axle is raised, but they must apply whenever it is lowered onto the road.",
-   "source": "49 CFR §393.48(c)(6)"
-  },
-  {
-   "id": "ab-122",
-   "q": "Surge brakes are allowed on a trailer with a GVWR of 12,000 lb or less when its GVWR does not exceed what multiple of the towing vehicle's GVWR?",
-   "choices": [
-    "1.0 times",
-    "1.25 times",
-    "1.75 times",
-    "3 times"
-   ],
-   "answer": 2,
-   "explanation": "For trailers over 12,000 lb but under 20,001 lb the limit is 1.25 times the towing vehicle's GVWR.",
-   "source": "49 CFR §393.48(d)(1)(i)"
-  },
-  {
-   "id": "ab-123",
-   "q": "With a power-braked vehicle, how must the service brakes be arranged?",
-   "choices": [
-    "One application valve must operate all service brakes of the vehicle or combination",
-    "Each axle brake is applied by its own separate pedal",
-    "Only the front brakes are on the service system",
-    "The driver must pump each brake chamber separately, since one valve may not be used to apply every brake"
-   ],
-   "answer": 0,
-   "explanation": "A single application valve must cause all service brakes on the vehicle or combination to operate.",
-   "source": "49 CFR §393.49(a)"
-  },
-  {
-   "id": "ab-124",
-   "q": "An air or vacuum braked vehicle not subject to FMVSS No. 121 must have enough reserve to make a full service brake application with the engine stopped without dropping pressure below what share of the gauge reading?",
-   "choices": [
-    "10 percent",
-    "30 percent",
-    "100 percent",
-    "70 percent"
-   ],
-   "answer": 3,
-   "explanation": "A full application means pressing the pedal or treadle valve to the limit of its travel. Pressure must stay at 70 percent or more of the reading before the application.",
-   "source": "49 CFR §393.50(b)"
-  },
-  {
-   "id": "ab-125",
-   "q": "What protects a service reservoir system from losing air if there is a leak between the reservoir and the air source?",
-   "choices": [
-    "A longer supply hose",
-    "A larger pressure gauge",
-    "Check valves or equivalent devices",
-    "A second compressor"
-   ],
-   "answer": 2,
-   "explanation": "Check valves must be able to be tested without disconnecting any air line or fitting.",
-   "source": "49 CFR §393.50(c)"
-  },
-  {
-   "id": "ab-126",
-   "q": "May an air-braked vehicle use automatic condensate drain valves?",
-   "choices": [
-    "No, they are forbidden on every air-braked vehicle because a drain valve may leak air from the tank",
-    "Yes, if they can be operated manually or a manual drain is kept",
-    "Yes, but only on trailers",
-    "Yes, but only if there is no manual drain at all"
-   ],
-   "answer": 1,
-   "explanation": "Each reservoir must have a drain valve that can be operated manually. Automatic valves are allowed if manual draining remains possible.",
-   "source": "49 CFR §393.50(d)"
-  },
-  {
-   "id": "ab-127",
-   "q": "A vacuum brake system must warn the driver continuously when the vacuum in the supply reservoir falls below what?",
-   "choices": [
-    "8 inches of mercury",
-    "1 inch of mercury",
-    "20 inches of mercury",
-    "50 psi"
-   ],
-   "answer": 0,
-   "explanation": "The signal must be visible or audible from the normal driving position, below 203 mm (8 inches) of mercury.",
-   "source": "49 CFR §393.51(d)(2)"
-  },
-  {
-   "id": "ab-128",
-   "q": "On an air-braked CMV with an external automatic adjuster and an exposed pushrod, a brake adjustment indicator is required on vehicles built on or after what date?",
-   "choices": [
-    "March 1, 1975",
-    "January 1, 1960",
-    "October 20, 1994",
-    "March 1, 1999"
-   ],
-   "answer": 2,
-   "explanation": "The indicator shows under-adjustment of the service brake at a glance.",
-   "source": "49 CFR §393.53(c)"
-  },
-  {
-   "id": "ab-129",
-   "q": "Air-braked CMVs built on or after which date must have automatic brake adjusters?",
-   "choices": [
-    "March 1, 1975",
-    "January 1, 1990",
-    "March 1, 2001",
-    "October 20, 1994"
-   ],
-   "answer": 3,
-   "explanation": "Automatic adjusters on air-braked vehicles are required from October 20, 1994.",
-   "source": "49 CFR §393.53(b)"
-  },
-  {
-   "id": "ab-130",
-   "q": "Air-braked CMVs other than truck tractors, built on or after March 1, 1998, must have what?",
-   "choices": [
-    "A manual slack adjuster only",
-    "A vacuum booster",
-    "A second steering wheel",
-    "An antilock brake system"
-   ],
-   "answer": 3,
-   "explanation": "Truck tractors needed ABS from March 1, 1997, and other air-braked CMVs from March 1, 1998.",
-   "source": "49 CFR §393.55(c)(2)"
-  },
-  {
-   "id": "ab-131",
-   "q": "Hydraulic-braked trucks and buses built on or after March 1, 1999 must have what?",
-   "choices": [
-    "An antilock brake system",
-    "A tractor protection valve",
-    "A pressure gauge only",
-    "A spring brake only"
-   ],
-   "answer": 0,
-   "explanation": "Hydraulic-braked trucks and buses need ABS and an ABS malfunction indicator.",
-   "source": "49 CFR §393.55(a)"
-  },
-  {
-   "id": "ab-132",
-   "q": "Trailers built on or after March 1, 1998 and required to have ABS must also have what?",
-   "choices": [
-    "An interior cab warning buzzer only",
-    "An exterior ABS malfunction indicator lamp",
-    "A second air tank with a separate gauge",
-    "A sleeper berth warning lamp"
-   ],
-   "answer": 1,
-   "explanation": "The lamp lets inspectors and drivers see an ABS fault from outside the trailer.",
-   "source": "49 CFR §393.55(e)"
-  },
-  {
-   "id": "ab-133",
-   "q": "A tractor-trailer must be able to stop from 20 mph with its service brakes within what distance, measured from when the brake control starts to move?",
-   "choices": [
-    "20 feet",
-    "90 feet",
-    "40 feet",
-    "150 feet"
-   ],
-   "answer": 2,
-   "explanation": "For property-carrying combinations the service brake limit is 40 feet from 20 mph. The emergency brake limit is 90 feet.",
-   "source": "49 CFR §393.52(d)"
-  },
-  {
-   "id": "ab-134",
-   "q": "A tractor-trailer using only its emergency brake system must stop from 20 mph within what distance?",
-   "choices": [
-    "40 feet",
-    "90 feet",
-    "66 feet",
-    "200 feet"
-   ],
-   "answer": 1,
-   "explanation": "The table allows 90 feet for combinations of property-carrying vehicles on the emergency system.",
-   "source": "49 CFR §393.52(d)"
-  },
-  {
-   "id": "ab-135",
-   "q": "Under the brake performance table, service brakes on most heavy property-carrying vehicles must decelerate at no less than what rate?",
-   "choices": [
-    "14 feet per second per second",
-    "5 feet per second per second",
-    "40 feet per second per second",
-    "100 feet per second per second"
-   ],
-   "answer": 0,
-   "explanation": "The table gives 14 ft/s², which equals 43.5 percent of gravity (14 divided by 32.2).",
-   "source": "49 CFR §393.52(d)"
-  },
-  {
-   "id": "ab-136",
-   "q": "The brake stopping tests in the federal rule are done on what kind of surface and in what kind of lane?",
-   "choices": [
-    "A wet gravel surface, in a 6-foot lane",
-    "A snowy surface, in a 20-foot lane, with the vehicle loaded and the driver told to brake as hard as needed",
-    "Any road surface, at any speed",
-    "A hard, level, dry, smooth surface, in a 12-foot lane"
-   ],
-   "answer": 3,
-   "explanation": "The vehicle must be centered in a 12-foot lane and not leave it during the test.",
-   "source": "49 CFR §393.52(c)"
-  },
-  {
-   "id": "ab-137",
-   "q": "Every CMV must be equipped with brakes adequate to do what?",
-   "choices": [
-    "Stop only in dry weather when empty",
-    "Stop only when empty",
-    "Stop and hold the vehicle or combination",
-    "Hold only on flat roads"
-   ],
-   "answer": 2,
-   "explanation": "The basic rule is that brakes must be adequate to stop and hold the vehicle or combination.",
-   "source": "49 CFR §393.40(a)"
-  },
-  {
-   "id": "ab-201",
-   "q": "What must an air-braked vehicle have that the driver can see from the normal driving position?",
-   "choices": [
-    "A gauge showing the tire tread depth",
-    "A light showing the brake lining thickness at each wheel, and a meter showing the tire pressure in each axle",
-    "A gauge showing the air pressure available for braking",
-    "A meter showing the compressor oil level"
-   ],
-   "answer": 2,
-   "explanation": "The gauge reads in kPa or psi. A warning signal is also required.",
-   "source": "49 CFR §393.51(c)(1)"
-  },
-  {
-   "id": "ab-202",
-   "q": "On a vacuum-braked vehicle, the continuous warning must come on when vacuum in the supply reservoir drops below what?",
-   "choices": [
-    "508 mm (20 inches) of mercury",
-    "25 mm (1 inch) of mercury",
-    "The same as 55 psi of air",
-    "203 mm (8 inches) of mercury"
-   ],
-   "answer": 3,
-   "explanation": "Vacuum brakes also need a gauge visible from the driving position.",
-   "source": "49 CFR §393.51(d)(2)"
-  },
-  {
-   "id": "ab-203",
-   "q": "Truck tractors manufactured on or after which date must have an antilock brake system (air brakes)?",
-   "choices": [
-    "March 1, 1997",
-    "March 1, 1975",
-    "January 1, 1990",
-    "March 1, 2005"
-   ],
-   "answer": 0,
-   "explanation": "Other air-braked CMVs made on or after March 1, 1998 also need ABS.",
-   "source": "49 CFR §393.55(c)(1)"
-  },
-  {
-   "id": "ab-204",
-   "q": "Air-braked trailers manufactured on or after March 1, 1998 must have what on the outside?",
-   "choices": [
-    "A brake wear gauge",
-    "An ABS malfunction indicator lamp",
-    "A tire pressure display",
-    "A second air gauge"
-   ],
-   "answer": 1,
-   "explanation": "The lamp shows the ABS status of the trailer.",
-   "source": "49 CFR §393.55(e)"
-  },
-  {
-   "id": "ab-205",
-   "q": "Trucks and buses with hydraulic brakes manufactured on or after March 1, 1999 must be equipped with what?",
-   "choices": [
-    "A dual air brake system",
-    "A spring brake chamber",
-    "An antilock brake system",
-    "A slack adjuster"
-   ],
-   "answer": 2,
-   "explanation": "They must also have an ABS malfunction indicator.",
-   "source": "49 CFR §393.55(a)"
-  },
-  {
-   "id": "ab-206",
-   "q": "What is the minimum brake lining thickness on a steering axle of a truck or bus with a continuous lining strip?",
-   "choices": [
-    "1/8 inch",
-    "3/16 inch",
-    "1/4 inch",
-    "1/2 inch"
-   ],
-   "answer": 1,
-   "explanation": "Shoes with two pads need at least 1/4 inch at the shoe center.",
-   "source": "49 CFR §393.47(d)(1)"
-  },
-  {
-   "id": "ab-207",
-   "q": "What is the minimum lining thickness on non-steering axle drum brakes of an air-braked CMV?",
-   "choices": [
-    "1/4 inch",
-    "1/8 inch",
-    "3/16 inch",
-    "1/2 inch"
-   ],
-   "answer": 0,
-   "explanation": "Disc brakes may be worn to 1/8 inch.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-208",
-   "q": "What is the minimum lining or pad thickness for non-steering axle disc brakes on an air-braked CMV?",
-   "choices": [
-    "1/4 inch",
-    "3/16 inch",
-    "1/2 inch",
-    "1/8 inch"
-   ],
-   "answer": 3,
-   "explanation": "Drum brakes need at least 1/4 inch.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-210",
-   "q": "What must be true of slack adjuster length on each end of an axle?",
-   "choices": [
-    "The left must be longer than the right",
-    "The effective length must be the same",
-    "They must differ by 1 inch",
-    "They may be any length"
-   ],
-   "answer": 1,
-   "explanation": "Equal length keeps both wheels braking evenly.",
-   "source": "49 CFR §393.47(c)"
-  },
-  {
-   "id": "ab-211",
-   "q": "What is the pushrod stroke readjustment limit for a Type 30 clamp-type standard stroke chamber?",
-   "choices": [
-    "1 1/4 inches",
-    "1 3/4 inches",
-    "2 1/2 inches",
-    "2 inches"
-   ],
-   "answer": 3,
-   "explanation": "Stroke beyond the limit means the brakes are out of adjustment.",
-   "source": "49 CFR §393.47(e)(1)"
-  },
-  {
-   "id": "ab-212",
-   "q": "What is the pushrod stroke readjustment limit for a Type 20 clamp-type standard stroke chamber?",
-   "choices": [
-    "1 3/4 inches",
-    "1 1/4 inches",
-    "2 1/2 inches",
-    "3 inches"
-   ],
-   "answer": 0,
-   "explanation": "The long stroke Type 20 limit is 2 inches.",
-   "source": "49 CFR §393.47(e)(1)"
-  },
-  {
-   "id": "ab-213",
-   "q": "What is the pushrod stroke readjustment limit for a Type 36 clamp-type chamber?",
-   "choices": [
-    "1 1/4 inches",
-    "3 inches",
-    "2 1/2 inches",
-    "1 3/4 inches"
-   ],
-   "answer": 2,
-   "explanation": "Type 36 is listed only as a standard stroke chamber.",
-   "source": "49 CFR §393.47(e)(1)"
-  },
-  {
-   "id": "ab-214",
-   "q": "What must brake components prevent, according to the general rule?",
-   "choices": [
-    "Any use of the pedal",
-    "All noise",
-    "Excessive fading and grabbing",
-    "Any heat"
-   ],
-   "answer": 2,
-   "explanation": "They must give safe and reliable stopping.",
-   "source": "49 CFR §393.47(a)"
-  },
-  {
-   "id": "ab-215",
-   "q": "At what air pressure must a low-air warning signal come on?",
-   "choices": [
-    "20 psi or less, or one-third of the governor cutout pressure, whichever is greater of the two values",
-    "100 psi",
-    "85 psi only",
-    "55 psi or less, or half the governor cutout pressure, whichever is less"
-   ],
-   "answer": 3,
-   "explanation": "The warning must be continuous and audible or visible to the driver.",
-   "source": "49 CFR §393.51(c)(2)"
-  },
-  {
-   "id": "ab-216",
-   "q": "Where must the air pressure gauge be visible from?",
-   "choices": [
-    "Only from the engine bay",
-    "The normal driving position",
-    "Outside the cab",
-    "The passenger seat only"
-   ],
-   "answer": 1,
-   "explanation": "The gauge shows air pressure available for braking.",
-   "source": "49 CFR §393.51(c)(1)"
-  },
-  {
-   "id": "ab-217",
-   "q": "At what vacuum level must a vacuum brake warning signal come on?",
-   "choices": [
-    "Less than 8 inches of mercury",
-    "Less than 20 inches of mercury",
-    "Less than 1 inch",
-    "Less than 30 inches"
-   ],
-   "answer": 0,
-   "explanation": "A vacuum gauge visible to the driver is also required.",
-   "source": "49 CFR §393.51(d)(2)"
-  },
-  {
-   "id": "ab-218",
-   "q": "Which vehicles must have a warning signal for service brake failure?",
-   "choices": [
-    "Only buses and trailers that were built after the year 2020, or those that carry passengers for hire",
-    "Only trailers",
-    "Only vehicles made after 2020",
-    "Every bus, truck and truck tractor, with limited exceptions"
-   ],
-   "answer": 3,
-   "explanation": "Hydraulic brakes need a brake system indicator lamp.",
-   "source": "49 CFR §393.51(a)"
-  },
-  {
-   "id": "ab-219",
-   "q": "When must an air-braked CMV made after October 1994 have automatic brake adjusters?",
-   "choices": [
-    "Only after 2010",
-    "On or after October 20, 1994",
-    "Only after 2000",
-    "Only after the year 2000 for buses"
-   ],
-   "answer": 1,
-   "explanation": "Hydraulic systems have an October 20, 1993 date.",
-   "source": "49 CFR §393.53(b)"
-  },
-  {
-   "id": "ab-220",
-   "q": "What must an air-braked CMV with exposed pushrods and external automatic adjusters show?",
-   "choices": [
-    "A speed display",
-    "A fuel gauge",
-    "A brake adjustment indicator",
-    "A tire monitor visible to the driver"
-   ],
-   "answer": 2,
-   "explanation": "It displays under-adjustment of the service brake.",
-   "source": "49 CFR §393.53(c)"
-  },
-  {
-   "id": "ab-221",
-   "q": "Which truck tractors must have ABS?",
-   "choices": [
-    "Those made on or after March 1, 1997",
-    "Only those made after 2010",
-    "Only those made before 1990",
-    "Only hazmat tractors"
-   ],
-   "answer": 0,
-   "explanation": "Other air-braked vehicles need ABS if made on or after March 1, 1998.",
-   "source": "49 CFR §393.55(c)(1)"
-  },
-  {
-   "id": "ab-222",
-   "q": "Which other air-braked CMVs (not tractors) must have ABS?",
-   "choices": [
-    "Only those made after 2005",
-    "Only buses",
-    "Those made on or after March 1, 1998",
-    "None"
-   ],
-   "answer": 2,
-   "explanation": "Driveaway-towaway operations are excepted.",
-   "source": "49 CFR §393.55(c)(2)"
-  },
-  {
-   "id": "ab-223",
-   "q": "Which trailers made on or after March 1, 1998 need an external ABS malfunction lamp?",
-   "choices": [
-    "Only box trailers",
-    "Trailers, including converter dollies, with air-brake ABS",
-    "Only flatbeds",
-    "Only tankers, box trailers and flatbeds with a GVWR over 26,000 pounds and a length of 53 feet or more"
-   ],
-   "answer": 1,
-   "explanation": "The lamp shows a malfunction of the trailer ABS.",
-   "source": "49 CFR §393.55(e)"
-  },
-  {
-   "id": "ab-224",
-   "q": "What do brake tubing and hoses need to be protected from?",
-   "choices": [
-    "Daylight",
-    "Cold air",
-    "Rain, daylight and cold air that blow across the frame rails and into the engine bay of the tractor",
-    "Chafing, kinking and contact with the exhaust or high heat"
-   ],
-   "answer": 3,
-   "explanation": "They must be long and flexible enough for all normal motion.",
-   "source": "49 CFR §393.45(b)"
-  },
-  {
-   "id": "ab-225",
-   "q": "What must be true of brake connections for air, vacuum or hydraulic systems?",
-   "choices": [
-    "Free of leaks and constrictions",
-    "Wrapped with tape and painted yellow",
-    "Painted yellow",
-    "Oversized"
-   ],
-   "answer": 0,
-   "explanation": "Leaks or constrictions affect brake performance.",
-   "source": "49 CFR §393.45(d)"
-  },
-  {
-   "id": "ab-226",
-   "q": "Brake tubing and hoses must not contact what?",
-   "choices": [
-    "The frame",
-    "The tires",
-    "The exhaust system or other high-heat sources",
-    "The cargo, the frame or the tires"
-   ],
-   "answer": 2,
-   "explanation": "They must also be secured against chafing and kinking.",
-   "source": "49 CFR §393.45(b)(3)"
-  },
-  {
-   "id": "ab-227",
-   "q": "Brake hoses must be long and flexible enough to do what?",
-   "choices": [
-    "Hang loose and touch the ground",
-    "Touch the ground",
-    "Stretch tight",
-    "Allow all normal motion without damage"
-   ],
-   "answer": 3,
-   "explanation": "This avoids strain during turns and suspension travel.",
-   "source": "49 CFR §393.45(b)(1)"
-  },
-  {
-   "id": "ab-228",
-   "q": "Service and spring brake chambers on each end of an axle must be what?",
-   "choices": [
-    "The same size",
-    "Different sizes",
-    "Any size",
-    "Smaller on the left"
-   ],
-   "answer": 0,
-   "explanation": "Mismatch would make braking uneven.",
-   "source": "49 CFR §393.47(b)"
-  },
-  {
-   "id": "ab-229",
-   "q": "The effective slack adjuster length on each end of an axle must be what?",
-   "choices": [
-    "Longer on the right",
-    "The same",
-    "Shorter on the left",
-    "Any length"
-   ],
-   "answer": 1,
-   "explanation": "Equal length keeps brake force balanced.",
-   "source": "49 CFR §393.47(c)"
-  },
-  {
-   "id": "ab-230",
-   "q": "Minimum brake lining thickness on a steering axle with continuous strip lining?",
-   "choices": [
-    "1/16 inch",
-    "1/2 inch",
-    "1 inch",
-    "3/16 inch (4.8 mm)"
-   ],
-   "answer": 3,
-   "explanation": "Measured at the shoe center.",
-   "source": "49 CFR §393.47(d)(1)"
-  },
-  {
-   "id": "ab-231",
-   "q": "Minimum drum brake lining thickness on a non-steering axle of an air-braked CMV?",
-   "choices": [
-    "1/4 inch (6.4 mm)",
-    "1/16 inch",
-    "1/8 inch",
-    "1/2 inch"
-   ],
-   "answer": 0,
-   "explanation": "Or to the wear indicator if marked.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-232",
-   "q": "Minimum disc brake pad thickness on a non-steering axle of an air-braked CMV?",
-   "choices": [
-    "1/4 inch",
-    "1/8 inch (3.2 mm)",
-    "1/2 inch",
-    "1/16 inch"
-   ],
-   "answer": 1,
-   "explanation": "Drum brakes need 1/4 inch.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-233",
-   "q": "Minimum lining thickness on hydraulic-braked CMVs, non-steering axle?",
-   "choices": [
-    "1/4 inch",
-    "1/2 inch",
-    "1/16 inch (1.6 mm)",
-    "3/8 inch"
-   ],
-   "answer": 2,
-   "explanation": "It applies to disc or drum.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-234",
-   "q": "At what air pressure must the low-air warning signal turn on?",
-   "choices": [
-    "100 psi",
-    "120 psi or below, or three-quarters of the governor cutout pressure, whichever is greater at the time",
-    "55 psi or below, or half the governor cutout pressure if less",
-    "20 psi"
-   ],
-   "answer": 2,
-   "explanation": "It must be audible or visible to the driver.",
-   "source": "49 CFR §393.51(c)(2)"
-  },
-  {
-   "id": "ab-235",
-   "q": "What must an air-braked CMV have that the driver can see while seated?",
-   "choices": [
-    "An air pressure gauge",
-    "A fuel gauge only",
-    "A tachometer only",
-    "A speed limiter"
-   ],
-   "answer": 0,
-   "explanation": "It shows pressure available for braking.",
-   "source": "49 CFR §393.51(c)(1)"
-  },
-  {
-   "id": "ab-236",
-   "q": "Air-braked CMVs built on or after October 20, 1994 need what?",
-   "choices": [
-    "Manual adjusters only",
-    "Automatic brake adjusters",
-    "No adjusters",
-    "Hydraulic boosters"
-   ],
-   "answer": 1,
-   "explanation": "They also need adjustment indicators with exposed pushrods.",
-   "source": "49 CFR §393.53(b)"
-  },
-  {
-   "id": "ab-237",
-   "q": "Truck tractors built on or after March 1, 1997 must have what?",
-   "choices": [
-    "Drum brakes only",
-    "Retarders",
-    "Air dryers only",
-    "Antilock brakes"
-   ],
-   "answer": 3,
-   "explanation": "Other air-braked CMVs follow from March 1, 1998.",
-   "source": "49 CFR §393.55(c)(1)"
-  },
-  {
-   "id": "ab-239",
-   "q": "Brake components must be built and maintained to prevent what?",
-   "choices": [
-    "Excessive fading and grabbing",
-    "Paint wear",
-    "Fuel use",
-    "Noise and paint wear on the drums"
-   ],
-   "answer": 0,
-   "explanation": "They must give safe and reliable stopping.",
-   "source": "49 CFR §393.47(a)"
-  },
-  {
-   "id": "ab-240",
-   "q": "Which air brake skill must an applicant show about the low pressure warning device?",
-   "choices": [
-    "Inspect it to make sure it will activate in emergency situations",
-    "Remove it from the vehicle so that it cannot sound a false alarm",
-    "Ignore it, since the gauge is enough to show the pressure",
-    "Cover it with tape so that it does not distract the driver"
-   ],
-   "answer": 0,
-   "explanation": "Check that the low pressure warning will activate.",
-   "source": "49 CFR §383.113(a)(2)(iii)"
-  },
-  {
-   "id": "ab-241",
-   "q": "With the engine running, what must an air brake applicant make sure of?",
-   "choices": [
-    "That the system drains all of its air as soon as the engine starts",
-    "That the system maintains an adequate supply of compressed air",
-    "That the system has no gauge at all, to keep the dash clear",
-    "That the system holds the same pressure with the engine off only"
-   ],
-   "answer": 1,
-   "explanation": "Confirm the system keeps adequate air supply.",
-   "source": "49 CFR §383.113(a)(2)(iv)"
-  },
-  {
-   "id": "ab-242",
-   "q": "What must an air brake applicant determine about pressure build up time?",
-   "choices": [
-    "That it takes as long as possible, to be sure the tanks are full",
-    "That it is measured only after the vehicle is moving fast",
-    "That it is within acceptable limits, and alarms deactivate at the proper pressure",
-    "That it does not matter, as long as the engine is warm"
-   ],
-   "answer": 2,
-   "explanation": "Build-up time must be within limits.",
-   "source": "49 CFR §383.113(a)(2)(v)"
-  },
-  {
-   "id": "ab-243",
-   "q": "What must a commercial motor vehicle's brakes be able to do?",
-   "choices": [
-    "Only hold the vehicle still, but never stop it in motion",
-    "Stop and hold the vehicle or combination of vehicles",
-    "Only work on dry roads, but fail on wet pavement",
-    "Only slow the vehicle down, but never hold it still"
-   ],
-   "answer": 1,
-   "explanation": "Brakes must stop and hold the vehicle.",
-   "source": "49 CFR §393.40(a)"
-  },
-  {
-   "id": "ab-244",
-   "q": "On which wheels must a commercial motor vehicle have brakes?",
-   "choices": [
-    "Only the drive wheels, since they get the engine power",
-    "The rear wheels only, since they carry most of the load",
-    "All wheels, with a few limited exceptions",
-    "The front wheels only, since they do the steering"
-   ],
-   "answer": 2,
-   "explanation": "Brakes act on all wheels.",
-   "source": "49 CFR §393.42(a)"
-  },
-  {
-   "id": "ab-245",
-   "q": "If a trailer breaks away, what must the towing vehicle's brakes still be able to do?",
-   "choices": [
-    "Lock the trailer wheels only, with the tractor free",
-    "Do nothing, since the trailer is no longer attached",
-    "Release completely so the tractor can coast",
-    "Stop the towing vehicle"
-   ],
-   "answer": 3,
-   "explanation": "Breakaway protection keeps the tractor able to stop.",
-   "source": "49 CFR §393.43(a)"
-  },
-  {
-   "id": "ab-246",
-   "q": "How must trailer brakes act when the trailer breaks away from the towing vehicle?",
-   "choices": [
-    "Automatically and immediately",
-    "Slowly, after a delay of about one minute",
-    "Only after the air pressure has dropped to zero",
-    "Only when the driver pushes the pedal"
-   ],
-   "answer": 0,
-   "explanation": "Trailer brakes apply automatically on breakaway.",
-   "source": "49 CFR §393.43(d)"
-  },
-  {
-   "id": "ab-247",
-   "q": "How many means of activating trailer emergency brakes must an air-braked truck tractor have?",
-   "choices": [
-    "One, a manual valve only, with no automatic means",
-    "Two, and one must operate automatically on loss of air pressure",
-    "None, since the trailer has its own brakes only",
-    "Three, all of them manual and placed in the cab"
-   ],
-   "answer": 1,
-   "explanation": "Two emergency means, one automatic.",
-   "source": "49 CFR §393.43(b)"
-  },
-  {
-   "id": "ab-248",
-   "q": "What do no-bleed-back relay emergency valves protect against?",
-   "choices": [
-    "Loss of oil from the engine to the transmission",
-    "Loss of fuel from the tank to the engine bay",
-    "Backflow of air from the trailer supply reservoir to the towing vehicle",
-    "Loss of coolant from the radiator to the hoses"
-   ],
-   "answer": 2,
-   "explanation": "No-bleed-back valves stop air backflow to the tractor.",
-   "source": "49 CFR §393.43(e)"
-  },
-  {
-   "id": "ab-249",
-   "q": "If a front brake line breaks on an air-braked bus, what must the driver still be able to do?",
-   "choices": [
-    "Release all brakes and coast to a halt",
-    "Apply the brakes on the front wheels only",
-    "Apply the parking brake only, with no rear brakes",
-    "Apply the brakes on the rear wheels"
-   ],
-   "answer": 3,
-   "explanation": "A broken front line must not stop the rear brakes.",
-   "source": "49 CFR §393.44"
-  },
-  {
-   "id": "ab-250",
-   "q": "How must brake tubing and hose be installed with respect to heat?",
-   "choices": [
-    "Kept from contacting the exhaust system or any other high temperature source",
-    "Placed against the turbo so it can be reached with ease",
-    "Wrapped around the engine block so it is held firmly in place",
-    "Run along the exhaust pipe so it stays warm in the winter"
-   ],
-   "answer": 0,
-   "explanation": "Keep brake lines away from the exhaust.",
-   "source": "49 CFR §393.45(b)(3)"
-  },
-  {
-   "id": "ab-251",
-   "q": "How must brake tubing and hose be secured?",
-   "choices": [
-    "Loosely, so it can rub against the frame on bumps",
-    "Against chafing, kinking or other mechanical damage",
-    "Tightly kinked, so it keeps its shape on the vehicle",
-    "Left hanging free, so it can swing as the vehicle moves"
-   ],
-   "answer": 1,
-   "explanation": "Secure brake hoses against chafing and kinking.",
-   "source": "49 CFR §393.45(b)(2)"
-  },
-  {
-   "id": "ab-252",
-   "q": "What must be true of the slack adjusters on each end of an axle?",
-   "choices": [
-    "Their effective length is not regulated by the rules",
-    "Their effective length must differ, to balance the load",
-    "Their effective length must be the same",
-    "Their effective length must be doubled at the left end"
-   ],
-   "answer": 2,
-   "explanation": "Slack adjusters on an axle match in length.",
-   "source": "49 CFR §393.47(c)"
-  },
-  {
-   "id": "ab-253",
-   "q": "What is the minimum lining thickness on a non-steering axle of an air-braked vehicle with drum brakes?",
-   "choices": [
-    "12.7 mm (1/2 inch), a very thick layer of lining",
-    "0 mm, since linings may be worn down to the metal",
-    "1.6 mm (1/16 inch), a very thin layer of lining",
-    "6.4 mm (1/4 inch), or to the wear indicator if so marked"
-   ],
-   "answer": 3,
-   "explanation": "Non-steering drum lining minimum is 1/4 inch.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-254",
-   "q": "What is the minimum lining or pad thickness on non-steering disc brakes of an air-braked vehicle?",
-   "choices": [
-    "3.2 mm (1/8 inch)",
-    "6.4 mm (1/4 inch), the same as for the drum type",
-    "0 mm, since pads may be worn to the backing plate",
-    "12.7 mm (1/2 inch), double that of the drum type"
-   ],
-   "answer": 0,
-   "explanation": "Non-steering disc minimum is 1/8 inch.",
-   "source": "49 CFR §393.47(d)(2)"
-  },
-  {
-   "id": "ab-255",
-   "q": "What is the minimum brake lining thickness on the steering axle for a shoe with a continuous strip of lining?",
-   "choices": [
-    "0 mm, since linings are not checked on that axle",
-    "4.8 mm (3/16 inch)",
-    "1.6 mm (1/16 inch), which is nearly worn out",
-    "12.7 mm (1/2 inch), which is nearly new"
-   ],
-   "answer": 1,
-   "explanation": "Steering axle continuous lining minimum is 3/16 inch.",
-   "source": "49 CFR §393.47(d)(1)"
-  },
-  {
-   "id": "ab-256",
-   "q": "At what air pressure must the low air warning signal begin to warn the driver?",
-   "choices": [
-    "At 689 kPa (100 psi) or below, the normal cut-in pressure",
-    "At 0 kPa (0 psi), only when the tanks are fully empty",
-    "At 379 kPa (55 psi) or below, or half the governor cutout pressure, whichever is less",
-    "At 1,034 kPa (150 psi) or below, the normal operating pressure"
-   ],
-   "answer": 2,
-   "explanation": "Low air warning starts at 55 psi or half cutout.",
-   "source": "49 CFR §393.51(c)(2)"
-  },
-  {
-   "id": "ab-257",
-   "q": "How must the air pressure gauge be placed for an air-braked vehicle?",
-   "choices": [
-    "Mounted behind the seat, where a mechanic can read it",
-    "Mounted under the hood, where the engine heat reaches it",
-    "Mounted on the trailer, where the shipper can read it",
-    "Visible to a person seated in the normal driving position"
-   ],
-   "answer": 3,
-   "explanation": "The air gauge must be visible to the driver.",
-   "source": "49 CFR §393.51(c)(1)"
-  },
-  {
-   "id": "ab-258",
-   "q": "How must the low air warning signal behave once air pressure falls to the warning level?",
-   "choices": [
-    "It gives a continuous warning, audible or visible to the driver",
-    "It gives one short beep, and then it stays silent",
-    "It gives a warning only when the vehicle is parked",
-    "It gives a warning only when the trailer is attached"
-   ],
-   "answer": 0,
-   "explanation": "The low-air warning is continuous.",
-   "source": "49 CFR §393.51(c)(2)"
-  },
-  {
-   "id": "ab-259",
-   "q": "What must every air reservoir have for condensate?",
-   "choices": [
-    "A sealed cap that is never opened by the driver",
-    "A drain valve that can be manually operated",
-    "A filter that is replaced once every five years",
-    "A glass window that shows the water level inside"
-   ],
-   "answer": 1,
-   "explanation": "Reservoirs need manual drain valves.",
-   "source": "49 CFR §393.50(d)"
-  },
-  {
-   "id": "ab-260",
-   "q": "May automatic condensate drain valves be used on air reservoirs?",
-   "choices": [
-    "Yes, but only if the manual valve is welded shut",
-    "No, since only manual drain valves are allowed in all cases",
-    "Yes, if they can be operated manually or a manual means of draining is retained",
-    "No, since reservoirs must never be drained during a trip"
-   ],
-   "answer": 2,
-   "explanation": "Automatic drains need a manual option.",
-   "source": "49 CFR §393.50(d)"
-  },
-  {
-   "id": "ab-261",
-   "q": "What must protect a service reservoir system from air loss due to a failure between the reservoir and the air source?",
-   "choices": [
-    "A larger tank that stores more compressed air",
-    "A longer hose that holds more reserve air",
-    "A louder horn that signals the loss of air",
-    "Check valves or equivalent devices"
-   ],
-   "answer": 3,
-   "explanation": "Check valves protect the service reservoirs.",
-   "source": "49 CFR §393.50(c)"
-  },
-  {
-   "id": "ab-262",
-   "q": "Must all brakes on a motor vehicle be capable of operating at all times?",
-   "choices": [
-    "Yes, with a few listed exceptions",
-    "No, only the parking brake needs to operate at all times",
-    "No, only the front brakes need to operate at all times",
-    "No, only the rear brakes need to operate at all times"
-   ],
-   "answer": 0,
-   "explanation": "All brakes must work at all times.",
-   "source": "49 CFR §393.48(a)"
-  },
-  {
-   "id": "ab-263",
-   "q": "By how much may an automatic device reduce front-wheel braking force?",
-   "choices": [
-    "By up to 90 percent, as long as the road is dry",
-    "Not more than 50 percent of the braking force available without the device",
-    "By up to 100 percent, as long as the driver agrees",
-    "By any amount, as long as the vehicle is empty"
-   ],
-   "answer": 1,
-   "explanation": "Automatic front brake reduction is capped at 50 percent.",
-   "source": "49 CFR §393.48(b)(2)"
-  },
-  {
-   "id": "ab-264",
-   "q": "When may a manual device reducing front-wheel braking effort be used?",
-   "choices": [
-    "On new vehicles only, to protect the front tires",
-    "On any vehicle, in dry weather only, to save the brakes",
-    "Only on older vehicles built before March 1, 1975, and only in adverse conditions like ice",
-    "On any vehicle, whenever the driver wants smoother stops"
-   ],
-   "answer": 2,
-   "explanation": "Manual front-brake reducers: old vehicles, bad weather only.",
-   "source": "49 CFR §393.48(b)(1)"
-  },
-  {
-   "id": "ab-265",
-   "q": "What must one application valve do on a vehicle with power brakes?",
-   "choices": [
-    "Operate only the rear brakes on the vehicle",
-    "Operate only the front brakes on the vehicle",
-    "Operate only the trailer brakes on the combination",
-    "Operate all the service brakes on the vehicle or combination"
-   ],
-   "answer": 3,
-   "explanation": "One valve applies all service brakes.",
-   "source": "49 CFR §393.49(a)"
-  },
-  {
-   "id": "ab-266",
-   "q": "From what speed is brake performance measured in the stopping tests?",
-   "choices": [
-    "20 miles per hour",
-    "80 miles per hour, a racing pace",
-    "55 miles per hour, a highway pace",
-    "5 miles per hour, a walking pace"
-   ],
-   "answer": 0,
-   "explanation": "Performance is tested from 20 mph.",
-   "source": "49 CFR §393.52(a)"
-  },
-  {
-   "id": "ab-267",
-   "q": "When must brake performance requirements be met?",
-   "choices": [
-    "Only when the vehicle is loaded to the limit",
-    "Under any condition of loading found on a public highway",
-    "Only when the vehicle is empty and at rest",
-    "Only when the weather is dry and clear"
-   ],
-   "answer": 1,
-   "explanation": "Brake performance applies at any load.",
-   "source": "49 CFR §393.52(a)"
-  },
-  {
-   "id": "ab-268",
-   "q": "From what date must air-braked truck tractors have antilock brakes?",
-   "choices": [
-    "Those made at any date, without exception",
-    "Those made on or after March 1, 2010",
-    "Those made on or after March 1, 1997",
-    "Those made on or after January 1, 1960"
-   ],
-   "answer": 2,
-   "explanation": "Tractors built from March 1, 1997 need ABS.",
-   "source": "49 CFR §393.55(c)(1)"
-  },
-  {
-   "id": "ab-269",
-   "q": "From what date must other air-braked commercial vehicles, such as trailers, have antilock brakes?",
-   "choices": [
-    "Those made on or after March 1, 2008",
-    "Those made on or after March 1, 1990",
-    "Those made at any date, without exception",
-    "Those made on or after March 1, 1998"
-   ],
-   "answer": 3,
-   "explanation": "Other air-braked vehicles from March 1, 1998 need ABS.",
-   "source": "49 CFR §393.55(c)(2)"
-  },
-  {
-   "id": "ab-270",
-   "q": "Since what manufacture date must air-braked vehicles have automatic brake adjusters?",
-   "choices": [
-    "October 20, 1994",
-    "October 20, 1964",
-    "October 20, 2004",
-    "October 20, 1984"
-   ],
-   "answer": 0,
-   "explanation": "Automatic adjusters on air brakes from Oct 20, 1994.",
-   "source": "49 CFR §393.53(b)"
-  }
- ]
+  "category": "airbrakes",
+  "questions": [
+    {
+      "id": "ab-001",
+      "q": "A CMV with air brakes must have a continuous warning signal whenever service-reservoir pressure is at or below:",
+      "choices": [
+        "30 psi",
+        "55 psi",
+        "45 psi",
+        "80 psi"
+      ],
+      "answer": 1,
+      "explanation": "The warning must run at 55 psi and below (or half the governor cutout, whichever is less). Newer trucks are built to warn below 60 psi.",
+      "source": "49 CFR §393.51(c)(2); §571.121 S5.1.5",
+      "qAr": "يجب أن تكون في المركبة التجارية ذات المكابح الهوائية إشارة تحذير مستمرة كلما بلغ ضغط خزان الهواء للخدمة أو انخفض عن:",
+      "choicesAr": [
+        "30 رطل/بوصة²",
+        "55 رطل/بوصة²",
+        "45 رطل/بوصة²",
+        "80 رطل/بوصة²"
+      ]
+    },
+    {
+      "id": "ab-004",
+      "q": "The air compressor governor cut-in pressure on a truck must be at least:",
+      "choices": [
+        "40 psi",
+        "70 psi",
+        "150 psi",
+        "100 psi"
+      ],
+      "answer": 3,
+      "explanation": "For trucks the governor cut-in pressure must be 100 psi or greater (85 psi or greater for buses).",
+      "source": "49 CFR §571.121 S5.1.1.1",
+      "qAr": "يجب ألا يقل ضغط بدء تشغيل (cut-in) منظم ضاغط الهواء في الشاحنة عن:",
+      "choicesAr": [
+        "40 رطل/بوصة²",
+        "70 رطل/بوصة²",
+        "150 رطل/بوصة²",
+        "100 رطل/بوصة²"
+      ]
+    },
+    {
+      "id": "ab-005",
+      "q": "Why must air tanks be drained regularly?",
+      "choices": [
+        "To remove water and oil that can damage the system and freeze",
+        "To raise system pressure faster in cold weather, and to reset the low-pressure warning after each stop",
+        "To reset the low-pressure warning after a stop",
+        "To keep the compressor governor from cutting in"
+      ],
+      "answer": 0,
+      "explanation": "Air reservoirs must have a manually operated condensate drain valve. Draining removes the water and oil that collect in the tanks.",
+      "source": "49 CFR §571.121 S5.1.2.4 (the reason is general practice)",
+      "qAr": "لماذا يجب تصريف خزانات الهواء بانتظام؟",
+      "choicesAr": [
+        "لإزالة الماء والزيت اللذين يمكن أن يتلفا النظام ويتجمدا",
+        "لرفع ضغط النظام أسرع في الطقس البارد، وإعادة ضبط تحذير انخفاض الضغط بعد كل توقف",
+        "لإعادة ضبط تحذير انخفاض الضغط بعد التوقف",
+        "لمنع منظم الضاغط من بدء التشغيل"
+      ]
+    },
+    {
+      "id": "ab-006",
+      "q": "An air-braked CMV must have a pressure gauge that:",
+      "choices": [
+        "Is mounted on the trailer and shows brake temperature",
+        "Is visible to the driver and shows engine oil pressure, which is the number that the rule asks to be shown",
+        "Is visible to the driver and shows the air pressure available for braking",
+        "Is required only on vehicles built before 1975"
+      ],
+      "answer": 2,
+      "explanation": "Air-braked vehicles need a gauge visible to the driver in the normal seat position showing the pressure available for braking.",
+      "source": "49 CFR §393.51(c)(1)",
+      "qAr": "يجب أن تحتوي المركبة التجارية ذات المكابح الهوائية على مقياس ضغط:",
+      "choicesAr": [
+        "مركّب على المقطورة ويعرض حرارة المكابح",
+        "مرئي للسائق ويعرض ضغط زيت المحرك، وهو الرقم الذي تشترط القاعدة إظهاره",
+        "مرئي للسائق ويعرض ضغط الهواء المتاح للكبح",
+        "مطلوب فقط في المركبات المصنوعة قبل عام 1975"
+      ]
+    },
+    {
+      "id": "ab-008",
+      "q": "A tractor that tows an air-braked trailer must have a system that:",
+      "choices": [
+        "Protects the tractor air pressure if the trailer loses air or breaks away",
+        "Applies the trailer brakes whenever the tractor is parked",
+        "Keeps trailer pressure at 100 psi no matter what the tractor does, and holds the brakes on while parked",
+        "Releases the trailer spring brakes if pressure drops"
+      ],
+      "answer": 0,
+      "explanation": "The towing vehicle protection system keeps the tractor service brakes able to stop it if the trailer breaks away.",
+      "source": "49 CFR §393.43(a); §571.121 S5.1.3",
+      "qAr": "يجب أن يحتوي الجرار الذي يسحب مقطورة ذات مكابح هوائية على نظام:",
+      "choicesAr": [
+        "يحمي ضغط هواء الجرار إذا فقدت المقطورة الهواء أو انفصلت",
+        "يطبق مكابح المقطورة كلما كان الجرار متوقفًا",
+        "يحافظ على ضغط المقطورة عند 100 رطل/بوصة² مهما فعل الجرار، ويبقي المكابح مطبقة أثناء التوقف",
+        "يحرر مكابح المقطورة الزنبركية إذا انخفض الضغط"
+      ]
+    },
+    {
+      "id": "ab-014",
+      "q": "Which of these must be fitted with an antilock brake system (ABS) that controls at least one front and one rear axle?",
+      "choices": [
+        "Truck tractors built before March 1, 1995",
+        "Straight trucks built before January 1, 1990",
+        "Truck tractors built on or after March 1, 1997",
+        "Hydraulic-braked buses built before 1980"
+      ],
+      "answer": 2,
+      "explanation": "Air-braked truck tractors built on or after March 1, 1997 must have ABS and an indicator lamp for the driver.",
+      "source": "49 CFR §571.121 S5.1.6.1(b), S5.1.6.2",
+      "qAr": "أي مما يلي يجب تجهيزه بنظام مكابح مانع للانغلاق (ABS) يتحكم في محور أمامي ومحور خلفي واحد على الأقل؟",
+      "choicesAr": [
+        "جرارات الشاحنات المصنوعة قبل 1 مارس 1995",
+        "الشاحنات المفردة المصنوعة قبل 1 يناير 1990",
+        "جرارات الشاحنات المصنوعة في 1 مارس 1997 أو بعده",
+        "الحافلات ذات المكابح الهيدروليكية المصنوعة قبل 1980"
+      ]
+    },
+    {
+      "id": "ab-027",
+      "q": "Federal rules require a CMV to have brakes that act on:",
+      "choices": [
+        "Only the rear wheels",
+        "Only the drive axle",
+        "Only the front wheels",
+        "All wheels, with a few listed exceptions"
+      ],
+      "answer": 3,
+      "explanation": "Every CMV must have brakes acting on all wheels, with limited exceptions such as some older trucks and small trailers.",
+      "source": "49 CFR §393.42(a)-(b)",
+      "qAr": "تشترط القواعد الفيدرالية أن تكون في المركبة التجارية مكابح تعمل على:",
+      "choicesAr": [
+        "العجلات الخلفية فقط",
+        "محور الدفع فقط",
+        "العجلات الأمامية فقط",
+        "جميع العجلات، مع استثناءات قليلة محددة"
+      ]
+    },
+    {
+      "id": "ab-101",
+      "q": "How many general areas of air brake knowledge must a driver of an air-braked CMV have under the CDL knowledge rule?",
+      "choices": [
+        "3",
+        "7",
+        "5",
+        "10"
+      ],
+      "answer": 1,
+      "explanation": "The rule lists 7 areas, from air brake nomenclature and contaminated air to inspections and general operating practices.",
+      "source": "49 CFR §383.111(b)",
+      "qAr": "كم عدد المجالات العامة لمعرفة المكابح الهوائية التي يجب أن يمتلكها سائق المركبة التجارية ذات المكابح الهوائية بموجب قاعدة معرفة CDL؟",
+      "choicesAr": [
+        "3",
+        "7",
+        "5",
+        "10"
+      ]
+    },
+    {
+      "id": "ab-102",
+      "q": "Which of these is one of the air brake knowledge areas a CDL applicant must know?",
+      "choices": [
+        "How to rebuild a compressor with shop tools and how to replace a brake chamber at the roadside by hand",
+        "How to calibrate the speedometer by road test",
+        "The dangers of a contaminated air supply (dirt, moisture and oil)",
+        "How to set the trailer axle to a lower height"
+      ],
+      "answer": 2,
+      "explanation": "Dirt, water and oil in the air supply can damage valves and cause brake failure, so drivers must know the dangers.",
+      "source": "49 CFR §383.111(b)(2)",
+      "qAr": "أي مما يلي أحد مجالات معرفة المكابح الهوائية التي يجب أن يعرفها المتقدم للحصول على CDL؟",
+      "choicesAr": [
+        "كيفية إعادة بناء الضاغط بأدوات الورشة وكيفية استبدال غرفة المكابح على جانب الطريق يدويًا",
+        "كيفية معايرة عداد السرعة باختبار على الطريق",
+        "أخطار إمداد الهواء الملوث (الأوساخ والرطوبة والزيت)",
+        "كيفية ضبط محور المقطورة على ارتفاع أقل"
+      ]
+    },
+    {
+      "id": "ab-103",
+      "q": "Which air brake inspection tests must a driver know how to perform for en route and post-trip checks?",
+      "choices": [
+        "Tests of engine compression and turbocharger pressure",
+        "Tests of compressor drive belt tension and oil pressure",
+        "Tests of tire pressure, wheel lug torque and the level of fluid in the brake reservoir at each stop made",
+        "Air loss rate tests and the pressures that trigger the low-pressure warning and tractor protection valve"
+      ],
+      "answer": 3,
+      "explanation": "The rule names air-loss tests and checks of the pressure levels where the warning device and tractor protection valve act.",
+      "source": "49 CFR §383.111(b)(6)",
+      "qAr": "ما اختبارات فحص المكابح الهوائية التي يجب أن يعرف السائق كيفية إجرائها للفحوصات أثناء الطريق وبعد الرحلة؟",
+      "choicesAr": [
+        "اختبارات ضغط انضغاط المحرك وضغط الشاحن التوربيني",
+        "اختبارات شد حزام قيادة الضاغط وضغط الزيت",
+        "اختبارات ضغط الإطارات وعزم صواميل العجلات ومستوى سائل خزان المكابح عند كل توقف",
+        "اختبارات معدل فقد الهواء والضغوط التي تفعل تحذير انخفاض الضغط وصمام حماية الجرار"
+      ]
+    },
+    {
+      "id": "ab-104",
+      "q": "Which brake controls may be combined into one control on a vehicle with emergency brakes?",
+      "choices": [
+        "All three may be combined into one control",
+        "The emergency control may be combined with the service or the parking control, but not all three",
+        "Only the service and parking controls may be combined",
+        "Emergency and parking controls only, but never the service control, and all three may be combined when towing"
+      ],
+      "answer": 1,
+      "explanation": "The driver must be able to reach the emergency control from the seat, belted. All three controls cannot be one.",
+      "source": "49 CFR §393.40(e)(2)",
+      "qAr": "ما أدوات التحكم في المكابح التي يجوز دمجها في تحكم واحد في مركبة ذات مكابح طوارئ؟",
+      "choicesAr": [
+        "يجوز دمج الثلاثة كلها في تحكم واحد",
+        "يجوز دمج تحكم الطوارئ مع تحكم الخدمة أو تحكم الوقوف، ولكن ليس الثلاثة كلها",
+        "يجوز دمج تحكمي الخدمة والوقوف فقط",
+        "تحكما الطوارئ والوقوف فقط، وليس تحكم الخدمة أبدًا، ويجوز دمج الثلاثة عند السحب"
+      ]
+    },
+    {
+      "id": "ab-105",
+      "q": "Service brakes on buses, trucks and truck-tractors with air brakes built on or after March 1, 1975 must at a minimum meet which federal standard?",
+      "choices": [
+        "FMVSS No. 121",
+        "FMVSS No. 105",
+        "FMVSS No. 106",
+        "FMVSS No. 222"
+      ],
+      "answer": 0,
+      "explanation": "FMVSS No. 121 is the air brake systems standard. FMVSS No. 105 covers hydraulic brakes.",
+      "source": "49 CFR §393.40(b)(2)",
+      "qAr": "يجب أن تستوفي مكابح الخدمة في الحافلات والشاحنات وجرارات الشاحنات ذات المكابح الهوائية المصنوعة في 1 مارس 1975 أو بعده كحد أدنى أي معيار فيدرالي؟",
+      "choicesAr": [
+        "FMVSS رقم 121",
+        "FMVSS رقم 105",
+        "FMVSS رقم 106",
+        "FMVSS رقم 222"
+      ]
+    },
+    {
+      "id": "ab-106",
+      "q": "Hydraulic brake systems on vehicles built on or after September 2, 1983 must meet which federal standard?",
+      "choices": [
+        "FMVSS No. 121",
+        "FMVSS No. 106",
+        "FMVSS No. 217",
+        "FMVSS No. 105"
+      ],
+      "answer": 3,
+      "explanation": "FMVSS No. 105 sets the hydraulic brake system requirements in effect on the date of manufacture.",
+      "source": "49 CFR §393.40(b)(1)",
+      "qAr": "يجب أن تستوفي أنظمة المكابح الهيدروليكية في المركبات المصنوعة في 2 سبتمبر 1983 أو بعده أي معيار فيدرالي؟",
+      "choicesAr": [
+        "FMVSS رقم 121",
+        "FMVSS رقم 106",
+        "FMVSS رقم 217",
+        "FMVSS رقم 105"
+      ]
+    },
+    {
+      "id": "ab-107",
+      "q": "Trucks or truck-tractors with three or more axles built before which date are not required to have brakes on the front wheels?",
+      "choices": [
+        "January 1, 1990",
+        "July 25, 1980",
+        "March 1, 1997",
+        "January 1, 2000"
+      ],
+      "answer": 1,
+      "explanation": "This is a limited exception for older vehicles. They must still meet the brake performance rule.",
+      "source": "49 CFR §393.42(b)(1)",
+      "qAr": "الشاحنات أو جرارات الشاحنات ذات ثلاثة محاور أو أكثر المصنوعة قبل أي تاريخ غير مطالبة بمكابح على العجلات الأمامية؟",
+      "choicesAr": [
+        "1 يناير 1990",
+        "25 يوليو 1980",
+        "1 مارس 1997",
+        "1 يناير 2000"
+      ]
+    },
+    {
+      "id": "ab-108",
+      "q": "A semitrailer with a gross weight of 3,000 lb or less may be without brakes only if its axle weight does not exceed what share of the towing vehicle's axle weights?",
+      "choices": [
+        "10 percent",
+        "25 percent",
+        "40 percent",
+        "75 percent"
+      ],
+      "answer": 2,
+      "explanation": "The towed axle weight must not exceed 40 percent of the sum of the towing vehicle's axle weights.",
+      "source": "49 CFR §393.42(b)(3)",
+      "qAr": "يجوز أن تكون المقطورة نصفية التي يبلغ وزنها الإجمالي 3,000 رطل أو أقل بدون مكابح فقط إذا لم يتجاوز وزن محورها أي نسبة من أوزان محاور مركبة السحب؟",
+      "choicesAr": [
+        "10 بالمئة",
+        "25 بالمئة",
+        "40 بالمئة",
+        "75 بالمئة"
+      ]
+    },
+    {
+      "id": "ab-109",
+      "q": "A truck-tractor with air brakes that tows an air-braked trailer needs two means of activating the trailer's emergency brakes. What must one of them do?",
+      "choices": [
+        "Work automatically when the tractor's air supply drops to a fixed pressure between 20 and 45 psi",
+        "Work only when the driver sets the parking brake by hand",
+        "Work automatically at any pressure between 60 and 90 psi, and only when the driver pulls the trailer air supply valve",
+        "Work only if the trailer supply line is disconnected by hand"
+      ],
+      "answer": 0,
+      "explanation": "The automatic means acts when supply pressure falls to a fixed value of not less than 20 psi and not more than 45 psi. The other is a manual control the driver can reach from the seat.",
+      "source": "49 CFR §393.43(b)",
+      "qAr": "يحتاج جرار الشاحنة ذو المكابح الهوائية الذي يسحب مقطورة ذات مكابح هوائية إلى وسيلتين لتفعيل مكابح طوارئ المقطورة. ماذا يجب أن تفعل إحداهما؟",
+      "choicesAr": [
+        "تعمل تلقائيًا عندما ينخفض إمداد هواء الجرار إلى ضغط ثابت بين 20 و45 رطل/بوصة²",
+        "تعمل فقط عندما يضبط السائق مكبح الوقوف يدويًا",
+        "تعمل تلقائيًا عند أي ضغط بين 60 و90 رطل/بوصة²، وفقط عندما يسحب السائق صمام إمداد هواء المقطورة",
+        "تعمل فقط إذا فُصل خط إمداد المقطورة يدويًا"
+      ]
+    },
+    {
+      "id": "ab-110",
+      "q": "After a trailer breakaway, how long must the trailer's brakes remain applied?",
+      "choices": [
+        "At least 15 minutes",
+        "At least 1 minute",
+        "Until the driver returns",
+        "At least 24 hours"
+      ],
+      "answer": 0,
+      "explanation": "Trailer brakes must apply automatically and immediately on breakaway and stay applied for at least 15 minutes.",
+      "source": "49 CFR §393.43(d)",
+      "qAr": "بعد انفصال المقطورة، كم من الوقت يجب أن تبقى مكابح المقطورة مطبقة؟",
+      "choicesAr": [
+        "15 دقيقة على الأقل",
+        "دقيقة واحدة على الأقل",
+        "حتى يعود السائق",
+        "24 ساعة على الأقل"
+      ]
+    },
+    {
+      "id": "ab-111",
+      "q": "On an air-braked bus, what must happen if a brake line to a front wheel breaks?",
+      "choices": [
+        "All brakes fail together",
+        "The driver can still apply the rear wheel brakes",
+        "The bus must be abandoned at once",
+        "The parking brake releases automatically"
+      ],
+      "answer": 1,
+      "explanation": "The system must be built so the driver can still apply the brakes on the rear wheels despite the broken line.",
+      "source": "49 CFR §393.44",
+      "qAr": "في حافلة ذات مكابح هوائية، ماذا يجب أن يحدث إذا انقطع خط مكابح يؤدي إلى عجلة أمامية؟",
+      "choicesAr": [
+        "تتعطل جميع المكابح معًا",
+        "لا يزال بإمكان السائق تطبيق مكابح العجلات الخلفية",
+        "يجب التخلي عن الحافلة فورًا",
+        "يتحرر مكبح الوقوف تلقائيًا"
+      ]
+    },
+    {
+      "id": "ab-112",
+      "q": "Brake tubing and hoses must be installed so they do what?",
+      "choices": [
+        "Are clamped tight against the frame to stop any motion, and kept in contact with the exhaust to stay warm",
+        "Are routed along the exhaust so they stay warm",
+        "Are secured against chafing and kinking and kept away from the exhaust and other heat",
+        "Are left slack so they can hang as low as possible"
+      ],
+      "answer": 2,
+      "explanation": "Brake lines must be flexible enough for normal motion, secured against damage and kept away from high temperatures.",
+      "source": "49 CFR §393.45(b)",
+      "qAr": "يجب تركيب أنابيب وخراطيم المكابح بحيث:",
+      "choicesAr": [
+        "تُثبت بإحكام على الهيكل لمنع أي حركة، وتبقى ملامسة للعادم لتبقى دافئة",
+        "تُمدد على طول العادم لتبقى دافئة",
+        "تُؤمن ضد الاحتكاك والالتواء وتُبعد عن العادم ومصادر الحرارة الأخرى",
+        "تُترك مرتخية حتى تتدلى بأقل ارتفاع ممكن"
+      ]
+    },
+    {
+      "id": "ab-113",
+      "q": "Coiled nonmetallic brake tubing between a tractor and trailer needs a straight segment at each end of at least how long?",
+      "choices": [
+        "10 inches",
+        "1 foot",
+        "6 inches",
+        "2 inches"
+      ],
+      "answer": 3,
+      "explanation": "Each end needs a pigtail of at least 2 inches (51 mm), in a spring guard that stops kinking at the fitting.",
+      "source": "49 CFR §393.45(c)(1)",
+      "qAr": "يحتاج الأنبوب غير المعدني الملتف للمكابح بين الجرار والمقطورة إلى مقطع مستقيم عند كل طرف بطول لا يقل عن:",
+      "choicesAr": [
+        "10 بوصات",
+        "قدم واحدة",
+        "6 بوصات",
+        "بوصتين"
+      ]
+    },
+    {
+      "id": "ab-114",
+      "q": "What must be true of the brake chambers on each end of an axle?",
+      "choices": [
+        "They must be the same size",
+        "They must differ in size",
+        "They must be painted red",
+        "They must be removed"
+      ],
+      "answer": 0,
+      "explanation": "Service brake chambers and spring brake chambers on each end of an axle must match in size. Slack adjusters on each end must have the same effective length.",
+      "source": "49 CFR §393.47(b)",
+      "qAr": "ماذا يجب أن يكون صحيحًا بشأن غرف المكابح عند طرفي المحور؟",
+      "choicesAr": [
+        "يجب أن تكون بنفس الحجم",
+        "يجب أن تختلف في الحجم",
+        "يجب أن تكون مطلية بالأحمر",
+        "يجب إزالتها"
+      ]
+    },
+    {
+      "id": "ab-115",
+      "q": "On a truck steering axle with air drum brakes and a continuous strip of lining, lining thickness must not be less than what at the shoe center?",
+      "choices": [
+        "1/16 inch",
+        "1/2 inch",
+        "3/16 inch",
+        "1 inch"
+      ],
+      "answer": 2,
+      "explanation": "Steering axle lining must be at least 3/16 inch (4.8 mm) for a continuous strip, or 1/4 inch for a shoe with two pads, or worn only to the wear indicator.",
+      "source": "49 CFR §393.47(d)(1)",
+      "qAr": "في محور توجيه شاحنة ذي مكابح أسطوانية هوائية وبطانة متصلة، يجب ألا تقل سماكة البطانة عن كم عند مركز حذاء المكبح؟",
+      "choicesAr": [
+        "1/16 بوصة",
+        "1/2 بوصة",
+        "3/16 بوصة",
+        "1 بوصة"
+      ]
+    },
+    {
+      "id": "ab-116",
+      "q": "An air-braked CMV must not be operated on non-steering drum axles with brake lining thinner than what, or worn past the wear indicator?",
+      "choices": [
+        "1/16 inch",
+        "1/4 inch",
+        "1/8 inch",
+        "1/2 inch"
+      ],
+      "answer": 1,
+      "explanation": "The minimum is 1/4 inch (6.4 mm) for air drum brakes, measured at the shoe center. For disc brakes it is 1/8 inch.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "لا يجوز تشغيل مركبة تجارية ذات مكابح هوائية على محاور أسطوانية غير توجيهية ببطانة مكابح أرق من كم، أو متآكلة بعد مؤشر التآكل؟",
+      "choicesAr": [
+        "1/16 بوصة",
+        "1/4 بوصة",
+        "1/8 بوصة",
+        "1/2 بوصة"
+      ]
+    },
+    {
+      "id": "ab-117",
+      "q": "What is the minimum lining or pad thickness for air disc brakes on a non-steering axle?",
+      "choices": [
+        "1/16 inch",
+        "1/4 inch",
+        "3/8 inch",
+        "1/8 inch"
+      ],
+      "answer": 3,
+      "explanation": "Air disc brake pads must be at least 3.2 mm (1/8 inch) thick.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "ما الحد الأدنى لسماكة البطانة أو الوسادة لمكابح الأقراص الهوائية في محور غير توجيهي؟",
+      "choicesAr": [
+        "1/16 بوصة",
+        "1/4 بوصة",
+        "3/8 بوصة",
+        "1/8 بوصة"
+      ]
+    },
+    {
+      "id": "ab-118",
+      "q": "For a clamp-type type 30 brake chamber with a standard stroke, the brake readjustment limit (pushrod stroke) is what?",
+      "choices": [
+        "2 inches",
+        "1 1/4 inches",
+        "1 3/4 inches",
+        "2 1/2 inches"
+      ],
+      "answer": 0,
+      "explanation": "The table gives 2 inches (50.8 mm) for a type 30 standard-stroke clamp chamber. A longer stroke means the brake needs adjustment.",
+      "source": "49 CFR §393.47(e)(1)",
+      "qAr": "بالنسبة لغرفة مكابح من نوع 30 ذات مشبك وشوط قياسي، ما حد إعادة ضبط المكبح (شوط قضيب الدفع)؟",
+      "choicesAr": [
+        "بوصتان",
+        "1 1/4 بوصة",
+        "1 3/4 بوصة",
+        "2 1/2 بوصة"
+      ]
+    },
+    {
+      "id": "ab-119",
+      "q": "For a clamp-type type 20 brake chamber with a standard stroke, the readjustment limit is what?",
+      "choices": [
+        "1 1/4 inches",
+        "1 3/4 inches",
+        "1 3/8 inches",
+        "2 1/2 inches"
+      ],
+      "answer": 1,
+      "explanation": "Type 20 standard-stroke chambers have a limit of 1 3/4 inches (44.5 mm).",
+      "source": "49 CFR §393.47(e)(1)",
+      "qAr": "بالنسبة لغرفة مكابح من نوع 20 ذات مشبك وشوط قياسي، ما حد إعادة الضبط؟",
+      "choicesAr": [
+        "1 1/4 بوصة",
+        "1 3/4 بوصة",
+        "1 3/8 بوصة",
+        "2 1/2 بوصة"
+      ]
+    },
+    {
+      "id": "ab-120",
+      "q": "A manual device that reduces front-wheel braking effort may be used only under what conditions?",
+      "choices": [
+        "On any vehicle, whenever the driver wants to ease front braking on dry roads at a speed over 40 mph",
+        "Only on vehicles built after March 1, 1975, on dry roads",
+        "Only on vehicles carrying hazardous materials",
+        "Only on vehicles built before March 1, 1975, and only in adverse conditions like ice"
+      ],
+      "answer": 3,
+      "explanation": "Manual front-brake limiting valves are allowed only on older vehicles and only in poor traction conditions.",
+      "source": "49 CFR §393.48(b)(1)",
+      "qAr": "لا يجوز استخدام جهاز يدوي يقلل جهد الكبح على العجلات الأمامية إلا في أي ظروف؟",
+      "choicesAr": [
+        "في أي مركبة، كلما أراد السائق تخفيف الكبح الأمامي على الطرق الجافة بسرعة تزيد عن 40 ميل/ساعة",
+        "فقط في المركبات المصنوعة بعد 1 مارس 1975، على الطرق الجافة",
+        "فقط في المركبات الناقلة للمواد الخطرة",
+        "فقط في المركبات المصنوعة قبل 1 مارس 1975، وفقط في الظروف السيئة مثل الجليد"
+      ]
+    },
+    {
+      "id": "ab-121",
+      "q": "Brakes on a lift axle must be capable of operating when?",
+      "choices": [
+        "Only when the axle is raised off the road, since a lift axle is not used for braking when it is down",
+        "Whenever the lift axle is lowered and its tires contact the road",
+        "Only when the vehicle is loaded above 50 percent",
+        "Only when the vehicle is traveling under 20 mph"
+      ],
+      "answer": 1,
+      "explanation": "Lift axle brakes need not work while the axle is raised, but they must apply whenever it is lowered onto the road.",
+      "source": "49 CFR §393.48(c)(6)",
+      "qAr": "يجب أن تكون مكابح المحور القابل للرفع قادرة على العمل متى؟",
+      "choicesAr": [
+        "فقط عندما يكون المحور مرفوعًا عن الطريق، لأن المحور القابل للرفع لا يستخدم للكبح عندما يكون منخفضًا",
+        "كلما كان المحور القابل للرفع منخفضًا وإطاراته ملامسة للطريق",
+        "فقط عندما تكون المركبة محملة فوق 50 بالمئة",
+        "فقط عندما تسير المركبة بأقل من 20 ميل/ساعة"
+      ]
+    },
+    {
+      "id": "ab-122",
+      "q": "Surge brakes are allowed on a trailer with a GVWR of 12,000 lb or less when its GVWR does not exceed what multiple of the towing vehicle's GVWR?",
+      "choices": [
+        "1.0 times",
+        "1.25 times",
+        "1.75 times",
+        "3 times"
+      ],
+      "answer": 2,
+      "explanation": "For trailers over 12,000 lb but under 20,001 lb the limit is 1.25 times the towing vehicle's GVWR.",
+      "source": "49 CFR §393.48(d)(1)(i)",
+      "qAr": "يُسمح بالمكابح الاندفاعية في مقطورة بوزن GVWR يبلغ 12,000 رطل أو أقل عندما لا يتجاوز وزنها GVWR أي مضاعف لوزن مركبة السحب GVWR؟",
+      "choicesAr": [
+        "1.0 ضعف",
+        "1.25 ضعف",
+        "1.75 ضعف",
+        "3 أضعاف"
+      ]
+    },
+    {
+      "id": "ab-123",
+      "q": "With a power-braked vehicle, how must the service brakes be arranged?",
+      "choices": [
+        "One application valve must operate all service brakes of the vehicle or combination",
+        "Each axle brake is applied by its own separate pedal",
+        "Only the front brakes are on the service system",
+        "The driver must pump each brake chamber separately, since one valve may not be used to apply every brake"
+      ],
+      "answer": 0,
+      "explanation": "A single application valve must cause all service brakes on the vehicle or combination to operate.",
+      "source": "49 CFR §393.49(a)",
+      "qAr": "في مركبة ذات مكابح معززة، كيف يجب ترتيب مكابح الخدمة؟",
+      "choicesAr": [
+        "يجب أن يشغل صمام تطبيق واحد جميع مكابح خدمة المركبة أو التشكيلة",
+        "يُطبق مكبح كل محور بدواسة منفصلة خاصة به",
+        "المكابح الأمامية فقط على نظام الخدمة",
+        "يجب على السائق ضخ كل غرفة مكابح على حدة، لأنه لا يجوز استخدام صمام واحد لتطبيق كل مكبح"
+      ]
+    },
+    {
+      "id": "ab-124",
+      "q": "An air or vacuum braked vehicle not subject to FMVSS No. 121 must have enough reserve to make a full service brake application with the engine stopped without dropping pressure below what share of the gauge reading?",
+      "choices": [
+        "10 percent",
+        "30 percent",
+        "100 percent",
+        "70 percent"
+      ],
+      "answer": 3,
+      "explanation": "A full application means pressing the pedal or treadle valve to the limit of its travel. Pressure must stay at 70 percent or more of the reading before the application.",
+      "source": "49 CFR §393.50(b)",
+      "qAr": "يجب أن تحتوي مركبة ذات مكابح هوائية أو تفريغية غير خاضعة للمعيار FMVSS رقم 121 على احتياطي كافٍ لإجراء تطبيق كامل لمكبح الخدمة والمحرك متوقف دون انخفاض الضغط عن أي نسبة من قراءة المقياس؟",
+      "choicesAr": [
+        "10 بالمئة",
+        "30 بالمئة",
+        "100 بالمئة",
+        "70 بالمئة"
+      ]
+    },
+    {
+      "id": "ab-125",
+      "q": "What protects a service reservoir system from losing air if there is a leak between the reservoir and the air source?",
+      "choices": [
+        "A longer supply hose",
+        "A larger pressure gauge",
+        "Check valves or equivalent devices",
+        "A second compressor"
+      ],
+      "answer": 2,
+      "explanation": "Check valves must be able to be tested without disconnecting any air line or fitting.",
+      "source": "49 CFR §393.50(c)",
+      "qAr": "ما الذي يحمي نظام خزان الخدمة من فقد الهواء إذا حدث تسرب بين الخزان ومصدر الهواء؟",
+      "choicesAr": [
+        "خرطوم إمداد أطول",
+        "مقياس ضغط أكبر",
+        "صمامات عدم رجوع أو أجهزة مكافئة",
+        "ضاغط ثانٍ"
+      ]
+    },
+    {
+      "id": "ab-126",
+      "q": "May an air-braked vehicle use automatic condensate drain valves?",
+      "choices": [
+        "No, they are forbidden on every air-braked vehicle because a drain valve may leak air from the tank",
+        "Yes, if they can be operated manually or a manual drain is kept",
+        "Yes, but only on trailers",
+        "Yes, but only if there is no manual drain at all"
+      ],
+      "answer": 1,
+      "explanation": "Each reservoir must have a drain valve that can be operated manually. Automatic valves are allowed if manual draining remains possible.",
+      "source": "49 CFR §393.50(d)",
+      "qAr": "هل يجوز لمركبة ذات مكابح هوائية استخدام صمامات تصريف تكثف أوتوماتيكية؟",
+      "choicesAr": [
+        "لا، فهي ممنوعة في كل مركبة ذات مكابح هوائية لأن صمام التصريف قد يسرب الهواء من الخزان",
+        "نعم، إذا أمكن تشغيلها يدويًا أو تم الاحتفاظ بتصريف يدوي",
+        "نعم، ولكن في المقطورات فقط",
+        "نعم، ولكن فقط إذا لم يوجد تصريف يدوي إطلاقًا"
+      ]
+    },
+    {
+      "id": "ab-127",
+      "q": "A vacuum brake system must warn the driver continuously when the vacuum in the supply reservoir falls below what?",
+      "choices": [
+        "8 inches of mercury",
+        "1 inch of mercury",
+        "20 inches of mercury",
+        "50 psi"
+      ],
+      "answer": 0,
+      "explanation": "The signal must be visible or audible from the normal driving position, below 203 mm (8 inches) of mercury.",
+      "source": "49 CFR §393.51(d)(2)",
+      "qAr": "يجب أن يحذر نظام المكابح التفريغي السائق باستمرار عندما ينخفض التفريغ في خزان الإمداد عن:",
+      "choicesAr": [
+        "8 بوصات زئبق",
+        "1 بوصة زئبق",
+        "20 بوصة زئبق",
+        "50 رطل/بوصة²"
+      ]
+    },
+    {
+      "id": "ab-128",
+      "q": "On an air-braked CMV with an external automatic adjuster and an exposed pushrod, a brake adjustment indicator is required on vehicles built on or after what date?",
+      "choices": [
+        "March 1, 1975",
+        "January 1, 1960",
+        "October 20, 1994",
+        "March 1, 1999"
+      ],
+      "answer": 2,
+      "explanation": "The indicator shows under-adjustment of the service brake at a glance.",
+      "source": "49 CFR §393.53(c)",
+      "qAr": "في مركبة تجارية ذات مكابح هوائية بمنظم تلقائي خارجي وقضيب دفع مكشوف، يلزم مؤشر ضبط المكابح في المركبات المصنوعة في أي تاريخ أو بعده؟",
+      "choicesAr": [
+        "1 مارس 1975",
+        "1 يناير 1960",
+        "20 أكتوبر 1994",
+        "1 مارس 1999"
+      ]
+    },
+    {
+      "id": "ab-129",
+      "q": "Air-braked CMVs built on or after which date must have automatic brake adjusters?",
+      "choices": [
+        "March 1, 1975",
+        "January 1, 1990",
+        "March 1, 2001",
+        "October 20, 1994"
+      ],
+      "answer": 3,
+      "explanation": "Automatic adjusters on air-braked vehicles are required from October 20, 1994.",
+      "source": "49 CFR §393.53(b)",
+      "qAr": "يجب أن تحتوي المركبات التجارية ذات المكابح الهوائية المصنوعة في أي تاريخ أو بعده على منظمات مكابح أوتوماتيكية؟",
+      "choicesAr": [
+        "1 مارس 1975",
+        "1 يناير 1990",
+        "1 مارس 2001",
+        "20 أكتوبر 1994"
+      ]
+    },
+    {
+      "id": "ab-130",
+      "q": "Air-braked CMVs other than truck tractors, built on or after March 1, 1998, must have what?",
+      "choices": [
+        "A manual slack adjuster only",
+        "A vacuum booster",
+        "A second steering wheel",
+        "An antilock brake system"
+      ],
+      "answer": 3,
+      "explanation": "Truck tractors needed ABS from March 1, 1997, and other air-braked CMVs from March 1, 1998.",
+      "source": "49 CFR §393.55(c)(2)",
+      "qAr": "يجب أن تحتوي المركبات التجارية ذات المكابح الهوائية عدا جرارات الشاحنات، المصنوعة في 1 مارس 1998 أو بعده، على ماذا؟",
+      "choicesAr": [
+        "منظم ارتخاء يدوي فقط",
+        "معزز تفريغي",
+        "عجلة قيادة ثانية",
+        "نظام مكابح مانع للانغلاق"
+      ]
+    },
+    {
+      "id": "ab-131",
+      "q": "Hydraulic-braked trucks and buses built on or after March 1, 1999 must have what?",
+      "choices": [
+        "An antilock brake system",
+        "A tractor protection valve",
+        "A pressure gauge only",
+        "A spring brake only"
+      ],
+      "answer": 0,
+      "explanation": "Hydraulic-braked trucks and buses need ABS and an ABS malfunction indicator.",
+      "source": "49 CFR §393.55(a)",
+      "qAr": "يجب أن تحتوي الشاحنات والحافلات ذات المكابح الهيدروليكية المصنوعة في 1 مارس 1999 أو بعده على ماذا؟",
+      "choicesAr": [
+        "نظام مكابح مانع للانغلاق",
+        "صمام حماية الجرار",
+        "مقياس ضغط فقط",
+        "مكبح زنبركي فقط"
+      ]
+    },
+    {
+      "id": "ab-132",
+      "q": "Trailers built on or after March 1, 1998 and required to have ABS must also have what?",
+      "choices": [
+        "An interior cab warning buzzer only",
+        "An exterior ABS malfunction indicator lamp",
+        "A second air tank with a separate gauge",
+        "A sleeper berth warning lamp"
+      ],
+      "answer": 1,
+      "explanation": "The lamp lets inspectors and drivers see an ABS fault from outside the trailer.",
+      "source": "49 CFR §393.55(e)",
+      "qAr": "يجب أن تحتوي المقطورات المصنوعة في 1 مارس 1998 أو بعده والمطالبة بنظام ABS أيضًا على ماذا؟",
+      "choicesAr": [
+        "جرس تحذير داخلي في المقصورة فقط",
+        "مصباح مؤشر خارجي لعطل نظام ABS",
+        "خزان هواء ثانٍ بمقياس منفصل",
+        "مصباح تحذير لمقصورة النوم"
+      ]
+    },
+    {
+      "id": "ab-133",
+      "q": "A tractor-trailer must be able to stop from 20 mph with its service brakes within what distance, measured from when the brake control starts to move?",
+      "choices": [
+        "20 feet",
+        "90 feet",
+        "40 feet",
+        "150 feet"
+      ],
+      "answer": 2,
+      "explanation": "For property-carrying combinations the service brake limit is 40 feet from 20 mph. The emergency brake limit is 90 feet.",
+      "source": "49 CFR §393.52(d)",
+      "qAr": "يجب أن تكون تشكيلة الجرار والمقطورة قادرة على التوقف من سرعة 20 ميل/ساعة بمكابح الخدمة ضمن أي مسافة، مقاسة من لحظة بدء تحرك تحكم المكبح؟",
+      "choicesAr": [
+        "20 قدمًا",
+        "90 قدمًا",
+        "40 قدمًا",
+        "150 قدمًا"
+      ]
+    },
+    {
+      "id": "ab-134",
+      "q": "A tractor-trailer using only its emergency brake system must stop from 20 mph within what distance?",
+      "choices": [
+        "40 feet",
+        "90 feet",
+        "66 feet",
+        "200 feet"
+      ],
+      "answer": 1,
+      "explanation": "The table allows 90 feet for combinations of property-carrying vehicles on the emergency system.",
+      "source": "49 CFR §393.52(d)",
+      "qAr": "يجب أن تتوقف تشكيلة الجرار والمقطورة باستخدام نظام مكابح الطوارئ فقط من سرعة 20 ميل/ساعة ضمن أي مسافة؟",
+      "choicesAr": [
+        "40 قدمًا",
+        "90 قدمًا",
+        "66 قدمًا",
+        "200 قدم"
+      ]
+    },
+    {
+      "id": "ab-135",
+      "q": "Under the brake performance table, service brakes on most heavy property-carrying vehicles must decelerate at no less than what rate?",
+      "choices": [
+        "14 feet per second per second",
+        "5 feet per second per second",
+        "40 feet per second per second",
+        "100 feet per second per second"
+      ],
+      "answer": 0,
+      "explanation": "The table gives 14 ft/s², which equals 43.5 percent of gravity (14 divided by 32.2).",
+      "source": "49 CFR §393.52(d)",
+      "qAr": "بموجب جدول أداء المكابح، يجب أن تتباطأ مكابح الخدمة في معظم مركبات نقل البضائع الثقيلة بمعدل لا يقل عن:",
+      "choicesAr": [
+        "14 قدمًا في الثانية في الثانية",
+        "5 أقدام في الثانية في الثانية",
+        "40 قدمًا في الثانية في الثانية",
+        "100 قدم في الثانية في الثانية"
+      ]
+    },
+    {
+      "id": "ab-136",
+      "q": "The brake stopping tests in the federal rule are done on what kind of surface and in what kind of lane?",
+      "choices": [
+        "A wet gravel surface, in a 6-foot lane",
+        "A snowy surface, in a 20-foot lane, with the vehicle loaded and the driver told to brake as hard as needed",
+        "Any road surface, at any speed",
+        "A hard, level, dry, smooth surface, in a 12-foot lane"
+      ],
+      "answer": 3,
+      "explanation": "The vehicle must be centered in a 12-foot lane and not leave it during the test.",
+      "source": "49 CFR §393.52(c)",
+      "qAr": "تُجرى اختبارات توقف المكابح في القاعدة الفيدرالية على أي نوع من الأسطح وفي أي نوع من المسارات؟",
+      "choicesAr": [
+        "سطح حصوي مبلل، في مسار بعرض 6 أقدام",
+        "سطح ثلجي، في مسار بعرض 20 قدمًا، مع تحميل المركبة وإخبار السائق بالكبح بأقصى ما يلزم",
+        "أي سطح طريق، بأي سرعة",
+        "سطح صلب مستوٍ جاف أملس، في مسار بعرض 12 قدمًا"
+      ]
+    },
+    {
+      "id": "ab-137",
+      "q": "Every CMV must be equipped with brakes adequate to do what?",
+      "choices": [
+        "Stop only in dry weather when empty",
+        "Stop only when empty",
+        "Stop and hold the vehicle or combination",
+        "Hold only on flat roads"
+      ],
+      "answer": 2,
+      "explanation": "The basic rule is that brakes must be adequate to stop and hold the vehicle or combination.",
+      "source": "49 CFR §393.40(a)",
+      "qAr": "يجب تجهيز كل مركبة تجارية بمكابح كافية للقيام بماذا؟",
+      "choicesAr": [
+        "التوقف فقط في الطقس الجاف عندما تكون فارغة",
+        "التوقف فقط عندما تكون فارغة",
+        "إيقاف المركبة أو التشكيلة وتثبيتها",
+        "التثبيت فقط على الطرق المستوية"
+      ]
+    },
+    {
+      "id": "ab-201",
+      "q": "What must an air-braked vehicle have that the driver can see from the normal driving position?",
+      "choices": [
+        "A gauge showing the tire tread depth",
+        "A light showing the brake lining thickness at each wheel, and a meter showing the tire pressure in each axle",
+        "A gauge showing the air pressure available for braking",
+        "A meter showing the compressor oil level"
+      ],
+      "answer": 2,
+      "explanation": "The gauge reads in kPa or psi. A warning signal is also required.",
+      "source": "49 CFR §393.51(c)(1)",
+      "qAr": "ماذا يجب أن يكون في المركبة ذات المكابح الهوائية بحيث يمكن للسائق رؤيته من وضع القيادة العادي؟",
+      "choicesAr": [
+        "مقياس يعرض عمق مداس الإطارات",
+        "ضوء يعرض سماكة بطانة المكابح عند كل عجلة، وعداد يعرض ضغط الإطارات في كل محور",
+        "مقياس يعرض ضغط الهواء المتاح للكبح",
+        "عداد يعرض مستوى زيت الضاغط"
+      ]
+    },
+    {
+      "id": "ab-202",
+      "q": "On a vacuum-braked vehicle, the continuous warning must come on when vacuum in the supply reservoir drops below what?",
+      "choices": [
+        "508 mm (20 inches) of mercury",
+        "25 mm (1 inch) of mercury",
+        "The same as 55 psi of air",
+        "203 mm (8 inches) of mercury"
+      ],
+      "answer": 3,
+      "explanation": "Vacuum brakes also need a gauge visible from the driving position.",
+      "source": "49 CFR §393.51(d)(2)",
+      "qAr": "في مركبة ذات مكابح تفريغية، يجب أن يضيء التحذير المستمر عندما ينخفض التفريغ في خزان الإمداد عن:",
+      "choicesAr": [
+        "508 ملم (20 بوصة) زئبق",
+        "25 ملم (1 بوصة) زئبق",
+        "ما يعادل 55 رطل/بوصة² من الهواء",
+        "203 ملم (8 بوصات) زئبق"
+      ]
+    },
+    {
+      "id": "ab-203",
+      "q": "Truck tractors manufactured on or after which date must have an antilock brake system (air brakes)?",
+      "choices": [
+        "March 1, 1997",
+        "March 1, 1975",
+        "January 1, 1990",
+        "March 1, 2005"
+      ],
+      "answer": 0,
+      "explanation": "Other air-braked CMVs made on or after March 1, 1998 also need ABS.",
+      "source": "49 CFR §393.55(c)(1)",
+      "qAr": "يجب أن تحتوي جرارات الشاحنات المصنوعة في أي تاريخ أو بعده على نظام مكابح مانع للانغلاق (مكابح هوائية)؟",
+      "choicesAr": [
+        "1 مارس 1997",
+        "1 مارس 1975",
+        "1 يناير 1990",
+        "1 مارس 2005"
+      ]
+    },
+    {
+      "id": "ab-204",
+      "q": "Air-braked trailers manufactured on or after March 1, 1998 must have what on the outside?",
+      "choices": [
+        "A brake wear gauge",
+        "An ABS malfunction indicator lamp",
+        "A tire pressure display",
+        "A second air gauge"
+      ],
+      "answer": 1,
+      "explanation": "The lamp shows the ABS status of the trailer.",
+      "source": "49 CFR §393.55(e)",
+      "qAr": "يجب أن تحتوي المقطورات ذات المكابح الهوائية المصنوعة في 1 مارس 1998 أو بعده على ماذا في الخارج؟",
+      "choicesAr": [
+        "مقياس تآكل المكابح",
+        "مصباح مؤشر عطل نظام ABS",
+        "شاشة عرض ضغط الإطارات",
+        "مقياس هواء ثانٍ"
+      ]
+    },
+    {
+      "id": "ab-205",
+      "q": "Trucks and buses with hydraulic brakes manufactured on or after March 1, 1999 must be equipped with what?",
+      "choices": [
+        "A dual air brake system",
+        "A spring brake chamber",
+        "An antilock brake system",
+        "A slack adjuster"
+      ],
+      "answer": 2,
+      "explanation": "They must also have an ABS malfunction indicator.",
+      "source": "49 CFR §393.55(a)",
+      "qAr": "يجب تجهيز الشاحنات والحافلات ذات المكابح الهيدروليكية المصنوعة في 1 مارس 1999 أو بعده بماذا؟",
+      "choicesAr": [
+        "نظام مكابح هوائية مزدوج",
+        "غرفة مكبح زنبركية",
+        "نظام مكابح مانع للانغلاق",
+        "منظم ارتخاء"
+      ]
+    },
+    {
+      "id": "ab-206",
+      "q": "What is the minimum brake lining thickness on a steering axle of a truck or bus with a continuous lining strip?",
+      "choices": [
+        "1/8 inch",
+        "3/16 inch",
+        "1/4 inch",
+        "1/2 inch"
+      ],
+      "answer": 1,
+      "explanation": "Shoes with two pads need at least 1/4 inch at the shoe center.",
+      "source": "49 CFR §393.47(d)(1)",
+      "qAr": "ما الحد الأدنى لسماكة بطانة المكابح في محور التوجيه لشاحنة أو حافلة ذات شريط بطانة متصل؟",
+      "choicesAr": [
+        "1/8 بوصة",
+        "3/16 بوصة",
+        "1/4 بوصة",
+        "1/2 بوصة"
+      ]
+    },
+    {
+      "id": "ab-207",
+      "q": "What is the minimum lining thickness on non-steering axle drum brakes of an air-braked CMV?",
+      "choices": [
+        "1/4 inch",
+        "1/8 inch",
+        "3/16 inch",
+        "1/2 inch"
+      ],
+      "answer": 0,
+      "explanation": "Disc brakes may be worn to 1/8 inch.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "ما الحد الأدنى لسماكة البطانة في مكابح الأسطوانة للمحاور غير التوجيهية في مركبة تجارية ذات مكابح هوائية؟",
+      "choicesAr": [
+        "1/4 بوصة",
+        "1/8 بوصة",
+        "3/16 بوصة",
+        "1/2 بوصة"
+      ]
+    },
+    {
+      "id": "ab-208",
+      "q": "What is the minimum lining or pad thickness for non-steering axle disc brakes on an air-braked CMV?",
+      "choices": [
+        "1/4 inch",
+        "3/16 inch",
+        "1/2 inch",
+        "1/8 inch"
+      ],
+      "answer": 3,
+      "explanation": "Drum brakes need at least 1/4 inch.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "ما الحد الأدنى لسماكة البطانة أو الوسادة لمكابح الأقراص للمحاور غير التوجيهية في مركبة تجارية ذات مكابح هوائية؟",
+      "choicesAr": [
+        "1/4 بوصة",
+        "3/16 بوصة",
+        "1/2 بوصة",
+        "1/8 بوصة"
+      ]
+    },
+    {
+      "id": "ab-210",
+      "q": "What must be true of slack adjuster length on each end of an axle?",
+      "choices": [
+        "The left must be longer than the right",
+        "The effective length must be the same",
+        "They must differ by 1 inch",
+        "They may be any length"
+      ],
+      "answer": 1,
+      "explanation": "Equal length keeps both wheels braking evenly.",
+      "source": "49 CFR §393.47(c)",
+      "qAr": "ماذا يجب أن يكون صحيحًا بشأن طول منظم الارتخاء عند طرفي المحور؟",
+      "choicesAr": [
+        "يجب أن يكون الأيسر أطول من الأيمن",
+        "يجب أن يكون الطول الفعال متساويًا",
+        "يجب أن يختلفا بمقدار بوصة واحدة",
+        "قد يكونان بأي طول"
+      ]
+    },
+    {
+      "id": "ab-211",
+      "q": "What is the pushrod stroke readjustment limit for a Type 30 clamp-type standard stroke chamber?",
+      "choices": [
+        "1 1/4 inches",
+        "1 3/4 inches",
+        "2 1/2 inches",
+        "2 inches"
+      ],
+      "answer": 3,
+      "explanation": "Stroke beyond the limit means the brakes are out of adjustment.",
+      "source": "49 CFR §393.47(e)(1)",
+      "qAr": "ما حد إعادة ضبط شوط قضيب الدفع لغرفة من نوع 30 ذات مشبك وشوط قياسي؟",
+      "choicesAr": [
+        "1 1/4 بوصة",
+        "1 3/4 بوصة",
+        "2 1/2 بوصة",
+        "بوصتان"
+      ]
+    },
+    {
+      "id": "ab-212",
+      "q": "What is the pushrod stroke readjustment limit for a Type 20 clamp-type standard stroke chamber?",
+      "choices": [
+        "1 3/4 inches",
+        "1 1/4 inches",
+        "2 1/2 inches",
+        "3 inches"
+      ],
+      "answer": 0,
+      "explanation": "The long stroke Type 20 limit is 2 inches.",
+      "source": "49 CFR §393.47(e)(1)",
+      "qAr": "ما حد إعادة ضبط شوط قضيب الدفع لغرفة من نوع 20 ذات مشبك وشوط قياسي؟",
+      "choicesAr": [
+        "1 3/4 بوصة",
+        "1 1/4 بوصة",
+        "2 1/2 بوصة",
+        "3 بوصات"
+      ]
+    },
+    {
+      "id": "ab-213",
+      "q": "What is the pushrod stroke readjustment limit for a Type 36 clamp-type chamber?",
+      "choices": [
+        "1 1/4 inches",
+        "3 inches",
+        "2 1/2 inches",
+        "1 3/4 inches"
+      ],
+      "answer": 2,
+      "explanation": "Type 36 is listed only as a standard stroke chamber.",
+      "source": "49 CFR §393.47(e)(1)",
+      "qAr": "ما حد إعادة ضبط شوط قضيب الدفع لغرفة من نوع 36 ذات مشبك؟",
+      "choicesAr": [
+        "1 1/4 بوصة",
+        "3 بوصات",
+        "2 1/2 بوصة",
+        "1 3/4 بوصة"
+      ]
+    },
+    {
+      "id": "ab-214",
+      "q": "What must brake components prevent, according to the general rule?",
+      "choices": [
+        "Any use of the pedal",
+        "All noise",
+        "Excessive fading and grabbing",
+        "Any heat"
+      ],
+      "answer": 2,
+      "explanation": "They must give safe and reliable stopping.",
+      "source": "49 CFR §393.47(a)",
+      "qAr": "ما الذي يجب أن تمنعه مكونات المكابح، وفقًا للقاعدة العامة؟",
+      "choicesAr": [
+        "أي استخدام للدواسة",
+        "كل الضوضاء",
+        "الخمول المفرط والتمسك المفاجئ (fading وgrabbing)",
+        "أي حرارة"
+      ]
+    },
+    {
+      "id": "ab-215",
+      "q": "At what air pressure must a low-air warning signal come on?",
+      "choices": [
+        "20 psi or less, or one-third of the governor cutout pressure, whichever is greater of the two values",
+        "100 psi",
+        "85 psi only",
+        "55 psi or less, or half the governor cutout pressure, whichever is less"
+      ],
+      "answer": 3,
+      "explanation": "The warning must be continuous and audible or visible to the driver.",
+      "source": "49 CFR §393.51(c)(2)",
+      "qAr": "عند أي ضغط هواء يجب أن تعمل إشارة تحذير انخفاض الهواء؟",
+      "choicesAr": [
+        "20 رطل/بوصة² أو أقل، أو ثلث ضغط فصل المنظم، أيهما أكبر بين القيمتين",
+        "100 رطل/بوصة²",
+        "85 رطل/بوصة² فقط",
+        "55 رطل/بوصة² أو أقل، أو نصف ضغط فصل المنظم، أيهما أقل"
+      ]
+    },
+    {
+      "id": "ab-216",
+      "q": "Where must the air pressure gauge be visible from?",
+      "choices": [
+        "Only from the engine bay",
+        "The normal driving position",
+        "Outside the cab",
+        "The passenger seat only"
+      ],
+      "answer": 1,
+      "explanation": "The gauge shows air pressure available for braking.",
+      "source": "49 CFR §393.51(c)(1)",
+      "qAr": "من أين يجب أن يكون مقياس ضغط الهواء مرئيًا؟",
+      "choicesAr": [
+        "من حجرة المحرك فقط",
+        "من وضع القيادة العادي",
+        "من خارج المقصورة",
+        "من مقعد الراكب فقط"
+      ]
+    },
+    {
+      "id": "ab-217",
+      "q": "At what vacuum level must a vacuum brake warning signal come on?",
+      "choices": [
+        "Less than 8 inches of mercury",
+        "Less than 20 inches of mercury",
+        "Less than 1 inch",
+        "Less than 30 inches"
+      ],
+      "answer": 0,
+      "explanation": "A vacuum gauge visible to the driver is also required.",
+      "source": "49 CFR §393.51(d)(2)",
+      "qAr": "عند أي مستوى تفريغ يجب أن تعمل إشارة تحذير المكابح التفريغية؟",
+      "choicesAr": [
+        "أقل من 8 بوصات زئبق",
+        "أقل من 20 بوصة زئبق",
+        "أقل من 1 بوصة",
+        "أقل من 30 بوصة"
+      ]
+    },
+    {
+      "id": "ab-218",
+      "q": "Which vehicles must have a warning signal for service brake failure?",
+      "choices": [
+        "Only buses and trailers that were built after the year 2020, or those that carry passengers for hire",
+        "Only trailers",
+        "Only vehicles made after 2020",
+        "Every bus, truck and truck tractor, with limited exceptions"
+      ],
+      "answer": 3,
+      "explanation": "Hydraulic brakes need a brake system indicator lamp.",
+      "source": "49 CFR §393.51(a)",
+      "qAr": "ما المركبات التي يجب أن تحتوي على إشارة تحذير لعطل مكبح الخدمة؟",
+      "choicesAr": [
+        "الحافلات والمقطورات المصنوعة بعد عام 2020 فقط، أو تلك التي تنقل ركابًا بأجر",
+        "المقطورات فقط",
+        "المركبات المصنوعة بعد 2020 فقط",
+        "كل حافلة وشاحنة وجرار شاحنة، مع استثناءات محدودة"
+      ]
+    },
+    {
+      "id": "ab-219",
+      "q": "When must an air-braked CMV made after October 1994 have automatic brake adjusters?",
+      "choices": [
+        "Only after 2010",
+        "On or after October 20, 1994",
+        "Only after 2000",
+        "Only after the year 2000 for buses"
+      ],
+      "answer": 1,
+      "explanation": "Hydraulic systems have an October 20, 1993 date.",
+      "source": "49 CFR §393.53(b)",
+      "qAr": "متى يجب أن تحتوي المركبة التجارية ذات المكابح الهوائية المصنوعة بعد أكتوبر 1994 على منظمات مكابح أوتوماتيكية؟",
+      "choicesAr": [
+        "بعد 2010 فقط",
+        "في 20 أكتوبر 1994 أو بعده",
+        "بعد 2000 فقط",
+        "بعد عام 2000 فقط للحافلات"
+      ]
+    },
+    {
+      "id": "ab-220",
+      "q": "What must an air-braked CMV with exposed pushrods and external automatic adjusters show?",
+      "choices": [
+        "A speed display",
+        "A fuel gauge",
+        "A brake adjustment indicator",
+        "A tire monitor visible to the driver"
+      ],
+      "answer": 2,
+      "explanation": "It displays under-adjustment of the service brake.",
+      "source": "49 CFR §393.53(c)",
+      "qAr": "ماذا يجب أن تعرض المركبة التجارية ذات المكابح الهوائية بقضبان دفع مكشوفة ومنظمات تلقائية خارجية؟",
+      "choicesAr": [
+        "شاشة سرعة",
+        "مقياس وقود",
+        "مؤشر ضبط المكابح",
+        "مراقب إطارات مرئي للسائق"
+      ]
+    },
+    {
+      "id": "ab-221",
+      "q": "Which truck tractors must have ABS?",
+      "choices": [
+        "Those made on or after March 1, 1997",
+        "Only those made after 2010",
+        "Only those made before 1990",
+        "Only hazmat tractors"
+      ],
+      "answer": 0,
+      "explanation": "Other air-braked vehicles need ABS if made on or after March 1, 1998.",
+      "source": "49 CFR §393.55(c)(1)",
+      "qAr": "أي جرارات شاحنات يجب أن تحتوي على نظام ABS؟",
+      "choicesAr": [
+        "المصنوعة في 1 مارس 1997 أو بعده",
+        "المصنوعة بعد 2010 فقط",
+        "المصنوعة قبل 1990 فقط",
+        "جرارات المواد الخطرة فقط"
+      ]
+    },
+    {
+      "id": "ab-222",
+      "q": "Which other air-braked CMVs (not tractors) must have ABS?",
+      "choices": [
+        "Only those made after 2005",
+        "Only buses",
+        "Those made on or after March 1, 1998",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Driveaway-towaway operations are excepted.",
+      "source": "49 CFR §393.55(c)(2)",
+      "qAr": "أي المركبات التجارية الأخرى ذات المكابح الهوائية (غير الجرارات) يجب أن تحتوي على نظام ABS؟",
+      "choicesAr": [
+        "المصنوعة بعد 2005 فقط",
+        "الحافلات فقط",
+        "المصنوعة في 1 مارس 1998 أو بعده",
+        "لا شيء"
+      ]
+    },
+    {
+      "id": "ab-223",
+      "q": "Which trailers made on or after March 1, 1998 need an external ABS malfunction lamp?",
+      "choices": [
+        "Only box trailers",
+        "Trailers, including converter dollies, with air-brake ABS",
+        "Only flatbeds",
+        "Only tankers, box trailers and flatbeds with a GVWR over 26,000 pounds and a length of 53 feet or more"
+      ],
+      "answer": 1,
+      "explanation": "The lamp shows a malfunction of the trailer ABS.",
+      "source": "49 CFR §393.55(e)",
+      "qAr": "أي المقطورات المصنوعة في 1 مارس 1998 أو بعده تحتاج مصباح عطل ABS خارجي؟",
+      "choicesAr": [
+        "المقطورات الصندوقية فقط",
+        "المقطورات، بما فيها عربات التحويل (dollies)، ذات نظام ABS هوائي",
+        "المقطورات المسطحة فقط",
+        "الصهاريج والمقطورات الصندوقية والمسطحة التي يتجاوز وزنها GVWR 26,000 رطل وطولها 53 قدمًا أو أكثر فقط"
+      ]
+    },
+    {
+      "id": "ab-224",
+      "q": "What do brake tubing and hoses need to be protected from?",
+      "choices": [
+        "Daylight",
+        "Cold air",
+        "Rain, daylight and cold air that blow across the frame rails and into the engine bay of the tractor",
+        "Chafing, kinking and contact with the exhaust or high heat"
+      ],
+      "answer": 3,
+      "explanation": "They must be long and flexible enough for all normal motion.",
+      "source": "49 CFR §393.45(b)",
+      "qAr": "مم يجب حماية أنابيب وخراطيم المكابح؟",
+      "choicesAr": [
+        "ضوء النهار",
+        "الهواء البارد",
+        "المطر وضوء النهار والهواء البارد التي تهب عبر عوارض الهيكل إلى حجرة محرك الجرار",
+        "الاحتكاك والالتواء والملامسة للعادم أو الحرارة العالية"
+      ]
+    },
+    {
+      "id": "ab-225",
+      "q": "What must be true of brake connections for air, vacuum or hydraulic systems?",
+      "choices": [
+        "Free of leaks and constrictions",
+        "Wrapped with tape and painted yellow",
+        "Painted yellow",
+        "Oversized"
+      ],
+      "answer": 0,
+      "explanation": "Leaks or constrictions affect brake performance.",
+      "source": "49 CFR §393.45(d)",
+      "qAr": "ماذا يجب أن يكون صحيحًا بشأن وصلات المكابح للأنظمة الهوائية أو التفريغية أو الهيدروليكية؟",
+      "choicesAr": [
+        "خالية من التسربات والتضييقات",
+        "ملفوفة بشريط ومطلية بالأصفر",
+        "مطلية بالأصفر",
+        "أكبر من المقاس"
+      ]
+    },
+    {
+      "id": "ab-226",
+      "q": "Brake tubing and hoses must not contact what?",
+      "choices": [
+        "The frame",
+        "The tires",
+        "The exhaust system or other high-heat sources",
+        "The cargo, the frame or the tires"
+      ],
+      "answer": 2,
+      "explanation": "They must also be secured against chafing and kinking.",
+      "source": "49 CFR §393.45(b)(3)",
+      "qAr": "يجب ألا تلامس أنابيب وخراطيم المكابح ماذا؟",
+      "choicesAr": [
+        "الهيكل",
+        "الإطارات",
+        "نظام العادم أو مصادر الحرارة العالية الأخرى",
+        "الشحنة أو الهيكل أو الإطارات"
+      ]
+    },
+    {
+      "id": "ab-227",
+      "q": "Brake hoses must be long and flexible enough to do what?",
+      "choices": [
+        "Hang loose and touch the ground",
+        "Touch the ground",
+        "Stretch tight",
+        "Allow all normal motion without damage"
+      ],
+      "answer": 3,
+      "explanation": "This avoids strain during turns and suspension travel.",
+      "source": "49 CFR §393.45(b)(1)",
+      "qAr": "يجب أن تكون خراطيم المكابح طويلة ومرنة بما يكفي للقيام بماذا؟",
+      "choicesAr": [
+        "التدلي بارتخاء وملامسة الأرض",
+        "ملامسة الأرض",
+        "التمدد بشدة",
+        "السماح بكل الحركة العادية دون تلف"
+      ]
+    },
+    {
+      "id": "ab-228",
+      "q": "Service and spring brake chambers on each end of an axle must be what?",
+      "choices": [
+        "The same size",
+        "Different sizes",
+        "Any size",
+        "Smaller on the left"
+      ],
+      "answer": 0,
+      "explanation": "Mismatch would make braking uneven.",
+      "source": "49 CFR §393.47(b)",
+      "qAr": "يجب أن تكون غرف مكابح الخدمة والزنبركية عند طرفي المحور:",
+      "choicesAr": [
+        "بنفس الحجم",
+        "بأحجام مختلفة",
+        "بأي حجم",
+        "أصغر في الجهة اليسرى"
+      ]
+    },
+    {
+      "id": "ab-229",
+      "q": "The effective slack adjuster length on each end of an axle must be what?",
+      "choices": [
+        "Longer on the right",
+        "The same",
+        "Shorter on the left",
+        "Any length"
+      ],
+      "answer": 1,
+      "explanation": "Equal length keeps brake force balanced.",
+      "source": "49 CFR §393.47(c)",
+      "qAr": "يجب أن يكون الطول الفعال لمنظم الارتخاء عند طرفي المحور:",
+      "choicesAr": [
+        "أطول في الجهة اليمنى",
+        "متساويًا",
+        "أقصر في الجهة اليسرى",
+        "بأي طول"
+      ]
+    },
+    {
+      "id": "ab-230",
+      "q": "Minimum brake lining thickness on a steering axle with continuous strip lining?",
+      "choices": [
+        "1/16 inch",
+        "1/2 inch",
+        "1 inch",
+        "3/16 inch (4.8 mm)"
+      ],
+      "answer": 3,
+      "explanation": "Measured at the shoe center.",
+      "source": "49 CFR §393.47(d)(1)",
+      "qAr": "الحد الأدنى لسماكة بطانة المكابح في محور توجيه ذي بطانة شريطية متصلة؟",
+      "choicesAr": [
+        "1/16 بوصة",
+        "1/2 بوصة",
+        "1 بوصة",
+        "3/16 بوصة (4.8 ملم)"
+      ]
+    },
+    {
+      "id": "ab-231",
+      "q": "Minimum drum brake lining thickness on a non-steering axle of an air-braked CMV?",
+      "choices": [
+        "1/4 inch (6.4 mm)",
+        "1/16 inch",
+        "1/8 inch",
+        "1/2 inch"
+      ],
+      "answer": 0,
+      "explanation": "Or to the wear indicator if marked.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "الحد الأدنى لسماكة بطانة مكابح الأسطوانة في محور غير توجيهي لمركبة تجارية ذات مكابح هوائية؟",
+      "choicesAr": [
+        "1/4 بوصة (6.4 ملم)",
+        "1/16 بوصة",
+        "1/8 بوصة",
+        "1/2 بوصة"
+      ]
+    },
+    {
+      "id": "ab-232",
+      "q": "Minimum disc brake pad thickness on a non-steering axle of an air-braked CMV?",
+      "choices": [
+        "1/4 inch",
+        "1/8 inch (3.2 mm)",
+        "1/2 inch",
+        "1/16 inch"
+      ],
+      "answer": 1,
+      "explanation": "Drum brakes need 1/4 inch.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "الحد الأدنى لسماكة وسادة مكابح الأقراص في محور غير توجيهي لمركبة تجارية ذات مكابح هوائية؟",
+      "choicesAr": [
+        "1/4 بوصة",
+        "1/8 بوصة (3.2 ملم)",
+        "1/2 بوصة",
+        "1/16 بوصة"
+      ]
+    },
+    {
+      "id": "ab-233",
+      "q": "Minimum lining thickness on hydraulic-braked CMVs, non-steering axle?",
+      "choices": [
+        "1/4 inch",
+        "1/2 inch",
+        "1/16 inch (1.6 mm)",
+        "3/8 inch"
+      ],
+      "answer": 2,
+      "explanation": "It applies to disc or drum.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "الحد الأدنى لسماكة البطانة في المركبات التجارية ذات المكابح الهيدروليكية، محور غير توجيهي؟",
+      "choicesAr": [
+        "1/4 بوصة",
+        "1/2 بوصة",
+        "1/16 بوصة (1.6 ملم)",
+        "3/8 بوصة"
+      ]
+    },
+    {
+      "id": "ab-234",
+      "q": "At what air pressure must the low-air warning signal turn on?",
+      "choices": [
+        "100 psi",
+        "120 psi or below, or three-quarters of the governor cutout pressure, whichever is greater at the time",
+        "55 psi or below, or half the governor cutout pressure if less",
+        "20 psi"
+      ],
+      "answer": 2,
+      "explanation": "It must be audible or visible to the driver.",
+      "source": "49 CFR §393.51(c)(2)",
+      "qAr": "عند أي ضغط هواء يجب أن تعمل إشارة تحذير انخفاض الهواء؟",
+      "choicesAr": [
+        "100 رطل/بوصة²",
+        "120 رطل/بوصة² أو أقل، أو ثلاثة أرباع ضغط فصل المنظم، أيهما أكبر حينها",
+        "55 رطل/بوصة² أو أقل، أو نصف ضغط فصل المنظم إن كان أقل",
+        "20 رطل/بوصة²"
+      ]
+    },
+    {
+      "id": "ab-235",
+      "q": "What must an air-braked CMV have that the driver can see while seated?",
+      "choices": [
+        "An air pressure gauge",
+        "A fuel gauge only",
+        "A tachometer only",
+        "A speed limiter"
+      ],
+      "answer": 0,
+      "explanation": "It shows pressure available for braking.",
+      "source": "49 CFR §393.51(c)(1)",
+      "qAr": "ماذا يجب أن تحتوي المركبة التجارية ذات المكابح الهوائية بحيث يراه السائق وهو جالس؟",
+      "choicesAr": [
+        "مقياس ضغط هواء",
+        "مقياس وقود فقط",
+        "عداد دورات فقط",
+        "محدد سرعة"
+      ]
+    },
+    {
+      "id": "ab-236",
+      "q": "Air-braked CMVs built on or after October 20, 1994 need what?",
+      "choices": [
+        "Manual adjusters only",
+        "Automatic brake adjusters",
+        "No adjusters",
+        "Hydraulic boosters"
+      ],
+      "answer": 1,
+      "explanation": "They also need adjustment indicators with exposed pushrods.",
+      "source": "49 CFR §393.53(b)",
+      "qAr": "تحتاج المركبات التجارية ذات المكابح الهوائية المصنوعة في 20 أكتوبر 1994 أو بعده إلى ماذا؟",
+      "choicesAr": [
+        "منظمات يدوية فقط",
+        "منظمات مكابح أوتوماتيكية",
+        "بدون منظمات",
+        "معززات هيدروليكية"
+      ]
+    },
+    {
+      "id": "ab-237",
+      "q": "Truck tractors built on or after March 1, 1997 must have what?",
+      "choices": [
+        "Drum brakes only",
+        "Retarders",
+        "Air dryers only",
+        "Antilock brakes"
+      ],
+      "answer": 3,
+      "explanation": "Other air-braked CMVs follow from March 1, 1998.",
+      "source": "49 CFR §393.55(c)(1)",
+      "qAr": "يجب أن تحتوي جرارات الشاحنات المصنوعة في 1 مارس 1997 أو بعده على ماذا؟",
+      "choicesAr": [
+        "مكابح أسطوانية فقط",
+        "مثبطات سرعة (retarders)",
+        "مجففات هواء فقط",
+        "مكابح مانعة للانغلاق"
+      ]
+    },
+    {
+      "id": "ab-239",
+      "q": "Brake components must be built and maintained to prevent what?",
+      "choices": [
+        "Excessive fading and grabbing",
+        "Paint wear",
+        "Fuel use",
+        "Noise and paint wear on the drums"
+      ],
+      "answer": 0,
+      "explanation": "They must give safe and reliable stopping.",
+      "source": "49 CFR §393.47(a)",
+      "qAr": "يجب بناء مكونات المكابح وصيانتها لمنع ماذا؟",
+      "choicesAr": [
+        "الخمول المفرط والتمسك المفاجئ",
+        "تآكل الطلاء",
+        "استهلاك الوقود",
+        "الضوضاء وتآكل الطلاء على الأسطوانات"
+      ]
+    },
+    {
+      "id": "ab-240",
+      "q": "Which air brake skill must an applicant show about the low pressure warning device?",
+      "choices": [
+        "Inspect it to make sure it will activate in emergency situations",
+        "Remove it from the vehicle so that it cannot sound a false alarm",
+        "Ignore it, since the gauge is enough to show the pressure",
+        "Cover it with tape so that it does not distract the driver"
+      ],
+      "answer": 0,
+      "explanation": "Check that the low pressure warning will activate.",
+      "source": "49 CFR §383.113(a)(2)(iii)",
+      "qAr": "أي مهارة مكابح هوائية يجب أن يظهرها المتقدم بشأن جهاز تحذير انخفاض الضغط؟",
+      "choicesAr": [
+        "فحصه للتأكد من أنه سيعمل في حالات الطوارئ",
+        "إزالته من المركبة حتى لا يصدر إنذارًا كاذبًا",
+        "تجاهله، لأن المقياس يكفي لإظهار الضغط",
+        "تغطيته بشريط حتى لا يشتت انتباه السائق"
+      ]
+    },
+    {
+      "id": "ab-241",
+      "q": "With the engine running, what must an air brake applicant make sure of?",
+      "choices": [
+        "That the system drains all of its air as soon as the engine starts",
+        "That the system maintains an adequate supply of compressed air",
+        "That the system has no gauge at all, to keep the dash clear",
+        "That the system holds the same pressure with the engine off only"
+      ],
+      "answer": 1,
+      "explanation": "Confirm the system keeps adequate air supply.",
+      "source": "49 CFR §383.113(a)(2)(iv)",
+      "qAr": "والمحرك يعمل، ماذا يجب أن يتأكد منه متقدم اختبار المكابح الهوائية؟",
+      "choicesAr": [
+        "أن النظام يصرف كل هوائه فور بدء المحرك",
+        "أن النظام يحافظ على إمداد كافٍ من الهواء المضغوط",
+        "أن النظام بلا مقياس إطلاقًا، لإبقاء لوحة القيادة خالية",
+        "أن النظام يحافظ على نفس الضغط والمحرك متوقف فقط"
+      ]
+    },
+    {
+      "id": "ab-242",
+      "q": "What must an air brake applicant determine about pressure build up time?",
+      "choices": [
+        "That it takes as long as possible, to be sure the tanks are full",
+        "That it is measured only after the vehicle is moving fast",
+        "That it is within acceptable limits, and alarms deactivate at the proper pressure",
+        "That it does not matter, as long as the engine is warm"
+      ],
+      "answer": 2,
+      "explanation": "Build-up time must be within limits.",
+      "source": "49 CFR §383.113(a)(2)(v)",
+      "qAr": "ماذا يجب أن يحدد متقدم اختبار المكابح الهوائية بشأن زمن تراكم الضغط؟",
+      "choicesAr": [
+        "أنه يستغرق أطول وقت ممكن، للتأكد من امتلاء الخزانات",
+        "أنه يُقاس فقط بعد أن تسير المركبة بسرعة",
+        "أنه ضمن الحدود المقبولة، وأن الإنذارات تتوقف عند الضغط الصحيح",
+        "أنه لا يهم، ما دام المحرك دافئًا"
+      ]
+    },
+    {
+      "id": "ab-243",
+      "q": "What must a commercial motor vehicle's brakes be able to do?",
+      "choices": [
+        "Only hold the vehicle still, but never stop it in motion",
+        "Stop and hold the vehicle or combination of vehicles",
+        "Only work on dry roads, but fail on wet pavement",
+        "Only slow the vehicle down, but never hold it still"
+      ],
+      "answer": 1,
+      "explanation": "Brakes must stop and hold the vehicle.",
+      "source": "49 CFR §393.40(a)",
+      "qAr": "ماذا يجب أن تكون مكابح المركبة التجارية قادرة على فعله؟",
+      "choicesAr": [
+        "تثبيت المركبة فقط، دون إيقافها أثناء الحركة أبدًا",
+        "إيقاف المركبة أو تشكيلة المركبات وتثبيتها",
+        "العمل على الطرق الجافة فقط، والتعطل على الرصيف المبلل",
+        "إبطاء المركبة فقط، دون تثبيتها أبدًا"
+      ]
+    },
+    {
+      "id": "ab-244",
+      "q": "On which wheels must a commercial motor vehicle have brakes?",
+      "choices": [
+        "Only the drive wheels, since they get the engine power",
+        "The rear wheels only, since they carry most of the load",
+        "All wheels, with a few limited exceptions",
+        "The front wheels only, since they do the steering"
+      ],
+      "answer": 2,
+      "explanation": "Brakes act on all wheels.",
+      "source": "49 CFR §393.42(a)",
+      "qAr": "على أي عجلات يجب أن تكون في المركبة التجارية مكابح؟",
+      "choicesAr": [
+        "عجلات الدفع فقط، لأنها تستقبل قوة المحرك",
+        "العجلات الخلفية فقط، لأنها تحمل معظم الحمولة",
+        "جميع العجلات، مع استثناءات محدودة قليلة",
+        "العجلات الأمامية فقط، لأنها تقوم بالتوجيه"
+      ]
+    },
+    {
+      "id": "ab-245",
+      "q": "If a trailer breaks away, what must the towing vehicle's brakes still be able to do?",
+      "choices": [
+        "Lock the trailer wheels only, with the tractor free",
+        "Do nothing, since the trailer is no longer attached",
+        "Release completely so the tractor can coast",
+        "Stop the towing vehicle"
+      ],
+      "answer": 3,
+      "explanation": "Breakaway protection keeps the tractor able to stop.",
+      "source": "49 CFR §393.43(a)",
+      "qAr": "إذا انفصلت المقطورة، ماذا يجب أن تبقى مكابح مركبة السحب قادرة على فعله؟",
+      "choicesAr": [
+        "قفل عجلات المقطورة فقط، مع بقاء الجرار حرًا",
+        "لا شيء، لأن المقطورة لم تعد متصلة",
+        "التحرر تمامًا حتى يسير الجرار بالقصور",
+        "إيقاف مركبة السحب"
+      ]
+    },
+    {
+      "id": "ab-246",
+      "q": "How must trailer brakes act when the trailer breaks away from the towing vehicle?",
+      "choices": [
+        "Automatically and immediately",
+        "Slowly, after a delay of about one minute",
+        "Only after the air pressure has dropped to zero",
+        "Only when the driver pushes the pedal"
+      ],
+      "answer": 0,
+      "explanation": "Trailer brakes apply automatically on breakaway.",
+      "source": "49 CFR §393.43(d)",
+      "qAr": "كيف يجب أن تعمل مكابح المقطورة عندما تنفصل عن مركبة السحب؟",
+      "choicesAr": [
+        "تلقائيًا وفورًا",
+        "ببطء، بعد تأخير حوالي دقيقة واحدة",
+        "فقط بعد أن ينخفض ضغط الهواء إلى الصفر",
+        "فقط عندما يضغط السائق على الدواسة"
+      ]
+    },
+    {
+      "id": "ab-247",
+      "q": "How many means of activating trailer emergency brakes must an air-braked truck tractor have?",
+      "choices": [
+        "One, a manual valve only, with no automatic means",
+        "Two, and one must operate automatically on loss of air pressure",
+        "None, since the trailer has its own brakes only",
+        "Three, all of them manual and placed in the cab"
+      ],
+      "answer": 1,
+      "explanation": "Two emergency means, one automatic.",
+      "source": "49 CFR §393.43(b)",
+      "qAr": "كم عدد وسائل تفعيل مكابح طوارئ المقطورة التي يجب أن تكون في جرار الشاحنة ذي المكابح الهوائية؟",
+      "choicesAr": [
+        "واحدة، صمام يدوي فقط، دون وسيلة أوتوماتيكية",
+        "اثنتان، ويجب أن تعمل إحداهما تلقائيًا عند فقد ضغط الهواء",
+        "لا شيء، لأن المقطورة لها مكابحها الخاصة فقط",
+        "ثلاث، كلها يدوية وموضوعة في المقصورة"
+      ]
+    },
+    {
+      "id": "ab-248",
+      "q": "What do no-bleed-back relay emergency valves protect against?",
+      "choices": [
+        "Loss of oil from the engine to the transmission",
+        "Loss of fuel from the tank to the engine bay",
+        "Backflow of air from the trailer supply reservoir to the towing vehicle",
+        "Loss of coolant from the radiator to the hoses"
+      ],
+      "answer": 2,
+      "explanation": "No-bleed-back valves stop air backflow to the tractor.",
+      "source": "49 CFR §393.43(e)",
+      "qAr": "مم تحمي صمامات الطوارئ التتابعية من نوع منع الرجوع (no-bleed-back)؟",
+      "choicesAr": [
+        "فقد الزيت من المحرك إلى ناقل الحركة",
+        "فقد الوقود من الخزان إلى حجرة المحرك",
+        "رجوع الهواء من خزان إمداد المقطورة إلى مركبة السحب",
+        "فقد سائل التبريد من المبرد إلى الخراطيم"
+      ]
+    },
+    {
+      "id": "ab-249",
+      "q": "If a front brake line breaks on an air-braked bus, what must the driver still be able to do?",
+      "choices": [
+        "Release all brakes and coast to a halt",
+        "Apply the brakes on the front wheels only",
+        "Apply the parking brake only, with no rear brakes",
+        "Apply the brakes on the rear wheels"
+      ],
+      "answer": 3,
+      "explanation": "A broken front line must not stop the rear brakes.",
+      "source": "49 CFR §393.44",
+      "qAr": "إذا انقطع خط مكبح أمامي في حافلة ذات مكابح هوائية، ماذا يجب أن يبقى السائق قادرًا على فعله؟",
+      "choicesAr": [
+        "تحرير جميع المكابح والسير بالقصور حتى التوقف",
+        "تطبيق المكابح على العجلات الأمامية فقط",
+        "تطبيق مكبح الوقوف فقط، دون مكابح خلفية",
+        "تطبيق المكابح على العجلات الخلفية"
+      ]
+    },
+    {
+      "id": "ab-250",
+      "q": "How must brake tubing and hose be installed with respect to heat?",
+      "choices": [
+        "Kept from contacting the exhaust system or any other high temperature source",
+        "Placed against the turbo so it can be reached with ease",
+        "Wrapped around the engine block so it is held firmly in place",
+        "Run along the exhaust pipe so it stays warm in the winter"
+      ],
+      "answer": 0,
+      "explanation": "Keep brake lines away from the exhaust.",
+      "source": "49 CFR §393.45(b)(3)",
+      "qAr": "كيف يجب تركيب أنابيب وخراطيم المكابح فيما يتعلق بالحرارة؟",
+      "choicesAr": [
+        "تُمنع من ملامسة نظام العادم أو أي مصدر حرارة عالية آخر",
+        "توضع ملاصقة للشاحن التوربيني حتى يسهل الوصول إليها",
+        "تلتف حول كتلة المحرك حتى تثبت بإحكام",
+        "تمتد على طول أنبوب العادم لتبقى دافئة في الشتاء"
+      ]
+    },
+    {
+      "id": "ab-251",
+      "q": "How must brake tubing and hose be secured?",
+      "choices": [
+        "Loosely, so it can rub against the frame on bumps",
+        "Against chafing, kinking or other mechanical damage",
+        "Tightly kinked, so it keeps its shape on the vehicle",
+        "Left hanging free, so it can swing as the vehicle moves"
+      ],
+      "answer": 1,
+      "explanation": "Secure brake hoses against chafing and kinking.",
+      "source": "49 CFR §393.45(b)(2)",
+      "qAr": "كيف يجب تثبيت أنابيب وخراطيم المكابح؟",
+      "choicesAr": [
+        "بارتخاء، حتى تحتك بالهيكل عند المطبات",
+        "ضد الاحتكاك أو الالتواء أو أي تلف ميكانيكي آخر",
+        "ملتوية بإحكام، حتى تحافظ على شكلها في المركبة",
+        "تُترك متدلية بحرية، حتى تتأرجح مع حركة المركبة"
+      ]
+    },
+    {
+      "id": "ab-252",
+      "q": "What must be true of the slack adjusters on each end of an axle?",
+      "choices": [
+        "Their effective length is not regulated by the rules",
+        "Their effective length must differ, to balance the load",
+        "Their effective length must be the same",
+        "Their effective length must be doubled at the left end"
+      ],
+      "answer": 2,
+      "explanation": "Slack adjusters on an axle match in length.",
+      "source": "49 CFR §393.47(c)",
+      "qAr": "ماذا يجب أن يكون صحيحًا بشأن منظمات الارتخاء عند طرفي المحور؟",
+      "choicesAr": [
+        "طولها الفعال غير منظم بالقواعد",
+        "يجب أن يختلف طولها الفعال، لموازنة الحمولة",
+        "يجب أن يكون طولها الفعال متساويًا",
+        "يجب مضاعفة طولها الفعال عند الطرف الأيسر"
+      ]
+    },
+    {
+      "id": "ab-253",
+      "q": "What is the minimum lining thickness on a non-steering axle of an air-braked vehicle with drum brakes?",
+      "choices": [
+        "12.7 mm (1/2 inch), a very thick layer of lining",
+        "0 mm, since linings may be worn down to the metal",
+        "1.6 mm (1/16 inch), a very thin layer of lining",
+        "6.4 mm (1/4 inch), or to the wear indicator if so marked"
+      ],
+      "answer": 3,
+      "explanation": "Non-steering drum lining minimum is 1/4 inch.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "ما الحد الأدنى لسماكة البطانة في محور غير توجيهي لمركبة ذات مكابح هوائية بمكابح أسطوانية؟",
+      "choicesAr": [
+        "12.7 ملم (1/2 بوصة)، وهي طبقة بطانة سميكة جدًا",
+        "0 ملم، لأن البطانات يجوز تآكلها حتى المعدن",
+        "1.6 ملم (1/16 بوصة)، وهي طبقة بطانة رقيقة جدًا",
+        "6.4 ملم (1/4 بوصة)، أو حتى مؤشر التآكل إن كان محددًا"
+      ]
+    },
+    {
+      "id": "ab-254",
+      "q": "What is the minimum lining or pad thickness on non-steering disc brakes of an air-braked vehicle?",
+      "choices": [
+        "3.2 mm (1/8 inch)",
+        "6.4 mm (1/4 inch), the same as for the drum type",
+        "0 mm, since pads may be worn to the backing plate",
+        "12.7 mm (1/2 inch), double that of the drum type"
+      ],
+      "answer": 0,
+      "explanation": "Non-steering disc minimum is 1/8 inch.",
+      "source": "49 CFR §393.47(d)(2)",
+      "qAr": "ما الحد الأدنى لسماكة البطانة أو الوسادة في مكابح الأقراص للمحاور غير التوجيهية لمركبة ذات مكابح هوائية؟",
+      "choicesAr": [
+        "3.2 ملم (1/8 بوصة)",
+        "6.4 ملم (1/4 بوصة)، كما في النوع الأسطواني",
+        "0 ملم، لأن الوسادات يجوز تآكلها حتى لوحة الدعم",
+        "12.7 ملم (1/2 بوصة)، ضعف النوع الأسطواني"
+      ]
+    },
+    {
+      "id": "ab-255",
+      "q": "What is the minimum brake lining thickness on the steering axle for a shoe with a continuous strip of lining?",
+      "choices": [
+        "0 mm, since linings are not checked on that axle",
+        "4.8 mm (3/16 inch)",
+        "1.6 mm (1/16 inch), which is nearly worn out",
+        "12.7 mm (1/2 inch), which is nearly new"
+      ],
+      "answer": 1,
+      "explanation": "Steering axle continuous lining minimum is 3/16 inch.",
+      "source": "49 CFR §393.47(d)(1)",
+      "qAr": "ما الحد الأدنى لسماكة بطانة المكابح في محور التوجيه لحذاء ذي شريط بطانة متصل؟",
+      "choicesAr": [
+        "0 ملم، لأن البطانات لا تُفحص في ذلك المحور",
+        "4.8 ملم (3/16 بوصة)",
+        "1.6 ملم (1/16 بوصة)، وهي شبه متآكلة",
+        "12.7 ملم (1/2 بوصة)، وهي شبه جديدة"
+      ]
+    },
+    {
+      "id": "ab-256",
+      "q": "At what air pressure must the low air warning signal begin to warn the driver?",
+      "choices": [
+        "At 689 kPa (100 psi) or below, the normal cut-in pressure",
+        "At 0 kPa (0 psi), only when the tanks are fully empty",
+        "At 379 kPa (55 psi) or below, or half the governor cutout pressure, whichever is less",
+        "At 1,034 kPa (150 psi) or below, the normal operating pressure"
+      ],
+      "answer": 2,
+      "explanation": "Low air warning starts at 55 psi or half cutout.",
+      "source": "49 CFR §393.51(c)(2)",
+      "qAr": "عند أي ضغط هواء يجب أن تبدأ إشارة تحذير انخفاض الهواء بتحذير السائق؟",
+      "choicesAr": [
+        "عند 689 كيلوباسكال (100 رطل/بوصة²) أو أقل، ضغط بدء التشغيل العادي",
+        "عند 0 كيلوباسكال (0 رطل/بوصة²)، فقط عندما تفرغ الخزانات تمامًا",
+        "عند 379 كيلوباسكال (55 رطل/بوصة²) أو أقل، أو نصف ضغط فصل المنظم، أيهما أقل",
+        "عند 1,034 كيلوباسكال (150 رطل/بوصة²) أو أقل، ضغط التشغيل العادي"
+      ]
+    },
+    {
+      "id": "ab-257",
+      "q": "How must the air pressure gauge be placed for an air-braked vehicle?",
+      "choices": [
+        "Mounted behind the seat, where a mechanic can read it",
+        "Mounted under the hood, where the engine heat reaches it",
+        "Mounted on the trailer, where the shipper can read it",
+        "Visible to a person seated in the normal driving position"
+      ],
+      "answer": 3,
+      "explanation": "The air gauge must be visible to the driver.",
+      "source": "49 CFR §393.51(c)(1)",
+      "qAr": "كيف يجب وضع مقياس ضغط الهواء في مركبة ذات مكابح هوائية؟",
+      "choicesAr": [
+        "مركّبًا خلف المقعد، حيث يمكن للميكانيكي قراءته",
+        "مركّبًا تحت الغطاء، حيث تصله حرارة المحرك",
+        "مركّبًا على المقطورة، حيث يمكن للشاحن قراءته",
+        "مرئيًا لشخص جالس في وضع القيادة العادي"
+      ]
+    },
+    {
+      "id": "ab-258",
+      "q": "How must the low air warning signal behave once air pressure falls to the warning level?",
+      "choices": [
+        "It gives a continuous warning, audible or visible to the driver",
+        "It gives one short beep, and then it stays silent",
+        "It gives a warning only when the vehicle is parked",
+        "It gives a warning only when the trailer is attached"
+      ],
+      "answer": 0,
+      "explanation": "The low-air warning is continuous.",
+      "source": "49 CFR §393.51(c)(2)",
+      "qAr": "كيف يجب أن تتصرف إشارة تحذير انخفاض الهواء بمجرد انخفاض ضغط الهواء إلى مستوى التحذير؟",
+      "choicesAr": [
+        "تعطي تحذيرًا مستمرًا، مسموعًا أو مرئيًا للسائق",
+        "تصدر صفارة قصيرة واحدة ثم تصمت",
+        "تحذر فقط عندما تكون المركبة متوقفة",
+        "تحذر فقط عندما تكون المقطورة متصلة"
+      ]
+    },
+    {
+      "id": "ab-259",
+      "q": "What must every air reservoir have for condensate?",
+      "choices": [
+        "A sealed cap that is never opened by the driver",
+        "A drain valve that can be manually operated",
+        "A filter that is replaced once every five years",
+        "A glass window that shows the water level inside"
+      ],
+      "answer": 1,
+      "explanation": "Reservoirs need manual drain valves.",
+      "source": "49 CFR §393.50(d)",
+      "qAr": "ماذا يجب أن يحتوي كل خزان هواء لتصريف التكثف؟",
+      "choicesAr": [
+        "غطاء محكم لا يفتحه السائق أبدًا",
+        "صمام تصريف يمكن تشغيله يدويًا",
+        "مرشح يُستبدل مرة كل خمس سنوات",
+        "نافذة زجاجية تعرض مستوى الماء في الداخل"
+      ]
+    },
+    {
+      "id": "ab-260",
+      "q": "May automatic condensate drain valves be used on air reservoirs?",
+      "choices": [
+        "Yes, but only if the manual valve is welded shut",
+        "No, since only manual drain valves are allowed in all cases",
+        "Yes, if they can be operated manually or a manual means of draining is retained",
+        "No, since reservoirs must never be drained during a trip"
+      ],
+      "answer": 2,
+      "explanation": "Automatic drains need a manual option.",
+      "source": "49 CFR §393.50(d)",
+      "qAr": "هل يجوز استخدام صمامات تصريف تكثف أوتوماتيكية في خزانات الهواء؟",
+      "choicesAr": [
+        "نعم، ولكن فقط إذا كان الصمام اليدوي ملحومًا بإحكام",
+        "لا، لأن صمامات التصريف اليدوية فقط مسموحة في جميع الحالات",
+        "نعم، إذا أمكن تشغيلها يدويًا أو تم الاحتفاظ بوسيلة تصريف يدوية",
+        "لا، لأن الخزانات يجب ألا تُصرف أثناء الرحلة أبدًا"
+      ]
+    },
+    {
+      "id": "ab-261",
+      "q": "What must protect a service reservoir system from air loss due to a failure between the reservoir and the air source?",
+      "choices": [
+        "A larger tank that stores more compressed air",
+        "A longer hose that holds more reserve air",
+        "A louder horn that signals the loss of air",
+        "Check valves or equivalent devices"
+      ],
+      "answer": 3,
+      "explanation": "Check valves protect the service reservoirs.",
+      "source": "49 CFR §393.50(c)",
+      "qAr": "ما الذي يجب أن يحمي نظام خزان الخدمة من فقد الهواء بسبب عطل بين الخزان ومصدر الهواء؟",
+      "choicesAr": [
+        "خزان أكبر يخزن مزيدًا من الهواء المضغوط",
+        "خرطوم أطول يحمل مزيدًا من الهواء الاحتياطي",
+        "بوق أعلى صوتًا يشير إلى فقد الهواء",
+        "صمامات عدم رجوع أو أجهزة مكافئة"
+      ]
+    },
+    {
+      "id": "ab-262",
+      "q": "Must all brakes on a motor vehicle be capable of operating at all times?",
+      "choices": [
+        "Yes, with a few listed exceptions",
+        "No, only the parking brake needs to operate at all times",
+        "No, only the front brakes need to operate at all times",
+        "No, only the rear brakes need to operate at all times"
+      ],
+      "answer": 0,
+      "explanation": "All brakes must work at all times.",
+      "source": "49 CFR §393.48(a)",
+      "qAr": "هل يجب أن تكون جميع مكابح المركبة قادرة على العمل في جميع الأوقات؟",
+      "choicesAr": [
+        "نعم، مع استثناءات قليلة محددة",
+        "لا، مكبح الوقوف فقط يجب أن يعمل في جميع الأوقات",
+        "لا، المكابح الأمامية فقط يجب أن تعمل في جميع الأوقات",
+        "لا، المكابح الخلفية فقط يجب أن تعمل في جميع الأوقات"
+      ]
+    },
+    {
+      "id": "ab-263",
+      "q": "By how much may an automatic device reduce front-wheel braking force?",
+      "choices": [
+        "By up to 90 percent, as long as the road is dry",
+        "Not more than 50 percent of the braking force available without the device",
+        "By up to 100 percent, as long as the driver agrees",
+        "By any amount, as long as the vehicle is empty"
+      ],
+      "answer": 1,
+      "explanation": "Automatic front brake reduction is capped at 50 percent.",
+      "source": "49 CFR §393.48(b)(2)",
+      "qAr": "بأي مقدار يجوز لجهاز أوتوماتيكي تقليل قوة كبح العجلات الأمامية؟",
+      "choicesAr": [
+        "حتى 90 بالمئة، ما دام الطريق جافًا",
+        "بما لا يزيد عن 50 بالمئة من قوة الكبح المتاحة بدون الجهاز",
+        "حتى 100 بالمئة، ما دام السائق موافقًا",
+        "بأي مقدار، ما دامت المركبة فارغة"
+      ]
+    },
+    {
+      "id": "ab-264",
+      "q": "When may a manual device reducing front-wheel braking effort be used?",
+      "choices": [
+        "On new vehicles only, to protect the front tires",
+        "On any vehicle, in dry weather only, to save the brakes",
+        "Only on older vehicles built before March 1, 1975, and only in adverse conditions like ice",
+        "On any vehicle, whenever the driver wants smoother stops"
+      ],
+      "answer": 2,
+      "explanation": "Manual front-brake reducers: old vehicles, bad weather only.",
+      "source": "49 CFR §393.48(b)(1)",
+      "qAr": "متى يجوز استخدام جهاز يدوي يقلل جهد كبح العجلات الأمامية؟",
+      "choicesAr": [
+        "في المركبات الجديدة فقط، لحماية الإطارات الأمامية",
+        "في أي مركبة، في الطقس الجاف فقط، لتوفير المكابح",
+        "فقط في المركبات القديمة المصنوعة قبل 1 مارس 1975، وفقط في الظروف السيئة مثل الجليد",
+        "في أي مركبة، كلما أراد السائق توقفًا أكثر سلاسة"
+      ]
+    },
+    {
+      "id": "ab-265",
+      "q": "What must one application valve do on a vehicle with power brakes?",
+      "choices": [
+        "Operate only the rear brakes on the vehicle",
+        "Operate only the front brakes on the vehicle",
+        "Operate only the trailer brakes on the combination",
+        "Operate all the service brakes on the vehicle or combination"
+      ],
+      "answer": 3,
+      "explanation": "One valve applies all service brakes.",
+      "source": "49 CFR §393.49(a)",
+      "qAr": "ماذا يجب أن يفعل صمام تطبيق واحد في مركبة ذات مكابح معززة؟",
+      "choicesAr": [
+        "تشغيل المكابح الخلفية فقط في المركبة",
+        "تشغيل المكابح الأمامية فقط في المركبة",
+        "تشغيل مكابح المقطورة فقط في التشكيلة",
+        "تشغيل جميع مكابح الخدمة في المركبة أو التشكيلة"
+      ]
+    },
+    {
+      "id": "ab-266",
+      "q": "From what speed is brake performance measured in the stopping tests?",
+      "choices": [
+        "20 miles per hour",
+        "80 miles per hour, a racing pace",
+        "55 miles per hour, a highway pace",
+        "5 miles per hour, a walking pace"
+      ],
+      "answer": 0,
+      "explanation": "Performance is tested from 20 mph.",
+      "source": "49 CFR §393.52(a)",
+      "qAr": "من أي سرعة يُقاس أداء المكابح في اختبارات التوقف؟",
+      "choicesAr": [
+        "20 ميلًا في الساعة",
+        "80 ميلًا في الساعة، وهي سرعة سباق",
+        "55 ميلًا في الساعة، وهي سرعة طريق سريع",
+        "5 أميال في الساعة، وهي سرعة مشي"
+      ]
+    },
+    {
+      "id": "ab-267",
+      "q": "When must brake performance requirements be met?",
+      "choices": [
+        "Only when the vehicle is loaded to the limit",
+        "Under any condition of loading found on a public highway",
+        "Only when the vehicle is empty and at rest",
+        "Only when the weather is dry and clear"
+      ],
+      "answer": 1,
+      "explanation": "Brake performance applies at any load.",
+      "source": "49 CFR §393.52(a)",
+      "qAr": "متى يجب استيفاء متطلبات أداء المكابح؟",
+      "choicesAr": [
+        "فقط عندما تكون المركبة محملة حتى الحد",
+        "في أي حالة تحميل توجد على طريق عام",
+        "فقط عندما تكون المركبة فارغة ومتوقفة",
+        "فقط عندما يكون الطقس جافًا وصافيًا"
+      ]
+    },
+    {
+      "id": "ab-268",
+      "q": "From what date must air-braked truck tractors have antilock brakes?",
+      "choices": [
+        "Those made at any date, without exception",
+        "Those made on or after March 1, 2010",
+        "Those made on or after March 1, 1997",
+        "Those made on or after January 1, 1960"
+      ],
+      "answer": 2,
+      "explanation": "Tractors built from March 1, 1997 need ABS.",
+      "source": "49 CFR §393.55(c)(1)",
+      "qAr": "من أي تاريخ يجب أن تحتوي جرارات الشاحنات ذات المكابح الهوائية على مكابح مانعة للانغلاق؟",
+      "choicesAr": [
+        "المصنوعة في أي تاريخ، دون استثناء",
+        "المصنوعة في 1 مارس 2010 أو بعده",
+        "المصنوعة في 1 مارس 1997 أو بعده",
+        "المصنوعة في 1 يناير 1960 أو بعده"
+      ]
+    },
+    {
+      "id": "ab-269",
+      "q": "From what date must other air-braked commercial vehicles, such as trailers, have antilock brakes?",
+      "choices": [
+        "Those made on or after March 1, 2008",
+        "Those made on or after March 1, 1990",
+        "Those made at any date, without exception",
+        "Those made on or after March 1, 1998"
+      ],
+      "answer": 3,
+      "explanation": "Other air-braked vehicles from March 1, 1998 need ABS.",
+      "source": "49 CFR §393.55(c)(2)",
+      "qAr": "من أي تاريخ يجب أن تحتوي المركبات التجارية الأخرى ذات المكابح الهوائية، مثل المقطورات، على مكابح مانعة للانغلاق؟",
+      "choicesAr": [
+        "المصنوعة في 1 مارس 2008 أو بعده",
+        "المصنوعة في 1 مارس 1990 أو بعده",
+        "المصنوعة في أي تاريخ، دون استثناء",
+        "المصنوعة في 1 مارس 1998 أو بعده"
+      ]
+    },
+    {
+      "id": "ab-270",
+      "q": "Since what manufacture date must air-braked vehicles have automatic brake adjusters?",
+      "choices": [
+        "October 20, 1994",
+        "October 20, 1964",
+        "October 20, 2004",
+        "October 20, 1984"
+      ],
+      "answer": 0,
+      "explanation": "Automatic adjusters on air brakes from Oct 20, 1994.",
+      "source": "49 CFR §393.53(b)",
+      "qAr": "منذ أي تاريخ تصنيع يجب أن تحتوي المركبات ذات المكابح الهوائية على منظمات مكابح أوتوماتيكية؟",
+      "choicesAr": [
+        "20 أكتوبر 1994",
+        "20 أكتوبر 1964",
+        "20 أكتوبر 2004",
+        "20 أكتوبر 1984"
+      ]
+    }
+  ]
 }
