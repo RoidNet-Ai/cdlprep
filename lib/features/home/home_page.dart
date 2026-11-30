@@ -1,11 +1,9 @@
-import 'dart:math' as math;
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/ads/banner_ad_bar.dart';
-import '../../core/config/app_config.dart';
 import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
@@ -252,8 +250,8 @@ class _CategoryTile extends ConsumerWidget {
   }
 }
 
-/// Estimated chance of passing: logistic on accuracy around the 80% pass
-/// mark, scaled by how much of the bank was covered. Shown as an estimate.
+/// Plain practice accuracy: correct answers divided by answers given.
+/// No pass prediction.
 class _PassChance extends StatelessWidget {
   const _PassChance({required this.progress, required this.total});
   final ProgressData progress;
@@ -261,28 +259,33 @@ class _PassChance extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (progress.answeredCount < 20 || total == 0) {
-      return Text(context.tr('homePassChanceNeed'),
+    var attempts = 0;
+    var correct = 0;
+    for (final v in progress.attempts.values) {
+      attempts += v;
+    }
+    for (final v in progress.correct.values) {
+      correct += v;
+    }
+    if (attempts == 0) {
+      return Text(context.tr('homeAccuracyNeed'),
           style: Theme.of(context).textTheme.bodyMedium);
     }
-    final acc = progress.accuracy;
-    final p = 1 / (1 + math.exp(-(acc - AppConfig.passScore) * 12));
-    final coverage = math.min(1.0, progress.answeredCount / (total * 0.5));
-    final pct = math.min(99, (p * coverage * 100).round());
+    final pct = (correct / attempts * 100).round();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Row(
           children: [
             Expanded(
-              child: Text(context.tr('homePassChance'),
+              child: Text(context.tr('homeAccuracy'),
                   style: Theme.of(context).textTheme.titleSmall),
             ),
             Text('$pct%', style: Theme.of(context).textTheme.titleMedium),
           ],
         ),
         const SizedBox(height: 2),
-        Text(context.tr('homePassChanceNote'),
+        Text(context.tr('homeAccuracyNote', {'c': '$correct', 'n': '$attempts'}),
             style: Theme.of(context).textTheme.bodySmall),
       ],
     );
