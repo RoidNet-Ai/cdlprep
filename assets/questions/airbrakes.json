@@ -1261,6 +1261,201 @@
    "answer": 1,
    "explanation": "Steering axle continuous lining minimum is 3/16 inch.",
    "source": "49 CFR §393.47(d)(1)"
+  },
+  {
+   "id": "ab-256",
+   "q": "At what air pressure must the low air warning signal begin to warn the driver?",
+   "choices": [
+    "At 689 kPa (100 psi) or below, the normal cut-in pressure",
+    "At 0 kPa (0 psi), only when the tanks are fully empty",
+    "At 379 kPa (55 psi) or below, or half the governor cutout pressure, whichever is less",
+    "At 1,034 kPa (150 psi) or below, the normal operating pressure"
+   ],
+   "answer": 2,
+   "explanation": "Low air warning starts at 55 psi or half cutout.",
+   "source": "49 CFR §393.51(c)(2)"
+  },
+  {
+   "id": "ab-257",
+   "q": "How must the air pressure gauge be placed for an air-braked vehicle?",
+   "choices": [
+    "Mounted behind the seat, where a mechanic can read it",
+    "Mounted under the hood, where the engine heat reaches it",
+    "Mounted on the trailer, where the shipper can read it",
+    "Visible to a person seated in the normal driving position"
+   ],
+   "answer": 3,
+   "explanation": "The air gauge must be visible to the driver.",
+   "source": "49 CFR §393.51(c)(1)"
+  },
+  {
+   "id": "ab-258",
+   "q": "How must the low air warning signal behave once air pressure falls to the warning level?",
+   "choices": [
+    "It gives a continuous warning, audible or visible to the driver",
+    "It gives one short beep, and then it stays silent",
+    "It gives a warning only when the vehicle is parked",
+    "It gives a warning only when the trailer is attached"
+   ],
+   "answer": 0,
+   "explanation": "The low-air warning is continuous.",
+   "source": "49 CFR §393.51(c)(2)"
+  },
+  {
+   "id": "ab-259",
+   "q": "What must every air reservoir have for condensate?",
+   "choices": [
+    "A sealed cap that is never opened by the driver",
+    "A drain valve that can be manually operated",
+    "A filter that is replaced once every five years",
+    "A glass window that shows the water level inside"
+   ],
+   "answer": 1,
+   "explanation": "Reservoirs need manual drain valves.",
+   "source": "49 CFR §393.50(d)"
+  },
+  {
+   "id": "ab-260",
+   "q": "May automatic condensate drain valves be used on air reservoirs?",
+   "choices": [
+    "Yes, but only if the manual valve is welded shut",
+    "No, since only manual drain valves are allowed in all cases",
+    "Yes, if they can be operated manually or a manual means of draining is retained",
+    "No, since reservoirs must never be drained during a trip"
+   ],
+   "answer": 2,
+   "explanation": "Automatic drains need a manual option.",
+   "source": "49 CFR §393.50(d)"
+  },
+  {
+   "id": "ab-261",
+   "q": "What must protect a service reservoir system from air loss due to a failure between the reservoir and the air source?",
+   "choices": [
+    "A larger tank that stores more compressed air",
+    "A longer hose that holds more reserve air",
+    "A louder horn that signals the loss of air",
+    "Check valves or equivalent devices"
+   ],
+   "answer": 3,
+   "explanation": "Check valves protect the service reservoirs.",
+   "source": "49 CFR §393.50(c)"
+  },
+  {
+   "id": "ab-262",
+   "q": "Must all brakes on a motor vehicle be capable of operating at all times?",
+   "choices": [
+    "Yes, with a few listed exceptions",
+    "No, only the parking brake needs to operate at all times",
+    "No, only the front brakes need to operate at all times",
+    "No, only the rear brakes need to operate at all times"
+   ],
+   "answer": 0,
+   "explanation": "All brakes must work at all times.",
+   "source": "49 CFR §393.48(a)"
+  },
+  {
+   "id": "ab-263",
+   "q": "By how much may an automatic device reduce front-wheel braking force?",
+   "choices": [
+    "By up to 90 percent, as long as the road is dry",
+    "Not more than 50 percent of the braking force available without the device",
+    "By up to 100 percent, as long as the driver agrees",
+    "By any amount, as long as the vehicle is empty"
+   ],
+   "answer": 1,
+   "explanation": "Automatic front brake reduction is capped at 50 percent.",
+   "source": "49 CFR §393.48(b)(2)"
+  },
+  {
+   "id": "ab-264",
+   "q": "When may a manual device reducing front-wheel braking effort be used?",
+   "choices": [
+    "On new vehicles only, to protect the front tires",
+    "On any vehicle, in dry weather only, to save the brakes",
+    "Only on older vehicles built before March 1, 1975, and only in adverse conditions like ice",
+    "On any vehicle, whenever the driver wants smoother stops"
+   ],
+   "answer": 2,
+   "explanation": "Manual front-brake reducers: old vehicles, bad weather only.",
+   "source": "49 CFR §393.48(b)(1)"
+  },
+  {
+   "id": "ab-265",
+   "q": "What must one application valve do on a vehicle with power brakes?",
+   "choices": [
+    "Operate only the rear brakes on the vehicle",
+    "Operate only the front brakes on the vehicle",
+    "Operate only the trailer brakes on the combination",
+    "Operate all the service brakes on the vehicle or combination"
+   ],
+   "answer": 3,
+   "explanation": "One valve applies all service brakes.",
+   "source": "49 CFR §393.49(a)"
+  },
+  {
+   "id": "ab-266",
+   "q": "From what speed is brake performance measured in the stopping tests?",
+   "choices": [
+    "20 miles per hour",
+    "80 miles per hour, a racing pace",
+    "55 miles per hour, a highway pace",
+    "5 miles per hour, a walking pace"
+   ],
+   "answer": 0,
+   "explanation": "Performance is tested from 20 mph.",
+   "source": "49 CFR §393.52(a)"
+  },
+  {
+   "id": "ab-267",
+   "q": "When must brake performance requirements be met?",
+   "choices": [
+    "Only when the vehicle is loaded to the limit",
+    "Under any condition of loading found on a public highway",
+    "Only when the vehicle is empty and at rest",
+    "Only when the weather is dry and clear"
+   ],
+   "answer": 1,
+   "explanation": "Brake performance applies at any load.",
+   "source": "49 CFR §393.52(a)"
+  },
+  {
+   "id": "ab-268",
+   "q": "From what date must air-braked truck tractors have antilock brakes?",
+   "choices": [
+    "Those made at any date, without exception",
+    "Those made on or after March 1, 2010",
+    "Those made on or after March 1, 1997",
+    "Those made on or after January 1, 1960"
+   ],
+   "answer": 2,
+   "explanation": "Tractors built from March 1, 1997 need ABS.",
+   "source": "49 CFR §393.55(c)(1)"
+  },
+  {
+   "id": "ab-269",
+   "q": "From what date must other air-braked commercial vehicles, such as trailers, have antilock brakes?",
+   "choices": [
+    "Those made on or after March 1, 2008",
+    "Those made on or after March 1, 1990",
+    "Those made at any date, without exception",
+    "Those made on or after March 1, 1998"
+   ],
+   "answer": 3,
+   "explanation": "Other air-braked vehicles from March 1, 1998 need ABS.",
+   "source": "49 CFR §393.55(c)(2)"
+  },
+  {
+   "id": "ab-270",
+   "q": "Since what manufacture date must air-braked vehicles have automatic brake adjusters?",
+   "choices": [
+    "October 20, 1994",
+    "October 20, 1964",
+    "October 20, 2004",
+    "October 20, 1984"
+   ],
+   "answer": 0,
+   "explanation": "Automatic adjusters on air brakes from Oct 20, 1994.",
+   "source": "49 CFR §393.53(b)"
   }
  ]
 }

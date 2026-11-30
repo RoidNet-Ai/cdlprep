@@ -1552,5 +1552,20 @@
  "ab-252": "Los ajustadores de un eje tienen igual longitud.",
  "ab-253": "El mínimo en ejes sin dirección es 1/4 de pulgada.",
  "ab-254": "El mínimo de disco es 1/8 de pulgada.",
- "ab-255": "El mínimo en el eje de dirección es 3/16 de pulgada."
+ "ab-255": "El mínimo en el eje de dirección es 3/16 de pulgada.",
+ "ab-256": "La alarma empieza a 55 psi o la mitad del corte.",
+ "ab-257": "El manómetro debe ser visible para el conductor.",
+ "ab-258": "La alarma de aire bajo es continua.",
+ "ab-259": "Los depósitos necesitan válvulas de drenaje manual.",
+ "ab-260": "Los drenajes automáticos necesitan opción manual.",
+ "ab-261": "Las válvulas de retención protegen los depósitos.",
+ "ab-262": "Todos los frenos deben funcionar siempre.",
+ "ab-263": "La reducción automática se limita al 50 por ciento.",
+ "ab-264": "Reductores manuales: vehículos viejos y mal clima.",
+ "ab-265": "Una válvula aplica todos los frenos de servicio.",
+ "ab-266": "El rendimiento se prueba desde 20 mph.",
+ "ab-267": "El rendimiento aplica con cualquier carga.",
+ "ab-268": "Los tractores desde el 1 de marzo de 1997 requieren ABS.",
+ "ab-269": "Otros vehículos desde el 1 de marzo de 1998 requieren ABS.",
+ "ab-270": "Ajustadores automáticos desde el 20 de octubre de 1994."
 }
