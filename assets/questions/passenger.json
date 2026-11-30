@@ -338,6 +338,71 @@
    "answer": 2,
    "explanation": "It must also protect occupants from falling items.",
    "source": "49 CFR §392.62(c)"
+  },
+  {
+   "id": "ps-123",
+   "q": "Which topic must the passenger endorsement knowledge test cover about passengers getting on and off?",
+   "choices": [
+    "Proper procedures for loading and unloading passengers",
+    "Only the color of the seats and the way they are arranged",
+    "Only the price of the ticket and the way to collect the fare",
+    "Only the name of the route and the time of each stop made"
+   ],
+   "answer": 0,
+   "explanation": "Passenger test covers loading and unloading.",
+   "source": "49 CFR §383.117(a)(1)"
+  },
+  {
+   "id": "ps-124",
+   "q": "The passenger knowledge test covers proper use of what kind of emergency exits?",
+   "choices": [
+    "Only the main door at the front, since it is the one used most",
+    "Emergency exits, including push-out windows",
+    "Only the driver's window at the left side, since the driver sits there",
+    "Only the roof hatch above the aisle, since no other exit exists"
+   ],
+   "answer": 1,
+   "explanation": "Know emergency exits and push-out windows.",
+   "source": "49 CFR §383.117(a)(2)"
+  },
+  {
+   "id": "ps-125",
+   "q": "Which emergency situations must the passenger endorsement knowledge test cover?",
+   "choices": [
+    "Only a late arrival and the way to explain it to a manager",
+    "Only the loss of a radio signal and the way to restore it",
+    "Fires and unruly passengers",
+    "Only flat tires and the way to change them on the roadside"
+   ],
+   "answer": 2,
+   "explanation": "Know responses to fires and unruly passengers.",
+   "source": "49 CFR §383.117(a)(3)"
+  },
+  {
+   "id": "ps-126",
+   "q": "Which crossings must the passenger endorsement knowledge test cover?",
+   "choices": [
+    "Only toll booths on the highway and the way to pay at them",
+    "Only parking garages in a city and the height of each one",
+    "Only school zones in a town and the speed limit in each",
+    "Railroad-highway grade crossings and drawbridges"
+   ],
+   "answer": 3,
+   "explanation": "Know grade crossings and drawbridges.",
+   "source": "49 CFR §383.117(a)(4)"
+  },
+  {
+   "id": "ps-127",
+   "q": "In which vehicle must a passenger endorsement skills test be taken?",
+   "choices": [
+    "A passenger vehicle of the vehicle group the applicant will drive",
+    "Any car or truck that the applicant owns and likes to drive",
+    "A pickup truck with a camper on the back of its bed",
+    "A tractor-trailer with an empty trailer, whatever the group"
+   ],
+   "answer": 0,
+   "explanation": "Skills test uses a passenger vehicle of the right group.",
+   "source": "49 CFR §383.117(b)"
   }
  ]
 }

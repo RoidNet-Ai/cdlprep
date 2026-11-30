@@ -1053,6 +1053,45 @@
    "answer": 0,
    "explanation": "They must give safe and reliable stopping.",
    "source": "49 CFR §393.47(a)"
+  },
+  {
+   "id": "ab-240",
+   "q": "Which air brake skill must an applicant show about the low pressure warning device?",
+   "choices": [
+    "Inspect it to make sure it will activate in emergency situations",
+    "Remove it from the vehicle so that it cannot sound a false alarm",
+    "Ignore it, since the gauge is enough to show the pressure",
+    "Cover it with tape so that it does not distract the driver"
+   ],
+   "answer": 0,
+   "explanation": "Check that the low pressure warning will activate.",
+   "source": "49 CFR §383.113(a)(2)(iii)"
+  },
+  {
+   "id": "ab-241",
+   "q": "With the engine running, what must an air brake applicant make sure of?",
+   "choices": [
+    "That the system drains all of its air as soon as the engine starts",
+    "That the system maintains an adequate supply of compressed air",
+    "That the system has no gauge at all, to keep the dash clear",
+    "That the system holds the same pressure with the engine off only"
+   ],
+   "answer": 1,
+   "explanation": "Confirm the system keeps adequate air supply.",
+   "source": "49 CFR §383.113(a)(2)(iv)"
+  },
+  {
+   "id": "ab-242",
+   "q": "What must an air brake applicant determine about pressure build up time?",
+   "choices": [
+    "That it takes as long as possible, to be sure the tanks are full",
+    "That it is measured only after the vehicle is moving fast",
+    "That it is within acceptable limits, and alarms deactivate at the proper pressure",
+    "That it does not matter, as long as the engine is warm"
+   ],
+   "answer": 2,
+   "explanation": "Build-up time must be within limits.",
+   "source": "49 CFR §383.113(a)(2)(v)"
   }
  ]
 }

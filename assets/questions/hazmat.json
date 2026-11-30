@@ -5395,6 +5395,45 @@
    "answer": 3,
    "explanation": "Hazmat entries go first, contrast, or get an X.",
    "source": "49 CFR §172.201(a)(1)"
+  },
+  {
+   "id": "hz-596",
+   "q": "Which regulation parts supply the knowledge needed for the hazardous materials endorsement?",
+   "choices": [
+    "Only part 391, which covers driver qualification and records",
+    "49 CFR parts 171, 172, 173, 177, 178 and 397",
+    "Only part 395, which covers hours of service and logbooks",
+    "Only part 383, which covers the CDL and its endorsements"
+   ],
+   "answer": 1,
+   "explanation": "Hazmat test draws on parts 171-178 and 397.",
+   "source": "49 CFR §383.121"
+  },
+  {
+   "id": "hz-597",
+   "q": "Which of these is a hazmat handling topic in the endorsement knowledge requirements?",
+   "choices": [
+    "Only the price of fuel and the cost of tolls on the route",
+    "Only the color of the cab and the paint on the trailer",
+    "Attendance of motor vehicles, parking, routes and safe havens",
+    "Only the radio channel and the call sign of the driver"
+   ],
+   "answer": 2,
+   "explanation": "Know attendance, parking, routes, safe havens.",
+   "source": "49 CFR §383.121(b)"
+  },
+  {
+   "id": "hz-598",
+   "q": "Which special requirement is part of the hazmat endorsement emergency response topics?",
+   "choices": [
+    "A rule that every hazmat load must be weighed twice a day",
+    "A rule that every hazmat truck must carry a spare driver",
+    "A rule that every hazmat trip must be done only at night",
+    "Existence of special requirements for transporting Class 1.1 and 1.2 explosives"
+   ],
+   "answer": 3,
+   "explanation": "Know the special rules for Class 1.1 and 1.2 explosives.",
+   "source": "49 CFR §383.121(d)(4)"
   }
  ]
 }

@@ -1510,5 +1510,20 @@
  "cg-349": "Los cierres de esquina no deben soltarse.",
  "cg-350": "No se usa cincha en autos aplastados.",
  "cg-351": "El contenedor se bloquea con el dispositivo de elevación.",
- "cg-352": "Las reglas de rocas empiezan en 11,000 libras."
+ "cg-352": "Las reglas de rocas empiezan en 11,000 libras.",
+ "ps-123": "La prueba de pasajeros cubre subir y bajar pasajeros.",
+ "ps-124": "Conozca las salidas de emergencia y ventanas.",
+ "ps-125": "Sepa responder a incendios y pasajeros alterados.",
+ "ps-126": "Conozca cruces de ferrocarril y puentes levadizos.",
+ "ps-127": "La prueba usa un vehículo de pasajeros del grupo correcto.",
+ "sb-209": "El de autobús escolar requiere primero el de pasajeros.",
+ "sb-210": "Conozca señales de parada, espejos y luces.",
+ "sb-211": "Conozca salidas y procedimientos de evacuación.",
+ "sb-212": "Conozca leyes estatales y federales de cruces.",
+ "hz-596": "La prueba usa las partes 171-178 y 397.",
+ "hz-597": "Conozca vigilancia, estacionamiento, rutas y refugios.",
+ "hz-598": "Conozca los requisitos especiales de explosivos 1.1 y 1.2.",
+ "ab-240": "Verifique que la alarma de baja presión se active.",
+ "ab-241": "Confirme que el sistema mantenga suficiente aire.",
+ "ab-242": "El tiempo de acumulación debe estar dentro de límites."
 }

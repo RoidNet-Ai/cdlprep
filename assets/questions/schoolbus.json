@@ -130,6 +130,58 @@
    "answer": 1,
    "explanation": "Railroad-highway crossing laws must also be known.",
    "source": "49 CFR §383.123(a)(2)(ii)"
+  },
+  {
+   "id": "sb-209",
+   "q": "What must a school bus endorsement applicant first qualify for?",
+   "choices": [
+    "The double and triple trailer endorsement, by passing its test",
+    "The passenger endorsement, by passing its knowledge and skills tests",
+    "The hazardous materials endorsement, by passing its knowledge test",
+    "The tanker endorsement, by passing its knowledge test"
+   ],
+   "answer": 1,
+   "explanation": "School bus requires the passenger endorsement first.",
+   "source": "49 CFR §383.123(a)(1)"
+  },
+  {
+   "id": "sb-210",
+   "q": "Which school bus devices must an applicant know how to operate safely when loading and unloading children?",
+   "choices": [
+    "Only the wipers and the horn, which are used in all weather",
+    "Only the seat belts and the luggage rack, which are standard",
+    "Stop signal devices, external mirror systems and flashing lights",
+    "Only the radio and the heater, which are used on every trip"
+   ],
+   "answer": 2,
+   "explanation": "Know stop signals, mirrors and flashing lights.",
+   "source": "49 CFR §383.123(a)(2)(i)"
+  },
+  {
+   "id": "sb-211",
+   "q": "A school bus endorsement knowledge test covers what about evacuation?",
+   "choices": [
+    "Only the way to lock the doors, once the children have left",
+    "Only the way to call the school, once a delay has occurred",
+    "Only the way to fill out a report, once the trip has ended",
+    "Emergency exits and procedures for safely evacuating passengers"
+   ],
+   "answer": 3,
+   "explanation": "Know exits and evacuation procedures.",
+   "source": "49 CFR §383.123(a)(2)(ii)"
+  },
+  {
+   "id": "sb-212",
+   "q": "Which laws must a school bus applicant know about railroad-highway grade crossings?",
+   "choices": [
+    "State and Federal laws and regulations on safely crossing them",
+    "Only the laws of the home town where the school is located",
+    "Only the laws of other countries, for the sake of comparison",
+    "None, since crossings are not part of the school bus test"
+   ],
+   "answer": 0,
+   "explanation": "Know State and Federal grade crossing laws.",
+   "source": "49 CFR §383.123(a)(2)(iii)"
   }
  ]
 }
