@@ -1364,5 +1364,17 @@
  "hz-486": "No se permiten interconexiones entre envases.",
  "hz-487": "Los venenos no deben ir con alimentos, salvo excepciones.",
  "hz-488": "El arsénico a granel necesita cajas selladas.",
- "hz-489": "Los vehículos deben estar limpios, lisos y cubiertos."
+ "hz-489": "Los vehículos deben estar limpios, lisos y cubiertos.",
+ "hz-490": "El índice de transporte total no debe superar 50.",
+ "hz-491": "Sume los números de índice de las etiquetas.",
+ "hz-492": "Los paquetes Amarillo-II y III necesitan separación.",
+ "hz-493": "Los grupos se mantienen a 20 pies.",
+ "hz-494": "El vehículo se inspecciona tras el uso.",
+ "hz-495": "Desinfecte tras una liberación de material infeccioso.",
+ "hz-496": "Los cianuros y los ácidos deben separarse.",
+ "hz-497": "Los materiales autocalentables y los corrosivos se separan.",
+ "hz-498": "Cubre paquetes rotulados y compartimentos de tanques.",
+ "hz-499": "La estiba en buque sigue §176.83(b).",
+ "hz-500": "La tabla muestra qué clases pueden viajar juntas.",
+ "hz-501": "Las tasas bajas eximen vehículos dedicados."
 }

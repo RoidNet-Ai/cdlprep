@@ -4017,6 +4017,162 @@
    "answer": 1,
    "explanation": "Vehicles must be clean, smooth and covered.",
    "source": "49 CFR §177.838(f)"
+  },
+  {
+   "id": "hz-490",
+   "q": "What is the greatest total transport index of Class 7 packages allowed in one transport vehicle?",
+   "choices": [
+    "10, so that packages stay far from the driver",
+    "500, if the vehicle has a lead lined floor",
+    "50",
+    "100, if the packages are in two compartments"
+   ],
+   "answer": 2,
+   "explanation": "The total transport index may not exceed 50.",
+   "source": "49 CFR §177.842(a)"
+  },
+  {
+   "id": "hz-491",
+   "q": "How is the total transport index of a group of Class 7 packages found?",
+   "choices": [
+    "By measuring the distance from the packages to the driver",
+    "By taking the highest number on any single label only",
+    "By weighing the packages and dividing by the number of boxes",
+    "By adding the transport index numbers on the labels of the individual packages and overpacks"
+   ],
+   "answer": 3,
+   "explanation": "Add up the index numbers on the labels.",
+   "source": "49 CFR §177.842(a)"
+  },
+  {
+   "id": "hz-492",
+   "q": "Which labels bring in the distance rules between Class 7 packages and areas occupied by people or animals?",
+   "choices": [
+    "RADIOACTIVE YELLOW-II and RADIOACTIVE YELLOW-III",
+    "RADIOACTIVE WHITE-I, which is the lowest level of label",
+    "FLAMMABLE GAS, which is shown on cylinders of propane",
+    "CORROSIVE, which is shown on drums of acid and base"
+   ],
+   "answer": 0,
+   "explanation": "Yellow-II and Yellow-III packages need separation.",
+   "source": "49 CFR §177.842(b)"
+  },
+  {
+   "id": "hz-493",
+   "q": "How far apart must separate groups of Class 7 packages in one storage location be kept?",
+   "choices": [
+    "No closer than 1 foot, so that they can be counted",
+    "No closer than 6 m (20 feet), edge to edge",
+    "No closer than 100 feet, in all cases",
+    "There is no distance rule for separate groups"
+   ],
+   "answer": 1,
+   "explanation": "Groups are kept 20 feet apart.",
+   "source": "49 CFR §177.842(b)(2)"
+  },
+  {
+   "id": "hz-494",
+   "q": "What must be done to an exclusive-use vehicle that carried Class 7 material after each use?",
+   "choices": [
+    "It must be left empty for a week at the yard",
+    "It must be weighed on a scale at the next terminal",
+    "It must be surveyed with radiation detection instruments",
+    "It must be painted a new color so it can be tracked"
+   ],
+   "answer": 2,
+   "explanation": "The vehicle is surveyed after use.",
+   "source": "49 CFR §177.843(a)"
+  },
+  {
+   "id": "hz-495",
+   "q": "What must be done to a vehicle after a Division 6.2 infectious material has been released from its packaging?",
+   "choices": [
+    "It may be used again as soon as the load is replaced",
+    "It must be driven for a day so the air can clean it out",
+    "It must be rinsed with a little water at the dock",
+    "It must be disinfected before reuse by any means effective for neutralizing the material"
+   ],
+   "answer": 3,
+   "explanation": "Disinfect after a release of infectious material.",
+   "source": "49 CFR §177.843(d)"
+  },
+  {
+   "id": "hz-496",
+   "q": "May cyanides be loaded with acids if mixing them would generate hydrogen cyanide?",
+   "choices": [
+    "No, they may not be stored, loaded or transported together",
+    "Yes, if the vehicle has a vent in the roof for fumes",
+    "Yes, if the acids are in plastic jugs on the lower shelf",
+    "Yes, if they are packed in separate boxes with tape"
+   ],
+   "answer": 0,
+   "explanation": "Cyanides and acids must be kept apart.",
+   "source": "49 CFR §177.848(c)"
+  },
+  {
+   "id": "hz-497",
+   "q": "May Division 4.2 materials be loaded with Class 8 liquids (corrosives)?",
+   "choices": [
+    "Yes, if the Division 4.2 materials are in the cab",
+    "No, they may not be stored, loaded or transported together",
+    "Yes, if the corrosives are in the back of the trailer",
+    "Yes, always, since both are kept in drums of steel"
+   ],
+   "answer": 1,
+   "explanation": "Self-heating materials and corrosives are kept apart.",
+   "source": "49 CFR §177.848(c)"
+  },
+  {
+   "id": "hz-498",
+   "q": "Which hazardous materials does the segregation rule in §177.848 apply to?",
+   "choices": [
+    "Only materials in cargo tanks, since packages are not covered",
+    "Only materials that weigh more than 1,001 pounds",
+    "Those in packages that must be labeled or placarded, in multi-compartment tank compartments, or in portable tanks",
+    "Only materials that are carried on a vehicle by ferry"
+   ],
+   "answer": 2,
+   "explanation": "It covers labeled or placarded packages and tank compartments.",
+   "source": "49 CFR §177.848(a)"
+  },
+  {
+   "id": "hz-499",
+   "q": "When a vehicle with hazmat is carried by vessel other than a ferry, which rule governs stowage?",
+   "choices": [
+    "Whatever the driver of the vehicle decides on the day",
+    "The rule for trucks on land, with no change at all",
+    "There is no rule, since the vessel crew is in charge",
+    "§176.83(b), the vessel stowage and segregation rule"
+   ],
+   "answer": 3,
+   "explanation": "Vessel stowage follows §176.83(b).",
+   "source": "49 CFR §177.848(b)"
+  },
+  {
+   "id": "hz-500",
+   "q": "What does the segregation table tell a carrier?",
+   "choices": [
+    "Which hazard classes may be loaded together, kept apart or must be separated",
+    "The weight limit of each class on each axle of a truck",
+    "The speed limit for each class on each type of road",
+    "The price of each class of hazmat per mile of the trip"
+   ],
+   "answer": 0,
+   "explanation": "The table shows which classes may ride together.",
+   "source": "49 CFR §177.848(d)"
+  },
+  {
+   "id": "hz-501",
+   "q": "Radiation dose rates inside a vehicle used solely for Class 7 must be at or below what at the interior surface to skip the survey rule?",
+   "choices": [
+    "1 mSv per hour (100 mrem per hour)",
+    "0.1 mSv per hour (10 mrem per hour)",
+    "There is no dose rate that can be exempt",
+    "10 mSv per hour (1,000 mrem per hour)"
+   ],
+   "answer": 1,
+   "explanation": "Low dose rates exempt dedicated vehicles.",
+   "source": "49 CFR §177.843(b)"
   }
  ]
 }
