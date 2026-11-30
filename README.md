@@ -1,11 +1,15 @@
 # CDL Prep (com.roidnet.cdlprep)
 
-US Commercial Driver's License knowledge-test prep. Flutter, offline-first, English.
+US Commercial Driver's License knowledge-test prep. Flutter, offline-first. UI in English, Spanish and Arabic.
 
 - Practice by category, timed exam simulator (80% pass like the real test),
   missed-question review queue, bookmarks, search, per-category stats.
 - Question bank: original questions in `assets/questions/*.json`, each with an
   explanation and a public federal source (49 CFR / FMCSA guidance).
+- Arabic question text (`qAr` / `choicesAr`) is app-team written, translated
+  from the verified English questions, and has NOT been native-reviewed.
+  The loader falls back to English for any question without Arabic text.
+  Explanations stay in the source language.
 - CI: GitHub Actions. Debug-signed APK on every push; signed release via
   `android_release.yml` (keystore secrets + optional Telegram delivery, same
   flow as soft75). Screenshots via `screenshots.yml`.
