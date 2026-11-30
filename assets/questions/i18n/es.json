@@ -1329,5 +1329,16 @@
  "hz-451": "Los explosivos requieren un plan de ruta escrito.",
  "hz-452": "Evite zonas con mucha gente salvo que no haya alternativa.",
  "hz-453": "La conveniencia no justifica una ruta más riesgosa.",
- "hz-454": "El transportista prepara y entrega el plan al conductor."
+ "hz-454": "El transportista prepara y entrega el plan al conductor.",
+ "hz-455": "Las rutas de Clase 7 deben minimizar el riesgo radiológico.",
+ "hz-456": "Se ponderan varios factores de riesgo.",
+ "hz-457": "El conductor recibe la ruta y la naturaleza de la carga.",
+ "hz-458": "Las cargas HRCQ usan rutas preferidas.",
+ "hz-459": "Las rutas preferidas son interestatales y rutas designadas.",
+ "hz-460": "Se prefieren circunvalaciones.",
+ "hz-461": "Solo las necesidades listadas permiten desviarse.",
+ "hz-462": "Los estándares exigen hallazgos de seguridad y participación pública.",
+ "hz-463": "NRHM cubre materiales peligrosos no radiactivos.",
+ "hz-464": "El público tiene 30 días para comentar.",
+ "hz-465": "Las designaciones antiguas también pueden ser preemptadas."
 }

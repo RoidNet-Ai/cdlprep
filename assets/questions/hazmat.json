@@ -3562,6 +3562,149 @@
    "answer": 2,
    "explanation": "The carrier prepares and gives the plan to the driver.",
    "source": "49 CFR §397.67(d)"
+  },
+  {
+   "id": "hz-455",
+   "q": "What must a carrier do for a vehicle with placarded Class 7 radioactive material (not HRCQ) when choosing a route?",
+   "choices": [
+    "Choose the fastest route no matter how many people live along it",
+    "Choose the route with the lowest tolls and the fewest stops",
+    "Let the driver pick any route as long as it is paved and dry",
+    "Operate it on routes that minimize radiological risk, unless only one practicable route is available"
+   ],
+   "answer": 3,
+   "explanation": "Class 7 routes must minimize radiological risk.",
+   "source": "49 CFR §397.101(a)(1)"
+  },
+  {
+   "id": "hz-456",
+   "q": "What factors must a carrier consider to judge radiological risk on a route?",
+   "choices": [
+    "Accident rates, transit time, population density and activities, and the time of day and day of week",
+    "Only the age of the driver and the length of the trip",
+    "Only the price of fuel and the cost of the tolls on the route",
+    "Only the weather for the day and the color of the vehicle"
+   ],
+   "answer": 0,
+   "explanation": "Several risk factors are weighed together.",
+   "source": "49 CFR §397.101(a)(2)"
+  },
+  {
+   "id": "hz-457",
+   "q": "What must the carrier tell the driver of a vehicle with placarded Class 7 material?",
+   "choices": [
+    "Only the time by which the trip must be finished",
+    "Which route to take and that the vehicle contains Class 7 materials",
+    "Only the name of the shipper who prepared the load",
+    "Only the address where the delivery will take place"
+   ],
+   "answer": 1,
+   "explanation": "The driver gets the route and the nature of the load.",
+   "source": "49 CFR §397.101(a)(3)"
+  },
+  {
+   "id": "hz-458",
+   "q": "On which routes may a vehicle with a highway route controlled quantity of Class 7 material operate?",
+   "choices": [
+    "Any route, as long as the driver avoids rush hour",
+    "Any route that has fewer than four lanes in each direction",
+    "Only preferred routes",
+    "Any state road, as long as the load is not over 10,000 pounds"
+   ],
+   "answer": 2,
+   "explanation": "HRCQ loads use preferred routes.",
+   "source": "49 CFR §397.101(b)"
+  },
+  {
+   "id": "hz-459",
+   "q": "What is a preferred route for highway route controlled Class 7 material?",
+   "choices": [
+    "Any local street that is the shortest way to the destination",
+    "Any toll road that is operated by a private company",
+    "Any road that passes through the center of a large city",
+    "An Interstate highway with no state alternative, or a state-designated route, or both"
+   ],
+   "answer": 3,
+   "explanation": "Preferred routes are Interstates and state-designated routes.",
+   "source": "49 CFR §397.101(b)(1)"
+  },
+  {
+   "id": "hz-460",
+   "q": "What should be used instead of a preferred route through a city, when available?",
+   "choices": [
+    "An Interstate System bypass or beltway around the city",
+    "The road with the fewest traffic lights along it",
+    "The main street through the middle of the city center",
+    "The shortest local road that leads to the delivery point"
+   ],
+   "answer": 0,
+   "explanation": "Bypasses and beltways are favored.",
+   "source": "49 CFR §397.101(b)(2)"
+  },
+  {
+   "id": "hz-461",
+   "q": "When may a vehicle with HRCQ Class 7 material leave a preferred route?",
+   "choices": [
+    "Whenever the driver wants to stop for a meal in a town",
+    "To pick up or deliver, to make rest, fuel or repair stops, or when emergency conditions make the route unsafe",
+    "Whenever traffic on the preferred route is slow for a while",
+    "Whenever the driver finds a shorter route to the destination"
+   ],
+   "answer": 1,
+   "explanation": "Only listed necessities allow deviation.",
+   "source": "49 CFR §397.101(c)(1)"
+  },
+  {
+   "id": "hz-462",
+   "q": "How must a State or tribe establish NRHM routing designations, according to federal standards?",
+   "choices": [
+    "It must ask the carriers to vote on the route by mail",
+    "It may decide on the route without any record or findings",
+    "It must find that the designation enhances public safety, with public notice and a 30-day comment period",
+    "It may post signs on any road, with no notice to the public"
+   ],
+   "answer": 2,
+   "explanation": "The standards require public safety findings and participation.",
+   "source": "49 CFR §397.71(b)"
+  },
+  {
+   "id": "hz-463",
+   "q": "What does NRHM stand for in the routing rules?",
+   "choices": [
+    "Nonrestricted heavy motor vehicles",
+    "Normal rated hauling of materials",
+    "National route for highway movement",
+    "Nonradioactive hazardous materials"
+   ],
+   "answer": 3,
+   "explanation": "NRHM covers hazmat that is not radioactive.",
+   "source": "49 CFR §397.65"
+  },
+  {
+   "id": "hz-464",
+   "q": "What must a State or tribe do before it sets a new NRHM routing designation regarding public comment?",
+   "choices": [
+    "Give the public notice and a 30-day period to comment",
+    "Give the shipper a single day to approve the route",
+    "Give the carriers 24 hours to comment by phone",
+    "Post the route on the highway after it is already in use"
+   ],
+   "answer": 0,
+   "explanation": "The public gets 30 days to comment.",
+   "source": "49 CFR §397.71(b)(2)(i)"
+  },
+  {
+   "id": "hz-465",
+   "q": "A State routing designation made before November 14, 1994 is subject to what?",
+   "choices": [
+    "Automatic approval, with no review by anyone at all",
+    "Preemption under the standards of §397.203",
+    "Cancellation by the carrier that uses the route",
+    "Permanent protection from any federal rule"
+   ],
+   "answer": 1,
+   "explanation": "Older designations can be preempted too.",
+   "source": "49 CFR §397.69(c)"
   }
  ]
 }
