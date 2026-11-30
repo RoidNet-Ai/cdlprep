@@ -137,7 +137,7 @@ void main() {
     });
     final prefs = (await tester.runAsync(SharedPreferences.getInstance))!;
 
-    final repo = QuestionRepository();
+    final repo = QuestionRepository(debugShuffleSeed: 42);
     final general = (await tester.runAsync(() => repo.questionsFor('general')))!;
     final hazmat = (await tester.runAsync(() => repo.questionsFor('hazmat')))!;
     _preCats = (await tester.runAsync(repo.categories))!;
