@@ -4173,6 +4173,149 @@
    "answer": 1,
    "explanation": "Low dose rates exempt dedicated vehicles.",
    "source": "49 CFR §177.843(b)"
+  },
+  {
+   "id": "hz-502",
+   "q": "A hazmat vehicle stops on the highway or shoulder for a reason other than a necessary traffic stop. What care must be taken?",
+   "choices": [
+    "Turn off the lights and wait for another driver to come by",
+    "No special care, since a stopped vehicle is not a danger to others",
+    "Special care to guard the vehicle and its load, and special effort to move it to a safe place",
+    "Leave the vehicle and walk to the nearest phone to call a friend"
+   ],
+   "answer": 2,
+   "explanation": "Guard the vehicle and move it off the road soon.",
+   "source": "49 CFR §177.854(a)"
+  },
+  {
+   "id": "hz-503",
+   "q": "How should a broken or leaking hazmat package found in transit be handled?",
+   "choices": [
+    "By covering it with a tarp and driving on at normal speed",
+    "By pouring the contents out beside the road to lighten the load",
+    "By leaving it in the vehicle with no change until the trip ends",
+    "By the safest practical means, such as repair, overpacking or salvage packaging"
+   ],
+   "answer": 3,
+   "explanation": "Choose the safest practical means.",
+   "source": "49 CFR §177.854(b)"
+  },
+  {
+   "id": "hz-504",
+   "q": "May a damaged or leaking hazmat package be forwarded to its destination?",
+   "choices": [
+    "Yes, in a salvage packaging that meets §173.3",
+    "Yes, if the leak is slow and the package is at the rear",
+    "Yes, if it is wrapped in a plastic bag and taped shut",
+    "Yes, if the driver cleans the outside with a rag"
+   ],
+   "answer": 0,
+   "explanation": "Salvage packaging can carry damaged packages onward.",
+   "source": "49 CFR §177.854(c)(2)"
+  },
+  {
+   "id": "hz-505",
+   "q": "What must be true of a repaired package transported to the nearest place of safe disposal?",
+   "choices": [
+    "It must be placed at the front of the vehicle, away from other packages",
+    "It must be safe for transportation, and the repair must prevent contamination of other lading",
+    "It must be sealed with tape, and the name of the repairer written on it",
+    "It must be accompanied by a note from the driver about the leak"
+   ],
+   "answer": 1,
+   "explanation": "A repaired package must be safe and not contaminate other cargo.",
+   "source": "49 CFR §177.854(d)"
+  },
+  {
+   "id": "hz-506",
+   "q": "If the carrier is not the shipper, what must be marked on a repaired package?",
+   "choices": [
+    "The date and time of the leak that was found",
+    "The driver's name and license number",
+    "The consignee's name and address",
+    "The name of the shop that made the repair"
+   ],
+   "answer": 2,
+   "explanation": "Mark the consignee's name and address.",
+   "source": "49 CFR §177.854(d)(3)"
+  },
+  {
+   "id": "hz-507",
+   "q": "Which regulations must motor carriers hauling hazmat comply with under §177.804?",
+   "choices": [
+    "Only the rules of the state in which the carrier is based",
+    "Only part 172, the hazardous materials table and its notes",
+    "Only part 395, the hours of service rules for drivers",
+    "49 CFR part 383 and parts 390 through 397, to the extent they apply"
+   ],
+   "answer": 3,
+   "explanation": "Hazmat carriers follow the FMCSA rules too.",
+   "source": "49 CFR §177.804(a)"
+  },
+  {
+   "id": "hz-508",
+   "q": "Which texting rule applies to a driver hauling placarded hazmat?",
+   "choices": [
+    "The driver may not engage in, allow or require texting while driving",
+    "Texting is allowed while stopped at a signal with the engine on",
+    "Texting is allowed if the driver uses a voice assistant only",
+    "Texting is allowed on interstate highways with light traffic"
+   ],
+   "answer": 0,
+   "explanation": "No texting while driving.",
+   "source": "49 CFR §177.804(b)(2)"
+  },
+  {
+   "id": "hz-509",
+   "q": "Which phone rule applies to a driver hauling placarded hazmat?",
+   "choices": [
+    "Hand-held phones are allowed on interstates only",
+    "No hand-held mobile telephone use while driving",
+    "Hand-held phones are allowed during daylight hours",
+    "Hand-held phones are allowed if the call is short"
+   ],
+   "answer": 1,
+   "explanation": "No hand-held phone while driving.",
+   "source": "49 CFR §177.804(b)(3)"
+  },
+  {
+   "id": "hz-510",
+   "q": "What must a driver of placarded hazmat do at a highway-rail grade crossing?",
+   "choices": [
+    "Stop on the tracks and wait for the train to pass by",
+    "Speed up to cross before the lights begin to flash",
+    "Comply with the safe clearance rules of §392.12",
+    "Cross without slowing if the road ahead looks clear"
+   ],
+   "answer": 2,
+   "explanation": "Safe clearance rules apply at crossings.",
+   "source": "49 CFR §177.804(b)(1)"
+  },
+  {
+   "id": "hz-511",
+   "q": "Do the hazmat rules in §177.804 apply to carriers of select agents or toxins listed in 42 CFR part 73?",
+   "choices": [
+    "No, only to carriers that cross a state line",
+    "No, only to carriers that have more than ten trucks",
+    "No, only to materials that need a placard",
+    "Yes, to any quantity of a select agent or toxin"
+   ],
+   "answer": 3,
+   "explanation": "Any quantity of a select agent is covered.",
+   "source": "49 CFR §177.804(b)"
+  },
+  {
+   "id": "hz-512",
+   "q": "What is the main goal of the rule on broken or leaking packages in transit?",
+   "choices": [
+    "To dispose of or repair them by the safest practical means",
+    "To finish the trip as fast as possible with no change",
+    "To unload the package at the first town that has a store",
+    "To return every package to the shipper at the driver's cost"
+   ],
+   "answer": 0,
+   "explanation": "Safety comes first.",
+   "source": "49 CFR §177.854(b)"
   }
  ]
 }
