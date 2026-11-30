@@ -4927,6 +4927,149 @@
    "answer": 3,
    "explanation": "The offeror placards rail cars.",
    "source": "49 CFR §172.508(a)"
+  },
+  {
+   "id": "hz-560",
+   "q": "Which parts of the regulations must a hazmat driver be trained in, beyond the basic hazmat training?",
+   "choices": [
+    "49 CFR parts 390 through 397 and safe operation of the vehicle",
+    "Only the rules for loading docks and warehouses, and no road rules",
+    "Only the rules for rail cars, since they set the placard rules",
+    "Only the rules for the state where the driver lives, and no federal parts"
+   ],
+   "answer": 0,
+   "explanation": "Hazmat drivers learn parts 390-397.",
+   "source": "49 CFR §177.816(a)"
+  },
+  {
+   "id": "hz-561",
+   "q": "Which of these subjects must hazmat driver training include?",
+   "choices": [
+    "Only the maps of the home state and the names of its towns",
+    "Pre-trip safety inspection and use of emergency equipment",
+    "Only the history of the company and the names of its owners",
+    "Only the pricing of loads and how to bill the shipper for them"
+   ],
+   "answer": 1,
+   "explanation": "Training covers pre-trip and emergency gear.",
+   "source": "49 CFR §177.816(a)(1)-(2)"
+  },
+  {
+   "id": "hz-562",
+   "q": "Which of these must hazmat driver training cover about maneuvering?",
+   "choices": [
+    "Only the parking lots at the shipper's own docks and gates",
+    "Only the lanes of a toll road, with no other roads at all",
+    "Tunnels, bridges and railroad crossings",
+    "Only the narrow streets in a small town, at low speed"
+   ],
+   "answer": 2,
+   "explanation": "Training covers tunnels, bridges and crossings.",
+   "source": "49 CFR §177.816(a)(4)"
+  },
+  {
+   "id": "hz-563",
+   "q": "Which topics fall under the training on attendance and parking?",
+   "choices": [
+    "Only the colors of the placards and the size of the letters on them",
+    "Only the hours of service logs and the sleeper berth rules",
+    "Only the weight limits of bridges and the width of lanes there",
+    "Attendance of vehicles, parking, smoking, routing and incident reporting"
+   ],
+   "answer": 3,
+   "explanation": "Training covers attendance, smoking, routing, reports.",
+   "source": "49 CFR §177.816(a)(5)"
+  },
+  {
+   "id": "hz-564",
+   "q": "What must a person have received before accepting a hazardous material for highway transport?",
+   "choices": [
+    "A shipping paper prepared under part 172, unless the material is excepted",
+    "A tax form from the shipper, for the value of the goods",
+    "A letter from the receiver, that confirms the delivery date",
+    "A receipt for the placards, from the supplier of the placards"
+   ],
+   "answer": 0,
+   "explanation": "No shipping paper, no acceptance.",
+   "source": "49 CFR §177.817(a)"
+  },
+  {
+   "id": "hz-565",
+   "q": "What must an initial carrier see on the shipping paper before accepting the material?",
+   "choices": [
+    "The color of the vehicle that will haul it",
+    "The shipper's certification",
+    "The fuel level of the tank on the vehicle",
+    "The driver's home phone number and address"
+   ],
+   "answer": 1,
+   "explanation": "The shipper must certify the paper.",
+   "source": "49 CFR §177.817(b)"
+  },
+  {
+   "id": "hz-566",
+   "q": "If a motor carrier gives a container to a rail carrier, what must it mark on the shipping paper?",
+   "choices": [
+    "Only the price of the haul and the miles driven on it",
+    "Only the driver's name and the date of the trip it made",
+    "A description of the container or vehicle and the kind of placard on it",
+    "Only the weather on that day and the road conditions then"
+   ],
+   "answer": 2,
+   "explanation": "Interlining needs description and placard kind.",
+   "source": "49 CFR §177.817(c)"
+  },
+  {
+   "id": "hz-567",
+   "q": "How must the hazmat shipping paper be distinguished among other papers?",
+   "choices": [
+    "Kept in the trailer, locked away from the cab",
+    "Stapled to the back of the bill of lading and unmarked",
+    "Hidden at the bottom of the stack, in case of loss",
+    "Distinctively tabbed, or placed first"
+   ],
+   "answer": 3,
+   "explanation": "Tab it or put it first.",
+   "source": "49 CFR §177.817(e)(1)"
+  },
+  {
+   "id": "hz-568",
+   "q": "Under what limited conditions may a carrier move a vehicle that is not marked and placarded?",
+   "choices": [
+    "In an emergency, when escorted by government, with DOT permission, or to protect life or property",
+    "Any time the shipper agrees to it in writing",
+    "Any time the load is small and the weather is dry",
+    "Any time the driver is in a hurry, with a short trip"
+   ],
+   "answer": 0,
+   "explanation": "Unplacarded movement only in an emergency.",
+   "source": "49 CFR §177.823(a)"
+  },
+  {
+   "id": "hz-569",
+   "q": "Where should a leaking cargo tank be taken first, if it is unsafe to continue?",
+   "choices": [
+    "To the nearest downtown street, for easy access",
+    "Off the traveled portion of the highway",
+    "To the center lane of the highway, to stay visible",
+    "To the next rest stop, at the same speed"
+   ],
+   "answer": 1,
+   "explanation": "Move a leaking tank off the road.",
+   "source": "49 CFR §177.823(b)"
+  },
+  {
+   "id": "hz-570",
+   "q": "What should a driver do with leaked material, as far as practicable?",
+   "choices": [
+    "Spread it with water over the whole road to dilute it",
+    "Leave it alone and keep driving, to the destination",
+    "Prevent it from spreading over a wide area, for example by digging trenches",
+    "Drive through it quickly, to clear the lane of it"
+   ],
+   "answer": 2,
+   "explanation": "Contain the spill so it does not spread.",
+   "source": "49 CFR §177.823(b)"
   }
  ]
 }
