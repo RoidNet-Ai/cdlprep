@@ -1397,5 +1397,17 @@
  "hz-519": "Mantenga los rótulos a 3 pulgadas de otras marcas.",
  "hz-520": "Los rótulos deben durar 30 días a la intemperie.",
  "hz-521": "Los números de clase miden al menos 41 mm.",
- "hz-522": "El texto es opcional salvo Clase 7 y DANGEROUS."
+ "hz-522": "El texto es opcional salvo Clase 7 y DANGEROUS.",
+ "hz-523": "DANGEROUS tiene triángulos rojos.",
+ "hz-524": "El centro de DANGEROUS es blanco.",
+ "hz-525": "El texto de DANGEROUS es negro.",
+ "hz-526": "Los rótulos de explosivos 1.1-1.3 son naranja.",
+ "hz-527": "El símbolo y los números son negros sobre naranja.",
+ "hz-528": "El asterisco se reemplaza por división y letra de grupo.",
+ "hz-529": "Explosivos 1.4 es naranja.",
+ "hz-530": "El número 1.4 mide al menos 2.5 pulgadas.",
+ "hz-531": "El fondo cuadrado mide 14 1/4 pulgadas.",
+ "hz-532": "Los rótulos necesitan fondo o borde contrastante.",
+ "hz-533": "El transportista mantiene los rótulos.",
+ "hz-534": "Mantenga los rótulos libres de accesorios."
 }

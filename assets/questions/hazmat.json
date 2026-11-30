@@ -4446,6 +4446,162 @@
    "answer": 2,
    "explanation": "Text is optional except for Class 7 and DANGEROUS.",
    "source": "49 CFR §172.519(b)(3)"
+  },
+  {
+   "id": "hz-523",
+   "q": "What color are the upper and lower triangles of the DANGEROUS placard?",
+   "choices": [
+    "Orange, like an explosives placard",
+    "Black, with a white border on it",
+    "Yellow, like a radioactive placard",
+    "Red"
+   ],
+   "answer": 3,
+   "explanation": "DANGEROUS has red triangles.",
+   "source": "49 CFR §172.521(b)"
+  },
+  {
+   "id": "hz-524",
+   "q": "What color is the center area of the DANGEROUS placard?",
+   "choices": [
+    "White",
+    "Blue, with white lettering on it",
+    "Red, matching the two triangles",
+    "Green, with black lettering on it"
+   ],
+   "answer": 0,
+   "explanation": "The DANGEROUS center is white.",
+   "source": "49 CFR §172.521(b)"
+  },
+  {
+   "id": "hz-525",
+   "q": "What color is the inscription on the DANGEROUS placard?",
+   "choices": [
+    "Orange, set against the white center",
+    "Black",
+    "White, set against the red triangles",
+    "Red, set against the white center"
+   ],
+   "answer": 1,
+   "explanation": "DANGEROUS text is black.",
+   "source": "49 CFR §172.521(b)"
+  },
+  {
+   "id": "hz-526",
+   "q": "What is the background color of EXPLOSIVES 1.1, 1.2 and 1.3 placards?",
+   "choices": [
+    "Red, as with a flammable placard",
+    "Yellow, as with an oxidizer placard",
+    "Orange",
+    "White, as with a poison placard"
+   ],
+   "answer": 2,
+   "explanation": "Explosives 1.1-1.3 placards are orange.",
+   "source": "49 CFR §172.522(b)"
+  },
+  {
+   "id": "hz-527",
+   "q": "What color are the symbol, text and numerals on EXPLOSIVES 1.1, 1.2 and 1.3 placards?",
+   "choices": [
+    "White, so they stand out on orange",
+    "Red, so they stand out on orange",
+    "Blue, so they stand out on orange",
+    "Black"
+   ],
+   "answer": 3,
+   "explanation": "Symbol and numerals are black on orange.",
+   "source": "49 CFR §172.522(b)"
+  },
+  {
+   "id": "hz-528",
+   "q": "What replaces the asterisk on an EXPLOSIVES 1.1 to 1.3 placard?",
+   "choices": [
+    "The division number and, when required, the compatibility group letter",
+    "The telephone number of the shipper and the date",
+    "The weight of the load and the name of the driver",
+    "The vehicle license number and the name of the carrier"
+   ],
+   "answer": 0,
+   "explanation": "The asterisk becomes division and group letter.",
+   "source": "49 CFR §172.522(b)"
+  },
+  {
+   "id": "hz-529",
+   "q": "What is the background color of the EXPLOSIVES 1.4 placard?",
+   "choices": [
+    "White, because it is a minor hazard",
+    "Orange",
+    "Red, because it is a flammable hazard",
+    "Green, because it is a safer hazard"
+   ],
+   "answer": 1,
+   "explanation": "Explosives 1.4 is orange.",
+   "source": "49 CFR §172.523(b)"
+  },
+  {
+   "id": "hz-530",
+   "q": "How tall must the division numeral 1.4 be on the EXPLOSIVES 1.4 placard?",
+   "choices": [
+    "At least 25 mm (1 inch), a plain size",
+    "At least 150 mm (6 inches), a huge size",
+    "At least 64 mm (2.5 inches)",
+    "At least 12 mm (0.5 inch), a small size"
+   ],
+   "answer": 2,
+   "explanation": "The 1.4 numeral is at least 2.5 inches tall.",
+   "source": "49 CFR §172.523(b)"
+  },
+  {
+   "id": "hz-531",
+   "q": "What size is the white square background used for highway route controlled radioactive placards?",
+   "choices": [
+    "30 inches on each side, with a black border out to 31 inches",
+    "14 1/4 inches on each side, with a red border out to 20 inches",
+    "5 inches on each side, with a red border out to 6 inches",
+    "14 1/4 inches on each side, with a black border out to 15 1/4 inches"
+   ],
+   "answer": 3,
+   "explanation": "The square background is 14 1/4 inches with a black border.",
+   "source": "49 CFR §172.527(b)"
+  },
+  {
+   "id": "hz-532",
+   "q": "Which of these must a placard be, regarding the background it is affixed to?",
+   "choices": [
+    "On a background of contrasting color, or have a contrasting outer border",
+    "On a black background only, with no outer border at all",
+    "On any background, since color does not matter at all",
+    "On a reflective background only, with a dotted border"
+   ],
+   "answer": 0,
+   "explanation": "Placards need a contrasting background or border.",
+   "source": "49 CFR §172.516(c)(7)"
+  },
+  {
+   "id": "hz-533",
+   "q": "Who must keep placards in good condition so their color and legibility are not reduced?",
+   "choices": [
+    "The shipper of the goods only, never the carrier",
+    "The carrier",
+    "The state, through a roadside inspector who visits",
+    "The manufacturer of the placards only, never the carrier"
+   ],
+   "answer": 1,
+   "explanation": "The carrier maintains placards.",
+   "source": "49 CFR §172.516(c)(6)"
+  },
+  {
+   "id": "hz-534",
+   "q": "Where should a placard be located relative to ladders, pipes, doors and tarpaulins?",
+   "choices": [
+    "Directly behind them, to keep it protected",
+    "Under them, where it is shaded from the sun",
+    "Clear of them",
+    "On top of them, so it is more raised"
+   ],
+   "answer": 2,
+   "explanation": "Keep placards clear of appurtenances.",
+   "source": "49 CFR §172.516(c)(2)"
   }
  ]
 }
