@@ -4771,6 +4771,162 @@
    "answer": 3,
    "explanation": "CORROSIVE is black below with white above.",
    "source": "49 CFR §172.558(b)"
+  },
+  {
+   "id": "hz-548",
+   "q": "May a vehicle display a sign such as \"Drive Safely\" that looks like a placard?",
+   "choices": [
+    "No, signs or slogans that could be confused with a placard are prohibited",
+    "Yes, if the sign is smaller than a placard",
+    "Yes, if it is posted by the shipper",
+    "Yes, if it is on the rear of the vehicle only"
+   ],
+   "answer": 0,
+   "explanation": "Placard-lookalike signs are prohibited.",
+   "source": "49 CFR §172.502(a)(2)"
+  },
+  {
+   "id": "hz-549",
+   "q": "When may a placard be displayed on a vehicle?",
+   "choices": [
+    "Any time, for safety, even with no hazardous load",
+    "Only when the material is hazardous and the placard represents its hazard",
+    "Only when the vehicle is empty and headed to a depot",
+    "Only when the driver feels the load is unusual"
+   ],
+   "answer": 1,
+   "explanation": "Display placards only for real hazards of the load.",
+   "source": "49 CFR §172.502(a)(1)"
+  },
+  {
+   "id": "hz-550",
+   "q": "What placard is required, on each side and end, for a material with a Poison Inhalation Hazard shipping description?",
+   "choices": [
+    "Only a CORROSIVE placard, with no other placard",
+    "No placard, since the shipping paper covers it",
+    "POISON INHALATION HAZARD or POISON GAS, in addition to other required placards",
+    "Only a FLAMMABLE placard, with no other placard"
+   ],
+   "answer": 2,
+   "explanation": "Add POISON INHALATION HAZARD or POISON GAS.",
+   "source": "49 CFR §172.505(a)"
+  },
+  {
+   "id": "hz-551",
+   "q": "Which added placard is required for a material that is dangerous when wet as a subsidiary hazard?",
+   "choices": [
+    "FLAMMABLE SOLID, on the front and rear only",
+    "CORROSIVE, on the left and right sides only",
+    "OXIDIZER, on the cab door only",
+    "DANGEROUS WHEN WET, on each side and each end"
+   ],
+   "answer": 3,
+   "explanation": "Subsidiary dangerous-when-wet needs its placard.",
+   "source": "49 CFR §172.505(c)"
+  },
+  {
+   "id": "hz-552",
+   "q": "May a material with a secondary hazard show a subsidiary placard even when not required?",
+   "choices": [
+    "Yes, it may display subsidiary placards that match the hazard",
+    "No, extra placards are always prohibited",
+    "Yes, but only with permission from the state",
+    "No, unless the vehicle is a tank truck"
+   ],
+   "answer": 0,
+   "explanation": "Extra subsidiary placards may be shown.",
+   "source": "49 CFR §172.505(d)"
+  },
+  {
+   "id": "hz-553",
+   "q": "Who must provide the required placards to the motor carrier?",
+   "choices": [
+    "The receiver, at the destination only",
+    "The person offering the hazardous material, unless the vehicle is already placarded",
+    "The highway department, at the border",
+    "The driver, from a personal supply"
+   ],
+   "answer": 1,
+   "explanation": "The shipper provides placards to the carrier.",
+   "source": "49 CFR §172.506(a)"
+  },
+  {
+   "id": "hz-554",
+   "q": "May a motor carrier move a hazardous material without the required placards affixed?",
+   "choices": [
+    "Yes, if the trip is under 50 miles",
+    "Yes, if it is daylight and the weather is clear",
+    "No, the required placards must be affixed first",
+    "Yes, if the load is in sealed boxes"
+   ],
+   "answer": 2,
+   "explanation": "No transport without required placards.",
+   "source": "49 CFR §172.506(a)(1)"
+  },
+  {
+   "id": "hz-555",
+   "q": "Which nurse tank may skip placards on an end holding valves, fittings, regulators or gauges?",
+   "choices": [
+    "Any cargo tank on the highway, at all times",
+    "Any tank truck, when it is empty",
+    "A portable tank, when it sits in a yard",
+    "A nurse tank that meets §173.315(m), when the fittings block the placard"
+   ],
+   "answer": 3,
+   "explanation": "Some nurse tanks skip the fitting-end placard.",
+   "source": "49 CFR §172.507(b)"
+  },
+  {
+   "id": "hz-556",
+   "q": "A highway route controlled quantity of radioactive material needs its placard on what?",
+   "choices": [
+    "A square white background",
+    "A round red background",
+    "No special background at all",
+    "A rectangular blue background"
+   ],
+   "answer": 0,
+   "explanation": "HRCQ radioactive placards go on a white square.",
+   "source": "49 CFR §172.507(a)"
+  },
+  {
+   "id": "hz-557",
+   "q": "Must a bulk packaging stay placarded after it is emptied?",
+   "choices": [
+    "No, placards come off as soon as it is empty",
+    "Yes, unless it is cleaned and purged of residue and vapors, or refilled as the rule allows",
+    "Yes, but only on the front end",
+    "No, since an empty tank has no hazard at all"
+   ],
+   "answer": 1,
+   "explanation": "Empty bulk packagings stay placarded unless cleaned.",
+   "source": "49 CFR §172.514(b)"
+  },
+  {
+   "id": "hz-558",
+   "q": "What capacity of freight container must carry the placards specified for its material?",
+   "choices": [
+    "Any size, but only for transport by sea",
+    "Less than 10 cubic feet, a very small box",
+    "640 cubic feet or more",
+    "100 cubic feet, a middle-size box"
+   ],
+   "answer": 2,
+   "explanation": "Containers of 640 cu ft or more are placarded.",
+   "source": "49 CFR §172.512(a)"
+  },
+  {
+   "id": "hz-559",
+   "q": "Who must affix placards to a rail car holding a hazardous material?",
+   "choices": [
+    "The receiver, after the delivery is done",
+    "The truck driver, before the cargo arrives",
+    "The local police, at the rail yard",
+    "The person offering the hazardous material for rail transport"
+   ],
+   "answer": 3,
+   "explanation": "The offeror placards rail cars.",
+   "source": "49 CFR §172.508(a)"
   }
  ]
 }

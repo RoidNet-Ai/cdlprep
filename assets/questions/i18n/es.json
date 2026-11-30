@@ -1422,5 +1422,17 @@
  "hz-544": "OXIDIZER es amarillo.",
  "hz-545": "ORGANIC PEROXIDE es rojo arriba y amarillo abajo.",
  "hz-546": "TOXIC puede reemplazar a POISON.",
- "hz-547": "CORROSIVE es negro abajo y blanco arriba."
+ "hz-547": "CORROSIVE es negro abajo y blanco arriba.",
+ "hz-548": "Están prohibidos los letreros parecidos a rótulos.",
+ "hz-549": "Solo muestre rótulos del peligro real de la carga.",
+ "hz-550": "Agregue POISON INHALATION HAZARD o POISON GAS.",
+ "hz-551": "El peligro secundario de reactividad con agua requiere rótulo.",
+ "hz-552": "Pueden mostrarse rótulos secundarios adicionales.",
+ "hz-553": "El expedidor entrega los rótulos al transportista.",
+ "hz-554": "No se transporta sin los rótulos requeridos.",
+ "hz-555": "Algunos tanques nodriza omiten el rótulo del extremo con válvulas.",
+ "hz-556": "Los rótulos HRCQ van sobre fondo cuadrado blanco.",
+ "hz-557": "Los envases a granel vacíos siguen rotulados salvo limpieza.",
+ "hz-558": "Contenedores de 640 pies cúbicos o más se rotulan.",
+ "hz-559": "El expedidor rotula los vagones."
 }
