@@ -1445,5 +1445,18 @@
  "hz-567": "Márquelo con pestaña o póngalo primero.",
  "hz-568": "Solo se mueve sin rótulos en emergencia.",
  "hz-569": "Retire el tanque con fuga de la calzada.",
- "hz-570": "Contenga el derrame para que no se extienda."
+ "hz-570": "Contenga el derrame para que no se extienda.",
+ "hz-571": "Los envases grandes se marcan en los cuatro lados.",
+ "hz-572": "Los envases menores requieren dos lados opuestos.",
+ "hz-573": "Las marcas deben estar en inglés.",
+ "hz-574": "La marca necesita un fondo contrastante.",
+ "hz-575": "Las marcas no deben estar cubiertas.",
+ "hz-576": "El panel naranja mide 160 por 400 mm.",
+ "hz-577": "Los números del panel miden 100 mm.",
+ "hz-578": "Los números del panel son negros.",
+ "hz-579": "El rombo blanco es alternativa al panel naranja.",
+ "hz-580": "El expedidor proporciona los números de ID.",
+ "hz-581": "El marcado de gas mide al menos 2 pulgadas.",
+ "hz-582": "Los tanques portátiles muestran el nombre de envío.",
+ "hz-583": "Los tanques de GLP sin olor dicen NON-ODORIZED."
 }

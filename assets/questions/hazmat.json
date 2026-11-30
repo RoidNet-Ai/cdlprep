@@ -5070,6 +5070,175 @@
    "answer": 2,
    "explanation": "Contain the spill so it does not spread.",
    "source": "49 CFR §177.823(b)"
+  },
+  {
+   "id": "hz-571",
+   "q": "Where must ID numbers be marked on a bulk packaging with a capacity of 1,000 gallons or more?",
+   "choices": [
+    "On the front only, facing oncoming traffic",
+    "On the left side only, facing the driver",
+    "On the top only, facing the sky",
+    "On each side and each end"
+   ],
+   "answer": 3,
+   "explanation": "Large bulk packagings are marked on all four sides.",
+   "source": "49 CFR §172.302(a)(1)"
+  },
+  {
+   "id": "hz-572",
+   "q": "Where must ID numbers be marked on a bulk packaging under 1,000 gallons?",
+   "choices": [
+    "On two opposing sides",
+    "On one side only, facing the curb",
+    "On the rear end only, facing the traffic behind",
+    "On the bottom only, facing the road below"
+   ],
+   "answer": 0,
+   "explanation": "Smaller bulk packagings need two opposing sides.",
+   "source": "49 CFR §172.302(a)(2)"
+  },
+  {
+   "id": "hz-573",
+   "q": "In what language must hazmat markings be printed?",
+   "choices": [
+    "Spanish, since it is the second language of the country",
+    "English",
+    "Any language, as long as the letters are large",
+    "The language of the driver, on any trip"
+   ],
+   "answer": 1,
+   "explanation": "Markings must be in English.",
+   "source": "49 CFR §172.304(a)(1)"
+  },
+  {
+   "id": "hz-574",
+   "q": "What kind of background must a required marking have?",
+   "choices": [
+    "A mirror finish, so it reflects the headlights",
+    "A pattern of stripes, so it is easy to notice",
+    "A sharply contrasting color",
+    "The same color as the lettering, for a clean look"
+   ],
+   "answer": 2,
+   "explanation": "Marking needs a contrasting background.",
+   "source": "49 CFR §172.304(a)(2)"
+  },
+  {
+   "id": "hz-575",
+   "q": "May a required marking be covered by labels or attachments?",
+   "choices": [
+    "Yes, if the label is a company logo",
+    "Yes, if the vehicle is parked at a dock",
+    "Yes, if the cover is clear plastic only",
+    "No, it must be unobscured"
+   ],
+   "answer": 3,
+   "explanation": "Markings must not be obscured.",
+   "source": "49 CFR §172.304(a)(3)"
+  },
+  {
+   "id": "hz-576",
+   "q": "How big is the orange panel used to show an ID number?",
+   "choices": [
+    "160 mm (6.3 inches) high by 400 mm (15.7 inches) wide",
+    "300 mm (12 inches) high by 300 mm (12 inches) square",
+    "50 mm (2 inches) high by 100 mm (4 inches) wide",
+    "500 mm (20 inches) high by 900 mm (35 inches) wide"
+   ],
+   "answer": 0,
+   "explanation": "Orange panel is 160 by 400 mm.",
+   "source": "49 CFR §172.332(b)(1)"
+  },
+  {
+   "id": "hz-577",
+   "q": "How tall are the black numerals on an orange panel?",
+   "choices": [
+    "10 mm (0.4 inch), the size of print",
+    "100 mm (3.9 inches)",
+    "25 mm (1 inch), the size of a label",
+    "250 mm (9.8 inches), the size of a placard"
+   ],
+   "answer": 1,
+   "explanation": "Panel numerals are 100 mm tall.",
+   "source": "49 CFR §172.332(b)(1)"
+  },
+  {
+   "id": "hz-578",
+   "q": "What color are the numerals on an orange panel?",
+   "choices": [
+    "Red, on the orange background",
+    "Green, on the orange background",
+    "Black, on the orange background",
+    "White, on the orange background"
+   ],
+   "answer": 2,
+   "explanation": "Orange panel numbers are black.",
+   "source": "49 CFR §172.332(b)(1)"
+  },
+  {
+   "id": "hz-579",
+   "q": "Besides an orange panel, how else may an ID number be displayed?",
+   "choices": [
+    "On a green rectangle, below the rear bumper",
+    "On a blue triangle, beside the fuel tank",
+    "On a red circle, above the cab roof",
+    "On a plain white square-on-point configuration, or a placard"
+   ],
+   "answer": 3,
+   "explanation": "White diamond is an alternative to orange panels.",
+   "source": "49 CFR §172.336(b)"
+  },
+  {
+   "id": "hz-580",
+   "q": "Who must provide ID numbers on placards or orange panels to the motor carrier for a cargo tank?",
+   "choices": [
+    "The person offering the material, before or when it is offered",
+    "The driver, from a personal stock of panels",
+    "The receiver, after the delivery is done",
+    "The state, at the first weigh station"
+   ],
+   "answer": 0,
+   "explanation": "The shipper supplies ID numbers.",
+   "source": "49 CFR §172.328(a)(1)"
+  },
+  {
+   "id": "hz-581",
+   "q": "How tall must the lettering be on a cargo tank for a Class 2 gas, at minimum?",
+   "choices": [
+    "10 mm (0.4 inch), the size of fine print",
+    "50 mm (2.0 inches)",
+    "5 mm (0.2 inch), the size of a dot",
+    "150 mm (6 inches), the size of a sign"
+   ],
+   "answer": 1,
+   "explanation": "Gas tank marking is at least 2 inches tall.",
+   "source": "49 CFR §172.328(b)"
+  },
+  {
+   "id": "hz-582",
+   "q": "What must be marked on a portable tank on two opposing sides?",
+   "choices": [
+    "The date of the last meal break",
+    "The name of the driver, in large print",
+    "The proper shipping name",
+    "The price of the load, in small print"
+   ],
+   "answer": 2,
+   "explanation": "Portable tanks show the shipping name.",
+   "source": "49 CFR §172.326(a)"
+  },
+  {
+   "id": "hz-583",
+   "q": "What must a portable tank with unodorized LPG be marked?",
+   "choices": [
+    "ODORIZED ONLY, in red print",
+    "NO SMELL, in blue print",
+    "SAFE GAS, in green print",
+    "NON-ODORIZED or NOT ODORIZED"
+   ],
+   "answer": 3,
+   "explanation": "Unodorized LPG tanks say NON-ODORIZED.",
+   "source": "49 CFR §172.326(d)"
   }
  ]
 }
