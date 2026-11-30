@@ -5,15 +5,15 @@ cdl class a 49,500 LOW 29 | cdl practice test 33,100 LOW 24 (primary) | cdl perm
 Arabic: the tool returned no volume data for the Arabic queries tried; Arabic text keeps "CDL" in Latin script plus natural Arabic phrasing.
 "Free" variants not used in the text (monetization planned). No claims about the absence of advertising anywhere.
 
-## 1. Title EN (28/30)
-CDL Prep: Practice Test 2027
+## 1. Title EN (26/30)
+CDL Prep: Class A & B 2027
 
 ## 2. Short description EN (78/80)
 CDL practice test for Class A & B, air brakes, hazmat. Prep for your CDL exam.
 
 ## 3. Full description EN (3221/4000)
 
-🚛 CDL Prep: Practice Test 2027 - CDL Practice Test for Class A and Class B
+🚛 CDL Prep: Class A & B 2027 - CDL Practice Test for Class A and Class B
 
 Preparing for your CDL exam? CDL Prep is a CDL practice test app with 1,500+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
 
@@ -143,7 +143,7 @@ None yet (extension points only).
 ⭐ إذا أعجبك CDL Prep، تقييمك يدعمنا!
 
 ## Apple App Store (EN, US) - approved fields
-- Name (27/30): CDL Practice Test Prep 2027 (the Play name stays "CDL Prep: Practice Test 2027"; Apple rejected it as taken)
+- Name (26/30): CDL Prep: Class A & B 2027 (final, same as Play; an earlier Apple name of this family was rejected as taken, so confirm availability at submission)
 - Subtitle (30/30): Class A, B, Air Brakes, Hazmat
 - Keywords (95/100): exam,permit,endorsement,study,guide,driver,license,trucking,commercial,tanker,school bus,manual
 - Promotional text and description: reuse the Play full description honest-note paragraph; no claims about the absence of advertising.
