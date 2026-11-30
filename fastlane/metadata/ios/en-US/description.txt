@@ -1,9 +1,10 @@
 US Commercial Driver's License knowledge-test prep, offline-first.
 
-- Practice by category: general knowledge, air brakes, combination vehicles and endorsements
-- Timed exam simulator at the real 80% pass mark
+- 1,500+ original practice questions across general knowledge, air brakes, combination vehicles, pre-trip inspection, cargo securement and the HazMat, tanker, doubles/triples, passenger and school bus endorsements
+- Timed exam simulator at the 80% pass mark
 - Missed-question review queue, bookmarks, search and per-category stats
-- Original questions, each with an explanation and a public federal source (49 CFR / FMCSA guidance)
-- English, works fully offline.
+- Every question has an explanation and a public federal source (49 CFR / FMCSA guidance)
+- Read-aloud for questions, daily goal and reminders
+- App interface in English, Spanish and Arabic. Questions and answer choices are in English.
 
-Prep material only; your state DMV administers the actual test.
+Original practice questions, not the official exam. Rules vary by state; confirm details in your state's official CDL manual. Independent app, not affiliated with FMCSA, AAMVA or any state DMV.

@@ -97,7 +97,7 @@ class ResultsPage extends ConsumerWidget {
                           style: Theme.of(context).textTheme.bodySmall),
                       const SizedBox(height: 6),
                       Text(
-                        '${context.tr('sourceLabel')}: ${outcome.config.questions[i].source}',
+                        '${context.tr('sourceLabel')}: \u202A${outcome.config.questions[i].source}\u202C',
                         style: Theme.of(context).textTheme.labelSmall,
                       ),
                     ],

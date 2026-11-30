@@ -15,7 +15,7 @@ CDL practice test for Class A & B, air brakes, hazmat. Prep for your CDL exam.
 
 🚛 CDL Prep: Practice Test 2027 - CDL Practice Test for Class A and Class B
 
-Ready to pass your CDL exam? CDL Prep is a CDL practice test app with 100+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
+Preparing for your CDL exam? CDL Prep is a CDL practice test app with 1,500+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
 
 ✅ CDL practice test questions for CDL Class A, CDL Class B and every endorsement
 ✅ CDL permit test and CDL written test practice
@@ -59,7 +59,7 @@ Honest note: these are original practice questions, not the official exam questi
 
 📲 Start Your CDL Practice Test Today
 
-Download CDL Prep, take a CDL practice test, and build the confidence to pass your CDL exam, whether you need a CDL permit test, a Class A or Class B CDL, or a hazmat or tanker endorsement.
+Take a CDL practice test and build confidence for your CDL exam, whether you need a CDL permit test, a Class A or Class B CDL, or a hazmat or tanker endorsement.
 
 For support and inquiries: info@roidnet.com
 
@@ -71,7 +71,7 @@ Test preparation, Driver's education, Study guide, Education, Auto & vehicles, B
 
 ## 6. What's New (EN)
 🎉 Our First Release
-✅ 100+ original CDL practice test questions with sources
+✅ 1,500+ original CDL practice test questions with sources
 ✅ Timed CDL exam simulator, 80% pass score
 ✅ CDL Class A and Class B study by category
 ✅ Hazmat, air brakes and endorsement practice
@@ -94,7 +94,7 @@ None yet (extension points only).
 
 🚛 CDL Prep - اختبار CDL تدريبي للفئة A والفئة B
 
-تستعد لاختبار رخصة القيادة التجارية الأمريكية CDL؟ يقدم لك هذا التطبيق أكثر من 100 سؤال تدريب أصلي لاختبار CDL، مكتوبة من مصادر فيدرالية عامة، مع شرح ومصدر رسمي لكل إجابة. تحضير CDL موثق وواضح، سواء كنت تدرس للفئة A أو الفئة B.
+تستعد لاختبار رخصة القيادة التجارية الأمريكية CDL؟ يقدم لك هذا التطبيق أكثر من 1500 سؤال تدريب أصلي لاختبار CDL، مكتوبة من مصادر فيدرالية عامة، مع شرح ومصدر رسمي لكل إجابة. تحضير CDL موثق وواضح، سواء كنت تدرس للفئة A أو الفئة B.
 
 ✅ أسئلة تدريب لاختبار CDL للفئة A والفئة B وكل الاختصاصات الإضافية
 ✅ تدريب على اختبار تصريح CDL والاختبار الكتابي
@@ -130,13 +130,13 @@ None yet (extension points only).
 
 📲 ابدأ اختبار CDL التدريبي اليوم
 
-نزّل CDL Prep وابنِ ثقتك لاجتياز اختبار CDL.
+جرّب اختبار CDL تدريبياً وابنِ ثقتك لاختبار CDL.
 
 للدعم والاستفسارات: info@roidnet.com
 
 ## ما الجديد (AR)
 🎉 إصدارنا الأول
-✅ أكثر من 100 سؤال تدريب أصلي لاختبار CDL مع المصادر
+✅ أكثر من 1500 سؤال تدريب أصلي لاختبار CDL مع المصادر
 ✅ محاكي امتحان CDL بنسبة نجاح 80%
 ✅ دراسة CDL للفئة A والفئة B حسب الفئة
 ✅ تدريب الفرامل الهوائية والمواد الخطرة

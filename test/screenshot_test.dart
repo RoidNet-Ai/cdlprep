@@ -14,6 +14,7 @@ import 'package:cdlprep/features/stats/stats_page.dart';
 import 'package:cdlprep/features/practice/practice_page.dart';
 import 'package:cdlprep/features/search/search_page.dart';
 import 'package:cdlprep/features/settings/settings_page.dart';
+import 'package:cdlprep/core/l10n/explanation_text.dart';
 import 'package:cdlprep/core/models/question.dart';
 import 'package:cdlprep/core/data/question_repository.dart';
 import 'package:cdlprep/core/state/app_state.dart';
@@ -69,6 +70,13 @@ Future<void> _pumpScreen(
     ProviderScope(
       overrides: [
         prefsProvider.overrideWithValue(prefs),
+        // Translated explanations read straight from the bundled JSON.
+        explanationsProvider.overrideWith((ref, lang) async {
+          final f = File('assets/questions/i18n/$lang.json');
+          if (!f.existsSync()) return const <String, String>{};
+          return (jsonDecode(f.readAsStringSync()) as Map<String, dynamic>)
+              .map((k, v) => MapEntry(k, v as String));
+        }),
         categoriesProvider.overrideWith((ref) async => _preCats),
         allQuestionsProvider.overrideWith((ref) async => _preAll),
         categoryQuestionsProvider.overrideWith(
@@ -153,6 +161,10 @@ void main() {
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
       await tester.tap(find.text(q.choices[pick]));
       await tester.pumpAndSettle();
+      // Let the translated-explanation asset finish loading before the shot.
+      await tester.runAsync(
+          () => Future<void>.delayed(const Duration(milliseconds: 400)));
+      await tester.pump(const Duration(milliseconds: 100));
       await tester.tap(find.byType(FilledButton));
       await tester.pumpAndSettle();
     }

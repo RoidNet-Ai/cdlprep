@@ -396,7 +396,7 @@ class _ExplanationCard extends StatelessWidget {
             Chip(
               avatar: const Icon(Icons.menu_book_outlined, size: 16),
               label: Text(
-                '${context.tr('sourceLabel')}: ${question.source}',
+                '${context.tr('sourceLabel')}: \u202A${question.source}\u202C',
                 style: Theme.of(context).textTheme.labelSmall,
               ),
             ),

@@ -34,6 +34,22 @@ class BillingConfig {
   static const String lifetime = 'pro_lifetime';
 }
 
+/// Intended US launch prices (USD) per store product, decided from what the
+/// top CDL prep apps charge. The stores own the real price: the paywall always
+/// shows `storeProduct.priceString`. Keep in sync with README.md and the
+/// RevenueCat/store catalog.
+class ProductCatalog {
+  ProductCatalog._();
+
+  static const Map<String, double> usdPrices = {
+    BillingConfig.weekly: 4.99,
+    BillingConfig.monthly: 12.99,
+    BillingConfig.yearly: 39.99,
+    BillingConfig.lifetime: 59.99,
+    'pro_lifetime_welcome': 34.99,
+  };
+}
+
 class BillingState {
   const BillingState({
     this.configured = false,
