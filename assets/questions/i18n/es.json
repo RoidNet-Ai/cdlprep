@@ -1470,5 +1470,19 @@
  "hz-592": "La descripción incluye ID, nombre, clase y grupo.",
  "hz-593": "Las descripciones están en inglés.",
  "hz-594": "No se permiten códigos salvo autorización.",
- "hz-595": "Las entradas de HM van primero o con una X."
+ "hz-595": "Las entradas de HM van primero o con una X.",
+ "cg-313": "El límite total de los amarres es al menos la mitad del peso.",
+ "cg-314": "La carga rodante necesita calzas o cunas.",
+ "cg-315": "La carga lado a lado se toca o se bloquea.",
+ "cg-316": "El WLL es el eslabón más débil.",
+ "cg-317": "Un artículo pequeño y liviano requiere un amarre.",
+ "cg-318": "De 5 a 10 pies requiere dos amarres.",
+ "cg-319": "Más de 10 pies suma un amarre por cada 10 pies.",
+ "cg-320": "Los artículos bloqueados requieren un amarre cada 10 pies.",
+ "cg-321": "Asegure contra pérdida y desplazamiento.",
+ "cg-322": "Las reglas cubren camiones, tractores y remolques.",
+ "cg-323": "El criterio hacia adelante es 0.8 g.",
+ "cg-324": "Los criterios trasero y lateral son 0.5 g.",
+ "cg-325": "No se usan amarres dañados.",
+ "cg-326": "El WLL de cable sin marca es un cuarto de la resistencia."
 }

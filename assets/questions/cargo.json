@@ -1858,6 +1858,188 @@
    "answer": 3,
    "explanation": "Web tiedowns are covered by the WSTDA standard.",
    "source": "49 CFR §393.7(b)(20)"
+  },
+  {
+   "id": "cg-313",
+   "q": "The aggregate working load limit of tiedowns must be at least what fraction of the cargo weight?",
+   "choices": [
+    "One-half of the weight of the article or group of articles",
+    "Twice the weight of the article or group of articles, in every case",
+    "One-tenth of the weight of the article or group of articles, since friction does the rest",
+    "The full weight of the article only when it is heavier than 1,100 pounds"
+   ],
+   "answer": 0,
+   "explanation": "Tiedown WLL totals at least half the cargo weight.",
+   "source": "49 CFR §393.106(d)"
+  },
+  {
+   "id": "cg-314",
+   "q": "How must articles likely to roll be restrained?",
+   "choices": [
+    "By leaving a gap on each side so the articles can settle on the road",
+    "By chocks, wedges, a cradle or an equivalent that cannot come loose in transit",
+    "By a single loose rope that the driver can tighten at the next stop",
+    "By relying on the slope of the trailer floor to hold them in place"
+   ],
+   "answer": 1,
+   "explanation": "Rolling cargo needs chocks or cradles.",
+   "source": "49 CFR §393.106(c)(1)"
+  },
+  {
+   "id": "cg-315",
+   "q": "Articles placed side by side and secured by transverse tiedowns must do what?",
+   "choices": [
+    "Be loosely placed so they can slide until the load is balanced",
+    "Stay at least one foot apart, so the straps can pass between them",
+    "Touch each other or be prevented from shifting toward each other",
+    "Be stacked on top of each other, with no strap used at the bottom"
+   ],
+   "answer": 2,
+   "explanation": "Side-by-side cargo touches or is blocked.",
+   "source": "49 CFR §393.106(c)(2)"
+  },
+  {
+   "id": "cg-316",
+   "q": "What is the working load limit of a tiedown made of several components?",
+   "choices": [
+    "The highest limit of any component that is rated by its maker",
+    "The limit of the strap alone, ignoring the hooks and the anchor",
+    "The average limit of all of its components added up and divided",
+    "The lowest limit of any component, or of the anchor points, whichever is less"
+   ],
+   "answer": 3,
+   "explanation": "WLL is the weakest link.",
+   "source": "49 CFR §393.108(a)"
+  },
+  {
+   "id": "cg-317",
+   "q": "How many tiedowns for an article 5 feet or less long and 1,100 pounds or less, not blocked forward?",
+   "choices": [
+    "One tiedown",
+    "No tiedown at all, because small articles stay in place by weight",
+    "Three tiedowns, to cover the front, the middle and the rear",
+    "Two tiedowns, one at each end of the article, in every case"
+   ],
+   "answer": 0,
+   "explanation": "Small light article needs one tiedown.",
+   "source": "49 CFR §393.110(b)(1)"
+  },
+  {
+   "id": "cg-318",
+   "q": "How many tiedowns for an article over 5 feet but not over 10 feet, not blocked forward?",
+   "choices": [
+    "Three tiedowns, one for each 3 feet of the article in length",
+    "Two tiedowns, whatever the weight",
+    "One tiedown, because the article is still fairly short in size",
+    "Four tiedowns, two at each end of the article, for a safe margin"
+   ],
+   "answer": 1,
+   "explanation": "5 to 10 feet needs two tiedowns.",
+   "source": "49 CFR §393.110(b)(2)(ii)"
+  },
+  {
+   "id": "cg-319",
+   "q": "How many tiedowns for an unblocked article longer than 10 feet?",
+   "choices": [
+    "One for each foot of length of the article, counted from the front",
+    "Three in total, however long the article may be in length",
+    "Two, plus one more for every additional 10 feet or fraction",
+    "Two in total, however long the article may be in length"
+   ],
+   "answer": 2,
+   "explanation": "Over 10 feet adds one tiedown per 10 feet.",
+   "source": "49 CFR §393.110(b)(3)"
+  },
+  {
+   "id": "cg-320",
+   "q": "How many tiedowns for a blocked article, at least?",
+   "choices": [
+    "One for every foot of article length, to be on the safe side",
+    "One for every 100 feet of article length, as a minimum only",
+    "None, since the blocking does all of the work by itself",
+    "One for every 10 feet of article length"
+   ],
+   "answer": 3,
+   "explanation": "Blocked articles need one tiedown per 10 feet.",
+   "source": "49 CFR §393.110(c)"
+  },
+  {
+   "id": "cg-321",
+   "q": "What must cargo securement prevent, per the general requirements?",
+   "choices": [
+    "Leaking, spilling, blowing or falling cargo, and shifting that hurts stability",
+    "Only damage to the cargo caused by rain, wind or road dust",
+    "Only cargo that falls onto the road, and nothing else of concern",
+    "Only theft of the cargo while the truck is parked at a stop"
+   ],
+   "answer": 0,
+   "explanation": "Secure against loss and shifting.",
+   "source": "49 CFR §393.100(b)-(c)"
+  },
+  {
+   "id": "cg-322",
+   "q": "What vehicles do the cargo securement rules apply to?",
+   "choices": [
+    "Only vehicles that weigh more than 80,000 pounds when loaded",
+    "Trucks, truck tractors, semitrailers, full trailers and pole trailers",
+    "Only trucks that carry hazardous materials, in every case",
+    "Only trailers that are pulled by a truck tractor, never a truck"
+   ],
+   "answer": 1,
+   "explanation": "Rules cover trucks, tractors and trailers.",
+   "source": "49 CFR §393.100(a)"
+  },
+  {
+   "id": "cg-323",
+   "q": "What forward deceleration must a securement system withstand (breaking-strength criterion)?",
+   "choices": [
+    "2.0 g, which is a very violent stop of the vehicle",
+    "0.2 g, which is only a gentle slowing of the vehicle",
+    "0.8 g",
+    "0.1 g, which is a very gentle slowing of the vehicle"
+   ],
+   "answer": 2,
+   "explanation": "Forward load criterion is 0.8 g.",
+   "source": "49 CFR §393.102(a)(1)(i)"
+  },
+  {
+   "id": "cg-324",
+   "q": "What rearward and lateral acceleration must a securement system withstand (breaking-strength criterion)?",
+   "choices": [
+    "1.0 g in each direction, as for a high speed impact",
+    "0.8 g rearward and 0.2 g lateral, as for a hard stop",
+    "0.1 g in each direction, as for a mild bump in the road",
+    "0.5 g in each direction"
+   ],
+   "answer": 3,
+   "explanation": "Rear and side criteria are 0.5 g.",
+   "source": "49 CFR §393.102(a)(1)(ii)-(iii)"
+  },
+  {
+   "id": "cg-325",
+   "q": "May damaged or weakened tiedowns, such as cut straps, be used to secure cargo?",
+   "choices": [
+    "No, all securement parts must be in proper working order with no damage that hurts performance",
+    "Yes, if the strap is doubled over at the damaged part",
+    "Yes, if the cut is smaller than one inch in length",
+    "Yes, if the load is light and the trip is only a short one"
+   ],
+   "answer": 0,
+   "explanation": "No damaged tiedowns.",
+   "source": "49 CFR §393.104(b)"
+  },
+  {
+   "id": "cg-326",
+   "q": "What wire rope working load limit applies when the rope is not marked by the maker?",
+   "choices": [
+    "One-half of its nominal strength, with no further reduction",
+    "One-fourth of its nominal strength",
+    "The full nominal strength, with no reduction of any kind",
+    "One-tenth of its nominal strength, which is very low"
+   ],
+   "answer": 1,
+   "explanation": "Unmarked wire rope WLL is one-fourth of nominal.",
+   "source": "49 CFR §393.108(e)(1)"
   }
  ]
 }
