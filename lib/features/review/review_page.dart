@@ -82,7 +82,7 @@ class _QuestionList extends ConsumerWidget {
         for (final q in questions)
           Card(
             child: ListTile(
-              title: Text(q.question, maxLines: 2, overflow: TextOverflow.ellipsis),
+              title: Text(q.text(Localizations.localeOf(context).languageCode == 'ar'), maxLines: 2, overflow: TextOverflow.ellipsis),
               subtitle: Text(q.source,
                   style: Theme.of(context).textTheme.labelSmall),
               trailing: IconButton(

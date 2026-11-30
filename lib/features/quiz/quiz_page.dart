@@ -151,6 +151,9 @@ class _QuizPageState extends ConsumerState<QuizPage> {
   String _fmtTime(int sec) =>
       '${(sec ~/ 60).toString().padLeft(2, '0')}:${(sec % 60).toString().padLeft(2, '0')}';
 
+  bool get _ar =>
+      Localizations.localeOf(context).languageCode == 'ar';
+
   @override
   Widget build(BuildContext context) {
     final q = config.questions[_index];
@@ -212,14 +215,16 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Expanded(
-                        child: Text(q.question,
+                        child: Text(q.text(_ar),
                             style: Theme.of(context).textTheme.titleLarge,
-                            textDirection: TextDirection.ltr),
+                            textDirection: _ar
+                                ? TextDirection.rtl
+                                : TextDirection.ltr),
                       ),
                       ReadAloudButton(
-                        text: '${q.question}. ${[
-                          for (var k = 0; k < q.choices.length; k++)
-                            '${String.fromCharCode(65 + k)}. ${q.choices[k]}'
+                        text: '${q.text(_ar)}. ${[
+                          for (var k = 0; k < q.choicesFor(_ar).length; k++)
+                            '${String.fromCharCode(65 + k)}. ${q.choicesFor(_ar)[k]}'
                         ].join('. ')}',
                       ),
                     ],
@@ -231,9 +236,9 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                           style: Theme.of(context).textTheme.bodySmall),
                     ),
                   const SizedBox(height: 16),
-                  for (var i = 0; i < q.choices.length; i++)
+                  for (var i = 0; i < q.choicesFor(_ar).length; i++)
                     _ChoiceTile(
-                      text: q.choices[i],
+                      text: q.choicesFor(_ar)[i],
                       index: i,
                       picked: _picked == i,
                       checked: _checked,
@@ -341,7 +346,12 @@ class _ChoiceTile extends StatelessWidget {
             ),
             child: Row(
               children: [
-                Expanded(child: Text(text, textDirection: TextDirection.ltr)),
+                Expanded(
+                    child: Text(text,
+                        textDirection:
+                            Localizations.localeOf(context).languageCode == 'ar'
+                                ? TextDirection.rtl
+                                : TextDirection.ltr)),
                 if (icon != null) ...[
                   const SizedBox(width: 8),
                   Icon(icon,

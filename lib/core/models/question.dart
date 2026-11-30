@@ -12,6 +12,8 @@ class Question {
     required this.explanation,
     required this.source,
     this.sample = false,
+    this.questionAr,
+    this.choicesAr,
   });
 
   final String id;
@@ -26,6 +28,17 @@ class Question {
 
   /// True for the small dev fixture shipped before the full bank is ready.
   final bool sample;
+
+  /// Arabic question text, app-team written and not native-reviewed.
+  final String? questionAr;
+  final List<String>? choicesAr;
+
+  /// Question text for [ar]; falls back to English when no Arabic text.
+  String text(bool ar) => (ar && questionAr != null) ? questionAr! : question;
+
+  /// Choices for [ar]; falls back to English when no Arabic text.
+  List<String> choicesFor(bool ar) =>
+      (ar && choicesAr != null) ? choicesAr! : choices;
 
   /// Copy with the answer choices in random order (answerIndex remapped).
   /// Questions whose choices refer to each other ("all of the above",
@@ -44,6 +57,9 @@ class Question {
       explanation: explanation,
       source: source,
       sample: sample,
+      questionAr: questionAr,
+      choicesAr:
+          choicesAr == null ? null : [for (final i in order) choicesAr![i]],
     );
   }
 
@@ -57,6 +73,8 @@ class Question {
       explanation: json['explanation'] as String,
       source: json['source'] as String,
       sample: json['sample'] as bool? ?? false,
+      questionAr: json['qAr'] as String?,
+      choicesAr: (json['choicesAr'] as List<dynamic>?)?.cast<String>(),
     );
   }
 }
