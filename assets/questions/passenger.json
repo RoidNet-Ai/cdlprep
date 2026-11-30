@@ -1,590 +1,625 @@
 {
- "category": "passenger",
- "questions": [
-  {
-   "id": "ps-004",
-   "q": "A bus transporting passengers must stop at railroad grade crossings:",
-   "choices": [
-    "Only when a train can be seen coming down the line",
-    "Yes, at every crossing unless a listed exception applies",
-    "Only when the bus is completely full of passengers",
-    "No, a bus never needs to stop at any railroad crossing"
-   ],
-   "answer": 1,
-   "explanation": "Every bus transporting passengers must stop, look and listen before crossing, except where §392.10(b) lists an exception.",
-   "source": "49 CFR §392.10(a)(1), (b)",
-   "qAr": "يجب أن تتوقف الحافلة الناقلة للركاب عند معابر السكك الحديد:",
-   "choicesAr": [
-    "فقط عندما يمكن رؤية قطار قادم على الخط",
-    "نعم، عند كل معبر ما لم ينطبق استثناء مدرج",
-    "فقط عندما تكون الحافلة ممتلئة تمامًا بالركاب",
-    "لا، لا تحتاج الحافلة للتوقف عند أي معبر سكة حديد"
-   ]
-  },
-  {
-   "id": "ps-007",
-   "q": "Baggage and freight on a bus must be stowed so that:",
-   "choices": [
-    "Low bags may be placed in the aisle for easy passenger access",
-    "Bags may rest against an exit door if they are light enough",
-    "Every occupant has unobstructed access to all exits and the driver can operate freely",
-    "Light bags may be left loose on the floor of the aisle"
-   ],
-   "answer": 2,
-   "explanation": "Baggage must be secured to give the driver free movement, give occupants unobstructed access to exits, and protect against falling articles.",
-   "source": "49 CFR §392.62(c)",
-   "qAr": "يجب تخزين الأمتعة والشحن في الحافلة بحيث:",
-   "choicesAr": [
-    "يمكن وضع الحقائب المنخفضة في الممر لسهولة وصول الركاب",
-    "يمكن أن تستند الحقائب إلى باب خروج إذا كانت خفيفة بما يكفي",
-    "يكون لكل راكب وصول غير معوق لجميع المخارج ويستطيع السائق العمل بحرية",
-    "يمكن ترك الحقائب الخفيفة طليقة على أرضية الممر"
-   ]
-  },
-  {
-   "id": "ps-008",
-   "q": "The driver of a CMV that has a seat belt at the driver seat must:",
-   "choices": [
-    "Wear it only when on highways",
-    "Wear it only when driving at night",
-    "Wear it only when carrying passengers",
-    "Be restrained by it"
-   ],
-   "answer": 3,
-   "explanation": "No driver may operate a CMV with a driver seat belt installed unless properly restrained.",
-   "source": "49 CFR §392.16(a)",
-   "qAr": "يجب على سائق مركبة تجارية ذات حزام أمان في مقعد السائق أن:",
-   "choicesAr": [
-    "يرتديه فقط على الطرق السريعة",
-    "يرتديه فقط عند القيادة ليلًا",
-    "يرتديه فقط عند نقل ركاب",
-    "يكون مقيدًا به"
-   ]
-  },
-  {
-   "id": "ps-011",
-   "q": "At a railroad crossing where a bus carrying passengers must stop, after stopping the driver must:",
-   "choices": [
-    "Listen and look in each direction for a train",
-    "Keep going at once without any further delay or stop",
-    "Switch off the headlights and then cross the tracks",
-    "Honk twice, then cross the tracks at normal speed"
-   ],
-   "answer": 0,
-   "explanation": "The driver stops, listens and looks in each direction, and makes sure no train is approaching.",
-   "source": "49 CFR §392.10(a)",
-   "qAr": "عند معبر سكة حديد يجب أن تتوقف عنده حافلة تحمل ركابًا، بعد التوقف يجب على السائق أن:",
-   "choicesAr": [
-    "يُصغي وينظر في كل اتجاه بحثًا عن قطار",
-    "يواصل فورًا دون أي تأخير أو توقف إضافي",
-    "يطفئ المصابيح الأمامية ثم يعبر القضبان",
-    "يُطلق البوق مرتين، ثم يعبر القضبان بسرعة عادية"
-   ]
-  },
-  {
-   "id": "ps-012",
-   "q": "When crossing railroad tracks in a vehicle that must stop first, the driver:",
-   "choices": [
-    "Should shift gears on the tracks if needed",
-    "Must not shift gears while crossing",
-    "Should stop on the tracks to check again",
-    "Should race across at higher speed"
-   ],
-   "answer": 1,
-   "explanation": "The driver crosses in a gear that completes the crossing without a gear change and must not shift while crossing.",
-   "source": "49 CFR §392.10(a)",
-   "qAr": "عند عبور قضبان السكة في مركبة يجب أن تتوقف أولًا، السائق:",
-   "choicesAr": [
-    "يجب أن يغير السرعات على القضبان إذا لزم",
-    "يجب ألا يغير السرعات أثناء العبور",
-    "يجب أن يتوقف على القضبان للفحص مجددًا",
-    "يجب أن يسرع عابرًا بسرعة أعلى"
-   ]
-  },
-  {
-   "id": "ps-101",
-   "q": "Where must standees on a bus be?",
-   "choices": [
-    "Forward of the driver's seat, near the windshield",
-    "On the entrance steps, next to the front door",
-    "Rearward of the standee line or other prescribed means",
-    "Anywhere on the bus that has open floor space"
-   ],
-   "answer": 2,
-   "explanation": "A bus designed for standees must be marked with a contrasting line at least 2 inches wide or other means to show the area where standing is prohibited.",
-   "source": "49 CFR §392.62(a), §393.90",
-   "qAr": "أين يجب أن يقف الواقفون في الحافلة؟",
-   "choicesAr": [
-    "أمام مقعد السائق، قرب الزجاج الأمامي",
-    "على درجات المدخل، بجانب الباب الأمامي",
-    "خلف خط الوقوف أو الوسيلة الموصوفة الأخرى",
-    "في أي مكان في الحافلة به مساحة أرضية خالية"
-   ]
-  },
-  {
-   "id": "ps-102",
-   "q": "Aisle seats in a bus must be designed to do what when unoccupied?",
-   "choices": [
-    "Stay down so they are easy to sit on",
-    "Be locked in the down position at all times",
-    "Be removed whenever the bus is empty",
-    "Fold automatically and leave a clear aisle"
-   ],
-   "answer": 3,
-   "explanation": "No bus may be operated if any seat is not securely fastened to the vehicle.",
-   "source": "49 CFR §393.91",
-   "qAr": "يجب تصميم مقاعد الممر في الحافلة لتفعل ماذا عندما تكون غير مشغولة؟",
-   "choicesAr": [
-    "تبقى منخفضة ليسهل الجلوس عليها",
-    "تُقفل في الوضع المنخفض في جميع الأوقات",
-    "تُنزع كلما كانت الحافلة فارغة",
-    "تُطوى تلقائيًا وتترك ممرًا خاليًا"
-   ]
-  },
-  {
-   "id": "ps-103",
-   "q": "Baggage or freight on a bus must be stowed so that it assures what?",
-   "choices": [
-    "Driver freedom of movement, clear access to exits and protection from falling items",
-    "That it fills the aisle so that it cannot slide forward",
-    "That it rests against an exit door for added support",
-    "That it covers the side windows to prevent sun glare"
-   ],
-   "answer": 0,
-   "explanation": "A person may not drive a bus unless these conditions are met.",
-   "source": "49 CFR §392.62(c)",
-   "qAr": "يجب تخزين الأمتعة أو الشحن في الحافلة بحيث يضمن ماذا؟",
-   "choicesAr": [
-    "حرية حركة السائق ووصولًا خاليًا للمخارج وحماية من الأغراض الساقطة",
-    "أن يملأ الممر حتى لا ينزلق للأمام",
-    "أن يستند إلى باب خروج لدعم إضافي",
-    "أن يغطي النوافذ الجانبية لمنع وهج الشمس"
-   ]
-  },
-  {
-   "id": "ps-104",
-   "q": "May a disabled bus with passengers aboard be towed or pushed?",
-   "choices": [
-    "No, unless the hazard to passengers would be greater otherwise",
-    "Yes, at any speed, to reach the next terminal",
-    "Yes, but only when on interstate highways",
-    "Yes, whenever all of the passengers agree to it"
-   ],
-   "answer": 0,
-   "explanation": "A bus with passengers aboard also may not be used to tow or push a disabled vehicle, with the same exception.",
-   "source": "49 CFR §392.63",
-   "qAr": "هل يجوز جر أو دفع حافلة معطلة وعلى متنها ركاب؟",
-   "choicesAr": [
-    "لا، إلا إذا كان الخطر على الركاب أكبر بغير ذلك",
-    "نعم، بأي سرعة، للوصول إلى المحطة التالية",
-    "نعم، لكن فقط على الطرق السريعة بين الولايات",
-    "نعم، كلما وافق جميع الركاب على ذلك"
-   ]
-  },
-  {
-   "id": "ps-105",
-   "q": "May a person ride inside the closed body of a CMV with no means of exit from the inside?",
-   "choices": [
-    "Yes, if the trip is shorter than one hour",
-    "No, there must be an inside exit that is readily operable",
-    "Yes, if a window is left cracked open for air",
-    "Yes, if the door can be locked from the outside"
-   ],
-   "answer": 1,
-   "explanation": "The inside means of exit must be in a condition that permits ready operation by the occupant.",
-   "source": "49 CFR §392.64",
-   "qAr": "هل يجوز لشخص الركوب داخل هيكل مغلق لمركبة تجارية بلا وسيلة خروج من الداخل؟",
-   "choicesAr": [
-    "نعم، إذا كانت الرحلة أقصر من ساعة",
-    "لا، يجب أن يكون هناك مخرج داخلي سهل التشغيل",
-    "نعم، إذا تُركت نافذة مواربة للهواء",
-    "نعم، إذا أمكن قفل الباب من الخارج"
-   ]
-  },
-  {
-   "id": "ps-106",
-   "q": "How often must pushout windows, emergency doors and emergency door marking lights in buses be inspected?",
-   "choices": [
-    "Every 5 years at the carrier's main terminal",
-    "Never, because they are checked only at manufacture",
-    "Every 10 years during the periodic inspection",
-    "At least every 90 days"
-   ],
-   "answer": 3,
-   "explanation": "Pushout windows, emergency doors and emergency door marking lights on buses must be inspected at least every 90 days, and the tests recorded (§396.3).",
-   "source": "49 CFR §396.3(a)(2)",
-   "qAr": "كم مرة يجب فحص النوافذ القابلة للدفع وأبواب الطوارئ وأضواء تعليم أبواب الطوارئ في الحافلات؟",
-   "choicesAr": [
-    "كل 5 سنوات في محطة الناقل الرئيسية",
-    "أبدًا، لأنها تُفحص فقط عند التصنيع",
-    "كل 10 سنوات خلال الفحص الدوري",
-    "كل 90 يومًا على الأقل"
-   ]
-  },
-  {
-   "id": "ps-107",
-   "q": "Before crossing railroad tracks, a bus carrying passengers must stop within what distance of the tracks?",
-   "choices": [
-    "Within 100 feet and not closer than 50 feet to the tracks",
-    "Within 50 feet of, and not closer than 15 feet to, the tracks",
-    "Within 15 feet and not closer than 5 feet to the tracks",
-    "Right on the tracks so the driver can look both ways"
-   ],
-   "answer": 1,
-   "explanation": "The driver stops within 50 feet of, and not closer than 15 feet to, the tracks, then listens and looks in each direction for a train.",
-   "source": "49 CFR §392.10(a)",
-   "qAr": "قبل عبور قضبان السكة، ضمن أي مسافة من القضبان يجب أن تتوقف حافلة تحمل ركابًا؟",
-   "choicesAr": [
-    "ضمن 100 قدم ولا أقرب من 50 قدمًا من القضبان",
-    "ضمن 50 قدمًا من القضبان، ولا أقرب من 15 قدمًا",
-    "ضمن 15 قدمًا ولا أقرب من 5 أقدام من القضبان",
-    "مباشرة على القضبان ليتمكن السائق من النظر في الاتجاهين"
-   ]
-  },
-  {
-   "id": "ps-108",
-   "q": "Which of these must stop, look and listen at a railroad grade crossing (unless an exception applies)?",
-   "choices": [
-    "Only school buses",
-    "Only buses that are full",
-    "Every bus transporting passengers",
-    "Only buses carrying more than 30 people"
-   ],
-   "answer": 2,
-   "explanation": "Every bus transporting passengers must stop at railroad grade crossings unless a listed exception applies.",
-   "source": "49 CFR §392.10(a)(1)",
-   "qAr": "أي من هذه يجب أن يتوقف وينظر ويُصغي عند معبر سكة حديد (ما لم ينطبق استثناء)؟",
-   "choicesAr": [
-    "الحافلات المدرسية فقط",
-    "الحافلات الممتلئة فقط",
-    "كل حافلة تنقل ركابًا",
-    "الحافلات الناقلة لأكثر من 30 شخصًا فقط"
-   ]
-  },
-  {
-   "id": "ps-109",
-   "q": "While crossing railroad tracks after the required stop, a bus driver must not do what?",
-   "choices": [
-    "Shift gears",
-    "Look ahead",
-    "Keep both hands on the wheel",
-    "Use the horn"
-   ],
-   "answer": 0,
-   "explanation": "The driver crosses in a gear that lets the vehicle complete the crossing without a gear change, and must not shift gears on the tracks.",
-   "source": "49 CFR §392.10(a)",
-   "qAr": "أثناء عبور قضبان السكة بعد التوقف المطلوب، ماذا يجب ألا يفعل سائق الحافلة؟",
-   "choicesAr": [
-    "تغيير السرعات",
-    "النظر للأمام",
-    "إبقاء كلتا اليدين على المقود",
-    "استعمال البوق"
-   ]
-  },
-  {
-   "id": "ps-110",
-   "q": "At which railroad crossing is a stop NOT required?",
-   "choices": [
-    "A rural crossing that has only a single set of tracks",
-    "A crossing that has no gates or flashing lights installed",
-    "Any crossing when the driver is running late for a stop",
-    "One where a police officer or flagman directs traffic to proceed"
-   ],
-   "answer": 3,
-   "explanation": "A stop is not required when a police officer or crossing flagman directs traffic to proceed.",
-   "source": "49 CFR §392.10(b)(2)",
-   "qAr": "عند أي معبر سكة حديد لا يُطلب التوقف؟",
-   "choicesAr": [
-    "معبر ريفي به مجموعة قضبان واحدة فقط",
-    "معبر بلا بوابات أو أضواء وامضة مُركبة",
-    "أي معبر عندما يتأخر السائق عن موقف",
-    "معبر يوجه فيه شرطي أو مُشير المرور للمواصلة"
-   ]
-  },
-  {
-   "id": "ps-111",
-   "q": "A stop at a railroad crossing is not required when the crossing is controlled by what?",
-   "choices": [
-    "A working highway signal showing flashing yellow lights",
-    "A crossing gate that is raised, with no train in view",
-    "A working highway signal showing green that allows crossing without stopping",
-    "A stop sign placed by the railroad company itself"
-   ],
-   "answer": 2,
-   "explanation": "The exception applies to a crossing controlled by a functioning highway traffic signal transmitting a green indication that, under local law, permits proceeding without slowing or stopping.",
-   "source": "49 CFR §392.10(b)(3)",
-   "qAr": "لا يُطلب التوقف عند معبر سكة حديد عندما يكون المعبر مُدارًا بماذا؟",
-   "choicesAr": [
-    "إشارة طريق عاملة تُظهر أضواء صفراء وامضة",
-    "بوابة معبر مرفوعة، بلا قطار مرئي",
-    "إشارة طريق عاملة تُظهر أخضر يسمح بالعبور دون توقف",
-    "لافتة قف وضعتها شركة السكة نفسها"
-   ]
-  },
-  {
-   "id": "ps-112",
-   "q": "A stop is not required at an abandoned railroad crossing if it is marked how?",
-   "choices": [
-    "With a yellow stripe painted across the abandoned tracks",
-    "With a sign indicating the rail line is abandoned",
-    "With a flashing light that has been turned off",
-    "It is never exempt, even when the line is abandoned"
-   ],
-   "answer": 1,
-   "explanation": "An abandoned crossing marked with a sign indicating that the rail line is abandoned is exempt from the stop.",
-   "source": "49 CFR §392.10(b)(4)",
-   "qAr": "لا يُطلب التوقف عند معبر سكة مهجور إذا كان مُعلَّمًا كيف؟",
-   "choicesAr": [
-    "بشريط أصفر مرسوم عبر القضبان المهجورة",
-    "بلافتة تشير إلى أن خط السكة مهجور",
-    "بضوء وامض أُطفئ",
-    "ليس معفى أبدًا، حتى عندما يكون الخط مهجورًا"
-   ]
-  },
-  {
-   "id": "ps-113",
-   "q": "When fog, ice, rain or smoke reduces visibility or traction, what must a CMV driver do?",
-   "choices": [
-    "Keep speed to stay on schedule and turn on the flashers",
-    "Speed up to clear the area before conditions get worse",
-    "Use extreme caution, reduce speed and stop if conditions get too dangerous",
-    "Turn off the headlights to reduce glare, then keep going"
-   ],
-   "answer": 2,
-   "explanation": "Speed must be reduced, and operation must stop until the vehicle can be operated safely if conditions become sufficiently dangerous.",
-   "source": "49 CFR §392.14",
-   "qAr": "عندما يقلل الضباب أو الجليد أو المطر أو الدخان الرؤية أو الجر، ماذا يجب أن يفعل سائق المركبة التجارية؟",
-   "choicesAr": [
-    "الحفاظ على السرعة للبقاء على الجدول وتشغيل أضواء التحذير",
-    "التسارع لإخلاء المنطقة قبل أن تسوء الظروف",
-    "استعمال أقصى الحذر وتخفيض السرعة والتوقف إذا أصبحت الظروف خطرة جدًا",
-    "إطفاء المصابيح لتقليل الوهج، ثم المواصلة"
-   ]
-  },
-  {
-   "id": "ps-114",
-   "q": "Can a driver of a CMV other than a bus carry an unauthorized rider?",
-   "choices": [
-    "Yes, any friend of the driver who asks for a ride",
-    "Yes, any child who rides along with a parent present",
-    "Yes, anyone who pays the driver cash for the ride",
-    "Only with written permission from the carrier, with some exceptions"
-   ],
-   "answer": 3,
-   "explanation": "Written carrier authorization is required, except for assigned employees, people helped in an accident or emergency, and an attendant for livestock.",
-   "source": "49 CFR §392.60(a)",
-   "qAr": "هل يمكن لسائق مركبة تجارية غير الحافلة نقل راكب غير مصرح؟",
-   "choicesAr": [
-    "نعم، أي صديق للسائق يطلب ركوبًا",
-    "نعم، أي طفل يركب مع والده الحاضر",
-    "نعم، أي شخص يدفع للسائق نقدًا مقابل الركوب",
-    "فقط بإذن كتابي من الناقل، مع بعض الاستثناءات"
-   ]
-  },
-  {
-   "id": "ps-115",
-   "q": "Which buses are NOT covered by the federal emergency exit requirements for buses?",
-   "choices": [
-    "Buses used only to transport prisoners",
-    "Buses with more than 40 seats for passengers",
-    "Buses used on interstate trips between several States",
-    "Buses that carry student groups on school field trips"
-   ],
-   "answer": 0,
-   "explanation": "The exception applies only to buses used exclusively for prisoners.",
-   "source": "49 CFR §393.62(f)",
-   "qAr": "أي حافلات غير مشمولة بمتطلبات مخارج الطوارئ الفيدرالية للحافلات؟",
-   "choicesAr": [
-    "الحافلات المستعملة لنقل السجناء فقط",
-    "الحافلات ذات أكثر من 40 مقعدًا للركاب",
-    "الحافلات المستعملة في رحلات بين عدة ولايات",
-    "الحافلات الناقلة لمجموعات الطلاب في رحلات مدرسية"
-   ]
-  },
-  {
-   "id": "ps-116",
-   "q": "How must the emergency exits and doors on a bus built after September 1, 1973 be marked?",
-   "choices": [
-    "\"Exit Only\" in green letters on each emergency exit",
-    "\"Emergency Exit\" or \"Emergency Door\" plus operating instructions",
-    "A red cross painted on each exit, with no wording",
-    "No marking is needed if the exit area is well lit"
-   ],
-   "answer": 1,
-   "explanation": "Markings must follow the applicable federal emergency exit standard.",
-   "source": "49 CFR §393.62(e)",
-   "qAr": "كيف يجب تعليم مخارج وأبواب الطوارئ في حافلة مبنية بعد 1 سبتمبر 1973؟",
-   "choicesAr": [
-    "\"خروج فقط\" بأحرف خضراء على كل مخرج طوارئ",
-    "\"مخرج طوارئ\" أو \"باب طوارئ\" مع تعليمات التشغيل",
-    "صليب أحمر مرسوم على كل مخرج، دون كلمات",
-    "لا حاجة لتعليم إذا كانت منطقة المخرج مضاءة جيدًا"
-   ]
-  },
-  {
-   "id": "ps-117",
-   "q": "What topics are covered by the passenger endorsement knowledge test?",
-   "choices": [
-    "Only station announcements, uniform codes and schedules",
-    "Only cleaning schedules, seat repairs and bus washing",
-    "Loading and unloading passengers, emergency exits, emergencies, crossings and braking",
-    "Only route planning, fare collection and ticket sales"
-   ],
-   "answer": 2,
-   "explanation": "It also covers operating practices not otherwise specified.",
-   "source": "49 CFR §383.117(a)",
-   "qAr": "ما المواضيع التي يغطيها اختبار معرفة تصريح الركاب؟",
-   "choicesAr": [
-    "إعلانات المحطات وقواعد الزي والجداول فقط",
-    "جداول التنظيف وإصلاح المقاعد وغسل الحافلات فقط",
-    "تحميل وإنزال الركاب ومخارج الطوارئ والطوارئ والمعابر والفرملة",
-    "تخطيط المسارات وتحصيل الأجرة ومبيعات التذاكر فقط"
-   ]
-  },
-  {
-   "id": "ps-118",
-   "q": "In what vehicle must the passenger endorsement skills test be taken?",
-   "choices": [
-    "A passenger vehicle of the applicable vehicle group",
-    "Any straight truck owned by the motor carrier hiring",
-    "A tank truck of the same group the applicant will drive",
-    "A cargo van with the rear seats taken out for freight"
-   ],
-   "answer": 0,
-   "explanation": "The vehicle must satisfy the group requirements in §383.91.",
-   "source": "49 CFR §383.117(b)",
-   "qAr": "في أي مركبة يجب إجراء اختبار مهارات تصريح الركاب؟",
-   "choicesAr": [
-    "مركبة ركاب من مجموعة المركبات المعمول بها",
-    "أي شاحنة مستقيمة يملكها الناقل الموظِّف",
-    "شاحنة صهريج من نفس المجموعة التي سيقودها المتقدم",
-    "عربة شحن أُزيلت مقاعدها الخلفية للبضائع"
-   ]
-  },
-  {
-   "id": "ps-119",
-   "q": "Which emergency topics are on the passenger knowledge test?",
-   "choices": [
-    "Fuel pricing and toll payment",
-    "Parking lot design and bus washing",
-    "Route maps and weather forecasting",
-    "Fires and unruly passengers"
-   ],
-   "answer": 3,
-   "explanation": "Proper use of emergency exits including push-out windows is included too.",
-   "source": "49 CFR §383.117(a)(3)",
-   "qAr": "أي مواضيع طوارئ في اختبار معرفة الركاب؟",
-   "choicesAr": [
-    "تسعير الوقود ودفع الرسوم",
-    "تصميم مواقف السيارات وغسل الحافلات",
-    "خرائط المسارات والتنبؤ بالطقس",
-    "الحرائق والركاب المشاغبين"
-   ]
-  },
-  {
-   "id": "ps-120",
-   "q": "Which procedures must a passenger endorsement applicant know at crossings?",
-   "choices": [
-    "Only toll booths, weigh stations and inspection sites",
-    "Railroad-highway grade crossings and drawbridges",
-    "Only parking lots, loading docks and fuel islands",
-    "Only gas stations, truck stops and rest area ramps"
-   ],
-   "answer": 1,
-   "explanation": "Proper braking procedures are covered as well.",
-   "source": "49 CFR §383.117(a)(4)",
-   "qAr": "أي إجراءات يجب أن يعرفها متقدم تصريح الركاب عند المعابر؟",
-   "choicesAr": [
-    "أكشاك الرسوم ومحطات الوزن ومواقع التفتيش فقط",
-    "معابر السكك الحديد-الطرق والجسور المتحركة",
-    "مواقف السيارات وأرصفة التحميل وجزر الوقود فقط",
-    "محطات الوقود ومواقف الشاحنات ومنحدرات مناطق الاستراحة فقط"
-   ]
-  },
-  {
-   "id": "ps-122",
-   "q": "What must baggage or freight on a bus not interfere with?",
-   "choices": [
-    "The window tint, the seat covers and the sun visors",
-    "The ticket price, the fare boxes and the bus number",
-    "The driver's movement and access to all exits",
-    "The route number sign over the windshield and the radio"
-   ],
-   "answer": 2,
-   "explanation": "It must also protect occupants from falling items.",
-   "source": "49 CFR §392.62(c)",
-   "qAr": "بماذا يجب ألا تتداخل الأمتعة أو الشحن في الحافلة؟",
-   "choicesAr": [
-    "تعتيم النوافذ وأغطية المقاعد وواقيات الشمس",
-    "سعر التذكرة وصناديق الأجرة ورقم الحافلة",
-    "حركة السائق والوصول إلى جميع المخارج",
-    "لافتة رقم المسار فوق الزجاج الأمامي والراديو"
-   ]
-  },
-  {
-   "id": "ps-123",
-   "q": "Which topic must the passenger endorsement knowledge test cover about passengers getting on and off?",
-   "choices": [
-    "Proper procedures for loading and unloading passengers",
-    "Only the color of the seats and the way they are arranged",
-    "Only the price of the ticket and the way to collect the fare",
-    "Only the name of the route and the time of each stop made"
-   ],
-   "answer": 0,
-   "explanation": "Passenger test covers loading and unloading.",
-   "source": "49 CFR §383.117(a)(1)"
-  },
-  {
-   "id": "ps-124",
-   "q": "The passenger knowledge test covers proper use of what kind of emergency exits?",
-   "choices": [
-    "Only the main door at the front, since it is the one used most",
-    "Emergency exits, including push-out windows",
-    "Only the driver's window at the left side, since the driver sits there",
-    "Only the roof hatch above the aisle, since no other exit exists"
-   ],
-   "answer": 1,
-   "explanation": "Know emergency exits and push-out windows.",
-   "source": "49 CFR §383.117(a)(2)"
-  },
-  {
-   "id": "ps-125",
-   "q": "Which emergency situations must the passenger endorsement knowledge test cover?",
-   "choices": [
-    "Only a late arrival and the way to explain it to a manager",
-    "Only the loss of a radio signal and the way to restore it",
-    "Fires and unruly passengers",
-    "Only flat tires and the way to change them on the roadside"
-   ],
-   "answer": 2,
-   "explanation": "Know responses to fires and unruly passengers.",
-   "source": "49 CFR §383.117(a)(3)"
-  },
-  {
-   "id": "ps-126",
-   "q": "Which crossings must the passenger endorsement knowledge test cover?",
-   "choices": [
-    "Only toll booths on the highway and the way to pay at them",
-    "Only parking garages in a city and the height of each one",
-    "Only school zones in a town and the speed limit in each",
-    "Railroad-highway grade crossings and drawbridges"
-   ],
-   "answer": 3,
-   "explanation": "Know grade crossings and drawbridges.",
-   "source": "49 CFR §383.117(a)(4)"
-  },
-  {
-   "id": "ps-127",
-   "q": "In which vehicle must a passenger endorsement skills test be taken?",
-   "choices": [
-    "A passenger vehicle of the vehicle group the applicant will drive",
-    "Any car or truck that the applicant owns and likes to drive",
-    "A pickup truck with a camper on the back of its bed",
-    "A tractor-trailer with an empty trailer, whatever the group"
-   ],
-   "answer": 0,
-   "explanation": "Skills test uses a passenger vehicle of the right group.",
-   "source": "49 CFR §383.117(b)"
-  }
- ]
+  "category": "passenger",
+  "questions": [
+    {
+      "id": "ps-004",
+      "q": "A bus transporting passengers must stop at railroad grade crossings:",
+      "choices": [
+        "Only when a train can be seen coming down the line",
+        "Yes, at every crossing unless a listed exception applies",
+        "Only when the bus is completely full of passengers",
+        "No, a bus never needs to stop at any railroad crossing"
+      ],
+      "answer": 1,
+      "explanation": "Every bus transporting passengers must stop, look and listen before crossing, except where §392.10(b) lists an exception.",
+      "source": "49 CFR §392.10(a)(1), (b)",
+      "qAr": "يجب أن تتوقف الحافلة الناقلة للركاب عند معابر السكك الحديد:",
+      "choicesAr": [
+        "فقط عندما يمكن رؤية قطار قادم على الخط",
+        "نعم، عند كل معبر ما لم ينطبق استثناء مدرج",
+        "فقط عندما تكون الحافلة ممتلئة تمامًا بالركاب",
+        "لا، لا تحتاج الحافلة للتوقف عند أي معبر سكة حديد"
+      ]
+    },
+    {
+      "id": "ps-007",
+      "q": "Baggage and freight on a bus must be stowed so that:",
+      "choices": [
+        "Low bags may be placed in the aisle for easy passenger access",
+        "Bags may rest against an exit door if they are light enough",
+        "Every occupant has unobstructed access to all exits and the driver can operate freely",
+        "Light bags may be left loose on the floor of the aisle"
+      ],
+      "answer": 2,
+      "explanation": "Baggage must be secured to give the driver free movement, give occupants unobstructed access to exits, and protect against falling articles.",
+      "source": "49 CFR §392.62(c)",
+      "qAr": "يجب تخزين الأمتعة والشحن في الحافلة بحيث:",
+      "choicesAr": [
+        "يمكن وضع الحقائب المنخفضة في الممر لسهولة وصول الركاب",
+        "يمكن أن تستند الحقائب إلى باب خروج إذا كانت خفيفة بما يكفي",
+        "يكون لكل راكب وصول غير معوق لجميع المخارج ويستطيع السائق العمل بحرية",
+        "يمكن ترك الحقائب الخفيفة طليقة على أرضية الممر"
+      ]
+    },
+    {
+      "id": "ps-008",
+      "q": "The driver of a CMV that has a seat belt at the driver seat must:",
+      "choices": [
+        "Wear it only when on highways",
+        "Wear it only when driving at night",
+        "Wear it only when carrying passengers",
+        "Be restrained by it"
+      ],
+      "answer": 3,
+      "explanation": "No driver may operate a CMV with a driver seat belt installed unless properly restrained.",
+      "source": "49 CFR §392.16(a)",
+      "qAr": "يجب على سائق مركبة تجارية ذات حزام أمان في مقعد السائق أن:",
+      "choicesAr": [
+        "يرتديه فقط على الطرق السريعة",
+        "يرتديه فقط عند القيادة ليلًا",
+        "يرتديه فقط عند نقل ركاب",
+        "يكون مقيدًا به"
+      ]
+    },
+    {
+      "id": "ps-011",
+      "q": "At a railroad crossing where a bus carrying passengers must stop, after stopping the driver must:",
+      "choices": [
+        "Listen and look in each direction for a train",
+        "Keep going at once without any further delay or stop",
+        "Switch off the headlights and then cross the tracks",
+        "Honk twice, then cross the tracks at normal speed"
+      ],
+      "answer": 0,
+      "explanation": "The driver stops, listens and looks in each direction, and makes sure no train is approaching.",
+      "source": "49 CFR §392.10(a)",
+      "qAr": "عند معبر سكة حديد يجب أن تتوقف عنده حافلة تحمل ركابًا، بعد التوقف يجب على السائق أن:",
+      "choicesAr": [
+        "يُصغي وينظر في كل اتجاه بحثًا عن قطار",
+        "يواصل فورًا دون أي تأخير أو توقف إضافي",
+        "يطفئ المصابيح الأمامية ثم يعبر القضبان",
+        "يُطلق البوق مرتين، ثم يعبر القضبان بسرعة عادية"
+      ]
+    },
+    {
+      "id": "ps-012",
+      "q": "When crossing railroad tracks in a vehicle that must stop first, the driver:",
+      "choices": [
+        "Should shift gears on the tracks if needed",
+        "Must not shift gears while crossing",
+        "Should stop on the tracks to check again",
+        "Should race across at higher speed"
+      ],
+      "answer": 1,
+      "explanation": "The driver crosses in a gear that completes the crossing without a gear change and must not shift while crossing.",
+      "source": "49 CFR §392.10(a)",
+      "qAr": "عند عبور قضبان السكة في مركبة يجب أن تتوقف أولًا، السائق:",
+      "choicesAr": [
+        "يجب أن يغير السرعات على القضبان إذا لزم",
+        "يجب ألا يغير السرعات أثناء العبور",
+        "يجب أن يتوقف على القضبان للفحص مجددًا",
+        "يجب أن يسرع عابرًا بسرعة أعلى"
+      ]
+    },
+    {
+      "id": "ps-101",
+      "q": "Where must standees on a bus be?",
+      "choices": [
+        "Forward of the driver's seat, near the windshield",
+        "On the entrance steps, next to the front door",
+        "Rearward of the standee line or other prescribed means",
+        "Anywhere on the bus that has open floor space"
+      ],
+      "answer": 2,
+      "explanation": "A bus designed for standees must be marked with a contrasting line at least 2 inches wide or other means to show the area where standing is prohibited.",
+      "source": "49 CFR §392.62(a), §393.90",
+      "qAr": "أين يجب أن يقف الواقفون في الحافلة؟",
+      "choicesAr": [
+        "أمام مقعد السائق، قرب الزجاج الأمامي",
+        "على درجات المدخل، بجانب الباب الأمامي",
+        "خلف خط الوقوف أو الوسيلة الموصوفة الأخرى",
+        "في أي مكان في الحافلة به مساحة أرضية خالية"
+      ]
+    },
+    {
+      "id": "ps-102",
+      "q": "Aisle seats in a bus must be designed to do what when unoccupied?",
+      "choices": [
+        "Stay down so they are easy to sit on",
+        "Be locked in the down position at all times",
+        "Be removed whenever the bus is empty",
+        "Fold automatically and leave a clear aisle"
+      ],
+      "answer": 3,
+      "explanation": "No bus may be operated if any seat is not securely fastened to the vehicle.",
+      "source": "49 CFR §393.91",
+      "qAr": "يجب تصميم مقاعد الممر في الحافلة لتفعل ماذا عندما تكون غير مشغولة؟",
+      "choicesAr": [
+        "تبقى منخفضة ليسهل الجلوس عليها",
+        "تُقفل في الوضع المنخفض في جميع الأوقات",
+        "تُنزع كلما كانت الحافلة فارغة",
+        "تُطوى تلقائيًا وتترك ممرًا خاليًا"
+      ]
+    },
+    {
+      "id": "ps-103",
+      "q": "Baggage or freight on a bus must be stowed so that it assures what?",
+      "choices": [
+        "Driver freedom of movement, clear access to exits and protection from falling items",
+        "That it fills the aisle so that it cannot slide forward",
+        "That it rests against an exit door for added support",
+        "That it covers the side windows to prevent sun glare"
+      ],
+      "answer": 0,
+      "explanation": "A person may not drive a bus unless these conditions are met.",
+      "source": "49 CFR §392.62(c)",
+      "qAr": "يجب تخزين الأمتعة أو الشحن في الحافلة بحيث يضمن ماذا؟",
+      "choicesAr": [
+        "حرية حركة السائق ووصولًا خاليًا للمخارج وحماية من الأغراض الساقطة",
+        "أن يملأ الممر حتى لا ينزلق للأمام",
+        "أن يستند إلى باب خروج لدعم إضافي",
+        "أن يغطي النوافذ الجانبية لمنع وهج الشمس"
+      ]
+    },
+    {
+      "id": "ps-104",
+      "q": "May a disabled bus with passengers aboard be towed or pushed?",
+      "choices": [
+        "No, unless the hazard to passengers would be greater otherwise",
+        "Yes, at any speed, to reach the next terminal",
+        "Yes, but only when on interstate highways",
+        "Yes, whenever all of the passengers agree to it"
+      ],
+      "answer": 0,
+      "explanation": "A bus with passengers aboard also may not be used to tow or push a disabled vehicle, with the same exception.",
+      "source": "49 CFR §392.63",
+      "qAr": "هل يجوز جر أو دفع حافلة معطلة وعلى متنها ركاب؟",
+      "choicesAr": [
+        "لا، إلا إذا كان الخطر على الركاب أكبر بغير ذلك",
+        "نعم، بأي سرعة، للوصول إلى المحطة التالية",
+        "نعم، لكن فقط على الطرق السريعة بين الولايات",
+        "نعم، كلما وافق جميع الركاب على ذلك"
+      ]
+    },
+    {
+      "id": "ps-105",
+      "q": "May a person ride inside the closed body of a CMV with no means of exit from the inside?",
+      "choices": [
+        "Yes, if the trip is shorter than one hour",
+        "No, there must be an inside exit that is readily operable",
+        "Yes, if a window is left cracked open for air",
+        "Yes, if the door can be locked from the outside"
+      ],
+      "answer": 1,
+      "explanation": "The inside means of exit must be in a condition that permits ready operation by the occupant.",
+      "source": "49 CFR §392.64",
+      "qAr": "هل يجوز لشخص الركوب داخل هيكل مغلق لمركبة تجارية بلا وسيلة خروج من الداخل؟",
+      "choicesAr": [
+        "نعم، إذا كانت الرحلة أقصر من ساعة",
+        "لا، يجب أن يكون هناك مخرج داخلي سهل التشغيل",
+        "نعم، إذا تُركت نافذة مواربة للهواء",
+        "نعم، إذا أمكن قفل الباب من الخارج"
+      ]
+    },
+    {
+      "id": "ps-106",
+      "q": "How often must pushout windows, emergency doors and emergency door marking lights in buses be inspected?",
+      "choices": [
+        "Every 5 years at the carrier's main terminal",
+        "Never, because they are checked only at manufacture",
+        "Every 10 years during the periodic inspection",
+        "At least every 90 days"
+      ],
+      "answer": 3,
+      "explanation": "Pushout windows, emergency doors and emergency door marking lights on buses must be inspected at least every 90 days, and the tests recorded (§396.3).",
+      "source": "49 CFR §396.3(a)(2)",
+      "qAr": "كم مرة يجب فحص النوافذ القابلة للدفع وأبواب الطوارئ وأضواء تعليم أبواب الطوارئ في الحافلات؟",
+      "choicesAr": [
+        "كل 5 سنوات في محطة الناقل الرئيسية",
+        "أبدًا، لأنها تُفحص فقط عند التصنيع",
+        "كل 10 سنوات خلال الفحص الدوري",
+        "كل 90 يومًا على الأقل"
+      ]
+    },
+    {
+      "id": "ps-107",
+      "q": "Before crossing railroad tracks, a bus carrying passengers must stop within what distance of the tracks?",
+      "choices": [
+        "Within 100 feet and not closer than 50 feet to the tracks",
+        "Within 50 feet of, and not closer than 15 feet to, the tracks",
+        "Within 15 feet and not closer than 5 feet to the tracks",
+        "Right on the tracks so the driver can look both ways"
+      ],
+      "answer": 1,
+      "explanation": "The driver stops within 50 feet of, and not closer than 15 feet to, the tracks, then listens and looks in each direction for a train.",
+      "source": "49 CFR §392.10(a)",
+      "qAr": "قبل عبور قضبان السكة، ضمن أي مسافة من القضبان يجب أن تتوقف حافلة تحمل ركابًا؟",
+      "choicesAr": [
+        "ضمن 100 قدم ولا أقرب من 50 قدمًا من القضبان",
+        "ضمن 50 قدمًا من القضبان، ولا أقرب من 15 قدمًا",
+        "ضمن 15 قدمًا ولا أقرب من 5 أقدام من القضبان",
+        "مباشرة على القضبان ليتمكن السائق من النظر في الاتجاهين"
+      ]
+    },
+    {
+      "id": "ps-108",
+      "q": "Which of these must stop, look and listen at a railroad grade crossing (unless an exception applies)?",
+      "choices": [
+        "Only school buses",
+        "Only buses that are full",
+        "Every bus transporting passengers",
+        "Only buses carrying more than 30 people"
+      ],
+      "answer": 2,
+      "explanation": "Every bus transporting passengers must stop at railroad grade crossings unless a listed exception applies.",
+      "source": "49 CFR §392.10(a)(1)",
+      "qAr": "أي من هذه يجب أن يتوقف وينظر ويُصغي عند معبر سكة حديد (ما لم ينطبق استثناء)؟",
+      "choicesAr": [
+        "الحافلات المدرسية فقط",
+        "الحافلات الممتلئة فقط",
+        "كل حافلة تنقل ركابًا",
+        "الحافلات الناقلة لأكثر من 30 شخصًا فقط"
+      ]
+    },
+    {
+      "id": "ps-109",
+      "q": "While crossing railroad tracks after the required stop, a bus driver must not do what?",
+      "choices": [
+        "Shift gears",
+        "Look ahead",
+        "Keep both hands on the wheel",
+        "Use the horn"
+      ],
+      "answer": 0,
+      "explanation": "The driver crosses in a gear that lets the vehicle complete the crossing without a gear change, and must not shift gears on the tracks.",
+      "source": "49 CFR §392.10(a)",
+      "qAr": "أثناء عبور قضبان السكة بعد التوقف المطلوب، ماذا يجب ألا يفعل سائق الحافلة؟",
+      "choicesAr": [
+        "تغيير السرعات",
+        "النظر للأمام",
+        "إبقاء كلتا اليدين على المقود",
+        "استعمال البوق"
+      ]
+    },
+    {
+      "id": "ps-110",
+      "q": "At which railroad crossing is a stop NOT required?",
+      "choices": [
+        "A rural crossing that has only a single set of tracks",
+        "A crossing that has no gates or flashing lights installed",
+        "Any crossing when the driver is running late for a stop",
+        "One where a police officer or flagman directs traffic to proceed"
+      ],
+      "answer": 3,
+      "explanation": "A stop is not required when a police officer or crossing flagman directs traffic to proceed.",
+      "source": "49 CFR §392.10(b)(2)",
+      "qAr": "عند أي معبر سكة حديد لا يُطلب التوقف؟",
+      "choicesAr": [
+        "معبر ريفي به مجموعة قضبان واحدة فقط",
+        "معبر بلا بوابات أو أضواء وامضة مُركبة",
+        "أي معبر عندما يتأخر السائق عن موقف",
+        "معبر يوجه فيه شرطي أو مُشير المرور للمواصلة"
+      ]
+    },
+    {
+      "id": "ps-111",
+      "q": "A stop at a railroad crossing is not required when the crossing is controlled by what?",
+      "choices": [
+        "A working highway signal showing flashing yellow lights",
+        "A crossing gate that is raised, with no train in view",
+        "A working highway signal showing green that allows crossing without stopping",
+        "A stop sign placed by the railroad company itself"
+      ],
+      "answer": 2,
+      "explanation": "The exception applies to a crossing controlled by a functioning highway traffic signal transmitting a green indication that, under local law, permits proceeding without slowing or stopping.",
+      "source": "49 CFR §392.10(b)(3)",
+      "qAr": "لا يُطلب التوقف عند معبر سكة حديد عندما يكون المعبر مُدارًا بماذا؟",
+      "choicesAr": [
+        "إشارة طريق عاملة تُظهر أضواء صفراء وامضة",
+        "بوابة معبر مرفوعة، بلا قطار مرئي",
+        "إشارة طريق عاملة تُظهر أخضر يسمح بالعبور دون توقف",
+        "لافتة قف وضعتها شركة السكة نفسها"
+      ]
+    },
+    {
+      "id": "ps-112",
+      "q": "A stop is not required at an abandoned railroad crossing if it is marked how?",
+      "choices": [
+        "With a yellow stripe painted across the abandoned tracks",
+        "With a sign indicating the rail line is abandoned",
+        "With a flashing light that has been turned off",
+        "It is never exempt, even when the line is abandoned"
+      ],
+      "answer": 1,
+      "explanation": "An abandoned crossing marked with a sign indicating that the rail line is abandoned is exempt from the stop.",
+      "source": "49 CFR §392.10(b)(4)",
+      "qAr": "لا يُطلب التوقف عند معبر سكة مهجور إذا كان مُعلَّمًا كيف؟",
+      "choicesAr": [
+        "بشريط أصفر مرسوم عبر القضبان المهجورة",
+        "بلافتة تشير إلى أن خط السكة مهجور",
+        "بضوء وامض أُطفئ",
+        "ليس معفى أبدًا، حتى عندما يكون الخط مهجورًا"
+      ]
+    },
+    {
+      "id": "ps-113",
+      "q": "When fog, ice, rain or smoke reduces visibility or traction, what must a CMV driver do?",
+      "choices": [
+        "Keep speed to stay on schedule and turn on the flashers",
+        "Speed up to clear the area before conditions get worse",
+        "Use extreme caution, reduce speed and stop if conditions get too dangerous",
+        "Turn off the headlights to reduce glare, then keep going"
+      ],
+      "answer": 2,
+      "explanation": "Speed must be reduced, and operation must stop until the vehicle can be operated safely if conditions become sufficiently dangerous.",
+      "source": "49 CFR §392.14",
+      "qAr": "عندما يقلل الضباب أو الجليد أو المطر أو الدخان الرؤية أو الجر، ماذا يجب أن يفعل سائق المركبة التجارية؟",
+      "choicesAr": [
+        "الحفاظ على السرعة للبقاء على الجدول وتشغيل أضواء التحذير",
+        "التسارع لإخلاء المنطقة قبل أن تسوء الظروف",
+        "استعمال أقصى الحذر وتخفيض السرعة والتوقف إذا أصبحت الظروف خطرة جدًا",
+        "إطفاء المصابيح لتقليل الوهج، ثم المواصلة"
+      ]
+    },
+    {
+      "id": "ps-114",
+      "q": "Can a driver of a CMV other than a bus carry an unauthorized rider?",
+      "choices": [
+        "Yes, any friend of the driver who asks for a ride",
+        "Yes, any child who rides along with a parent present",
+        "Yes, anyone who pays the driver cash for the ride",
+        "Only with written permission from the carrier, with some exceptions"
+      ],
+      "answer": 3,
+      "explanation": "Written carrier authorization is required, except for assigned employees, people helped in an accident or emergency, and an attendant for livestock.",
+      "source": "49 CFR §392.60(a)",
+      "qAr": "هل يمكن لسائق مركبة تجارية غير الحافلة نقل راكب غير مصرح؟",
+      "choicesAr": [
+        "نعم، أي صديق للسائق يطلب ركوبًا",
+        "نعم، أي طفل يركب مع والده الحاضر",
+        "نعم، أي شخص يدفع للسائق نقدًا مقابل الركوب",
+        "فقط بإذن كتابي من الناقل، مع بعض الاستثناءات"
+      ]
+    },
+    {
+      "id": "ps-115",
+      "q": "Which buses are NOT covered by the federal emergency exit requirements for buses?",
+      "choices": [
+        "Buses used only to transport prisoners",
+        "Buses with more than 40 seats for passengers",
+        "Buses used on interstate trips between several States",
+        "Buses that carry student groups on school field trips"
+      ],
+      "answer": 0,
+      "explanation": "The exception applies only to buses used exclusively for prisoners.",
+      "source": "49 CFR §393.62(f)",
+      "qAr": "أي حافلات غير مشمولة بمتطلبات مخارج الطوارئ الفيدرالية للحافلات؟",
+      "choicesAr": [
+        "الحافلات المستعملة لنقل السجناء فقط",
+        "الحافلات ذات أكثر من 40 مقعدًا للركاب",
+        "الحافلات المستعملة في رحلات بين عدة ولايات",
+        "الحافلات الناقلة لمجموعات الطلاب في رحلات مدرسية"
+      ]
+    },
+    {
+      "id": "ps-116",
+      "q": "How must the emergency exits and doors on a bus built after September 1, 1973 be marked?",
+      "choices": [
+        "\"Exit Only\" in green letters on each emergency exit",
+        "\"Emergency Exit\" or \"Emergency Door\" plus operating instructions",
+        "A red cross painted on each exit, with no wording",
+        "No marking is needed if the exit area is well lit"
+      ],
+      "answer": 1,
+      "explanation": "Markings must follow the applicable federal emergency exit standard.",
+      "source": "49 CFR §393.62(e)",
+      "qAr": "كيف يجب تعليم مخارج وأبواب الطوارئ في حافلة مبنية بعد 1 سبتمبر 1973؟",
+      "choicesAr": [
+        "\"خروج فقط\" بأحرف خضراء على كل مخرج طوارئ",
+        "\"مخرج طوارئ\" أو \"باب طوارئ\" مع تعليمات التشغيل",
+        "صليب أحمر مرسوم على كل مخرج، دون كلمات",
+        "لا حاجة لتعليم إذا كانت منطقة المخرج مضاءة جيدًا"
+      ]
+    },
+    {
+      "id": "ps-117",
+      "q": "What topics are covered by the passenger endorsement knowledge test?",
+      "choices": [
+        "Only station announcements, uniform codes and schedules",
+        "Only cleaning schedules, seat repairs and bus washing",
+        "Loading and unloading passengers, emergency exits, emergencies, crossings and braking",
+        "Only route planning, fare collection and ticket sales"
+      ],
+      "answer": 2,
+      "explanation": "It also covers operating practices not otherwise specified.",
+      "source": "49 CFR §383.117(a)",
+      "qAr": "ما المواضيع التي يغطيها اختبار معرفة تصريح الركاب؟",
+      "choicesAr": [
+        "إعلانات المحطات وقواعد الزي والجداول فقط",
+        "جداول التنظيف وإصلاح المقاعد وغسل الحافلات فقط",
+        "تحميل وإنزال الركاب ومخارج الطوارئ والطوارئ والمعابر والفرملة",
+        "تخطيط المسارات وتحصيل الأجرة ومبيعات التذاكر فقط"
+      ]
+    },
+    {
+      "id": "ps-118",
+      "q": "In what vehicle must the passenger endorsement skills test be taken?",
+      "choices": [
+        "A passenger vehicle of the applicable vehicle group",
+        "Any straight truck owned by the motor carrier hiring",
+        "A tank truck of the same group the applicant will drive",
+        "A cargo van with the rear seats taken out for freight"
+      ],
+      "answer": 0,
+      "explanation": "The vehicle must satisfy the group requirements in §383.91.",
+      "source": "49 CFR §383.117(b)",
+      "qAr": "في أي مركبة يجب إجراء اختبار مهارات تصريح الركاب؟",
+      "choicesAr": [
+        "مركبة ركاب من مجموعة المركبات المعمول بها",
+        "أي شاحنة مستقيمة يملكها الناقل الموظِّف",
+        "شاحنة صهريج من نفس المجموعة التي سيقودها المتقدم",
+        "عربة شحن أُزيلت مقاعدها الخلفية للبضائع"
+      ]
+    },
+    {
+      "id": "ps-119",
+      "q": "Which emergency topics are on the passenger knowledge test?",
+      "choices": [
+        "Fuel pricing and toll payment",
+        "Parking lot design and bus washing",
+        "Route maps and weather forecasting",
+        "Fires and unruly passengers"
+      ],
+      "answer": 3,
+      "explanation": "Proper use of emergency exits including push-out windows is included too.",
+      "source": "49 CFR §383.117(a)(3)",
+      "qAr": "أي مواضيع طوارئ في اختبار معرفة الركاب؟",
+      "choicesAr": [
+        "تسعير الوقود ودفع الرسوم",
+        "تصميم مواقف السيارات وغسل الحافلات",
+        "خرائط المسارات والتنبؤ بالطقس",
+        "الحرائق والركاب المشاغبين"
+      ]
+    },
+    {
+      "id": "ps-120",
+      "q": "Which procedures must a passenger endorsement applicant know at crossings?",
+      "choices": [
+        "Only toll booths, weigh stations and inspection sites",
+        "Railroad-highway grade crossings and drawbridges",
+        "Only parking lots, loading docks and fuel islands",
+        "Only gas stations, truck stops and rest area ramps"
+      ],
+      "answer": 1,
+      "explanation": "Proper braking procedures are covered as well.",
+      "source": "49 CFR §383.117(a)(4)",
+      "qAr": "أي إجراءات يجب أن يعرفها متقدم تصريح الركاب عند المعابر؟",
+      "choicesAr": [
+        "أكشاك الرسوم ومحطات الوزن ومواقع التفتيش فقط",
+        "معابر السكك الحديد-الطرق والجسور المتحركة",
+        "مواقف السيارات وأرصفة التحميل وجزر الوقود فقط",
+        "محطات الوقود ومواقف الشاحنات ومنحدرات مناطق الاستراحة فقط"
+      ]
+    },
+    {
+      "id": "ps-122",
+      "q": "What must baggage or freight on a bus not interfere with?",
+      "choices": [
+        "The window tint, the seat covers and the sun visors",
+        "The ticket price, the fare boxes and the bus number",
+        "The driver's movement and access to all exits",
+        "The route number sign over the windshield and the radio"
+      ],
+      "answer": 2,
+      "explanation": "It must also protect occupants from falling items.",
+      "source": "49 CFR §392.62(c)",
+      "qAr": "بماذا يجب ألا تتداخل الأمتعة أو الشحن في الحافلة؟",
+      "choicesAr": [
+        "تعتيم النوافذ وأغطية المقاعد وواقيات الشمس",
+        "سعر التذكرة وصناديق الأجرة ورقم الحافلة",
+        "حركة السائق والوصول إلى جميع المخارج",
+        "لافتة رقم المسار فوق الزجاج الأمامي والراديو"
+      ]
+    },
+    {
+      "id": "ps-123",
+      "q": "Which topic must the passenger endorsement knowledge test cover about passengers getting on and off?",
+      "choices": [
+        "Proper procedures for loading and unloading passengers",
+        "Only the color of the seats and the way they are arranged",
+        "Only the price of the ticket and the way to collect the fare",
+        "Only the name of the route and the time of each stop made"
+      ],
+      "answer": 0,
+      "explanation": "Passenger test covers loading and unloading.",
+      "source": "49 CFR §383.117(a)(1)",
+      "qAr": "أي موضوع يجب أن يغطيه اختبار معرفة اعتماد الركاب عن صعود الركاب ونزولهم؟",
+      "choicesAr": [
+        "الإجراءات الصحيحة لتحميل وتفريغ الركاب",
+        "فقط لون المقاعد وطريقة ترتيبها",
+        "فقط سعر التذكرة وطريقة تحصيل الأجرة",
+        "فقط اسم المسار ووقت كل توقف"
+      ]
+    },
+    {
+      "id": "ps-124",
+      "q": "The passenger knowledge test covers proper use of what kind of emergency exits?",
+      "choices": [
+        "Only the main door at the front, since it is the one used most",
+        "Emergency exits, including push-out windows",
+        "Only the driver's window at the left side, since the driver sits there",
+        "Only the roof hatch above the aisle, since no other exit exists"
+      ],
+      "answer": 1,
+      "explanation": "Know emergency exits and push-out windows.",
+      "source": "49 CFR §383.117(a)(2)",
+      "qAr": "يغطي اختبار معرفة الركاب الاستخدام الصحيح لأي نوع مخارج طوارئ؟",
+      "choicesAr": [
+        "فقط الباب الرئيسي في المقدمة، لأنه الأكثر استخدامًا",
+        "مخارج الطوارئ، بما فيها النوافذ القابلة للدفع",
+        "فقط نافذة السائق في الجانب الأيسر، لأن السائق يجلس هناك",
+        "فقط فتحة السقف فوق الممر، لأنه لا يوجد مخرج آخر"
+      ]
+    },
+    {
+      "id": "ps-125",
+      "q": "Which emergency situations must the passenger endorsement knowledge test cover?",
+      "choices": [
+        "Only a late arrival and the way to explain it to a manager",
+        "Only the loss of a radio signal and the way to restore it",
+        "Fires and unruly passengers",
+        "Only flat tires and the way to change them on the roadside"
+      ],
+      "answer": 2,
+      "explanation": "Know responses to fires and unruly passengers.",
+      "source": "49 CFR §383.117(a)(3)",
+      "qAr": "أي حالات طوارئ يجب أن يغطيها اختبار معرفة اعتماد الركاب؟",
+      "choicesAr": [
+        "فقط الوصول المتأخر وطريقة شرحه لمدير",
+        "فقط فقدان إشارة الراديو وطريقة استعادتها",
+        "الحرائق والركاب الجامحون",
+        "فقط الإطارات المثقوبة وطريقة تغييرها على جانب الطريق"
+      ]
+    },
+    {
+      "id": "ps-126",
+      "q": "Which crossings must the passenger endorsement knowledge test cover?",
+      "choices": [
+        "Only toll booths on the highway and the way to pay at them",
+        "Only parking garages in a city and the height of each one",
+        "Only school zones in a town and the speed limit in each",
+        "Railroad-highway grade crossings and drawbridges"
+      ],
+      "answer": 3,
+      "explanation": "Know grade crossings and drawbridges.",
+      "source": "49 CFR §383.117(a)(4)",
+      "qAr": "أي المعابر يجب أن يغطيها اختبار معرفة اعتماد الركاب؟",
+      "choicesAr": [
+        "فقط أكشاك الرسوم على الطريق السريع وطريقة الدفع عندها",
+        "فقط مواقف السيارات المغلقة في مدينة وارتفاع كل منها",
+        "فقط مناطق المدارس في بلدة وحد السرعة في كل منها",
+        "معابر السكك الحديدية-الطرق على المستوى والجسور المتحركة"
+      ]
+    },
+    {
+      "id": "ps-127",
+      "q": "In which vehicle must a passenger endorsement skills test be taken?",
+      "choices": [
+        "A passenger vehicle of the vehicle group the applicant will drive",
+        "Any car or truck that the applicant owns and likes to drive",
+        "A pickup truck with a camper on the back of its bed",
+        "A tractor-trailer with an empty trailer, whatever the group"
+      ],
+      "answer": 0,
+      "explanation": "Skills test uses a passenger vehicle of the right group.",
+      "source": "49 CFR §383.117(b)",
+      "qAr": "في أي مركبة يجب إجراء اختبار مهارات اعتماد الركاب؟",
+      "choicesAr": [
+        "مركبة ركاب من مجموعة المركبات التي سيقودها مقدم الطلب",
+        "أي سيارة أو شاحنة يملكها مقدم الطلب ويحب قيادتها",
+        "شاحنة بيك أب عليها عربة تخييم في مؤخرة صندوقها",
+        "جرار-مقطورة بمقطورة فارغة، أيًا كانت المجموعة"
+      ]
+    }
+  ]
 }
