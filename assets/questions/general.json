@@ -1212,7 +1212,14 @@
       ],
       "answer": 1,
       "explanation": "No person may operate a CMV unless they passed the knowledge and skills tests and hold a CDL from their State or jurisdiction of domicile, with listed exceptions.",
-      "source": "49 CFR §383.23(a)"
+      "source": "49 CFR §383.23(a)",
+      "qAr": "مَن يجوز له قانونًا تشغيل CMV في الولايات المتحدة؟",
+      "choicesAr": [
+        "أي شخص برخصة عادية وبطاقة طبية سارية",
+        "سائق اجتاز الاختبارات المطلوبة ويحمل CDL من ولاية إقامته",
+        "أي شخص بعمر 18 أو أكثر لديه سجل قيادة نظيف وخطاب من الناقل في يده",
+        "أي شخص يحمل CDL من ولاية يزورها فقط"
+      ]
     },
     {
       "id": "gk-307",
@@ -1225,7 +1232,14 @@
       ],
       "answer": 0,
       "explanation": "Each bus, truck and truck-tractor must have a windshield mounted using the full periphery of the glazing material.",
-      "source": "49 CFR §393.60(b)"
+      "source": "49 CFR §393.60(b)",
+      "qAr": "ماذا يجب أن يكون في كل حافلة وشاحنة وجرار شاحنة؟",
+      "choicesAr": [
+        "زجاج أمامي",
+        "فتحة سقف",
+        "جناح هوائي",
+        "زجاج خلفي مظلل"
+      ]
     },
     {
       "id": "gk-308",
@@ -1238,7 +1252,14 @@
       ],
       "answer": 2,
       "explanation": "Parallel luminous transmittance of not less than 70 percent is required in the marked portions.",
-      "source": "49 CFR §393.60(d)"
+      "source": "49 CFR §393.60(d)",
+      "qAr": "يُسمح بالتظليل على الزجاج الأمامي والنوافذ على يمين السائق ويساره مباشرة إذا كان انتقال الضوء على الأقل كم؟",
+      "choicesAr": [
+        "50 بالمئة",
+        "30 بالمئة",
+        "70 بالمئة",
+        "10 بالمئة"
+      ]
     },
     {
       "id": "gk-309",
@@ -1251,7 +1272,14 @@
       ],
       "answer": 3,
       "explanation": "Any crack that is not intersected by any other cracks is an allowed exception.",
-      "source": "49 CFR §393.60(c)(2)"
+      "source": "49 CFR §393.60(c)(2)",
+      "qAr": "يُقبل شرخ الزجاج الأمامي في المنطقة الحرجة للسائق إذا كان ماذا؟",
+      "choicesAr": [
+        "أي شرخ تحت قدم",
+        "أي شرخ في جانب الراكب فقط",
+        "أي شرخ إذا كان مغبرًا",
+        "شرخًا لا يتقاطع مع أي شرخ آخر"
+      ]
     },
     {
       "id": "gk-310",
@@ -1264,7 +1292,14 @@
       ],
       "answer": 1,
       "explanation": "A damaged area coverable by a 3/4 inch disc, and not closer than 3 inches to another such area, is allowed.",
-      "source": "49 CFR §393.60(c)(3)"
+      "source": "49 CFR §393.60(c)(3)",
+      "qAr": "يمكن تجاهل منطقة تالفة على الزجاج الأمامي إذا أمكن تغطيتها بقرص بأي حجم ولا تكون أقرب من 3 بوصات من منطقة تالفة أخرى؟",
+      "choicesAr": [
+        "3 بوصات",
+        "3/4 بوصة",
+        "6 بوصات",
+        "قدم واحدة"
+      ]
     },
     {
       "id": "gk-311",
@@ -1277,7 +1312,14 @@
       ],
       "answer": 2,
       "explanation": "Each truck and truck-tractor needs at least one window on each side of the driver's compartment of at least 200 square inches (with limited exceptions).",
-      "source": "49 CFR §393.61"
+      "source": "49 CFR §393.61",
+      "qAr": "أي نافذة يجب أن تكون في شاحنة أو جرار شاحنة؟",
+      "choicesAr": [
+        "نافذة خلفية فقط",
+        "لا نافذة إذا كانت المقصورة مكيفة",
+        "نافذة واحدة على الأقل في كل جانب من مقصورة السائق",
+        "نافذة جانب السائق فقط"
+      ]
     },
     {
       "id": "gk-312",
@@ -1290,7 +1332,14 @@
       ],
       "answer": 3,
       "explanation": "No part of a fuel tank may be forward of the front axle of a power unit.",
-      "source": "49 CFR §393.65(b)(2)"
+      "source": "49 CFR §393.65(b)(2)",
+      "qAr": "أين يجب ألا يقع خزان الوقود في وحدة القدرة؟",
+      "choicesAr": [
+        "خلف المقصورة وفوق الإطار",
+        "بجانب عارضة الإطار",
+        "تحت المقصورة، قرب المنتصف",
+        "أي جزء أمام المحور الأمامي"
+      ]
     },
     {
       "id": "gk-313",
@@ -1303,7 +1352,14 @@
       ],
       "answer": 0,
       "explanation": "Fill pipe openings must be outside the passenger and cargo compartments.",
-      "source": "49 CFR §393.65(b)(4)"
+      "source": "49 CFR §393.65(b)(4)",
+      "qAr": "أين يجب أن تقع فتحات أنبوب ملء نظام الوقود؟",
+      "choicesAr": [
+        "خارج مقصورة الركاب ومقصورة الشحنة",
+        "داخل المقصورة، قرب مقعد السائق",
+        "داخل مقصورة النوم",
+        "داخل منطقة الشحنة، قرب الباب"
+      ]
     },
     {
       "id": "gk-314",
@@ -1316,7 +1372,14 @@
       ],
       "answer": 1,
       "explanation": "A fuel line may not extend between a towed vehicle and the towing vehicle while the combination is in motion.",
-      "source": "49 CFR §393.65(b)(5)"
+      "source": "49 CFR §393.65(b)(5)",
+      "qAr": "هل يمكن أن يمتد خط وقود بين مركبة مقطورة والمركبة التي تقطرها أثناء تحرك التشكيلة؟",
+      "choicesAr": [
+        "نعم، دائمًا",
+        "لا",
+        "نعم، على الطرق السريعة",
+        "نعم، إذا كان قصيرًا"
+      ]
     },
     {
       "id": "gk-315",
@@ -1329,7 +1392,14 @@
       ],
       "answer": 0,
       "explanation": "Each fuel tank must be securely attached to the motor vehicle in a workmanlike manner.",
-      "source": "49 CFR §393.65(c)"
+      "source": "49 CFR §393.65(c)",
+      "qAr": "هل يجب أن يكون خزان الوقود مثبتًا بإحكام في المركبة؟",
+      "choicesAr": [
+        "نعم، بطريقة حرفية سليمة",
+        "لا، يجوز أن يستقر على الإطار",
+        "فقط في الحافلات",
+        "فقط في الشاحنات الجديدة"
+      ]
     },
     {
       "id": "gk-316",
@@ -1342,7 +1412,14 @@
       ],
       "answer": 2,
       "explanation": "A sleeper berth must not be installed in or on a semitrailer or full trailer other than a house trailer.",
-      "source": "49 CFR §393.76(b)(1)"
+      "source": "49 CFR §393.76(b)(1)",
+      "qAr": "هل يمكن تركيب مقصورة نوم في نصف مقطورة؟",
+      "choicesAr": [
+        "نعم",
+        "فقط في المقطورات المبردة",
+        "لا، باستثناء مقطورة منزلية",
+        "فقط في المسطحات"
+      ]
     },
     {
       "id": "gk-317",
@@ -1355,7 +1432,14 @@
       ],
       "answer": 3,
       "explanation": "The table requires 75 inches long, 24 wide and 24 high for berths installed after September 30, 1975.",
-      "source": "49 CFR §393.76(a)(1)"
+      "source": "49 CFR §393.76(a)(1)",
+      "qAr": "مقصورة نوم مُركبة بعد 30 سبتمبر 1975 يجب أن تكون على الأقل بأي حجم؟",
+      "choicesAr": [
+        "50 بوصة طولًا و20 بوصة عرضًا و20 بوصة ارتفاعًا",
+        "60 بوصة طولًا و18 بوصة عرضًا و18 بوصة ارتفاعًا",
+        "100 بوصة طولًا و36 بوصة عرضًا و36 بوصة ارتفاعًا",
+        "75 بوصة طولًا و24 بوصة عرضًا و24 بوصة ارتفاعًا"
+      ]
     },
     {
       "id": "gk-318",
@@ -1368,7 +1452,14 @@
       ],
       "answer": 1,
       "explanation": "A berth within the cargo space must be securely compartmentalized from the rest of the cargo space.",
-      "source": "49 CFR §393.76(b)(2)"
+      "source": "49 CFR §393.76(b)(2)",
+      "qAr": "مقصورة نوم داخل حيز شحنة يجب أن تكون ماذا؟",
+      "choicesAr": [
+        "مفتوحة على منطقة الشحنة للتهوية",
+        "مقسّمة بإحكام عن بقية حيز الشحنة",
+        "مفتوحة القفل في جميع الأوقات للسلامة، وحرة الانزلاق على أرضية الشحنة عند توقف مفاجئ",
+        "حرة الانزلاق على أرضية الشحنة"
+      ]
     },
     {
       "id": "gk-319",
@@ -1381,7 +1472,14 @@
       ],
       "answer": 0,
       "explanation": "Exhaust heaters that conduct engine exhaust gases into or through any space occupied by persons are prohibited.",
-      "source": "49 CFR §393.77(a)(1)"
+      "source": "49 CFR §393.77(a)(1)",
+      "qAr": "أي نوع مدفأة محظور في حيز يشغله أشخاص؟",
+      "choicesAr": [
+        "واحدة توصل غازات عادم المحرك إلى الحيز",
+        "أي مدفأة كهربائية بحارس",
+        "مدفأة مغلقة بالكامل",
+        "مدفأة عناصر تسخينها محمية"
+      ]
     },
     {
       "id": "gk-320",
@@ -1394,7 +1492,14 @@
       ],
       "answer": 3,
       "explanation": "Portable heaters are not allowed in occupied spaces except in the cargo space while loading or unloading.",
-      "source": "49 CFR §393.77(a)(6)"
+      "source": "49 CFR §393.77(a)(6)",
+      "qAr": "لا يجوز استخدام المدافئ المحمولة في حيز يشغله أشخاص إلا أين؟",
+      "choicesAr": [
+        "مقصورة النوم، أثناء نوم السائق",
+        "مقصورة السائق، في الليالي الباردة",
+        "منطقة ركاب الحافلة",
+        "حيز شحنة مركبة يجري تحميلها أو تفريغها"
+      ]
     },
     {
       "id": "gk-321",
@@ -1407,7 +1512,14 @@
       ],
       "answer": 2,
       "explanation": "It may continue only to the nearest place of safe repair, if that is less hazardous to the public than leaving it on the highway.",
-      "source": "49 CFR §396.7(b)"
+      "source": "49 CFR §396.7(b)",
+      "qAr": "مركبة تُوجد غير آمنة أثناء وجودها على الطريق السريع يجوز أن تواصل التشغيل إلى أي مدى فقط؟",
+      "choicesAr": [
+        "إلى الوجهة، إذا أبلغ السائق الناقل بالعطل هاتفيًا وأبطأ إلى 40 ميلًا في الساعة",
+        "إلى محطة الوزن التالية، حيث يجب فحصها",
+        "إلى أقرب مكان يمكن إصلاحها فيه بأمان، إذا كان ذلك أقل خطورة من تركها",
+        "إلى المحطة الرئيسية، ما دامت الرحلة تحت 100 ميل"
+      ]
     },
     {
       "id": "gk-322",
@@ -1420,7 +1532,14 @@
       ],
       "answer": 1,
       "explanation": "A motor vehicle shall not be operated in a condition likely to cause an accident or a breakdown.",
-      "source": "49 CFR §396.7(a)"
+      "source": "49 CFR §396.7(a)",
+      "qAr": "هل يمكن تشغيل مركبة نقل في حالة يُحتمل أن تسبب حادثًا أو عطلًا؟",
+      "choicesAr": [
+        "نعم، إذا كانت الرحلة قصيرة",
+        "لا",
+        "نعم، إذا كان الجو نهاريًا",
+        "نعم، إذا كان السائق خبيرًا"
+      ]
     },
     {
       "id": "gk-130",
@@ -1433,7 +1552,14 @@
       ],
       "answer": 2,
       "explanation": "No driver may use alcohol, or be under the influence, within 4 hours before going on duty or operating or having physical control of a CMV.",
-      "source": "49 CFR §392.5(a)(1)"
+      "source": "49 CFR §392.5(a)(1)",
+      "qAr": "ضمن كم ساعة قبل بدء الخدمة أو تشغيل CMV يُحظر على السائق استخدام الكحول؟",
+      "choicesAr": [
+        "ساعتين",
+        "8 ساعات",
+        "4 ساعات",
+        "12 ساعة"
+      ]
     },
     {
       "id": "gk-131",
@@ -1446,7 +1572,14 @@
       ],
       "answer": 0,
       "explanation": "A driver may not possess beer, wine of 0.5 percent alcohol or more, or distilled spirits while on duty, unless manifested as part of a shipment or possessed by bus passengers.",
-      "source": "49 CFR §392.5(a)(3)"
+      "source": "49 CFR §392.5(a)(3)",
+      "qAr": "السائق في الخدمة. أي هذه محظور بموجب قاعدة الكحول؟",
+      "choicesAr": [
+        "حيازة جعة ليست جزءًا من شحنة",
+        "شرب فنجان قهوة سوداء",
+        "حمل حقيبة إسعافات أولية",
+        "حمل إطار احتياطي"
+      ]
     },
     {
       "id": "gk-132",
@@ -1459,7 +1592,14 @@
       ],
       "answer": 3,
       "explanation": "A driver in violation is placed out of service immediately for 24 hours.",
-      "source": "49 CFR §392.5(c)"
+      "source": "49 CFR §392.5(c)",
+      "qAr": "سائق وُجد مخالفًا لحظر الكحول في §392.5. لكم من الوقت يوضع السائق خارج الخدمة؟",
+      "choicesAr": [
+        "ساعة واحدة",
+        "8 ساعات",
+        "7 أيام",
+        "24 ساعة"
+      ]
     },
     {
       "id": "gk-133",
@@ -1472,7 +1612,14 @@
       ],
       "answer": 1,
       "explanation": "On-duty alcohol use is prohibited, and an employer who knows must not let the driver continue.",
-      "source": "49 CFR §382.205"
+      "source": "49 CFR §382.205",
+      "qAr": "أي عبارة عن استخدام الكحول أثناء أداء وظائف حساسة للسلامة صحيحة؟",
+      "choicesAr": [
+        "يُسمح بمشروب واحد إذا كانت الحمولة خفيفة، والكحول محظور فقط أثناء تحرك المركبة",
+        "لا يجوز لأي سائق استخدام الكحول أثناء أداء وظائف حساسة للسلامة",
+        "الكحول مسموح خلال الاستراحات بين الجولات",
+        "الكحول مسموح إذا كانت المركبة فارغة"
+      ]
     },
     {
       "id": "gk-134",
@@ -1485,7 +1632,14 @@
       ],
       "answer": 2,
       "explanation": "An alcohol level of 0.02 to 0.039 removes the driver from duty for at least 24 hours after the test, though the employer may not take further action under this part based solely on that result.",
-      "source": "49 CFR §382.505(a)"
+      "source": "49 CFR §382.505(a)",
+      "qAr": "سائق خضع للاختبار وكان تركيز الكحول لديه من 0.02 إلى أقل من 0.04. ماذا يجب أن يحدث؟",
+      "choicesAr": [
+        "يجوز له مواصلة الجولة لكن يجب إعادة اختباره عند التوقف التالي",
+        "يُستبعد من حمل CDL لسنة واحدة، ويجب أن يبلغ النتيجة لوكالة الولاية",
+        "يجب ألا يؤدي مهام حساسة للسلامة حتى فترة الخدمة التالية، و24 ساعة على الأقل",
+        "يجب أن يدفع غرامة ويجوز له العودة للعمل خلال ساعة"
+      ]
     },
     {
       "id": "gk-135",
@@ -1498,7 +1652,14 @@
       ],
       "answer": 3,
       "explanation": "Schedule I substances in 21 CFR 1308.11 are always prohibited for drivers who perform safety-sensitive functions.",
-      "source": "49 CFR §382.213(a)"
+      "source": "49 CFR §382.213(a)",
+      "qAr": "أي الأدوية لا يُسمح للسائق باستخدامها أثناء الخدمة أبدًا، حتى دون وصفة طبية؟",
+      "choicesAr": [
+        "أي شراب سعال بملصق كودايين",
+        "أي مكمل فيتامينات",
+        "أي مشروب محتوٍ على كافيين",
+        "أي مادة من الجدول الأول، مثل الهيروين"
+      ]
     },
     {
       "id": "gk-136",
@@ -1511,7 +1672,14 @@
       ],
       "answer": 0,
       "explanation": "The practitioner must be familiar with the driver's medical history and have advised the driver that the substance will not adversely affect the ability to operate a CMV safely.",
-      "source": "49 CFR §382.213(b)"
+      "source": "49 CFR §382.213(b)",
+      "qAr": "يجوز للسائق استخدام مادة خاضعة للرقابة ليست من الجدول الأول فقط عندما يكون ماذا صحيحًا؟",
+      "choicesAr": [
+        "ممارس مرخص يعرف تاريخ السائق نصح بأنها لن تؤثر على القيادة الآمنة",
+        "صديق ممرض قال إنها لا بأس بها، والسائق متأكد أنها لن تؤثر إطلاقًا",
+        "اشتراها السائق عبر الإنترنت ولا يشعر بأعراض جانبية",
+        "وافق عليها مرسل الناقل هاتفيًا"
+      ]
     },
     {
       "id": "gk-137",
@@ -1524,7 +1692,14 @@
       ],
       "answer": 1,
       "explanation": "Possession, influence or use of these substances is banned. Medical use under instructions of a practitioner who advised it will not affect driving is an exception for items 2 to 4.",
-      "source": "49 CFR §392.4(a)"
+      "source": "49 CFR §392.4(a)",
+      "qAr": "بموجب قاعدة المخدرات للسائقين، أي المواد محظورة عندما يكون السائق في الخدمة؟",
+      "choicesAr": [
+        "فقط المخدرات غير القانونية المباعة دون ترخيص، وليس أي دواء وصفه طبيب",
+        "مخدرات الجدول الأول والأمفيتامينات والمخدرات المؤثرة وأي مادة تجعل السائق غير آمن",
+        "فقط الكحول والقنب والكوكايين",
+        "فقط المخدرات التي تسبب ضعفًا مرئيًا أثناء توقف"
+      ]
     },
     {
       "id": "gk-138",
@@ -1537,7 +1712,14 @@
       ],
       "answer": 2,
       "explanation": "The rule allows an employer to require drivers to report therapeutic drug use.",
-      "source": "49 CFR §382.213(d)"
+      "source": "49 CFR §382.213(d)",
+      "qAr": "يجوز لصاحب العمل أن يطلب من السائق فعل ماذا بخصوص الأدوية الموصوفة؟",
+      "choicesAr": [
+        "دفع ثمن أي دواء موصوف من جيبه",
+        "إيقاف كل دواء قبل كل رحلة",
+        "إبلاغ صاحب العمل بأي استخدام دوائي علاجي",
+        "التوقف عن القيادة لسنة بعد أي وصفة"
+      ]
     },
     {
       "id": "gk-139",
@@ -1550,7 +1732,14 @@
       ],
       "answer": 0,
       "explanation": "The employer must receive a verified negative test result before the driver first performs safety-sensitive work, unless an exception applies.",
-      "source": "49 CFR §382.301(a)"
+      "source": "49 CFR §382.301(a)",
+      "qAr": "متى يجب أن يخضع السائق لاختبار مواد خاضعة للرقابة قبل أول أداء لوظائف حساسة للسلامة لصاحب عمل؟",
+      "choicesAr": [
+        "قبل أول أداء لعمل حساس للسلامة، كاختبار ما قبل التوظيف",
+        "بعد ستة أشهر مع صاحب العمل",
+        "فقط بعد حدوث حادث، أو عندما يقرر الناقل أن اختبارًا مفيد في تلك السنة",
+        "فقط إذا اشتبه مشرف في استخدام مخدرات"
+      ]
     },
     {
       "id": "gk-140",
@@ -1563,7 +1752,14 @@
       ],
       "answer": 3,
       "explanation": "The observations must be specific and made at the time, by a supervisor or company official trained in the signs of misuse.",
-      "source": "49 CFR §382.307(a)"
+      "source": "49 CFR §382.307(a)",
+      "qAr": "على ماذا يجب أن يستند اختبار الاشتباه المعقول للكحول أو المخدرات؟",
+      "choicesAr": [
+        "بلاغ من سائق آخر بأن السائق شوهد يشرب",
+        "نمط من التأخر على مدى أسابيع، أو إشاعة من زميل عن عادات السائق",
+        "نتيجة إيجابية من اختبار عشوائي العام الماضي",
+        "ملاحظات محددة ومعاصرة وقابلة للتعبير عن المظهر أو السلوك أو الكلام أو رائحة الجسم"
+      ]
     },
     {
       "id": "gk-141",
@@ -1576,7 +1772,14 @@
       ],
       "answer": 1,
       "explanation": "The supervisor who made the reasonable suspicion determination must not administer the alcohol test.",
-      "source": "49 CFR §382.307(c)"
+      "source": "49 CFR §382.307(c)",
+      "qAr": "مَن لا يجوز له إجراء اختبار الكحول لتحديد الاشتباه المعقول؟",
+      "choicesAr": [
+        "فني مُدرَّب",
+        "الشخص الذي حدد وجود الاشتباه المعقول",
+        "فني كحول تنفس مؤهل",
+        "جامع عينات معتمد لديه ترخيص من الولاية ومُدرَّب على الاختبار"
+      ]
     },
     {
       "id": "gk-142",
@@ -1589,7 +1792,14 @@
       ],
       "answer": 3,
       "explanation": "The record must be signed by the supervisor or company official who made the observations.",
-      "source": "49 CFR §382.307(f)"
+      "source": "49 CFR §382.307(f)",
+      "qAr": "يجب إعداد سجل مكتوب للملاحظات المؤدية إلى اختبار اشتباه معقول خلال كم من السلوك الملاحظ، أو قبل إصدار نتائج الاختبار، أيهما أسبق؟",
+      "choicesAr": [
+        "ساعة واحدة",
+        "7 أيام",
+        "30 يومًا",
+        "24 ساعة"
+      ]
     },
     {
       "id": "gk-143",
@@ -1602,7 +1812,14 @@
       ],
       "answer": 2,
       "explanation": "If not tested within 2 hours the employer records the reason. After 8 hours the employer stops attempting the test.",
-      "source": "49 CFR §382.307(e)(1)"
+      "source": "49 CFR §382.307(e)(1)",
+      "qAr": "إذا لم يُجرَ اختبار كحول اشتباه معقول خلال كم ساعة، يجب على صاحب العمل الاحتفاظ بسجل للسبب؟",
+      "choicesAr": [
+        "8 ساعات",
+        "12 ساعة",
+        "ساعتين",
+        "24 ساعة"
+      ]
     },
     {
       "id": "gk-144",
@@ -1615,7 +1832,14 @@
       ],
       "answer": 0,
       "explanation": "An impaired driver cannot perform safety-sensitive functions until a test shows less than 0.02 or 24 hours have elapsed.",
-      "source": "49 CFR §382.307(e)(2)"
+      "source": "49 CFR §382.307(e)(2)",
+      "qAr": "سائق مشتبه في ضعفه بالكحول لكن لم يُجرَ اختبار. متى يجوز للسائق العودة للخدمة؟",
+      "choicesAr": [
+        "بعد اختبار أقل من 0.02، أو بعد مرور 24 ساعة",
+        "بعد ساعة راحة ووجبة",
+        "بعد فنجان قهوة قوية",
+        "فورًا، دون انتظار"
+      ]
     },
     {
       "id": "gk-145",
@@ -1628,7 +1852,14 @@
       ],
       "answer": 1,
       "explanation": "For alcohol, the citation must come within 8 hours. For controlled substances the window is 32 hours.",
-      "source": "49 CFR §382.303(a)(2)"
+      "source": "49 CFR §382.303(a)(2)",
+      "qAr": "بعد حادث CMV، يجب على صاحب العمل اختبار السائق للكحول إذا حصل السائق على مخالفة لمخالفة متحركة خلال كم ساعة؟",
+      "choicesAr": [
+        "ساعتين",
+        "8 ساعات",
+        "24 ساعة",
+        "32 ساعة"
+      ]
     },
     {
       "id": "gk-146",
@@ -1641,7 +1872,14 @@
       ],
       "answer": 2,
       "explanation": "The controlled substances citation window is 32 hours, longer than the 8 hours for alcohol.",
-      "source": "49 CFR §382.303(b)(2)"
+      "source": "49 CFR §382.303(b)(2)",
+      "qAr": "بعد حادث CMV بإصابة أو ضرر معطل، يُطلب اختبار مواد خاضعة للرقابة إذا خُولف السائق خلال كم ساعة؟",
+      "choicesAr": [
+        "8 ساعات",
+        "16 ساعة",
+        "32 ساعة",
+        "48 ساعة"
+      ]
     },
     {
       "id": "gk-147",
@@ -1654,7 +1892,14 @@
       ],
       "answer": 3,
       "explanation": "The rule sets a minimum of 50 percent for drugs and 10 percent for alcohol, and the FMCSA Administrator may change them based on industry violation rates.",
-      "source": "49 CFR §382.305(b)(2)"
+      "source": "49 CFR §382.305(b)(2)",
+      "qAr": "ما الحد الأدنى لمعدل الاختبار العشوائي السنوي للمواد الخاضعة للرقابة المنصوص عليه في القاعدة الفيدرالية؟",
+      "choicesAr": [
+        "10 بالمئة من مناصب السائقين",
+        "25 بالمئة من مناصب السائقين",
+        "100 بالمئة من مناصب السائقين",
+        "50 بالمئة من متوسط عدد مناصب السائقين"
+      ]
     },
     {
       "id": "gk-148",
@@ -1667,7 +1912,14 @@
       ],
       "answer": 0,
       "explanation": "A positive, adulterated or substituted result bars the driver from safety-sensitive functions, and the employer must not permit them.",
-      "source": "49 CFR §382.215"
+      "source": "49 CFR §382.215",
+      "qAr": "سائق كانت نتيجته إيجابية، أو غشّ عينة أو استبدلها، في اختبار مواد خاضعة للرقابة. ماذا يتبع؟",
+      "choicesAr": [
+        "لا يجوز للسائق الحضور للخدمة أو أداء وظائف حساسة للسلامة",
+        "لا يحدث شيء إذا كانت أول نتيجة إيجابية",
+        "يتلقى السائق تحذيرًا كتابيًا ويواصل القيادة",
+        "يُنقل السائق إلى مسار مختلف"
+      ]
     },
     {
       "id": "gk-149",
@@ -1680,7 +1932,14 @@
       ],
       "answer": 1,
       "explanation": "The rule lists all of these test types. A driver who refuses may not perform safety-sensitive functions.",
-      "source": "49 CFR §382.211"
+      "source": "49 CFR §382.211",
+      "qAr": "أي الرفضات تُحتسب رفضًا للاختبار بموجب القاعدة؟",
+      "choicesAr": [
+        "رفض اختبار عشوائي فقط، لأن الأنواع الأخرى طوعية",
+        "رفض اختبار ما قبل التوظيف أو العشوائي أو ما بعد الحادث أو الاشتباه المعقول أو العودة للخدمة أو المتابعة",
+        "رفض أي اختبار يعتبره السائق غير مريح في الوقت",
+        "رفض اختبار متابعة فقط أُمر به بعد مخالفة سابقة، لأن الأنواع الأخرى كلها طوعية"
+      ]
     },
     {
       "id": "gk-150",
@@ -1693,7 +1952,14 @@
       ],
       "answer": 2,
       "explanation": "The standard medical certificate period is up to 24 months. Shorter periods apply to some conditions.",
-      "source": "49 CFR §391.45(b)"
+      "source": "49 CFR §391.45(b)",
+      "qAr": "بشكل عام، يجب أن يكون السائق قد خضع للفحص الطبي والشهادة خلال كم شهرًا سابقًا؟",
+      "choicesAr": [
+        "6 أشهر",
+        "12 شهرًا",
+        "24 شهرًا",
+        "60 شهرًا"
+      ]
     },
     {
       "id": "gk-151",
@@ -1706,7 +1972,14 @@
       ],
       "answer": 3,
       "explanation": "The rule requires a medical examination within the preceding 12 months for such drivers.",
-      "source": "49 CFR §391.45(e)"
+      "source": "49 CFR §391.45(e)",
+      "qAr": "سائق مصاب بسكري معالج بالأنسولين لديه شهادة فاحص طبي بموجب معايير §391.46 يجب أن يُفحص ويُشهد خلال كم شهرًا؟",
+      "choicesAr": [
+        "3 أشهر",
+        "24 شهرًا",
+        "36 شهرًا",
+        "12 شهرًا"
+      ]
     },
     {
       "id": "gk-152",
@@ -1719,7 +1992,14 @@
       ],
       "answer": 0,
       "explanation": "The standard is at least 20/40 Snellen in each eye and in both eyes together, with or without correction.",
-      "source": "49 CFR §391.41(b)(10)(i)"
+      "source": "49 CFR §391.41(b)(10)(i)",
+      "qAr": "ما الحد الأدنى لحدة البصر عن بُعد المطلوبة لسائق CMV، مع العدسات التصحيحية أو دونها، في كل عين؟",
+      "choicesAr": [
+        "20/40",
+        "20/20",
+        "20/30",
+        "20/100"
+      ]
     },
     {
       "id": "gk-153",
@@ -1732,7 +2012,14 @@
       ],
       "answer": 1,
       "explanation": "The rule requires at least 70 degrees in the horizontal meridian in each eye, and the ability to recognize red, green and amber.",
-      "source": "49 CFR §391.41(b)(10)(i)"
+      "source": "49 CFR §391.41(b)(10)(i)",
+      "qAr": "أي مجال رؤية أفقي، في كل عين، مطلوب لسائق CMV؟",
+      "choicesAr": [
+        "20 درجة على الأقل",
+        "70 درجة على الأقل",
+        "180 درجة على الأقل",
+        "لا متطلب"
+      ]
     },
     {
       "id": "gk-154",
@@ -1745,7 +2032,14 @@
       ],
       "answer": 3,
       "explanation": "If tested with an audiometer, the average loss in the better ear must not exceed 40 dB at 500, 1,000 and 2,000 Hz.",
-      "source": "49 CFR §391.41(b)(11)"
+      "source": "49 CFR §391.41(b)(11)",
+      "qAr": "لاستيفاء معيار السمع، يجب أن يدرك السائق أولًا صوت همس مُقحم في الأذن الأفضل على مسافة لا تقل عن كم، مع المعينة السمعية أو دونها؟",
+      "choicesAr": [
+        "قدم واحدة",
+        "20 قدمًا",
+        "50 قدمًا",
+        "5 أقدام"
+      ]
     },
     {
       "id": "gk-155",
@@ -1758,7 +2052,14 @@
       ],
       "answer": 2,
       "explanation": "The standard also excludes epilepsy or any condition likely to cause loss of consciousness or loss of ability to control a CMV.",
-      "source": "49 CFR §391.41(b)(13)"
+      "source": "49 CFR §391.41(b)(13)",
+      "qAr": "أي حالة يقول المعيار الطبي إن السائق يجب ألا يكون لديه؟",
+      "choicesAr": [
+        "زكام شائع مع سعال خفيف",
+        "تاريخ كسر ذراع قبل سنتين",
+        "تشخيص سريري حالي لإدمان الكحول",
+        "حروق شمس تلتئم"
+      ]
     },
     {
       "id": "gk-156",
@@ -1771,7 +2072,14 @@
       ],
       "answer": 0,
       "explanation": "The standard lists conditions that interfere with driving ability, including cardiovascular, respiratory, blood pressure and mental conditions.",
-      "source": "49 CFR §391.41(b)(5), (6), (9)"
+      "source": "49 CFR §391.41(b)(5), (6), (9)",
+      "qAr": "أي هذه مشمول بالمعيار الطبي لسائق CMV، إذا كان يُحتمل أن يتداخل مع القيادة الآمنة؟",
+      "choicesAr": [
+        "ارتفاع ضغط الدم أو خلل وظيفي تنفسي أو اضطراب نفسي",
+        "تفضيل العمل في الليل أو في الطقس البارد",
+        "امتلاك عيون بنية أو كون الشخص أعسر",
+        "امتلاك وضع مقعد مفضل أو إعداد مقصورة"
+      ]
     },
     {
       "id": "gk-157",
@@ -1784,7 +2092,14 @@
       ],
       "answer": 0,
       "explanation": "CMVs must follow the laws of the jurisdiction they operate in, but an FMCSA regulation with a higher standard of care prevails.",
-      "source": "49 CFR §392.2"
+      "source": "49 CFR §392.2",
+      "qAr": "إذا تعارضت قاعدة فيدرالية مع قانون ولاية أو محلي عن تشغيل CMV، أيها ينطبق عندما تضع القاعدة الفيدرالية معيار عناية أعلى؟",
+      "choicesAr": [
+        "لائحة FMCSA الفيدرالية",
+        "القانون المحلي",
+        "أيهما أرخص اتباعًا",
+        "لا ينطبق أي منهما"
+      ]
     },
     {
       "id": "gk-158",
@@ -1797,7 +2112,14 @@
       ],
       "answer": 0,
       "explanation": "No carrier may schedule a run, or permit or require operation, that would need speeds greater than those prescribed.",
-      "source": "49 CFR §392.6"
+      "source": "49 CFR §392.6",
+      "qAr": "هل يجوز للناقل جدولة جولة تتطلب القيادة أسرع من حدود السرعة المعلنة؟",
+      "choicesAr": [
+        "لا، يجب ألا تتطلب الجداول سرعات فوق الحدود المعلنة",
+        "نعم، إذا كانت الحمولة عاجلة، وفي الليل عندما تكون الطرق خالية ويجوز تجاوز الحد",
+        "نعم، في الليل عندما تكون الطرق خالية",
+        "نعم، على الطرق السريعة بين الولايات فقط"
+      ]
     },
     {
       "id": "gk-159",
@@ -1810,7 +2132,14 @@
       ],
       "answer": 1,
       "explanation": "The list also includes reflectors, so every required safety part must be checked.",
-      "source": "49 CFR §392.7(a)"
+      "source": "49 CFR §392.7(a)",
+      "qAr": "قبل القيادة، يجب أن يتأكد السائق من أن أي هذه في حالة عمل جيدة؟",
+      "choicesAr": [
+        "زيت المحرك وسائل التبريد والبطارية وسائل غسيل الزجاج، ولا شيء يتعلق بسلامة الطريق",
+        "فرامل الخدمة وفرملة الوقوف والتوجيه والأضواء والإطارات والبوق والمساحات والمرايا وأجهزة الاقتران",
+        "نظافة المقصورة والطلاء وأغطية المقاعد والراديو والتكييف",
+        "مسار الرحلة وإيصالات الوقود وسجلات الرسوم وأجر السائق"
+      ]
     },
     {
       "id": "gk-160",
@@ -1823,7 +2152,14 @@
       ],
       "answer": 3,
       "explanation": "Cargo must not obscure the view, interfere with arms or legs, block access to emergency equipment, or block exits.",
-      "source": "49 CFR §392.9(a)(3)"
+      "source": "49 CFR §392.9(a)(3)",
+      "qAr": "أي حالة شحنة غير مسموح بها عند تشغيل CMV؟",
+      "choicesAr": [
+        "شحنة موزعة وموزونة بشكل صحيح",
+        "شحنة خلف أبواب مؤمنة",
+        "شحنة مغطاة بغطاء قماشي مثبت بشكل صحيح",
+        "شحنة تحجب رؤية السائق للأمام أو للجوانب"
+      ]
     },
     {
       "id": "gk-161",
@@ -1836,7 +2172,14 @@
       ],
       "answer": 2,
       "explanation": "Drivers must not operate such a vehicle unless every other occupant uses the installed seat belts.",
-      "source": "49 CFR §392.16(b)"
+      "source": "49 CFR §392.16(b)",
+      "qAr": "في CMV ناقلة للبضائع مثبت بها أحزمة أمان لركاب آخرين، ماذا يجب أن يتأكد منه السائق؟",
+      "choicesAr": [
+        "يجوز للركاب الركوب في منطقة الشحنة",
+        "يجوز للركاب الوقوف في المقصورة",
+        "أن جميع الركاب الآخرين مقيدون بشكل صحيح",
+        "لا يجوز ركوب أي شخص آخر"
+      ]
     },
     {
       "id": "gk-162",
@@ -1849,7 +2192,14 @@
       ],
       "answer": 1,
       "explanation": "The driver must immediately turn on the hazard flashers and keep them on until the warning devices are in place.",
-      "source": "49 CFR §392.22(a)"
+      "source": "49 CFR §392.22(a)",
+      "qAr": "عندما تتوقف CMV على الطريق أو الكتف لأي سبب غير توقف مروري ضروري، ما أول إجراء؟",
+      "choicesAr": [
+        "إطلاق البوق لتحذير السائقين الآخرين",
+        "تنشيط أضواء تحذير الخطر الوامضة فورًا",
+        "مغادرة المركبة ووضع مثلثات التحذير",
+        "الاتصال بالمرسل قبل أي شيء آخر"
+      ]
     },
     {
       "id": "gk-163",
@@ -1862,7 +2212,14 @@
       ],
       "answer": 3,
       "explanation": "The warning is set so oncoming drivers see it in time, 100 to 500 feet away toward the obstruction.",
-      "source": "49 CFR §392.22(b)(2)(iv)"
+      "source": "49 CFR §392.22(b)(2)(iv)",
+      "qAr": "إذا توقفت CMV ضمن 500 قدم من منحنى أو قمة تل أو عائق آخر للرؤية، أين يوضع جهاز التحذير في اتجاه العائق؟",
+      "choicesAr": [
+        "10 أقدام من المركبة",
+        "1,000 قدم من المركبة",
+        "عند المخرج التالي",
+        "100 إلى 500 قدم من المركبة"
+      ]
     },
     {
       "id": "gk-164",
@@ -1875,7 +2232,14 @@
       ],
       "answer": 2,
       "explanation": "Within a city district the devices are generally not needed, unless it is dark enough that lamps are required and lighting is too weak.",
-      "source": "49 CFR §392.22(b)(2)(iii)"
+      "source": "49 CFR §392.22(b)(2)(iii)",
+      "qAr": "أجهزة التحذير غير مطلوبة عند التوقف داخل منطقة أعمال أو سكنية لبلدية إلا متى؟",
+      "choicesAr": [
+        "تحمل المركبة أي شحنة إطلاقًا وتكون متوقفة لأكثر من 10 دقائق",
+        "تتوقف CMV يوم أحد أو عطلة قرب تقاطع",
+        "تكون المصابيح المضاءة مطلوبة وإضاءة الشوارع لا تجعل CMV مرئية على 500 قدم",
+        "يتوقف السائق عند إشارة مرور لأكثر من دورة واحدة"
+      ]
     },
     {
       "id": "gk-165",
@@ -1888,7 +2252,14 @@
       ],
       "answer": 1,
       "explanation": "The engine must normally be off during fueling. The nozzle must stay in contact with the fuel intake the entire time.",
-      "source": "49 CFR §392.50(a)"
+      "source": "49 CFR §392.50(a)",
+      "qAr": "متى يجوز للسائق تزويد CMV بالوقود والمحرك يعمل؟",
+      "choicesAr": [
+        "دائمًا، لإبقاء المحرك دافئًا في الطقس البارد",
+        "فقط عندما يجب أن يعمل المحرك لتشغيل التزود بالوقود",
+        "أبدًا، تحت أي ظرف",
+        "فقط في الليل عندما لا يكون أحد قريبًا"
+      ]
     },
     {
       "id": "gk-166",
@@ -1901,7 +2272,14 @@
       ],
       "answer": 2,
       "explanation": "Constant contact helps prevent static sparks. Smoking and open flames are not allowed near a CMV being fueled.",
-      "source": "49 CFR §392.50(c)"
+      "source": "49 CFR §392.50(c)",
+      "qAr": "أثناء التزود بالوقود، ماذا يجب أن تفعل فوهة خرطوم الوقود؟",
+      "choicesAr": [
+        "ممسوكة على بُعد قدم من أنبوب السحب",
+        "موضوعة على الأرض أثناء امتلاء الخزان",
+        "في تلامس مستمر مع أنبوب سحب الخزان",
+        "ملفوفة بقماش لتجنب الانسكابات"
+      ]
     },
     {
       "id": "gk-167",
@@ -1914,7 +2292,14 @@
       ],
       "answer": 0,
       "explanation": "The limit is 200 kg (440 lb). Gasoline in materials of trade is limited to 8 gallons, and diesel packages to 119 gallons.",
-      "source": "49 CFR §392.51(a)"
+      "source": "49 CFR §392.51(a)",
+      "qAr": "ما الحد الأقصى للوزن الإجمالي الكلي لجميع مواد التجارة على مركبة نقل؟",
+      "choicesAr": [
+        "440 رطلًا",
+        "100 رطل",
+        "200 رطل",
+        "1,000 رطل"
+      ]
     },
     {
       "id": "gk-168",
@@ -1927,7 +2312,14 @@
       ],
       "answer": 3,
       "explanation": "Exceptions include employees assigned to the vehicle, persons aided in an emergency, and a livestock attendant.",
-      "source": "49 CFR §392.60(a)"
+      "source": "49 CFR §392.60(a)",
+      "qAr": "مَن يجوز له الركوب في CMV غير الحافلة؟",
+      "choicesAr": [
+        "أي شخص يختاره السائق، إذا ارتدى حزام أمان",
+        "فقط أفراد أسرة السائق في الرحلات تحت 100 ميل",
+        "أي مستوقف للسيارات، ما دام السائق وافق",
+        "فقط الأشخاص المخولون كتابيًا من الناقل، مع بعض الاستثناءات"
+      ]
     },
     {
       "id": "gk-169",
@@ -1940,7 +2332,14 @@
       ],
       "answer": 1,
       "explanation": "The rule has a narrow exception where observing it would increase the hazard to passengers.",
-      "source": "49 CFR §392.63"
+      "source": "49 CFR §392.63",
+      "qAr": "أي عبارة عن سحب أو دفع حافلة بها ركاب صحيحة؟",
+      "choicesAr": [
+        "يجوز سحبها بأي سرعة إذا بقي السائق على الخط، وارتدى الركاب أحزمتهم",
+        "يجب ألا تُسحب أو تُدفع بها ركاب، ما لم يكن الخطر أكبر",
+        "يجوز سحبها على الطرق السريعة بها ركاب",
+        "يجوز دفعها كلما تأخرت"
+      ]
     },
     {
       "id": "gk-170",
@@ -1953,7 +2352,14 @@
       ],
       "answer": 0,
       "explanation": "Texting is allowed only when necessary to communicate with law enforcement or emergency services.",
-      "source": "49 CFR §392.80(c)"
+      "source": "49 CFR §392.80(c)",
+      "qAr": "لحظر الرسائل النصية، تشمل القيادة أي وضع؟",
+      "choicesAr": [
+        "التوقف بسبب حركة مرور أو إشارة والمحرك يعمل",
+        "التحرك بسرعة طريق سريع فقط",
+        "التوقف والمحرك متوقف في منطقة راحة",
+        "الوجود على طريق سريع بين الولايات فقط"
+      ]
     },
     {
       "id": "gk-171",
@@ -1966,7 +2372,14 @@
       ],
       "answer": 2,
       "explanation": "Carriers also may not allow or require drivers to use a hand-held phone while driving.",
-      "source": "49 CFR §392.82"
+      "source": "49 CFR §392.82",
+      "qAr": "أي معيار ينطبق على سائق يستخدم هاتفًا باليد أثناء قيادة CMV؟",
+      "choicesAr": [
+        "مسموح على طرق خالية بحركة خفيفة",
+        "مسموح إذا استُخدم بمكبر صوت فقط",
+        "محظور، إلا للاتصال بإنفاذ القانون أو خدمات الطوارئ",
+        "مسموح عند التوقف على كتف الطريق"
+      ]
     },
     {
       "id": "gk-173",
@@ -1979,7 +2392,14 @@
       ],
       "answer": 3,
       "explanation": "Required lamps and reflective devices must stay visible. Only conspicuity on trailer front end protection may be covered by the load.",
-      "source": "49 CFR §392.33(a)"
+      "source": "49 CFR §392.33(a)",
+      "qAr": "يجب ألا تحجب المصابيح وأجهزة العاكس ماذا؟",
+      "choicesAr": [
+        "أغطية عدسات نظيفة وزخارف كروم مصقولة",
+        "شريط عاكس، إذا طُبق بشكل صحيح",
+        "حوامل مركبة بشكل صحيح من المعدات الأصلية",
+        "لوح المؤخرة أو أي جزء من الحمولة أو غطائها أو الأوساخ أو معدات مضافة"
+      ]
     },
     {
       "id": "gk-101",
