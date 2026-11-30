@@ -273,6 +273,84 @@
    "answer": 0,
    "explanation": "Leakage onto the highway must be prevented by every available means.",
    "source": "49 CFR §177.823(c)"
+  },
+  {
+   "id": "tk-216",
+   "q": "Which cargo effect must tank vehicle endorsement applicants understand?",
+   "choices": [
+    "Only the color of the tank and the paint on its barrel",
+    "Only the price of the liquid and the cost to pump it out",
+    "Only the name of the plant where the tank was filled",
+    "Causes, prevention and effects of cargo surge on vehicle handling"
+   ],
+   "answer": 3,
+   "explanation": "Know cargo surge causes and effects.",
+   "source": "49 CFR §383.119(a)"
+  },
+  {
+   "id": "tk-217",
+   "q": "For which tank conditions must a tank driver know proper braking procedures?",
+   "choices": [
+    "Empty, full and partially full",
+    "Partially full only, since it is the rarest condition",
+    "Full only, since an empty tank needs no special care",
+    "Empty only, since a full tank is slow and steady"
+   ],
+   "answer": 0,
+   "explanation": "Know braking when empty, full and partly full.",
+   "source": "49 CFR §383.119(b)"
+  },
+  {
+   "id": "tk-218",
+   "q": "What handling difference must a tank driver know between tank interiors?",
+   "choices": [
+    "Old versus new, as seen on the date of build",
+    "Baffled or compartmented versus non-baffled",
+    "Round versus square, as seen from the front",
+    "Painted versus unpainted, as seen from the outside"
+   ],
+   "answer": 1,
+   "explanation": "Know baffled vs non-baffled handling.",
+   "source": "49 CFR §383.119(c)"
+  },
+  {
+   "id": "tk-219",
+   "q": "Which other difference in cargo surge must a tank driver understand?",
+   "choices": [
+    "Surge for solids that are packed in boxes and crates",
+    "Surge for gases that are held in small cylinders",
+    "Surge for liquids of varying product densities",
+    "Surge for dry bags that are stacked on pallets"
+   ],
+   "answer": 2,
+   "explanation": "Know surge for different liquid densities.",
+   "source": "49 CFR §383.119(e)"
+  },
+  {
+   "id": "tk-220",
+   "q": "What must a tank driver know about road grade and curves?",
+   "choices": [
+    "Only their effect on the radio, as the signal fades out",
+    "Only their effect on tire color, as dirt builds up on it",
+    "Only their effect on the paint, as dust builds up on it",
+    "Their effects on handling with filled, half-filled and empty tanks"
+   ],
+   "answer": 3,
+   "explanation": "Know grade and curve effects by tank level.",
+   "source": "49 CFR §383.119(f)"
+  },
+  {
+   "id": "tk-221",
+   "q": "What must drivers of DOT specification tank vehicles know in addition?",
+   "choices": [
+    "Retest and marking requirements",
+    "Only the color of the stripe along the side of it",
+    "Only the date of the next scheduled oil change",
+    "Only the name of the maker of the tank on its plate"
+   ],
+   "answer": 0,
+   "explanation": "Know retest and marking for DOT spec tanks.",
+   "source": "49 CFR §383.119(h)"
   }
  ]
 }

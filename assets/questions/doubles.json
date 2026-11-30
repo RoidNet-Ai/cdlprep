@@ -104,6 +104,71 @@
    "answer": 2,
    "explanation": "The list also covers braking and yaw stability in steady turns.",
    "source": "49 CFR §383.115(c)"
+  },
+  {
+   "id": "dt-206",
+   "q": "Which hookup topic must double/triple trailer applicants know?",
+   "choices": [
+    "Only the way to price a load that is carried by the units",
+    "Procedures for assembly and hookup of the units",
+    "Only the way to wash the trailers once they are unhooked",
+    "Only the way to paint the lines on the trailer doors"
+   ],
+   "answer": 1,
+   "explanation": "Know assembly and hookup of units.",
+   "source": "49 CFR §383.115(a)"
+  },
+  {
+   "id": "dt-207",
+   "q": "What must double/triple applicants know about trailer placement?",
+   "choices": [
+    "Placement of trailers by age, from oldest to newest",
+    "Placement of trailers by color, from dark to light",
+    "Proper placement of the heaviest trailer",
+    "Placement of the lightest trailer, always at the very back"
+   ],
+   "answer": 2,
+   "explanation": "Know where the heaviest trailer goes.",
+   "source": "49 CFR §383.115(b)"
+  },
+  {
+   "id": "dt-208",
+   "q": "Which handling characteristics must double/triple applicants know?",
+   "choices": [
+    "Only the shine of the paint under sun and under rain",
+    "Only the sound of the engine at idle and in neutral gear",
+    "Only the width of the mirror glass on each side",
+    "Off-tracking, oscillatory sway, rollover and yaw stability in turns"
+   ],
+   "answer": 3,
+   "explanation": "Know off-tracking, sway, rollover, yaw.",
+   "source": "49 CFR §383.115(c)"
+  },
+  {
+   "id": "dt-209",
+   "q": "Which traffic problems must double/triple applicants know about?",
+   "choices": [
+    "Slower speeds on grades, longer passing times, splash and spray, and view blockage",
+    "Only the price of tolls and the fees at the border",
+    "Only the hours of the rest areas and their location",
+    "Only the names of the roads and the exit numbers"
+   ],
+   "answer": 0,
+   "explanation": "Know traffic problems doubles cause others.",
+   "source": "49 CFR §383.115(d)"
+  },
+  {
+   "id": "dt-210",
+   "q": "What kind of test is required for the double/triple trailers endorsement?",
+   "choices": [
+    "A skills test only, taken at a testing yard",
+    "A knowledge test",
+    "No test at all, since a hookup record is enough",
+    "A knowledge and a skills test, taken in the same trailer"
+   ],
+   "answer": 1,
+   "explanation": "Doubles/triples need a knowledge test.",
+   "source": "49 CFR §383.93(c)(1)"
   }
  ]
 }

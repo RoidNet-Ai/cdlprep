@@ -6877,6 +6877,45 @@
    "answer": 1,
    "explanation": "Appendix A lists the minimum items.",
    "source": "49 CFR §396.17(a)"
+  },
+  {
+   "id": "gk-814",
+   "q": "Which endorsements need both a knowledge and a skills test?",
+   "choices": [
+    "Double/triple trailers and tank vehicle",
+    "Tank vehicle and hazardous materials",
+    "Passenger and school bus",
+    "Hazardous materials and double/triple trailers"
+   ],
+   "answer": 2,
+   "explanation": "Passenger and school bus need both tests.",
+   "source": "49 CFR §383.93(c)"
+  },
+  {
+   "id": "gk-815",
+   "q": "Which are the only endorsements allowed on a CLP?",
+   "choices": [
+    "Doubles (T), passenger (P) and hazardous materials (H)",
+    "Hazardous materials (H), tank vehicle (N) and doubles (T)",
+    "Every endorsement, as long as the permit is valid",
+    "Passenger (P), school bus (S) and tank vehicle (N)"
+   ],
+   "answer": 3,
+   "explanation": "A CLP may carry only P, S and N.",
+   "source": "49 CFR §383.93(a)(2)"
+  },
+  {
+   "id": "gk-816",
+   "q": "Which vehicles need a state-issued endorsement on the CDL?",
+   "choices": [
+    "Double/triple trailers, passenger vehicles, tank vehicles, hazmat vehicles and school buses",
+    "Only vehicles that carry a tank, whatever the cargo inside",
+    "Only vehicles that carry passengers, whatever the bus type",
+    "Only vehicles that carry more than one trailer, whatever the cargo"
+   ],
+   "answer": 0,
+   "explanation": "Five endorsement categories exist.",
+   "source": "49 CFR §383.93(b)"
   }
  ]
 }
