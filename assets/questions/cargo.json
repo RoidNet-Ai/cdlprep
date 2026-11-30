@@ -2209,6 +2209,175 @@
    "answer": 2,
    "explanation": "Wide rolls (over 2x diameter) need restraint.",
    "source": "49 CFR §393.122(b)(4)(i)"
+  },
+  {
+   "id": "cg-340",
+   "q": "What aggregate working load limit is needed for tiedowns on a group of concrete pipes?",
+   "choices": [
+    "At least the weight of the heaviest single pipe in the group only",
+    "At least one-tenth of the total weight of the pipes in the group",
+    "At least twice the total weight of all the pipes in the group",
+    "At least half the total weight of all the pipes in the group"
+   ],
+   "answer": 3,
+   "explanation": "Pipe tiedowns total half the pipe weight.",
+   "source": "49 CFR §393.124(b)(1)"
+  },
+  {
+   "id": "cg-341",
+   "q": "How many tiedowns restrain an automobile, light truck or van, at minimum?",
+   "choices": [
+    "Two tiedowns, restraining both the front and the rear",
+    "No tiedown, because the parking brake is set",
+    "One tiedown, placed at the middle of the vehicle",
+    "Six tiedowns, three on each side of the vehicle"
+   ],
+   "answer": 0,
+   "explanation": "Cars need at least two tiedowns, front and rear.",
+   "source": "49 CFR §393.128(b)(1)"
+  },
+  {
+   "id": "cg-342",
+   "q": "Up to what individual weight do the automobile, light truck and van rules apply?",
+   "choices": [
+    "450 kg (1,000 pounds) or less, as with small cars",
+    "4,536 kg (10,000 pounds) or less",
+    "Any weight, as long as the vehicle has four wheels",
+    "45,360 kg (100,000 pounds) or less, as with trains"
+   ],
+   "answer": 1,
+   "explanation": "Light vehicle rules apply up to 10,000 pounds.",
+   "source": "49 CFR §393.128(a)"
+  },
+  {
+   "id": "cg-343",
+   "q": "Where must tiedowns made to attach to a car structure be connected?",
+   "choices": [
+    "To the windshield frame, because it is the highest",
+    "To any part of the body that looks strong enough",
+    "To the mounting points designed for that purpose",
+    "To the bumper only, because it is the most visible"
+   ],
+   "answer": 2,
+   "explanation": "Use the designed mounting points.",
+   "source": "49 CFR §393.128(b)(2)"
+  },
+  {
+   "id": "cg-344",
+   "q": "How many tiedowns, at minimum, restrain heavy equipment with tracks or wheels (10,000 pounds or more)?",
+   "choices": [
+    "Two tiedowns, front and rear only, as for a car",
+    "One tiedown, over the middle of the machine",
+    "Eight tiedowns, two at each corner of the machine",
+    "Four tiedowns"
+   ],
+   "answer": 3,
+   "explanation": "Heavy equipment needs four tiedowns.",
+   "source": "49 CFR §393.130(c)(1)"
+  },
+  {
+   "id": "cg-345",
+   "q": "How must accessory equipment such as a hydraulic shovel be carried?",
+   "choices": [
+    "Completely lowered and secured to the vehicle",
+    "Left free to swing, so it can absorb shocks",
+    "Raised high, so it clears bumps on the road",
+    "Half raised, so it balances the whole machine"
+   ],
+   "answer": 0,
+   "explanation": "Lower and secure attachments.",
+   "source": "49 CFR §393.130(b)(1)"
+  },
+  {
+   "id": "cg-346",
+   "q": "How must articulated heavy equipment be restrained?",
+   "choices": [
+    "With the joint turned fully to one side",
+    "So that it cannot articulate while in transit",
+    "With the joint greased every hour of the trip",
+    "With the joint left free to turn on curves"
+   ],
+   "answer": 1,
+   "explanation": "Articulated equipment is locked from articulating.",
+   "source": "49 CFR §393.130(b)(2)"
+  },
+  {
+   "id": "cg-347",
+   "q": "How far may an intermodal container move forward, aft or sideways when secured to a chassis?",
+   "choices": [
+    "No more than 2.54 cm (1 inch), in every direction",
+    "No more than 10 cm (4 inches), as a modest fit",
+    "No more than 1.27 cm (1/2 inch)",
+    "No more than 30 cm (12 inches), as a loose fit"
+   ],
+   "answer": 2,
+   "explanation": "Container movement limit is 1/2 inch horizontally.",
+   "source": "49 CFR §393.126(b)(2)"
+  },
+  {
+   "id": "cg-348",
+   "q": "How must the front and rear of an intermodal container on a chassis be secured?",
+   "choices": [
+    "Only at the front, with the rear left free",
+    "Only at the rear, with the front left free",
+    "Together, with a single device in the middle",
+    "Independently of each other"
+   ],
+   "answer": 3,
+   "explanation": "Front and rear are secured independently.",
+   "source": "49 CFR §393.126(b)(3)"
+  },
+  {
+   "id": "cg-349",
+   "q": "Which devices secure the lower corners of an intermodal container to a chassis?",
+   "choices": [
+    "Securement or integral locking devices that cannot unintentionally unfasten in transit",
+    "Plastic ties that are used to hold the paperwork pouch",
+    "Magnets that stick to the metal floor of the chassis",
+    "Any rope tied loosely around the middle of the container"
+   ],
+   "answer": 0,
+   "explanation": "Corner locks must not come loose.",
+   "source": "49 CFR §393.126(b)(1)"
+  },
+  {
+   "id": "cg-350",
+   "q": "May synthetic webbing be used to secure flattened or crushed vehicles?",
+   "choices": [
+    "Yes, if the webbing is doubled over at the edges",
+    "No, except to connect wire rope or chain to anchor points",
+    "Yes, if the load is at most one stack high",
+    "Yes, always, as it is light and strong enough"
+   ],
+   "answer": 1,
+   "explanation": "No webbing on crushed cars, with a small exception.",
+   "source": "49 CFR §393.132(b)"
+  },
+  {
+   "id": "cg-351",
+   "q": "How is a roll-on/roll-off container blocked against forward movement?",
+   "choices": [
+    "By a rope tied loosely to the rear door of the cab",
+    "By the driver's weight on the seat of the cab",
+    "By the lifting device, stops, or another suitable restraint",
+    "By friction only, with no other restraint at all"
+   ],
+   "answer": 2,
+   "explanation": "Roll-off containers are blocked by lift or stops.",
+   "source": "49 CFR §393.134(b)(1)"
+  },
+  {
+   "id": "cg-352",
+   "q": "What weight of natural rock makes the large boulder rules apply?",
+   "choices": [
+    "Any rock that is carried on an open vehicle",
+    "More than 50 kg (110 pounds) or more than 0.1 cubic meter",
+    "More than 50,000 kg (110,000 pounds) or more than 20 cubic meters",
+    "More than 5,000 kg (11,000 pounds) or more than 2 cubic meters"
+   ],
+   "answer": 3,
+   "explanation": "Boulder rules start at 11,000 pounds.",
+   "source": "49 CFR §393.136(a)(1)"
   }
  ]
 }
