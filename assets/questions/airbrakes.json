@@ -1092,6 +1092,175 @@
    "answer": 2,
    "explanation": "Build-up time must be within limits.",
    "source": "49 CFR §383.113(a)(2)(v)"
+  },
+  {
+   "id": "ab-243",
+   "q": "What must a commercial motor vehicle's brakes be able to do?",
+   "choices": [
+    "Only hold the vehicle still, but never stop it in motion",
+    "Stop and hold the vehicle or combination of vehicles",
+    "Only work on dry roads, but fail on wet pavement",
+    "Only slow the vehicle down, but never hold it still"
+   ],
+   "answer": 1,
+   "explanation": "Brakes must stop and hold the vehicle.",
+   "source": "49 CFR §393.40(a)"
+  },
+  {
+   "id": "ab-244",
+   "q": "On which wheels must a commercial motor vehicle have brakes?",
+   "choices": [
+    "Only the drive wheels, since they get the engine power",
+    "The rear wheels only, since they carry most of the load",
+    "All wheels, with a few limited exceptions",
+    "The front wheels only, since they do the steering"
+   ],
+   "answer": 2,
+   "explanation": "Brakes act on all wheels.",
+   "source": "49 CFR §393.42(a)"
+  },
+  {
+   "id": "ab-245",
+   "q": "If a trailer breaks away, what must the towing vehicle's brakes still be able to do?",
+   "choices": [
+    "Lock the trailer wheels only, with the tractor free",
+    "Do nothing, since the trailer is no longer attached",
+    "Release completely so the tractor can coast",
+    "Stop the towing vehicle"
+   ],
+   "answer": 3,
+   "explanation": "Breakaway protection keeps the tractor able to stop.",
+   "source": "49 CFR §393.43(a)"
+  },
+  {
+   "id": "ab-246",
+   "q": "How must trailer brakes act when the trailer breaks away from the towing vehicle?",
+   "choices": [
+    "Automatically and immediately",
+    "Slowly, after a delay of about one minute",
+    "Only after the air pressure has dropped to zero",
+    "Only when the driver pushes the pedal"
+   ],
+   "answer": 0,
+   "explanation": "Trailer brakes apply automatically on breakaway.",
+   "source": "49 CFR §393.43(d)"
+  },
+  {
+   "id": "ab-247",
+   "q": "How many means of activating trailer emergency brakes must an air-braked truck tractor have?",
+   "choices": [
+    "One, a manual valve only, with no automatic means",
+    "Two, and one must operate automatically on loss of air pressure",
+    "None, since the trailer has its own brakes only",
+    "Three, all of them manual and placed in the cab"
+   ],
+   "answer": 1,
+   "explanation": "Two emergency means, one automatic.",
+   "source": "49 CFR §393.43(b)"
+  },
+  {
+   "id": "ab-248",
+   "q": "What do no-bleed-back relay emergency valves protect against?",
+   "choices": [
+    "Loss of oil from the engine to the transmission",
+    "Loss of fuel from the tank to the engine bay",
+    "Backflow of air from the trailer supply reservoir to the towing vehicle",
+    "Loss of coolant from the radiator to the hoses"
+   ],
+   "answer": 2,
+   "explanation": "No-bleed-back valves stop air backflow to the tractor.",
+   "source": "49 CFR §393.43(e)"
+  },
+  {
+   "id": "ab-249",
+   "q": "If a front brake line breaks on an air-braked bus, what must the driver still be able to do?",
+   "choices": [
+    "Release all brakes and coast to a halt",
+    "Apply the brakes on the front wheels only",
+    "Apply the parking brake only, with no rear brakes",
+    "Apply the brakes on the rear wheels"
+   ],
+   "answer": 3,
+   "explanation": "A broken front line must not stop the rear brakes.",
+   "source": "49 CFR §393.44"
+  },
+  {
+   "id": "ab-250",
+   "q": "How must brake tubing and hose be installed with respect to heat?",
+   "choices": [
+    "Kept from contacting the exhaust system or any other high temperature source",
+    "Placed against the turbo so it can be reached with ease",
+    "Wrapped around the engine block so it is held firmly in place",
+    "Run along the exhaust pipe so it stays warm in the winter"
+   ],
+   "answer": 0,
+   "explanation": "Keep brake lines away from the exhaust.",
+   "source": "49 CFR §393.45(b)(3)"
+  },
+  {
+   "id": "ab-251",
+   "q": "How must brake tubing and hose be secured?",
+   "choices": [
+    "Loosely, so it can rub against the frame on bumps",
+    "Against chafing, kinking or other mechanical damage",
+    "Tightly kinked, so it keeps its shape on the vehicle",
+    "Left hanging free, so it can swing as the vehicle moves"
+   ],
+   "answer": 1,
+   "explanation": "Secure brake hoses against chafing and kinking.",
+   "source": "49 CFR §393.45(b)(2)"
+  },
+  {
+   "id": "ab-252",
+   "q": "What must be true of the slack adjusters on each end of an axle?",
+   "choices": [
+    "Their effective length is not regulated by the rules",
+    "Their effective length must differ, to balance the load",
+    "Their effective length must be the same",
+    "Their effective length must be doubled at the left end"
+   ],
+   "answer": 2,
+   "explanation": "Slack adjusters on an axle match in length.",
+   "source": "49 CFR §393.47(c)"
+  },
+  {
+   "id": "ab-253",
+   "q": "What is the minimum lining thickness on a non-steering axle of an air-braked vehicle with drum brakes?",
+   "choices": [
+    "12.7 mm (1/2 inch), a very thick layer of lining",
+    "0 mm, since linings may be worn down to the metal",
+    "1.6 mm (1/16 inch), a very thin layer of lining",
+    "6.4 mm (1/4 inch), or to the wear indicator if so marked"
+   ],
+   "answer": 3,
+   "explanation": "Non-steering drum lining minimum is 1/4 inch.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-254",
+   "q": "What is the minimum lining or pad thickness on non-steering disc brakes of an air-braked vehicle?",
+   "choices": [
+    "3.2 mm (1/8 inch)",
+    "6.4 mm (1/4 inch), the same as for the drum type",
+    "0 mm, since pads may be worn to the backing plate",
+    "12.7 mm (1/2 inch), double that of the drum type"
+   ],
+   "answer": 0,
+   "explanation": "Non-steering disc minimum is 1/8 inch.",
+   "source": "49 CFR §393.47(d)(2)"
+  },
+  {
+   "id": "ab-255",
+   "q": "What is the minimum brake lining thickness on the steering axle for a shoe with a continuous strip of lining?",
+   "choices": [
+    "0 mm, since linings are not checked on that axle",
+    "4.8 mm (3/16 inch)",
+    "1.6 mm (1/16 inch), which is nearly worn out",
+    "12.7 mm (1/2 inch), which is nearly new"
+   ],
+   "answer": 1,
+   "explanation": "Steering axle continuous lining minimum is 3/16 inch.",
+   "source": "49 CFR §393.47(d)(1)"
   }
  ]
 }
