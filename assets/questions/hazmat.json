@@ -4602,6 +4602,175 @@
    "answer": 2,
    "explanation": "Keep placards clear of appurtenances.",
    "source": "49 CFR §172.516(c)(2)"
+  },
+  {
+   "id": "hz-535",
+   "q": "What is the background color of the OXYGEN placard?",
+   "choices": [
+    "Green, with white symbol and text",
+    "White, with black symbol and text",
+    "Red, with white symbol and text",
+    "Yellow, with black symbol and text"
+   ],
+   "answer": 3,
+   "explanation": "OXYGEN is yellow with black symbol.",
+   "source": "49 CFR §172.530(b)"
+  },
+  {
+   "id": "hz-536",
+   "q": "What is the background color of the FLAMMABLE GAS placard?",
+   "choices": [
+    "Red, with white symbol and text",
+    "Green, with white symbol and text",
+    "Yellow, with black symbol and text",
+    "Orange, with black symbol and text"
+   ],
+   "answer": 0,
+   "explanation": "FLAMMABLE GAS is red with white symbol.",
+   "source": "49 CFR §172.532(b)"
+  },
+  {
+   "id": "hz-537",
+   "q": "What is the background color of the FLAMMABLE placard?",
+   "choices": [
+    "Orange, with black symbol, text and inner border",
+    "Red, with white symbol, text and inner border",
+    "White, with red symbol, text and inner border",
+    "Yellow, with black symbol, text and inner border"
+   ],
+   "answer": 1,
+   "explanation": "FLAMMABLE is red with white symbol.",
+   "source": "49 CFR §172.542(b)"
+  },
+  {
+   "id": "hz-538",
+   "q": "What is the background color of the NON-FLAMMABLE GAS placard?",
+   "choices": [
+    "White, with black symbol and text",
+    "Yellow, with black symbol and text",
+    "Green, with white symbol and text",
+    "Red, with white symbol and text"
+   ],
+   "answer": 2,
+   "explanation": "NON-FLAMMABLE GAS is green.",
+   "source": "49 CFR §172.528(b)"
+  },
+  {
+   "id": "hz-539",
+   "q": "How high must the letters in both words of the NON-FLAMMABLE GAS placard be, at minimum?",
+   "choices": [
+    "65 mm (2.6 inches), as in the upper diamond",
+    "100 mm (4 inches), as in a large sign",
+    "10 mm (0.4 inch), as in a small label",
+    "38 mm (1.5 inches)"
+   ],
+   "answer": 3,
+   "explanation": "Letters are at least 1.5 inches high.",
+   "source": "49 CFR §172.528(b)"
+  },
+  {
+   "id": "hz-540",
+   "q": "What does the POISON GAS placard look like in color terms?",
+   "choices": [
+    "A white background with a black upper diamond and black text",
+    "A yellow background with black text and symbol",
+    "A green background with white text and symbol",
+    "A red background with white text and symbol"
+   ],
+   "answer": 0,
+   "explanation": "POISON GAS is white with a black upper diamond.",
+   "source": "49 CFR §172.540(b)"
+  },
+  {
+   "id": "hz-541",
+   "q": "What is the background color of the COMBUSTIBLE placard?",
+   "choices": [
+    "Orange, with black symbol and text",
+    "Red, with white symbol and text",
+    "Yellow, with black symbol and text",
+    "White, with red symbol and text"
+   ],
+   "answer": 1,
+   "explanation": "COMBUSTIBLE is red.",
+   "source": "49 CFR §172.544(b)"
+  },
+  {
+   "id": "hz-542",
+   "q": "What is the background of the FLAMMABLE SOLID placard?",
+   "choices": [
+    "Red with a single white band at the middle",
+    "White with three horizontal red stripes",
+    "White with seven vertical red stripes",
+    "Red with seven vertical white stripes"
+   ],
+   "answer": 2,
+   "explanation": "FLAMMABLE SOLID has seven red stripes on white.",
+   "source": "49 CFR §172.546(b)"
+  },
+  {
+   "id": "hz-543",
+   "q": "How wide must each red stripe on the FLAMMABLE SOLID placard be?",
+   "choices": [
+    "50 mm (2 inches), and the white spaces vary in width",
+    "5 mm (0.2 inch), and each white space is twice as wide",
+    "100 mm (4 inches), and each white space is half as wide",
+    "25 mm (1.0 inch), and each white space between is the same"
+   ],
+   "answer": 3,
+   "explanation": "Each stripe and white space is 1 inch wide.",
+   "source": "49 CFR §172.546(b)"
+  },
+  {
+   "id": "hz-544",
+   "q": "What is the background color of the OXIDIZER placard?",
+   "choices": [
+    "Yellow, with black symbol and text",
+    "Red, with white symbol and text",
+    "White, with black symbol and text",
+    "Green, with white symbol and text"
+   ],
+   "answer": 0,
+   "explanation": "OXIDIZER is yellow.",
+   "source": "49 CFR §172.550(b)"
+  },
+  {
+   "id": "hz-545",
+   "q": "What is the background of the ORGANIC PEROXIDE placard?",
+   "choices": [
+    "Yellow in the top half and red in the lower half",
+    "Red in the top half and yellow in the lower half",
+    "Red on the left half and white on the right half",
+    "White in the top half and black in the lower half"
+   ],
+   "answer": 1,
+   "explanation": "ORGANIC PEROXIDE is red over yellow.",
+   "source": "49 CFR §172.552(b)"
+  },
+  {
+   "id": "hz-546",
+   "q": "What word may be used in place of POISON on the POISON placard?",
+   "choices": [
+    "DEADLY, as the stronger word",
+    "DANGER, as the shorter word",
+    "TOXIC",
+    "HAZARD, as the common word"
+   ],
+   "answer": 2,
+   "explanation": "TOXIC may replace POISON.",
+   "source": "49 CFR §172.554(b)"
+  },
+  {
+   "id": "hz-547",
+   "q": "What is the color layout of the CORROSIVE placard?",
+   "choices": [
+    "White in the lower portion with a black triangle in the upper portion",
+    "Red in the lower portion with a white triangle in the upper portion",
+    "Yellow in the lower portion with a black triangle above it",
+    "Black in the lower portion with a white triangle in the upper portion"
+   ],
+   "answer": 3,
+   "explanation": "CORROSIVE is black below with white above.",
+   "source": "49 CFR §172.558(b)"
   }
  ]
 }

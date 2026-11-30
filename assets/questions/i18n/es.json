@@ -1409,5 +1409,18 @@
  "hz-531": "El fondo cuadrado mide 14 1/4 pulgadas.",
  "hz-532": "Los rótulos necesitan fondo o borde contrastante.",
  "hz-533": "El transportista mantiene los rótulos.",
- "hz-534": "Mantenga los rótulos libres de accesorios."
+ "hz-534": "Mantenga los rótulos libres de accesorios.",
+ "hz-535": "OXYGEN es amarillo con símbolo negro.",
+ "hz-536": "FLAMMABLE GAS es rojo con símbolo blanco.",
+ "hz-537": "FLAMMABLE es rojo con símbolo blanco.",
+ "hz-538": "NON-FLAMMABLE GAS es verde.",
+ "hz-539": "Las letras miden al menos 1.5 pulgadas.",
+ "hz-540": "POISON GAS es blanco con rombo superior negro.",
+ "hz-541": "COMBUSTIBLE es rojo.",
+ "hz-542": "FLAMMABLE SOLID tiene siete rayas rojas sobre blanco.",
+ "hz-543": "Cada raya y espacio mide 1 pulgada.",
+ "hz-544": "OXIDIZER es amarillo.",
+ "hz-545": "ORGANIC PEROXIDE es rojo arriba y amarillo abajo.",
+ "hz-546": "TOXIC puede reemplazar a POISON.",
+ "hz-547": "CORROSIVE es negro abajo y blanco arriba."
 }
