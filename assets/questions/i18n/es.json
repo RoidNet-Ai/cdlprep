@@ -1484,5 +1484,18 @@
  "cg-323": "El criterio hacia adelante es 0.8 g.",
  "cg-324": "Los criterios trasero y lateral son 0.5 g.",
  "cg-325": "No se usan amarres dañados.",
- "cg-326": "El WLL de cable sin marca es un cuarto de la resistencia."
+ "cg-326": "El WLL de cable sin marca es un cuarto de la resistencia.",
+ "cg-327": "Los amarres deben poder apretarse en ruta.",
+ "cg-328": "La estructura frontal llega a 4 pies o lo necesario.",
+ "cg-329": "Menos de 6 pies: 0.5 del peso.",
+ "cg-330": "6 pies o más: 0.4 del peso.",
+ "cg-331": "Los troncos van en vehículos para troncos.",
+ "cg-332": "Los troncos cortos van en contenedor cerrado.",
+ "cg-333": "Los paquetes de madera se tocan o se bloquean.",
+ "cg-334": "La madera de varios niveles requiere estacas o fricción más amarres.",
+ "cg-335": "Las reglas de bobinas empiezan en 5,000 libras.",
+ "cg-336": "Una bobina: dos diagonales, una transversal y retención frontal.",
+ "cg-337": "Las reglas de rollos de papel empiezan en 5,000 libras.",
+ "cg-338": "Los rollos van apretados contra paredes o carga.",
+ "cg-339": "Los rollos anchos (más de 2x diámetro) requieren sujeción."
 }

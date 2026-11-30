@@ -2040,6 +2040,175 @@
    "answer": 1,
    "explanation": "Unmarked wire rope WLL is one-fourth of nominal.",
    "source": "49 CFR §393.108(e)(1)"
+  },
+  {
+   "id": "cg-327",
+   "q": "What must a driver be able to do with each tiedown while in transit?",
+   "choices": [
+    "Leave it untouched until the trip is finished",
+    "Cut it loose to ease the load on the road",
+    "Tighten it, except when steel strapping is used",
+    "Replace it with a new one at every stop"
+   ],
+   "answer": 2,
+   "explanation": "Tiedowns must be tightenable in transit.",
+   "source": "49 CFR §393.112"
+  },
+  {
+   "id": "cg-328",
+   "q": "To what height must a front end structure extend at most?",
+   "choices": [
+    "2 feet above the floor, in every case, whatever the cargo",
+    "10 feet above the floor, in every case, whatever the cargo",
+    "The roof of the cab, in every case, whatever the cargo",
+    "4 feet above the floor, or the height that blocks forward cargo movement if lower"
+   ],
+   "answer": 3,
+   "explanation": "The front structure goes 4 feet up or as needed.",
+   "source": "49 CFR §393.114(b)(1)"
+  },
+  {
+   "id": "cg-329",
+   "q": "What forward load must a front end structure under 6 feet tall withstand?",
+   "choices": [
+    "One-half (0.5) of the cargo weight",
+    "One-tenth (0.1) of the cargo weight, spread over it",
+    "Twice (2.0) the cargo weight, spread over it",
+    "Four-tenths (0.4) of the cargo weight, spread over it"
+   ],
+   "answer": 0,
+   "explanation": "Under 6 feet: 0.5 of cargo weight.",
+   "source": "49 CFR §393.114(c)(1)"
+  },
+  {
+   "id": "cg-330",
+   "q": "What forward load must a front end structure 6 feet or taller withstand?",
+   "choices": [
+    "Twice (2.0) the cargo weight, as a safety margin",
+    "Four-tenths (0.4) of the cargo weight",
+    "One-tenth (0.1) of the cargo weight, as a light load",
+    "One-half (0.5) of the cargo weight, as the shorter ones do"
+   ],
+   "answer": 1,
+   "explanation": "6 feet or taller: 0.4 of cargo weight.",
+   "source": "49 CFR §393.114(c)(2)"
+  },
+  {
+   "id": "cg-331",
+   "q": "What kind of vehicle must be used to carry logs?",
+   "choices": [
+    "Any flatbed that has a few straps and a tarp on it",
+    "A box van with the rear doors closed over the logs",
+    "One designed, built or adapted for logs, with bunks, bolsters or stakes that cradle them",
+    "A tanker that has been cleaned out and dried out"
+   ],
+   "answer": 2,
+   "explanation": "Logs ride on vehicles built for logs.",
+   "source": "49 CFR §393.116(b)(1)"
+  },
+  {
+   "id": "cg-332",
+   "q": "How must firewood and other short logs be transported?",
+   "choices": [
+    "On a pickup bed that is loaded above the side rails",
+    "On an open flatbed with a single strap over the middle",
+    "In a pile on a trailer with only a rear gate on it",
+    "In a vehicle or container enclosed on both sides, front and rear, and strong enough to contain them"
+   ],
+   "answer": 3,
+   "explanation": "Short logs need a fully enclosed container.",
+   "source": "49 CFR §393.116(a)(3)"
+  },
+  {
+   "id": "cg-333",
+   "q": "How must bundles of dressed lumber be placed on one tier?",
+   "choices": [
+    "Side by side in direct contact, or prevented from shifting toward each other",
+    "Stacked in a random order, so the load is mixed up",
+    "Leaned against one side, so they rest on a slope",
+    "Spaced apart by a foot, so air can pass between them"
+   ],
+   "answer": 0,
+   "explanation": "Lumber bundles touch or are blocked.",
+   "source": "49 CFR §393.118(b)"
+  },
+  {
+   "id": "cg-334",
+   "q": "How must lumber bundles on more than one tier be restrained against lateral movement?",
+   "choices": [
+    "By nothing, because the weight of the top tier holds them",
+    "By stakes on the sides, or blocking or high friction devices between tiers, plus tiedowns over the top",
+    "By loose boards laid between the tiers, with no tiedown",
+    "By a single strap around the bottom tier only, with no tiedown"
+   ],
+   "answer": 1,
+   "explanation": "Multi-tier lumber needs stakes or friction plus tiedowns.",
+   "source": "49 CFR §393.118(d)"
+  },
+  {
+   "id": "cg-335",
+   "q": "At what weight do the specific metal coil securement rules apply?",
+   "choices": [
+    "100 kg (220 pounds) or more, individually or grouped",
+    "50,000 kg (110,000 pounds) or more, individually or grouped",
+    "2,268 kg (5,000 pounds) or more, individually or grouped",
+    "Any weight, but only for coils that are painted"
+   ],
+   "answer": 2,
+   "explanation": "Coil rules start at 5,000 pounds.",
+   "source": "49 CFR §393.120(a)"
+  },
+  {
+   "id": "cg-336",
+   "q": "How is a single metal coil with its eye vertical secured on a flatbed?",
+   "choices": [
+    "With nothing, because coils are heavy enough to stay in place",
+    "With one loose strap around the outside, loosely fitted",
+    "With rope tied around the eye, from the front only",
+    "With diagonal tiedowns across the eye from both sides, a transverse tiedown over the eye, and forward blocking or friction"
+   ],
+   "answer": 3,
+   "explanation": "One coil: two diagonals, one transverse, forward restraint.",
+   "source": "49 CFR §393.120(b)(1)"
+  },
+  {
+   "id": "cg-337",
+   "q": "At what weight do the specific paper roll securement rules apply?",
+   "choices": [
+    "2,268 kg (5,000 pounds) or more, individually or together",
+    "Any weight, but only for rolls that are wrapped",
+    "22,680 kg (50,000 pounds) or more, individually or together",
+    "450 kg (1,000 pounds) or more, individually or together"
+   ],
+   "answer": 0,
+   "explanation": "Paper roll rules start at 5,000 pounds.",
+   "source": "49 CFR §393.122(a)"
+  },
+  {
+   "id": "cg-338",
+   "q": "How must paper rolls with eyes vertical be placed in a sided vehicle?",
+   "choices": [
+    "In a diagonal line, leaving the rear door side open",
+    "Tightly against the walls, other rolls or other cargo",
+    "On their sides, with the eyes facing the driver",
+    "With a wide gap at each wall, to let air pass by"
+   ],
+   "answer": 1,
+   "explanation": "Paper rolls sit tight against walls or cargo.",
+   "source": "49 CFR §393.122(b)(1)"
+  },
+  {
+   "id": "cg-339",
+   "q": "When must a paper roll be banded, braced or tied down to stop tipping sideways or rearwards?",
+   "choices": [
+    "When it is the first one loaded onto the vehicle in all cases",
+    "When it is the color of the wall of the vehicle in all cases",
+    "When its width is more than 2 times its diameter and nothing else prevents tipping",
+    "When its width is less than half its diameter in all cases"
+   ],
+   "answer": 2,
+   "explanation": "Wide rolls (over 2x diameter) need restraint.",
+   "source": "49 CFR §393.122(b)(4)(i)"
   }
  ]
 }
