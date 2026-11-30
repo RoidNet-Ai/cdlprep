@@ -2412,7 +2412,14 @@
       ],
       "answer": 1,
       "explanation": "Adverse conditions such as snow, ice, sleet, fog or unusual traffic that were not known at dispatch allow up to two additional hours to finish the run or reach a safe place.",
-      "source": "49 CFR §395.1(b)(1)"
+      "source": "49 CFR §395.1(b)(1)",
+      "qAr": "سائق ناقل للبضائع يواجه ظروف قيادة معاكسة لم يكن يمكن معرفتها مسبقًا ولا يمكنه إنهاء الجولة بأمان. كم ساعة إضافية يجوز للسائق القيادة بها فوق الحد العادي؟",
+      "choicesAr": [
+        "ساعة واحدة",
+        "ساعتان",
+        "4 ساعات",
+        "لا وقت إضافي"
+      ]
     },
     {
       "id": "gk-102",
@@ -2425,7 +2432,14 @@
       ],
       "answer": 0,
       "explanation": "The conditions must not have been known, or reasonably knowable, before the duty day or driving period began.",
-      "source": "49 CFR §395.2"
+      "source": "49 CFR §395.2",
+      "qAr": "أي هذه تُحتسب ظروف قيادة معاكسة بموجب قاعدة ساعات الخدمة؟",
+      "choicesAr": [
+        "ثلج أو جليد أو ضباب أو ظروف طريق وحركة مرور غير معروفة عندما غادر السائق",
+        "ازدحام مروري طويل عرف به السائق قبل البدء",
+        "سائق يشعر بالملل والنعاس في الرحلة",
+        "إرسال متأخر من الناقل"
+      ]
     },
     {
       "id": "gk-103",
@@ -2438,7 +2452,14 @@
       ],
       "answer": 2,
       "explanation": "The emergency exception applies only to runs that could reasonably have been finished without the emergency.",
-      "source": "49 CFR §395.1(b)(2)"
+      "source": "49 CFR §395.1(b)(2)",
+      "qAr": "في حالة طوارئ، يجوز للسائق إكمال الجولة دون مخالفة قواعد ساعات الخدمة إذا كان ماذا صحيحًا؟",
+      "choicesAr": [
+        "يشعر السائق أنه بخير بما يكفي للاستمرار، والحمولة عاجلة للعميل عند الرصيف",
+        "الحمولة ثمينة وعاجلة",
+        "كان يمكن إنهاء الجولة بشكل معقول لولا حالة الطوارئ",
+        "وافق الناقل عليها برسالة نصية"
+      ]
     },
     {
       "id": "gk-104",
@@ -2451,7 +2472,14 @@
       ],
       "answer": 3,
       "explanation": "The driver must operate within 150 air miles of the work reporting location and be released within 14 consecutive hours, among other conditions.",
-      "source": "49 CFR §395.1(e)(1)"
+      "source": "49 CFR §395.1(e)(1)",
+      "qAr": "بموجب استثناء المسافة القصيرة لنطاق 150 ميلًا جويًا، يُعفى السائق من الاحتفاظ بسجل حالة الخدمة إذا أُطلق من العمل خلال كم ساعة من بدء الخدمة؟",
+      "choicesAr": [
+        "8 ساعات متتالية",
+        "10 ساعات متتالية",
+        "24 ساعة متتالية",
+        "14 ساعة متتالية"
+      ]
     },
     {
       "id": "gk-105",
@@ -2464,7 +2492,14 @@
       ],
       "answer": 1,
       "explanation": "150 air miles equals 172.6 statute miles, measured from the normal work reporting location.",
-      "source": "49 CFR §395.1(e)(1)(i)"
+      "source": "49 CFR §395.1(e)(1)(i)",
+      "qAr": "ما نصف القطر، بالأميال الجوية، لاستثناء المسافة القصيرة القياسي من الاحتفاظ بالسجلات؟",
+      "choicesAr": [
+        "50 ميلًا جويًا",
+        "150 ميلًا جويًا",
+        "100 ميل جوي",
+        "300 ميل جوي"
+      ]
     },
     {
       "id": "gk-106",
@@ -2477,7 +2512,14 @@
       ],
       "answer": 0,
       "explanation": "Neither period may be under 2 consecutive hours, one must be at least 7 consecutive hours in the sleeper berth, and together they must total at least 10 hours.",
-      "source": "49 CFR §395.1(g)(1)(ii)(B)"
+      "source": "49 CFR §395.1(g)(1)(ii)(B)",
+      "qAr": "سائق ناقل للبضائع يستخدم تقسيم مقصورة النوم. يجب أن تكون فترة راحة واحدة على الأقل كم طولًا في مقصورة النوم؟",
+      "choicesAr": [
+        "7 ساعات متتالية",
+        "ساعتان متتاليتان",
+        "10 ساعات متتالية",
+        "4 ساعات متتالية"
+      ]
     },
     {
       "id": "gk-107",
@@ -2490,7 +2532,14 @@
       ],
       "answer": 2,
       "explanation": "The shorter period can be off duty or sleeper berth time, but neither period may be under 2 consecutive hours.",
-      "source": "49 CFR §395.1(g)(1)(ii)(A)"
+      "source": "49 CFR §395.1(g)(1)(ii)(A)",
+      "qAr": "في تقسيم مقصورة النوم للناقل للبضائع، ما أقصر طول مسموح لفترة الراحة الأخرى؟",
+      "choicesAr": [
+        "30 دقيقة",
+        "ساعة واحدة",
+        "ساعتان متتاليتان",
+        "3 ساعات متتالية"
+      ]
     },
     {
       "id": "gk-108",
@@ -2503,7 +2552,14 @@
       ],
       "answer": 3,
       "explanation": "A 7-hour sleeper berth period plus up to 3 hours in the passenger seat of the moving vehicle counts as 10 consecutive hours.",
-      "source": "49 CFR §395.1(g)(1)(i)(D)"
+      "source": "49 CFR §395.1(g)(1)(i)(D)",
+      "qAr": "أي تشكيلة يمكن أن تجمع 10 ساعات متتالية خارج الخدمة لسائق CMV ناقلة للبضائع بمقصورة نوم؟",
+      "choicesAr": [
+        "4 ساعات على الأقل في مقصورة النوم بالإضافة إلى حتى 6 ساعات في مقعد الراكب",
+        "7 ساعات على الأقل في مقصورة النوم بالإضافة إلى حتى 3 ساعات تحميل في الخدمة",
+        "أي 5 ساعات راحة بالإضافة إلى 5 ساعات كراكب",
+        "7 ساعات على الأقل في مقصورة النوم بالإضافة إلى حتى 3 ساعات في مقعد الراكب"
+      ]
     },
     {
       "id": "gk-109",
@@ -2516,7 +2572,14 @@
       ],
       "answer": 1,
       "explanation": "A consecutive 30-minute interruption of driving status satisfies the break, and it does not have to be off duty.",
-      "source": "49 CFR §395.3(a)(3)(ii)"
+      "source": "49 CFR §395.3(a)(3)(ii)",
+      "qAr": "يمكن استيفاء استراحة الـ30 دقيقة المطلوبة بعد 8 ساعات قيادة بأي نوع وقت؟",
+      "choicesAr": [
+        "فقط وقت خارج الخدمة في محطة أو محطة شاحنات",
+        "وقت خارج الخدمة أو في مقصورة النوم أو في الخدمة دون قيادة، أو تشكيلة منها",
+        "فقط وقت مقصورة نوم 30 دقيقة على الأقل",
+        "فقط وقت يقضى في القيادة بسرعة منخفضة"
+      ]
     },
     {
       "id": "gk-110",
@@ -2529,7 +2592,14 @@
       ],
       "answer": 0,
       "explanation": "The passenger-carrying limit is 10 hours of driving after 8 consecutive hours off duty. Property-carrying drivers have 11 hours after 10 off.",
-      "source": "49 CFR §395.5(a)(1)"
+      "source": "49 CFR §395.5(a)(1)",
+      "qAr": "يجوز لسائق CMV ناقلة للركاب القيادة لما لا يزيد عن كم ساعة بعد 8 ساعات متتالية خارج الخدمة؟",
+      "choicesAr": [
+        "10 ساعات",
+        "8 ساعات",
+        "11 ساعة",
+        "14 ساعة"
+      ]
     },
     {
       "id": "gk-111",
@@ -2542,7 +2612,14 @@
       ],
       "answer": 2,
       "explanation": "Passenger carriers use a 15-hour on-duty limit after 8 hours off, with weekly 60/7 or 70/8 limits.",
-      "source": "49 CFR §395.5(a)(2)"
+      "source": "49 CFR §395.5(a)(2)",
+      "qAr": "لا يجوز لسائق CMV ناقلة للركاب القيادة بعد أن يكون في الخدمة كم ساعة عقب 8 ساعات متتالية خارج الخدمة؟",
+      "choicesAr": [
+        "10 ساعات",
+        "12 ساعة",
+        "15 ساعة",
+        "14 ساعة"
+      ]
     },
     {
       "id": "gk-112",
@@ -2555,7 +2632,14 @@
       ],
       "answer": 3,
       "explanation": "Each of the two sleeper berth rest periods must be at least 2 hours, and driving before and after them may not exceed 10 hours in total.",
-      "source": "49 CFR §395.1(g)(3)"
+      "source": "49 CFR §395.1(g)(3)",
+      "qAr": "سائق ناقل للركاب في مركبة بمقصورة نوم يمكنه جمع ما يعادل 8 ساعات متتالية خارج الخدمة بفترتي راحة، لا تقل أي منهما عن كم؟",
+      "choicesAr": [
+        "ساعة واحدة",
+        "4 ساعات",
+        "6 ساعات",
+        "ساعتين"
+      ]
     },
     {
       "id": "gk-113",
@@ -2568,7 +2652,14 @@
       ],
       "answer": 1,
       "explanation": "On-duty time includes waiting to be dispatched at a facility, inspecting, servicing or conditioning a CMV, and other work for the carrier.",
-      "source": "49 CFR §395.2"
+      "source": "49 CFR §395.2",
+      "qAr": "ماذا يتضمن وقت الخدمة؟",
+      "choicesAr": [
+        "كل الوقت المقضي في القيادة على الطرق العامة، لكن ليس وقت فحص المركبة أو صيانتها",
+        "كل الوقت من بدء العمل أو الاستعداد حتى الإعفاء، بما في ذلك فحص المركبة",
+        "كل الوقت من أول مكالمة إرسال حتى يصل السائق إلى المنزل، بما في ذلك الوجبات",
+        "كل الوقت المقضي في محطة، لكن ليس الوقت المقضي في التحميل أو الفحص"
+      ]
     },
     {
       "id": "gk-114",
@@ -2581,7 +2672,14 @@
       ],
       "answer": 0,
       "explanation": "Driving time is all time at the controls of a CMV in operation, including traffic delays.",
-      "source": "49 CFR §395.2"
+      "source": "49 CFR §395.2",
+      "qAr": "ماذا يعني وقت القيادة في قواعد ساعات الخدمة؟",
+      "choicesAr": [
+        "كل الوقت المقضي على أدوات تحكم القيادة في CMV عاملة",
+        "فقط الوقت المقضي بسرعة طريق سريع",
+        "الوقت المقضي في تحميل المركبة",
+        "الوقت المقضي في الراحة في مقصورة النوم"
+      ]
     },
     {
       "id": "gk-115",
@@ -2594,7 +2692,14 @@
       ],
       "answer": 2,
       "explanation": "An ELD is meant to record driving time automatically, so records are accurate.",
-      "source": "49 CFR §395.2"
+      "source": "49 CFR §395.2",
+      "qAr": "ماذا يفعل جهاز التسجيل الإلكتروني (ELD)؟",
+      "choicesAr": [
+        "يقيس عمق مداس الإطار عند كل توقف",
+        "يحد من سرعة المحرك في المنحدرات ويبقي الشاحنة تحت الحد المعلن للمنطقة",
+        "يسجل وقت القيادة تلقائيًا لدعم ساعات خدمة دقيقة",
+        "يسجل وزن الشحنة على كل محور"
+      ]
     },
     {
       "id": "gk-116",
@@ -2607,7 +2712,14 @@
       ],
       "answer": 3,
       "explanation": "No driver or carrier may disable, jam, reprogram or otherwise tamper with an ELD, and no one may require another person to do so.",
-      "source": "49 CFR §395.8"
+      "source": "49 CFR §395.8",
+      "qAr": "هل يجوز لسائق أو ناقل العبث بجهاز ELD حتى لا يسجل البيانات بدقة؟",
+      "choicesAr": [
+        "نعم، إذا وافق الناقل",
+        "نعم، في الرحلات القصيرة",
+        "نعم، إذا كان الطقس سيئًا",
+        "لا، إنه محظور"
+      ]
     },
     {
       "id": "gk-117",
@@ -2620,7 +2732,14 @@
       ],
       "answer": 1,
       "explanation": "The submission deadline is 13 days after the 24-hour period to which the record pertains.",
-      "source": "49 CFR §395.8(a)(2)(ii)"
+      "source": "49 CFR §395.8(a)(2)(ii)",
+      "qAr": "يجب على السائق تقديم كل سجل حالة خدمة إلى الناقل خلال كم يومًا من فترة الـ24 ساعة التي يغطيها؟",
+      "choicesAr": [
+        "3 أيام",
+        "13 يومًا",
+        "7 أيام",
+        "30 يومًا"
+      ]
     },
     {
       "id": "gk-118",
@@ -2633,7 +2752,14 @@
       ],
       "answer": 3,
       "explanation": "The carrier must keep accurate time records for 6 months showing when the driver reports, total on-duty hours and when the driver is released.",
-      "source": "49 CFR §395.1(e)(1)(iv)"
+      "source": "49 CFR §395.1(e)(1)(iv)",
+      "qAr": "بموجب استثناء المسافة القصيرة 150 ميلًا جويًا، كم يجب على الناقل الاحتفاظ بسجلات وقت السائق؟",
+      "choicesAr": [
+        "شهر واحد",
+        "5 سنوات",
+        "لا يلزم الاحتفاظ بها",
+        "6 أشهر"
+      ]
     },
     {
       "id": "gk-119",
@@ -2646,7 +2772,14 @@
       ],
       "answer": 2,
       "explanation": "The 7- and 8-day periods begin on any day at the time the carrier designates for a 24-hour period.",
-      "source": "49 CFR §395.2"
+      "source": "49 CFR §395.2",
+      "qAr": "كيف تُعرَّف فترة الـ8 أيام المتتالية في قواعد ساعات الخدمة؟",
+      "choicesAr": [
+        "تبدأ دائمًا يوم الاثنين في الساعة 12:00 منتصف الليل",
+        "تبدأ كلما استيقظ السائق بعد راحة طويلة",
+        "تبدأ في أي يوم في الوقت الذي يعينه الناقل لفترة 24 ساعة",
+        "تبدأ في اليوم الأول من كل شهر"
+      ]
     },
     {
       "id": "gk-120",
@@ -2659,7 +2792,14 @@
       ],
       "answer": 0,
       "explanation": "If at least 8 consecutive hours off duty follow arrival, the whole period is treated as off duty.",
-      "source": "49 CFR §395.1(j)(2)"
+      "source": "49 CFR §395.1(j)(2)",
+      "qAr": "أثناء السفر كراكب في رحلة للناقل، يُحتسب وقت سفر سائق CMV ناقلة للركاب في الخدمة ما لم يحدث ماذا؟",
+      "choicesAr": [
+        "يحصل السائق على 8 ساعات متتالية على الأقل خارج الخدمة عند الوصول",
+        "ينام السائق في المركبة أثناء الرحلة",
+        "تكون الرحلة أقصر من 100 ميل",
+        "يسافر السائق في مركبة يملكها السائق"
+      ]
     },
     {
       "id": "gk-121",
@@ -2672,7 +2812,14 @@
       ],
       "answer": 1,
       "explanation": "The hours-of-service rules define a sleeper berth as one that meets §393.76.",
-      "source": "49 CFR §395.2"
+      "source": "49 CFR §395.2",
+      "qAr": "يجب أن تتوافق مقصورة النوم مع أي قسم فيدرالي؟",
+      "choicesAr": [
+        "49 CFR §383.5",
+        "49 CFR §393.76",
+        "49 CFR §392.2",
+        "49 CFR §397.5"
+      ]
     },
     {
       "id": "gk-180",
@@ -2685,7 +2832,14 @@
       ],
       "answer": 2,
       "explanation": "The report is prepared at the end of each day's work for each vehicle operated. A driver who operates more than one vehicle prepares a report for each.",
-      "source": "49 CFR §396.11(a)(1)"
+      "source": "49 CFR §396.11(a)(1)",
+      "qAr": "متى يجب على السائق إعداد تقرير فحص مركبة مكتوب (DVIR)؟",
+      "choicesAr": [
+        "مرة في الأسبوع، في آخر يوم عمل من الأسبوع",
+        "فقط بعد حدوث حادث",
+        "عند إكمال عمل كل يوم على كل مركبة",
+        "فقط عندما تطلبه الشرطة"
+      ]
     },
     {
       "id": "gk-181",
@@ -2698,7 +2852,14 @@
       ],
       "answer": 0,
       "explanation": "A driver is not required to prepare a report if no defect or deficiency is discovered or reported.",
-      "source": "49 CFR §396.11(a)(2)(i)"
+      "source": "49 CFR §396.11(a)(2)(i)",
+      "qAr": "ماذا يجب أن يحدد DVIR؟",
+      "choicesAr": [
+        "المركبة وأي عطل يؤثر على التشغيل الآمن أو يسبب تعطلًا",
+        "المركبة وتاريخ آخر طلاء أو غسل لها",
+        "الشحنة المحمولة وأوقات التسليم لكل توقف",
+        "المركبة وكل خدش تجميلي حتى لو طفيف، مع تاريخ آخر غسل في الساحة"
+      ]
     },
     {
       "id": "gk-182",
@@ -2711,7 +2872,14 @@
       ],
       "answer": 3,
       "explanation": "This certification must be made before the vehicle is operated again.",
-      "source": "49 CFR §396.11(a)(3)(ii)"
+      "source": "49 CFR §396.11(a)(3)(ii)",
+      "qAr": "قبل تشغيل مركبة بها أعطال مبلغ عنها مرة أخرى، مَن يجب أن يشهد على DVIR بأن العطل أُصلح أو أن الإصلاح غير ضروري؟",
+      "choicesAr": [
+        "الراكب التالي",
+        "ميكانيكي عشوائي",
+        "مالك الشحنة",
+        "الناقل أو وكيله"
+      ]
     },
     {
       "id": "gk-183",
@@ -2724,7 +2892,14 @@
       ],
       "answer": 1,
       "explanation": "The retention period is three months from the date the written report was prepared.",
-      "source": "49 CFR §396.11(a)(4)"
+      "source": "49 CFR §396.11(a)(4)",
+      "qAr": "لكم من الوقت يجب على الناقل الاحتفاظ بـDVIR وشهادة الإصلاح وشهادة مراجعة السائق؟",
+      "choicesAr": [
+        "7 أيام من تاريخ التقرير",
+        "3 أشهر من تاريخ إعداد التقرير",
+        "30 يومًا من تاريخ التقرير",
+        "5 سنوات من تاريخ التقرير"
+      ]
     },
     {
       "id": "gk-184",
@@ -2737,7 +2912,14 @@
       ],
       "answer": 3,
       "explanation": "The list covers the parts and accessories that affect safe operation and is the minimum list; every item in it must be reported if defective.",
-      "source": "49 CFR §396.11(a)(1)"
+      "source": "49 CFR §396.11(a)(1)",
+      "qAr": "أي هذه يجب أن يغطيه DVIR كحد أدنى؟",
+      "choicesAr": [
+        "زيت المحرك وسائل التبريد والبطارية والوقود وسائل ناقل الحركة والأحزمة",
+        "نظافة المقصورة والطلاء وأغطية المقاعد والراديو والتكييف",
+        "وزن الشحنة ومسار الرحلة وإيصالات الوقود وسجلات الرسوم واسم المرسل في الخدمة ذلك اليوم",
+        "الفرامل والتوجيه والأضواء والإطارات والبوق والمساحات والمرايا وأجهزة الاقتران والعجلات ومعدات الطوارئ"
+      ]
     },
     {
       "id": "gk-185",
@@ -2750,7 +2932,14 @@
       ],
       "answer": 2,
       "explanation": "The driver must also review the last DVIR when one is required and sign that it was reviewed and that repairs were certified.",
-      "source": "49 CFR §396.13(a)"
+      "source": "49 CFR §396.13(a)",
+      "qAr": "قبل قيادة مركبة نقل، ماذا يجب أن يتأكد منه السائق؟",
+      "choicesAr": [
+        "أن الراديو والمدفأة يعملان",
+        "أن أسعار الوقود عند المحطة التالية منخفضة",
+        "أن المركبة في حالة تشغيل آمنة",
+        "أن الشحنة مؤمنة للرحلة"
+      ]
     },
     {
       "id": "gk-186",
@@ -2763,7 +2952,14 @@
       ],
       "answer": 0,
       "explanation": "Signing acknowledges that the driver has reviewed the report and that there is a certification that required repairs were done.",
-      "source": "49 CFR §396.13(b)-(c)"
+      "source": "49 CFR §396.13(b)-(c)",
+      "qAr": "قبل القيادة، ماذا يجب على السائق فعله بآخر DVIR عندما يكون مطلوبًا؟",
+      "choicesAr": [
+        "مراجعته والتوقيع للإقرار بالمراجعة وشهادة الإصلاح",
+        "توقيعه فقط إذا لم يكن للمركبة أعطال، ووضعه في صندوق القفازات دون خطوات أخرى",
+        "إرساله إلى المرسل دون توقيع",
+        "إعادته إلى السائق السابق للتصحيح"
+      ]
     },
     {
       "id": "gk-187",
@@ -2776,7 +2972,14 @@
       ],
       "answer": 1,
       "explanation": "The carrier must not use a CMV unless each required component passed an inspection at least once in the preceding 12 months.",
-      "source": "49 CFR §396.17(c)"
+      "source": "49 CFR §396.17(c)",
+      "qAr": "كم مرة يجب أن تجتاز كل مركبة نقل تجارية الفحص الدوري (السنوي)؟",
+      "choicesAr": [
+        "مرة واحدة على الأقل كل أسبوع",
+        "مرة واحدة على الأقل خلال الـ12 شهرًا السابقة",
+        "مرة واحدة على الأقل كل 10 سنوات",
+        "غير مطلوب أبدًا"
+      ]
     },
     {
       "id": "gk-189",
@@ -2789,7 +2992,14 @@
       ],
       "answer": 3,
       "explanation": "No one may remove the sticker before all required repairs are completed, and no carrier may require or permit operation.",
-      "source": "49 CFR §396.9(c)"
+      "source": "49 CFR §396.9(c)",
+      "qAr": "ماذا يعني ملصق \"خارج الخدمة\" على مركبة؟",
+      "choicesAr": [
+        "يجوز قيادة المركبة إلى المحطة التالية فقط",
+        "تحتاج المركبة غسلًا قبل رحلتها التالية",
+        "اجتازت المركبة فحصًا بلا مشاكل",
+        "يجب ألا تُقاد المركبة حتى تُجرى الإصلاحات المطلوبة"
+      ]
     },
     {
       "id": "gk-190",
@@ -2802,7 +3012,14 @@
       ],
       "answer": 0,
       "explanation": "The vehicle is marked with an Out-of-Service Vehicle sticker.",
-      "source": "49 CFR §396.9(c)(1)"
+      "source": "49 CFR §396.9(c)(1)",
+      "qAr": "متى سيعلن الموظفون المخولون مركبة خارج الخدمة؟",
+      "choicesAr": [
+        "عندما يُحتمل أن تسبب حالتها الميكانيكية أو تحميلها حادثًا أو تعطلًا",
+        "عندما يكون لديها أي ضرر تجميلي مرئي للمفتش، مثل انبعاج أو طلاء باهت على باب",
+        "عندما لم تُغسل خلال آخر 30 يومًا",
+        "عندما تحمل شحنة لم يحملها السائق شخصيًا"
+      ]
     },
     {
       "id": "gk-401",
@@ -2815,7 +3032,14 @@
       ],
       "answer": 2,
       "explanation": "The 24-hour period starts when the out-of-service order is issued.",
-      "source": "49 CFR §392.5(c)"
+      "source": "49 CFR §392.5(c)",
+      "qAr": "كم من الوقت يوضع السائق خارج الخدمة لمخالفة حظر الكحول في §392.5؟",
+      "choicesAr": [
+        "8 ساعات",
+        "72 ساعة",
+        "24 ساعة",
+        "حتى الاختبار العشوائي التالي"
+      ]
     },
     {
       "id": "gk-402",
@@ -2828,7 +3052,14 @@
       ],
       "answer": 1,
       "explanation": "No alcohol use within 4 hours before going on duty or operating a CMV.",
-      "source": "49 CFR §392.5(a)(1)"
+      "source": "49 CFR §392.5(a)(1)",
+      "qAr": "ضمن كم ساعة قبل بدء الخدمة لا يجوز للسائق استخدام الكحول؟",
+      "choicesAr": [
+        "ساعتين",
+        "4 ساعات",
+        "8 ساعات",
+        "12 ساعة"
+      ]
     },
     {
       "id": "gk-403",
@@ -2841,7 +3072,14 @@
       ],
       "answer": 2,
       "explanation": "The report to the State official is separate, due within 30 days.",
-      "source": "49 CFR §392.5(d)(1)"
+      "source": "49 CFR §392.5(d)(1)",
+      "qAr": "بعد حصول السائق على أمر خروج من الخدمة 24 ساعة بموجب قاعدة الكحول، يجب على السائق إبلاغه لصاحب العمل خلال:",
+      "choicesAr": [
+        "7 أيام",
+        "30 يومًا",
+        "24 ساعة",
+        "شيك الأجر التالي"
+      ]
     },
     {
       "id": "gk-404",
@@ -2854,7 +3092,14 @@
       ],
       "answer": 3,
       "explanation": "Possession of manifested shipment alcohol is excepted. Drinking it is not.",
-      "source": "49 CFR §392.5(a)(3)(i)"
+      "source": "49 CFR §392.5(a)(3)(i)",
+      "qAr": "هل يجوز للسائق حيازة نبيذ أو جعة أو خمور أثناء الخدمة إذا كانت مدرجة في البيان ومنقولة كجزء من شحنة؟",
+      "choicesAr": [
+        "لا، أبدًا تحت أي شرط",
+        "فقط إذا كانت الزجاجات محكمة وفي مقصورة النوم",
+        "فقط إذا لم يكن السائق هو مَن حمّلها",
+        "نعم، تلك الحيازة مستثناة"
+      ]
     },
     {
       "id": "gk-405",
@@ -2867,7 +3112,14 @@
       ],
       "answer": 0,
       "explanation": "Make any needed adjustments, including adding more securement devices.",
-      "source": "49 CFR §392.9(b)(2)"
+      "source": "49 CFR §392.9(b)(2)",
+      "qAr": "متى يجب على السائق أول فحص للشحنة وأجهزة التأمين بعد بدء رحلة؟",
+      "choicesAr": [
+        "ضمن أول 50 ميلًا",
+        "ضمن أول 5 أميال",
+        "فقط عند أول محطة وقود",
+        "بعد أول 500 ميل"
+      ]
     },
     {
       "id": "gk-406",
@@ -2880,7 +3132,14 @@
       ],
       "answer": 1,
       "explanation": "Re-examine and adjust the cargo and securement devices at each of these points.",
-      "source": "49 CFR §392.9(b)(3)"
+      "source": "49 CFR §392.9(b)(3)",
+      "qAr": "بعد أول فحص للشحنة، يجب على السائق إعادة فحص الحمولة كلما تغيرت حالة الخدمة، أو بعد كم من القيادة، أيهما أسبق؟",
+      "choicesAr": [
+        "ساعة واحدة أو 25 ميلًا",
+        "3 ساعات أو 150 ميلًا",
+        "6 ساعات أو 300 ميل",
+        "8 ساعات أو 400 ميل"
+      ]
     },
     {
       "id": "gk-407",
@@ -2893,7 +3152,14 @@
       ],
       "answer": 2,
       "explanation": "The exemption also covers loads loaded so inspection is impracticable.",
-      "source": "49 CFR §392.9(b)(4)"
+      "source": "49 CFR §392.9(b)(4)",
+      "qAr": "أي السائقين غير مطالبين بإجراء فحصي الشحنة عند 50 ميلًا وإعادة الفحص؟",
+      "choicesAr": [
+        "السائقون الذين قادوا أقل من 8 ساعات",
+        "سائقو المركبات بأداة ربط واحدة فقط",
+        "سائقو المركبات المختومة المأمورون بعدم فتحها",
+        "السائقون الناقلون لشحنة تحت 10,000 رطل"
+      ]
     },
     {
       "id": "gk-408",
@@ -2906,7 +3172,14 @@
       ],
       "answer": 3,
       "explanation": "Cargo must also not block access to emergency equipment or exits.",
-      "source": "49 CFR §392.9(a)(3)"
+      "source": "49 CFR §392.9(a)(3)",
+      "qAr": "يجب ألا تفعل الشحنة أو الأشياء في المقصورة أيًا من هذه؟",
+      "choicesAr": [
+        "تزن أكثر من السائق",
+        "تُكدس في مقصورة النوم، أو تُغطى بغطاء قماشي مثبت عند الزوايا",
+        "تُغطى بغطاء قماشي",
+        "تحجب رؤية السائق أو تحد من حركة الذراعين والساقين"
+      ]
     },
     {
       "id": "gk-409",
@@ -2919,7 +3192,14 @@
       ],
       "answer": 0,
       "explanation": "Do not enter unless there is space on the far side for the whole vehicle.",
-      "source": "49 CFR §392.12"
+      "source": "49 CFR §392.12",
+      "qAr": "هل يجوز للسائق القيادة إلى معبر سكة حديدية على الطريق دون مساحة لإخلاء القضبان؟",
+      "choicesAr": [
+        "لا، يحتاج السائق مساحة للقيادة بالكامل دون توقف",
+        "نعم، إذا كانت بوابات المعبر مرفوعة",
+        "نعم، إذا كانت الحركة أمامه تتحرك ببطء",
+        "نعم، إذا كان للسائق حق الأولوية والإشارة خضراء، حتى بلا مساحة بعد المعبر"
+      ]
     },
     {
       "id": "gk-410",
@@ -2932,7 +3212,14 @@
       ],
       "answer": 1,
       "explanation": "Small amounts of fuel for the vehicle may count as materials of trade.",
-      "source": "49 CFR §392.51(a)"
+      "source": "49 CFR §392.51(a)",
+      "qAr": "ما الحد الأقصى للوزن الإجمالي الكلي لمواد التجارة على مركبة؟",
+      "choicesAr": [
+        "50 كجم (110 أرطال)",
+        "200 كجم (440 رطلًا)",
+        "1,000 كجم (2,200 رطل)",
+        "بلا حد"
+      ]
     },
     {
       "id": "gk-411",
@@ -2945,7 +3232,14 @@
       ],
       "answer": 2,
       "explanation": "Gasoline and other Packing Group II or III material are limited to 30 L (8 gallons).",
-      "source": "49 CFR §392.51(d)"
+      "source": "49 CFR §392.51(d)",
+      "qAr": "ما حد حجم الطرد لوقود الديزل المحمول كمواد تجارة؟",
+      "choicesAr": [
+        "30 لترًا (8 جالونات)",
+        "100 لتر (26 جالونًا)",
+        "450 لترًا (119 جالونًا)",
+        "1,000 لتر (264 جالونًا)"
+      ]
     },
     {
       "id": "gk-412",
@@ -2958,7 +3252,14 @@
       ],
       "answer": 3,
       "explanation": "Propane and butane are examples of Division 2.1 flammable gas.",
-      "source": "49 CFR §392.51(e)"
+      "source": "49 CFR §392.51(e)",
+      "qAr": "أسطوانة غاز قابل للاشتعال (القسم 2.1) محمولة كمواد تجارة محدودة بأي وزن إجمالي؟",
+      "choicesAr": [
+        "10 كجم (22 رطلًا)",
+        "450 كجم (992 رطلًا)",
+        "لا يوجد حد",
+        "100 كجم (220 رطلًا)"
+      ]
     },
     {
       "id": "gk-413",
@@ -2971,7 +3272,14 @@
       ],
       "answer": 0,
       "explanation": "Driving includes momentary stops for traffic or a traffic control device.",
-      "source": "49 CFR §392.80(c)"
+      "source": "49 CFR §392.80(c)",
+      "qAr": "هل يجوز للسائق إرسال رسائل نصية عندما تكون CMV متوقفة في الحركة والمحرك يعمل؟",
+      "choicesAr": [
+        "لا، ذلك لا يزال يُحتسب قيادة",
+        "نعم، إذا كانت المركبة في وضع الوقوف",
+        "نعم، إذا كانت الإشارة حمراء",
+        "نعم، إذا كان المحرك بالخمول لأقل من دقيقة"
+      ]
     },
     {
       "id": "gk-414",
@@ -2984,7 +3292,14 @@
       ],
       "answer": 1,
       "explanation": "Stopping in traffic is still driving, so the phone ban applies there.",
-      "source": "49 CFR §392.82(b)"
+      "source": "49 CFR §392.82(b)",
+      "qAr": "أي وضع ليس قيادة بموجب قاعدة الهاتف باليد؟",
+      "choicesAr": [
+        "المركبة متوقفة عند إشارة حمراء",
+        "حُركت المركبة بعيدًا عن الطريق السريع وأُوقفت حيث يمكن أن تبقى بأمان",
+        "المركبة في ازدحام مروري",
+        "يتوقف السائق عند علامة توقف أو إشارة حمراء والمحرك يعمل والهاتف ممسوك"
+      ]
     },
     {
       "id": "gk-415",
@@ -2997,7 +3312,14 @@
       ],
       "answer": 2,
       "explanation": "The rule binds both the driver and the carrier.",
-      "source": "49 CFR §392.82(a)(2)"
+      "source": "49 CFR §392.82(a)(2)",
+      "qAr": "هل يجوز للناقل السماح لسائقيه باستخدام هاتف باليد أثناء القيادة أو اشتراطه؟",
+      "choicesAr": [
+        "نعم، إذا دفع الناقل ثمن الهاتف",
+        "نعم، لمكالمات الإرسال فقط",
+        "لا، الناقلون ممنوعون من السماح به أو اشتراطه",
+        "نعم، على الطرق الريفية"
+      ]
     },
     {
       "id": "gk-416",
@@ -3010,7 +3332,14 @@
       ],
       "answer": 3,
       "explanation": "Only a grave emergency with no safer option allows driving to continue to safety.",
-      "source": "49 CFR §392.3"
+      "source": "49 CFR §392.3",
+      "qAr": "هل يجوز للناقل السماح لسائق بالقيادة وهو مرهق أو مريض أكثر من أن يقود بأمان؟",
+      "choicesAr": [
+        "نعم، إذا قال السائق إنه يمكنه القيام برحلة أخرى",
+        "نعم، إذا أُخذت استراحة قهوة",
+        "نعم، إذا كانت الحمولة قابلة للتلف",
+        "لا، ما لم تكن حالة طوارئ خطيرة بلا خيار أكثر أمانًا"
+      ]
     },
     {
       "id": "gk-417",
@@ -3023,7 +3352,14 @@
       ],
       "answer": 0,
       "explanation": "Schedule I substances stay banned even with a medical note.",
-      "source": "49 CFR §392.4(c)"
+      "source": "49 CFR §392.4(c)",
+      "qAr": "أي دواء يجوز للسائق استخدامه أثناء الخدمة إذا نصح ممارس مرخص بأنه لن يؤثر على القيادة الآمنة؟",
+      "choicesAr": [
+        "مخدر مؤثر أو أمفيتامين موصوف لذلك السائق",
+        "مادة من الجدول الأول",
+        "أي دواء يوصي به صديق",
+        "أي دواء يشتريه السائق عبر الإنترنت"
+      ]
     },
     {
       "id": "gk-421",
@@ -3036,7 +3372,14 @@
       ],
       "answer": 1,
       "explanation": "Placarded loads need a higher-rated extinguisher than other loads.",
-      "source": "49 CFR §393.95(a)(1)(i)"
+      "source": "49 CFR §393.95(a)(1)(i)",
+      "qAr": "وحدة قدرة تنقل مواد خطرة تتطلب وسم لوحات يجب أن تحمل طفاية حريق بتصنيف لا يقل عن ماذا؟",
+      "choicesAr": [
+        "5 B:C",
+        "10 B:C",
+        "4 B:C",
+        "2 B:C"
+      ]
     },
     {
       "id": "gk-422",
@@ -3049,7 +3392,14 @@
       ],
       "answer": 2,
       "explanation": "It must also let you see whether it is fully charged.",
-      "source": "49 CFR §393.95(a)(4)"
+      "source": "49 CFR §393.95(a)(4)",
+      "qAr": "كيف يجب تركيب طفاية الحريق على وحدة القدرة ووضعها؟",
+      "choicesAr": [
+        "مرتخية في المقصورة للاستخدام السريع، أو داخل مقصورة مقفلة حيث لا يمكن للسائق الوصول إليها بسرعة",
+        "داخل مقصورة مقفلة",
+        "متاحة بسهولة ومثبتة بإحكام حتى لا تنزلق أو تتدحرج",
+        "في منطقة الشحنة خلف الحمولة"
+      ]
     },
     {
       "id": "gk-423",
@@ -3062,7 +3412,14 @@
       ],
       "answer": 3,
       "explanation": "Carry as many extra as needed to meet the §392.22 placement rules.",
-      "source": "49 CFR §393.95(f)(2)"
+      "source": "49 CFR §393.95(f)(2)",
+      "qAr": "إذا استخدمت مركبة شعلات بدل المثلثات، ما الحد الأدنى الذي يجب أن تحمله؟",
+      "choicesAr": [
+        "شعلتان",
+        "3 شعلات",
+        "12 شعلة",
+        "6 شعلات"
+      ]
     },
     {
       "id": "gk-424",
@@ -3075,7 +3432,14 @@
       ],
       "answer": 0,
       "explanation": "Fusees must meet UL standard 912.",
-      "source": "49 CFR §393.95(j)"
+      "source": "49 CFR §393.95(j)",
+      "qAr": "كم يجب أن تحترق كل شعلة مطلوبة؟",
+      "choicesAr": [
+        "30 دقيقة",
+        "5 دقائق",
+        "10 دقائق",
+        "ساعتان"
+      ]
     },
     {
       "id": "gk-425",
@@ -3088,7 +3452,14 @@
       ],
       "answer": 1,
       "explanation": "Cargo tanks for flammable gas or flammable liquid also may not carry them.",
-      "source": "49 CFR §393.95(g)"
+      "source": "49 CFR §393.95(g)",
+      "qAr": "أي حمولة لا يجوز نقلها مع شعلات أو أجهزة تحذير منتجة للهب على متنها؟",
+      "choicesAr": [
+        "أكياس حبوب محكمة",
+        "متفجرات القسم 1.1 أو 1.2 أو 1.3",
+        "صناديق فارغة على منصات نقالة",
+        "ركاب على حافلة"
+      ]
     },
     {
       "id": "gk-426",
@@ -3101,7 +3472,14 @@
       ],
       "answer": 2,
       "explanation": "They must be on standards that keep them upright.",
-      "source": "49 CFR §393.95(k)"
+      "source": "49 CFR §393.95(k)",
+      "qAr": "الأعلام الحمراء المطلوبة المستخدمة كأجهزة تحذير يجب أن تكون على الأقل بأي حجم؟",
+      "choicesAr": [
+        "4 بوصات مربعة",
+        "6 بوصات مربعة",
+        "12 بوصة مربعة",
+        "36 بوصة مربعة"
+      ]
     },
     {
       "id": "gk-427",
@@ -3114,7 +3492,14 @@
       ],
       "answer": 3,
       "explanation": "The driver must also use it when and as needed.",
-      "source": "49 CFR §392.8"
+      "source": "49 CFR §392.8",
+      "qAr": "قبل القيادة، يجب أن يتأكد السائق من أن معدات الطوارئ ماذا؟",
+      "choicesAr": [
+        "جديدة تمامًا وغير مستخدمة",
+        "مقفلة في منطقة الشحنة",
+        "مدرجة في ورقة الشحن",
+        "في مكانها وجاهزة للاستخدام"
+      ]
     },
     {
       "id": "gk-428",
@@ -3127,7 +3512,14 @@
       ],
       "answer": 0,
       "explanation": "Without that rear view, buses and trucks need two outside mirrors.",
-      "source": "49 CFR §393.80(b)(2)"
+      "source": "49 CFR §393.80(b)(2)",
+      "qAr": "شاحنة مبنية بحيث يمكن للسائق رؤية الخلف في مرآة داخلية تحتاج كم مرآة خارجية؟",
+      "choicesAr": [
+        "واحدة، في جانب السائق",
+        "لا شيء",
+        "اثنتان، واحدة في كل جانب",
+        "ثلاث، واحدة على السقف"
+      ]
     },
     {
       "id": "gk-430",
@@ -3140,7 +3532,14 @@
       ],
       "answer": 1,
       "explanation": "Keep it where the vehicle is housed or maintained, and show it to officials on demand.",
-      "source": "49 CFR §396.21(b)(1)"
+      "source": "49 CFR §396.21(b)(1)",
+      "qAr": "كم يجب الاحتفاظ بتقرير الفحص الدوري (السنوي)؟",
+      "choicesAr": [
+        "3 أشهر",
+        "14 شهرًا من تاريخ التقرير",
+        "30 يومًا من تاريخ التقرير",
+        "5 سنوات"
+      ]
     },
     {
       "id": "gk-431",
@@ -3153,7 +3552,14 @@
       ],
       "answer": 2,
       "explanation": "The report also names the motor carrier and certifies the inspection is accurate and complete.",
-      "source": "49 CFR §396.21(a)"
+      "source": "49 CFR §396.21(a)",
+      "qAr": "أي هذه يجب أن يكون في تقرير الفحص الدوري؟",
+      "choicesAr": [
+        "فقط اسم السائق",
+        "فقط تاريخ الفحص التالي",
+        "هوية المفتش والتاريخ والمركبة والمكونات المفحوصة",
+        "فقط رقم ضريبة الوقود واسم السائق وتاريخ آخر تغيير زيت للوحدة"
+      ]
     },
     {
       "id": "gk-432",
@@ -3166,7 +3572,14 @@
       ],
       "answer": 3,
       "explanation": "The decal also needs information that uniquely identifies the vehicle if it is not marked.",
-      "source": "49 CFR §396.17(c)(2)"
+      "source": "49 CFR §396.17(c)(2)",
+      "qAr": "يمكن لملصق على مركبة إظهار اجتيازها الفحص السنوي فقط إذا أظهر ماذا؟",
+      "choicesAr": [
+        "فقط لون المركبة واسم الورشة التي أنجزت العمل في السنة الأخيرة",
+        "فقط رقم رخصة السائق",
+        "فقط تاريخ آخر تغيير زيت",
+        "تاريخ الفحص واسم الناقل وعنوانه وشهادة اجتياز"
+      ]
     },
     {
       "id": "gk-433",
@@ -3179,7 +3592,14 @@
       ],
       "answer": 0,
       "explanation": "Another route is a federal or State training program or certificate.",
-      "source": "49 CFR §396.19(a)(3)(ii)"
+      "source": "49 CFR §396.19(a)(3)(ii)",
+      "qAr": "أي خيار يفي بمسار الخبرة للتأهل كمفتش سنوي؟",
+      "choicesAr": [
+        "تدريب أو خبرة مجموعهما سنة واحدة على الأقل",
+        "5 سنوات على الأقل كسائق",
+        "رخصة CDL محمولة لمدة 3 أشهر",
+        "لا خبرة، فقط نموذج موقع"
+      ]
     },
     {
       "id": "gk-434",
