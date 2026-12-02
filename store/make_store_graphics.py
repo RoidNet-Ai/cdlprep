@@ -13,6 +13,7 @@ GREEN = (27, 115, 64)
 
 FONTS = {
     "en": ("/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf", "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"),
+    "es": ("/usr/share/fonts/truetype/noto/NotoSans-ExtraBold.ttf", "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf"),
     "ar": ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
 }
 
@@ -125,13 +126,23 @@ T = {
  },
  "ar": {
   "h": [("اجتز اختبار", "CDL بثقة"), ("كل إجابة", "مع شرحها"), ("تدرّب كأنه", "يوم الامتحان"), ("تابع", "جاهزيتك"), ("مصادر حقيقية.", "تحضير حقيقي.")],
-  "c1": [("190+", "سؤال تدريب أصلي"), ("A · B", "الفئتان وكل الاختصاصات")],
+  "c1": [("1,400+", "سؤال تدريب أصلي"), ("A · B", "الفئتان وكل الاختصاصات")],
   "c2": [("49 CFR §383.91", "المصدر الرسمي لكل إجابة")],
   "c3": [("80%", "نسبة النجاح مثل الامتحان")],
   "c4": [("74%", "نسبة الدقة"), ("42/50", "اجتزت الامتحان")],
-  "t5": [("190+", "سؤال تدريب أصلي"), ("49 CFR · FMCSA", "مصدر لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("A · B", "الفئتان وكل الاختصاصات")],
+  "t5": [("1,400+", "سؤال تدريب أصلي"), ("49 CFR · FMCSA", "مصدر لكل إجابة"), ("بدون إنترنت", "ولا حاجة لحساب"), ("A · B", "الفئتان وكل الاختصاصات")],
   "note": "أسئلة تدريب أصلية وليست أسئلة الامتحان الرسمية.",
-  "fg1": "اجتز اختبار CDL", "fg2": "190+ سؤال تدريب أصلي",
+  "fg1": "اجتز اختبار CDL", "fg2": "1,400+ سؤال تدريب أصلي",
+ },
+ "es": {
+  "h": [("Aprueba tu", "examen CDL"), ("Cada respuesta", "explicada"), ("Practica como", "el día del examen"), ("Sigue tu", "preparación"), ("Fuentes reales.", "Estudio real.")],
+  "c1": [("1,400+", "preguntas originales"), ("Clase A · B", "y todos los endosos")],
+  "c2": [("49 CFR §383.91", "fuente oficial mostrada")],
+  "c3": [("80% para aprobar", "como el examen real")],
+  "c4": [("74%", "precisión"), ("42/50", "examen aprobado")],
+  "t5": [("1,400+", "preguntas de práctica originales"), ("49 CFR · FMCSA", "fuente para cada respuesta"), ("Sin internet", "no necesita cuenta"), ("Clase A · B", "más todos los endosos")],
+  "note": "Preguntas de práctica originales. No son preguntas del examen oficial.",
+  "fg1": "Aprueba tu examen CDL", "fg2": "1,400+ preguntas originales",
  },
 }
 
@@ -201,5 +212,6 @@ def feature(lang):
     save(img, f"{lang}_feature_graphic.png")
 
 if __name__ == "__main__":
-    for l in ("en", "ar"):
+    import sys as _s
+    for l in (_s.argv[1:] or ["en", "ar", "es"]):
         frames(l); feature(l)

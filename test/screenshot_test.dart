@@ -159,7 +159,9 @@ void main() {
     Future<void> answered(List<Question> qs, String cat, bool right) async {
       final q = qs.first;
       final pick = right ? q.answerIndex : (q.answerIndex + 1) % q.choices.length;
-      await tester.tap(find.text(q.choices[pick]));
+      final tiles = find.byWidgetPredicate(
+          (w) => w.runtimeType.toString() == '_ChoiceTile');
+      await tester.tap(tiles.at(pick));
       await tester.pumpAndSettle();
       // Let the translated-explanation asset finish loading before the shot.
       await tester.runAsync(
