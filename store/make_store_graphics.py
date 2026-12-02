@@ -115,13 +115,13 @@ def save(base, name):
 T = {
  "en": {
   "h": [("Pass your", "CDL exam"), ("Every answer", "explained"), ("Practice like", "exam day"), ("Track your", "readiness"), ("Real sources.", "Real prep.")],
-  "c1": [("190+", "original questions"), ("Class A · B", "and all endorsements")],
+  "c1": [("1,400+", "original questions"), ("Class A · B", "and all endorsements")],
   "c2": [("49 CFR §383.91", "official source shown")],
   "c3": [("80% to pass", "like the real test")],
   "c4": [("74%", "accuracy"), ("42/50", "exam passed")],
-  "t5": [("190+", "original practice questions"), ("49 CFR · FMCSA", "a source for every answer"), ("Works offline", "no account needed"), ("Class A · B", "plus all endorsements")],
+  "t5": [("1,400+", "original practice questions"), ("49 CFR · FMCSA", "a source for every answer"), ("Works offline", "no account needed"), ("Class A · B", "plus all endorsements")],
   "note": "Original practice questions. Not official exam questions.",
-  "fg1": "Pass your CDL exam", "fg2": "190+ original questions",
+  "fg1": "Pass your CDL exam", "fg2": "1,400+ original questions",
  },
  "ar": {
   "h": [("اجتز اختبار", "CDL بثقة"), ("كل إجابة", "مع شرحها"), ("تدرّب كأنه", "يوم الامتحان"), ("تابع", "جاهزيتك"), ("مصادر حقيقية.", "تحضير حقيقي.")],

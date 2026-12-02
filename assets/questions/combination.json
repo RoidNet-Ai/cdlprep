@@ -382,26 +382,6 @@
    ]
   },
   {
-   "id": "cv-209",
-   "q": "How many saddle-mounts may be used in any driveaway-towaway combination?",
-   "choices": [
-    "No more than six, if every vehicle has working brakes",
-    "No more than one, since the rear vehicle must be rigid",
-    "No more than three",
-    "As many as the towing vehicle can pull on level road"
-   ],
-   "answer": 2,
-   "explanation": "The limit is three saddle-mounts.",
-   "source": "49 CFR §393.71(a)(1)",
-   "qAr": "كم نقطة تثبيت سرجية يجوز استعمالها في أي مجموعة نقل بالسحب؟",
-   "choicesAr": [
-    "لا أكثر من ست، إذا كانت لكل مركبة فرامل عاملة",
-    "لا أكثر من واحدة، إذ يجب أن تكون المركبة الخلفية صلبة",
-    "لا أكثر من ثلاث",
-    "بقدر ما تستطيع المركبة الجارة سحبه على طريق مستوٍ"
-   ]
-  },
-  {
    "id": "cv-210",
    "q": "How many tow-bar or ball-and-socket couplings may be used in one driveaway-towaway combination?",
    "choices": [

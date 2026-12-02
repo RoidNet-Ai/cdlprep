@@ -1,6 +1,6 @@
 US Commercial Driver's License knowledge-test prep, offline-first.
 
-- 1,500+ original practice questions across general knowledge, air brakes, combination vehicles, pre-trip inspection, cargo securement and the HazMat, tanker, doubles/triples, passenger and school bus endorsements
+- 1,400+ original practice questions across general knowledge, air brakes, combination vehicles, pre-trip inspection, cargo securement and the HazMat, tanker, doubles/triples, passenger and school bus endorsements
 - Timed exam simulator at the 80% pass mark
 - Missed-question review queue, bookmarks, search and per-category stats
 - Every question has an explanation and a public federal source (49 CFR / FMCSA guidance)

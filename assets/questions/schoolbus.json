@@ -1,285 +1,265 @@
 {
-  "category": "schoolbus",
-  "questions": [
-    {
-      "id": "sb-001",
-      "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:",
-      "choices": [
-        "A teacher's certificate issued by the local school board, and a written test on the district policy handbook",
-        "A school bus knowledge test and a skills test in a school bus",
-        "A first aid and CPR card plus a clean driving record",
-        "An employment letter from the school district office"
-      ],
-      "answer": 1,
-      "explanation": "A school bus endorsement requires passing the passenger endorsement tests plus a school bus knowledge test and a skills test.",
-      "source": "49 CFR §383.123(a)",
-      "qAr": "يتطلب تصريح الحافلة المدرسية (S)، إضافة إلى تصريح الركاب:",
-      "choicesAr": [
-        "شهادة تدريس صادرة عن مجلس المدرسة المحلي، واختبارًا كتابيًا على دليل سياسة المنطقة",
-        "اختبار معرفة حافلة مدرسية واختبار مهارات في حافلة مدرسية",
-        "بطاقة إسعاف أولي وإنعاش قلبي وسجل قيادة نظيفًا",
-        "خطاب توظيف من مكتب المنطقة المدرسية"
-      ]
-    },
-    {
-      "id": "sb-011",
-      "q": "The school bus endorsement knowledge test must cover which topics?",
-      "choices": [
-        "Only parking rules on the streets around school grounds",
-        "Only cargo securement for classroom supply deliveries",
-        "Only air brake adjustment procedures for school routes, plus the safe handling of cargo and load binders in a trailer",
-        "Loading and unloading children, emergency exits and railroad crossing laws"
-      ],
-      "answer": 3,
-      "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
-      "source": "49 CFR §383.123(a)(2)",
-      "qAr": "أي مواضيع يجب أن يغطيها اختبار معرفة تصريح الحافلة المدرسية؟",
-      "choicesAr": [
-        "قواعد الوقوف فقط في الشوارع حول ساحات المدرسة",
-        "تثبيت الشحن فقط لتوصيلات مستلزمات الفصول",
-        "إجراءات ضبط الفرامل الهوائية فقط للمسارات المدرسية، مع التعامل الآمن مع الشحن وشدادات الأحمال في مقطورة",
-        "تحميل وإنزال الأطفال ومخارج الطوارئ وقوانين معابر السكك الحديد"
-      ]
-    },
-    {
-      "id": "sb-201",
-      "q": "Besides the school bus knowledge test, what must a school bus endorsement applicant also pass?",
-      "choices": [
-        "The passenger endorsement knowledge and skills tests",
-        "The tank vehicle endorsement knowledge test",
-        "The hazmat endorsement knowledge test and a skills test",
-        "The doubles and triples endorsement knowledge test"
-      ],
-      "answer": 0,
-      "explanation": "The school bus endorsement builds on the passenger endorsement.",
-      "source": "49 CFR §383.123(a)(1)",
-      "qAr": "إضافة إلى اختبار معرفة الحافلة المدرسية، ماذا يجب أن يجتاز المتقدم لتصريح الحافلة المدرسية أيضًا؟",
-      "choicesAr": [
-        "اختباري معرفة ومهارات تصريح الركاب",
-        "اختبار معرفة تصريح مركبات الصهاريج",
-        "اختبار معرفة تصريح المواد الخطرة واختبار مهارات",
-        "اختبار معرفة تصريح المقطورات المزدوجة والثلاثية"
-      ]
-    },
-    {
-      "id": "sb-202",
-      "q": "In what vehicle must the school bus skills test be taken?",
-      "choices": [
-        "A pickup truck with a passenger endorsement attached",
-        "A tractor-trailer of the group the applicant will drive, or a pickup of the same group if it seats nine",
-        "A school bus of the same vehicle group as the applicant will drive",
-        "A passenger car with a current inspection sticker"
-      ],
-      "answer": 2,
-      "explanation": "The group is defined in §383.91(a).",
-      "source": "49 CFR §383.123(a)(3)",
-      "qAr": "في أي مركبة يجب إجراء اختبار مهارات الحافلة المدرسية؟",
-      "choicesAr": [
-        "شاحنة بيك أب مع تصريح ركاب مرفق",
-        "جرار مقطورة من المجموعة التي سيقودها المتقدم، أو بيك أب من نفس المجموعة إذا تسع لتسعة",
-        "حافلة مدرسية من نفس مجموعة المركبات التي سيقودها المتقدم",
-        "سيارة ركاب بملصق فحص ساري"
-      ]
-    },
-    {
-      "id": "sb-203",
-      "q": "Loading children knowledge for the S endorsement includes safe operation of what?",
-      "choices": [
-        "Cruise control, hill-hold and speed limiter settings",
-        "Cargo winches and load binders for flatbed freight",
-        "Trailer landing gear, fifth wheel locks and the load binders used when hauling steel coils on a flatbed",
-        "Stop signal devices, external mirror systems and flashing lights"
-      ],
-      "answer": 3,
-      "explanation": "It covers other warning and passenger safety devices required for school buses.",
-      "source": "49 CFR §383.123(a)(2)(i)",
-      "qAr": "تشمل معرفة تحميل الأطفال لتصريح S التشغيل الآمن لأي أجهزة؟",
-      "choicesAr": [
-        "إعدادات مثبت السرعة ومساعد التلال ومحدد السرعة",
-        "روافع الشحن وشدادات الأحمال لشحنات الأسطح المسطحة",
-        "معدات هبوط المقطورة وأقفال العجلة الخامسة وشدادات الأحمال",
-        "أجهزة إشارة التوقف وأنظمة المرايا الخارجية والأضواء الوامضة"
-      ]
-    },
-    {
-      "id": "sb-204",
-      "q": "What must an applicant for the school bus endorsement first qualify for?",
-      "choices": [
-        "The passenger endorsement, knowledge and skills",
-        "The doubles endorsement, knowledge and skills",
-        "The tanker endorsement, knowledge and skills",
-        "The hazmat endorsement, knowledge and skills"
-      ],
-      "answer": 0,
-      "explanation": "The school bus test then adds its own topics.",
-      "source": "49 CFR §383.123(a)(1)",
-      "qAr": "على ماذا يجب أن يتأهل المتقدم لتصريح الحافلة المدرسية أولًا؟",
-      "choicesAr": [
-        "تصريح الركاب، معرفة ومهارات",
-        "تصريح المقطورات المزدوجة، معرفة ومهارات",
-        "تصريح الصهاريج، معرفة ومهارات",
-        "تصريح المواد الخطرة، معرفة ومهارات"
-      ]
-    },
-    {
-      "id": "sb-205",
-      "q": "Which topics must the school bus knowledge test cover?",
-      "choices": [
-        "Only fare collection, uniform codes and cleaning schedules",
-        "Loading children, stop signal devices, emergency exits and railroad crossings",
-        "Only fuel economy, tire rotation and ticket price rules, which are set by the school board each year, plus cargo tie-downs",
-        "Only seat belt law, route maps and hours of service"
-      ],
-      "answer": 1,
-      "explanation": "It includes external mirror systems and flashing lights.",
-      "source": "49 CFR §383.123(a)(2)",
-      "qAr": "أي مواضيع يجب أن يغطيها اختبار معرفة الحافلة المدرسية؟",
-      "choicesAr": [
-        "تحصيل الأجرة فقط وقواعد الزي وجداول التنظيف",
-        "تحميل الأطفال وأجهزة إشارة التوقف ومخارج الطوارئ ومعابر السكك الحديد",
-        "اقتصاد الوقود فقط وتدوير الإطارات وقواعد أسعار التذاكر، التي يضعها مجلس المدرسة سنويًا، مع تثبيت الشحن",
-        "قانون حزام الأمان فقط وخرائط المسارات وساعات الخدمة"
-      ]
-    },
-    {
-      "id": "sb-206",
-      "q": "In what vehicle must a school bus skills test be taken?",
-      "choices": [
-        "Any transit bus owned by the school district itself",
-        "Any straight truck of the group the applicant will drive, or a pickup of a similar group with a trailer",
-        "A school bus of the same vehicle group the applicant will drive",
-        "A pickup truck that matches the applicant's weight class"
-      ],
-      "answer": 2,
-      "explanation": "The group is defined in §383.91(a).",
-      "source": "49 CFR §383.123(a)(3)",
-      "qAr": "في أي مركبة يجب إجراء اختبار مهارات الحافلة المدرسية؟",
-      "choicesAr": [
-        "أي حافلة نقل تملكها المنطقة المدرسية نفسها",
-        "أي شاحنة مستقيمة من المجموعة التي سيقودها المتقدم، أو بيك أب من مجموعة مشابهة بمقطورة",
-        "حافلة مدرسية من نفس مجموعة المركبات التي سيقودها المتقدم",
-        "شاحنة بيك أب تطابق فئة وزن المتقدم"
-      ]
-    },
-    {
-      "id": "sb-207",
-      "q": "What must school bus drivers know about the devices on their bus?",
-      "choices": [
-        "Only the radio, the heater and the rear defroster",
-        "Only the dome lights and the driver seat covers",
-        "Only the windshield wipers and the washer fluid level, since stop signal devices are left to the mechanic on duty",
-        "Safe operation of stop signal devices and flashing lights"
-      ],
-      "answer": 3,
-      "explanation": "These are required by State or Federal law for school buses.",
-      "source": "49 CFR §383.123(a)(2)(i)",
-      "qAr": "ماذا يجب أن يعرف سائقو الحافلات المدرسية عن الأجهزة على حافلتهم؟",
-      "choicesAr": [
-        "الراديو والسخان ومزيل الصقيع الخلفي فقط",
-        "أضواء السقف وأغطية مقعد السائق فقط",
-        "مساحات الزجاج ومستوى سائل الغسيل فقط، إذ تُترك أجهزة إشارة التوقف للميكانيكي المناوب",
-        "التشغيل الآمن لأجهزة إشارة التوقف والأضواء الوامضة"
-      ]
-    },
-    {
-      "id": "sb-208",
-      "q": "What emergency knowledge must the school bus test cover?",
-      "choices": [
-        "Cargo loading procedures, load binders and tie-down limits for steel coils, which are listed in the test outline",
-        "Emergency exits and procedures for safely evacuating passengers",
-        "Fuel prices, toll roads and route maps for field trips",
-        "Fare collection and ticket sales procedures at stations"
-      ],
-      "answer": 1,
-      "explanation": "Railroad-highway crossing laws must also be known.",
-      "source": "49 CFR §383.123(a)(2)(ii)",
-      "qAr": "أي معرفة طوارئ يجب أن يغطيها اختبار الحافلة المدرسية؟",
-      "choicesAr": [
-        "إجراءات تحميل الشحن وشدادات الأحمال وحدود التثبيت لملفات الصلب، المدرجة في مخطط الاختبار",
-        "مخارج الطوارئ وإجراءات إخلاء الركاب بأمان",
-        "أسعار الوقود والطرق مدفوعة الرسوم وخرائط مسارات الرحلات الميدانية",
-        "إجراءات تحصيل الأجرة ومبيعات التذاكر في المحطات"
-      ]
-    },
-    {
-      "id": "sb-209",
-      "q": "What must a school bus endorsement applicant first qualify for?",
-      "choices": [
-        "The double and triple trailer endorsement, by passing its test",
-        "The passenger endorsement, by passing its knowledge and skills tests",
-        "The hazardous materials endorsement, by passing its knowledge test",
-        "The tanker endorsement, by passing its knowledge test"
-      ],
-      "answer": 1,
-      "explanation": "School bus requires the passenger endorsement first.",
-      "source": "49 CFR §383.123(a)(1)",
-      "qAr": "ما الذي يجب أن يتأهل له مقدم طلب اعتماد الحافلة المدرسية أولًا؟",
-      "choicesAr": [
-        "اعتماد المقطورات المزدوجة والثلاثية، باجتياز اختباره",
-        "اعتماد الركاب، باجتياز اختباري المعرفة والمهارات",
-        "اعتماد المواد الخطرة، باجتياز اختبار معرفته",
-        "اعتماد الصهريج، باجتياز اختبار معرفته"
-      ]
-    },
-    {
-      "id": "sb-210",
-      "q": "Which school bus devices must an applicant know how to operate safely when loading and unloading children?",
-      "choices": [
-        "Only the wipers and the horn, which are used in all weather",
-        "Only the seat belts and the luggage rack, which are standard",
-        "Stop signal devices, external mirror systems and flashing lights",
-        "Only the radio and the heater, which are used on every trip"
-      ],
-      "answer": 2,
-      "explanation": "Know stop signals, mirrors and flashing lights.",
-      "source": "49 CFR §383.123(a)(2)(i)",
-      "qAr": "أي أجهزة حافلة مدرسية يجب أن يعرف مقدم الطلب تشغيلها بأمان عند تحميل وتفريغ الأطفال؟",
-      "choicesAr": [
-        "فقط المساحات والبوق، اللذان يُستخدمان في كل طقس",
-        "فقط أحزمة الأمان ورف الأمتعة، وهما قياسيان",
-        "أجهزة إشارة التوقف وأنظمة المرايا الخارجية والأضواء الوامضة",
-        "فقط الراديو والمدفأة، اللذان يُستخدمان في كل رحلة"
-      ]
-    },
-    {
-      "id": "sb-211",
-      "q": "A school bus endorsement knowledge test covers what about evacuation?",
-      "choices": [
-        "Only the way to lock the doors, once the children have left",
-        "Only the way to call the school, once a delay has occurred",
-        "Only the way to fill out a report, once the trip has ended",
-        "Emergency exits and procedures for safely evacuating passengers"
-      ],
-      "answer": 3,
-      "explanation": "Know exits and evacuation procedures.",
-      "source": "49 CFR §383.123(a)(2)(ii)",
-      "qAr": "يغطي اختبار معرفة اعتماد الحافلة المدرسية ماذا عن الإخلاء؟",
-      "choicesAr": [
-        "فقط طريقة قفل الأبواب، بعد مغادرة الأطفال",
-        "فقط طريقة الاتصال بالمدرسة، بعد حدوث تأخير",
-        "فقط طريقة تعبئة تقرير، بعد انتهاء الرحلة",
-        "مخارج الطوارئ وإجراءات إخلاء الركاب بأمان"
-      ]
-    },
-    {
-      "id": "sb-212",
-      "q": "Which laws must a school bus applicant know about railroad-highway grade crossings?",
-      "choices": [
-        "State and Federal laws and regulations on safely crossing them",
-        "Only the laws of the home town where the school is located",
-        "Only the laws of other countries, for the sake of comparison",
-        "None, since crossings are not part of the school bus test"
-      ],
-      "answer": 0,
-      "explanation": "Know State and Federal grade crossing laws.",
-      "source": "49 CFR §383.123(a)(2)(iii)",
-      "qAr": "أي القوانين يجب أن يعرفها مقدم طلب الحافلة المدرسية عن معابر السكك الحديدية-الطرق على المستوى؟",
-      "choicesAr": [
-        "قوانين ولوائح الولاية والفيدرالية عن عبورها بأمان",
-        "فقط قوانين مسقط الرأس حيث تقع المدرسة",
-        "فقط قوانين الدول الأخرى، لغرض المقارنة",
-        "لا شيء، لأن المعابر ليست جزءًا من اختبار الحافلة المدرسية"
-      ]
-    }
-  ]
+ "category": "schoolbus",
+ "questions": [
+  {
+   "id": "sb-001",
+   "q": "The school bus (S) endorsement requires, on top of the passenger endorsement:",
+   "choices": [
+    "A teacher's certificate issued by the local school board, and a written test on the district policy handbook",
+    "A school bus knowledge test and a skills test in a school bus",
+    "A first aid and CPR card plus a clean driving record",
+    "An employment letter from the school district office"
+   ],
+   "answer": 1,
+   "explanation": "A school bus endorsement requires passing the passenger endorsement tests plus a school bus knowledge test and a skills test.",
+   "source": "49 CFR §383.123(a)",
+   "qAr": "يتطلب تصريح الحافلة المدرسية (S)، إضافة إلى تصريح الركاب:",
+   "choicesAr": [
+    "شهادة تدريس صادرة عن مجلس المدرسة المحلي، واختبارًا كتابيًا على دليل سياسة المنطقة",
+    "اختبار معرفة حافلة مدرسية واختبار مهارات في حافلة مدرسية",
+    "بطاقة إسعاف أولي وإنعاش قلبي وسجل قيادة نظيفًا",
+    "خطاب توظيف من مكتب المنطقة المدرسية"
+   ]
+  },
+  {
+   "id": "sb-011",
+   "q": "The school bus endorsement knowledge test must cover which topics?",
+   "choices": [
+    "Only parking rules on the streets around school grounds",
+    "Only cargo securement for classroom supply deliveries",
+    "Only air brake adjustment procedures for school routes, plus the safe handling of cargo and load binders in a trailer",
+    "Loading and unloading children, emergency exits and railroad crossing laws"
+   ],
+   "answer": 3,
+   "explanation": "The federal rule lists these topics among the school bus knowledge test subjects.",
+   "source": "49 CFR §383.123(a)(2)",
+   "qAr": "أي مواضيع يجب أن يغطيها اختبار معرفة تصريح الحافلة المدرسية؟",
+   "choicesAr": [
+    "قواعد الوقوف فقط في الشوارع حول ساحات المدرسة",
+    "تثبيت الشحن فقط لتوصيلات مستلزمات الفصول",
+    "إجراءات ضبط الفرامل الهوائية فقط للمسارات المدرسية، مع التعامل الآمن مع الشحن وشدادات الأحمال في مقطورة",
+    "تحميل وإنزال الأطفال ومخارج الطوارئ وقوانين معابر السكك الحديد"
+   ]
+  },
+  {
+   "id": "sb-201",
+   "q": "Besides the school bus knowledge test, what must a school bus endorsement applicant also pass?",
+   "choices": [
+    "The passenger endorsement knowledge and skills tests",
+    "The tank vehicle endorsement knowledge test",
+    "The hazmat endorsement knowledge test and a skills test",
+    "The doubles and triples endorsement knowledge test"
+   ],
+   "answer": 0,
+   "explanation": "The school bus endorsement builds on the passenger endorsement.",
+   "source": "49 CFR §383.123(a)(1)",
+   "qAr": "إضافة إلى اختبار معرفة الحافلة المدرسية، ماذا يجب أن يجتاز المتقدم لتصريح الحافلة المدرسية أيضًا؟",
+   "choicesAr": [
+    "اختباري معرفة ومهارات تصريح الركاب",
+    "اختبار معرفة تصريح مركبات الصهاريج",
+    "اختبار معرفة تصريح المواد الخطرة واختبار مهارات",
+    "اختبار معرفة تصريح المقطورات المزدوجة والثلاثية"
+   ]
+  },
+  {
+   "id": "sb-202",
+   "q": "In what vehicle must the school bus skills test be taken?",
+   "choices": [
+    "A pickup truck with a passenger endorsement attached",
+    "A tractor-trailer of the group the applicant will drive, or a pickup of the same group if it seats nine",
+    "A school bus of the same vehicle group as the applicant will drive",
+    "A passenger car with a current inspection sticker"
+   ],
+   "answer": 2,
+   "explanation": "The group is defined in §383.91(a).",
+   "source": "49 CFR §383.123(a)(3)",
+   "qAr": "في أي مركبة يجب إجراء اختبار مهارات الحافلة المدرسية؟",
+   "choicesAr": [
+    "شاحنة بيك أب مع تصريح ركاب مرفق",
+    "جرار مقطورة من المجموعة التي سيقودها المتقدم، أو بيك أب من نفس المجموعة إذا تسع لتسعة",
+    "حافلة مدرسية من نفس مجموعة المركبات التي سيقودها المتقدم",
+    "سيارة ركاب بملصق فحص ساري"
+   ]
+  },
+  {
+   "id": "sb-203",
+   "q": "Loading children knowledge for the S endorsement includes safe operation of what?",
+   "choices": [
+    "Cruise control, hill-hold and speed limiter settings",
+    "Cargo winches and load binders for flatbed freight",
+    "Trailer landing gear, fifth wheel locks and the load binders used when hauling steel coils on a flatbed",
+    "Stop signal devices, external mirror systems and flashing lights"
+   ],
+   "answer": 3,
+   "explanation": "It covers other warning and passenger safety devices required for school buses.",
+   "source": "49 CFR §383.123(a)(2)(i)",
+   "qAr": "تشمل معرفة تحميل الأطفال لتصريح S التشغيل الآمن لأي أجهزة؟",
+   "choicesAr": [
+    "إعدادات مثبت السرعة ومساعد التلال ومحدد السرعة",
+    "روافع الشحن وشدادات الأحمال لشحنات الأسطح المسطحة",
+    "معدات هبوط المقطورة وأقفال العجلة الخامسة وشدادات الأحمال",
+    "أجهزة إشارة التوقف وأنظمة المرايا الخارجية والأضواء الوامضة"
+   ]
+  },
+  {
+   "id": "sb-204",
+   "q": "What must an applicant for the school bus endorsement first qualify for?",
+   "choices": [
+    "The passenger endorsement, knowledge and skills",
+    "The doubles endorsement, knowledge and skills",
+    "The tanker endorsement, knowledge and skills",
+    "The hazmat endorsement, knowledge and skills"
+   ],
+   "answer": 0,
+   "explanation": "The school bus test then adds its own topics.",
+   "source": "49 CFR §383.123(a)(1)",
+   "qAr": "على ماذا يجب أن يتأهل المتقدم لتصريح الحافلة المدرسية أولًا؟",
+   "choicesAr": [
+    "تصريح الركاب، معرفة ومهارات",
+    "تصريح المقطورات المزدوجة، معرفة ومهارات",
+    "تصريح الصهاريج، معرفة ومهارات",
+    "تصريح المواد الخطرة، معرفة ومهارات"
+   ]
+  },
+  {
+   "id": "sb-205",
+   "q": "Which topics must the school bus knowledge test cover?",
+   "choices": [
+    "Only fare collection, uniform codes and cleaning schedules",
+    "Loading children, stop signal devices, emergency exits and railroad crossings",
+    "Only fuel economy, tire rotation and ticket price rules, which are set by the school board each year, plus cargo tie-downs",
+    "Only seat belt law, route maps and hours of service"
+   ],
+   "answer": 1,
+   "explanation": "It includes external mirror systems and flashing lights.",
+   "source": "49 CFR §383.123(a)(2)",
+   "qAr": "أي مواضيع يجب أن يغطيها اختبار معرفة الحافلة المدرسية؟",
+   "choicesAr": [
+    "تحصيل الأجرة فقط وقواعد الزي وجداول التنظيف",
+    "تحميل الأطفال وأجهزة إشارة التوقف ومخارج الطوارئ ومعابر السكك الحديد",
+    "اقتصاد الوقود فقط وتدوير الإطارات وقواعد أسعار التذاكر، التي يضعها مجلس المدرسة سنويًا، مع تثبيت الشحن",
+    "قانون حزام الأمان فقط وخرائط المسارات وساعات الخدمة"
+   ]
+  },
+  {
+   "id": "sb-207",
+   "q": "What must school bus drivers know about the devices on their bus?",
+   "choices": [
+    "Only the radio, the heater and the rear defroster",
+    "Only the dome lights and the driver seat covers",
+    "Only the windshield wipers and the washer fluid level, since stop signal devices are left to the mechanic on duty",
+    "Safe operation of stop signal devices and flashing lights"
+   ],
+   "answer": 3,
+   "explanation": "These are required by State or Federal law for school buses.",
+   "source": "49 CFR §383.123(a)(2)(i)",
+   "qAr": "ماذا يجب أن يعرف سائقو الحافلات المدرسية عن الأجهزة على حافلتهم؟",
+   "choicesAr": [
+    "الراديو والسخان ومزيل الصقيع الخلفي فقط",
+    "أضواء السقف وأغطية مقعد السائق فقط",
+    "مساحات الزجاج ومستوى سائل الغسيل فقط، إذ تُترك أجهزة إشارة التوقف للميكانيكي المناوب",
+    "التشغيل الآمن لأجهزة إشارة التوقف والأضواء الوامضة"
+   ]
+  },
+  {
+   "id": "sb-208",
+   "q": "What emergency knowledge must the school bus test cover?",
+   "choices": [
+    "Cargo loading procedures, load binders and tie-down limits for steel coils, which are listed in the test outline",
+    "Emergency exits and procedures for safely evacuating passengers",
+    "Fuel prices, toll roads and route maps for field trips",
+    "Fare collection and ticket sales procedures at stations"
+   ],
+   "answer": 1,
+   "explanation": "Railroad-highway crossing laws must also be known.",
+   "source": "49 CFR §383.123(a)(2)(ii)",
+   "qAr": "أي معرفة طوارئ يجب أن يغطيها اختبار الحافلة المدرسية؟",
+   "choicesAr": [
+    "إجراءات تحميل الشحن وشدادات الأحمال وحدود التثبيت لملفات الصلب، المدرجة في مخطط الاختبار",
+    "مخارج الطوارئ وإجراءات إخلاء الركاب بأمان",
+    "أسعار الوقود والطرق مدفوعة الرسوم وخرائط مسارات الرحلات الميدانية",
+    "إجراءات تحصيل الأجرة ومبيعات التذاكر في المحطات"
+   ]
+  },
+  {
+   "id": "sb-209",
+   "q": "What must a school bus endorsement applicant first qualify for?",
+   "choices": [
+    "The double and triple trailer endorsement, by passing its test",
+    "The passenger endorsement, by passing its knowledge and skills tests",
+    "The hazardous materials endorsement, by passing its knowledge test",
+    "The tanker endorsement, by passing its knowledge test"
+   ],
+   "answer": 1,
+   "explanation": "School bus requires the passenger endorsement first.",
+   "source": "49 CFR §383.123(a)(1)",
+   "qAr": "ما الذي يجب أن يتأهل له مقدم طلب اعتماد الحافلة المدرسية أولًا؟",
+   "choicesAr": [
+    "اعتماد المقطورات المزدوجة والثلاثية، باجتياز اختباره",
+    "اعتماد الركاب، باجتياز اختباري المعرفة والمهارات",
+    "اعتماد المواد الخطرة، باجتياز اختبار معرفته",
+    "اعتماد الصهريج، باجتياز اختبار معرفته"
+   ]
+  },
+  {
+   "id": "sb-210",
+   "q": "Which school bus devices must an applicant know how to operate safely when loading and unloading children?",
+   "choices": [
+    "Only the wipers and the horn, which are used in all weather",
+    "Only the seat belts and the luggage rack, which are standard",
+    "Stop signal devices, external mirror systems and flashing lights",
+    "Only the radio and the heater, which are used on every trip"
+   ],
+   "answer": 2,
+   "explanation": "Know stop signals, mirrors and flashing lights.",
+   "source": "49 CFR §383.123(a)(2)(i)",
+   "qAr": "أي أجهزة حافلة مدرسية يجب أن يعرف مقدم الطلب تشغيلها بأمان عند تحميل وتفريغ الأطفال؟",
+   "choicesAr": [
+    "فقط المساحات والبوق، اللذان يُستخدمان في كل طقس",
+    "فقط أحزمة الأمان ورف الأمتعة، وهما قياسيان",
+    "أجهزة إشارة التوقف وأنظمة المرايا الخارجية والأضواء الوامضة",
+    "فقط الراديو والمدفأة، اللذان يُستخدمان في كل رحلة"
+   ]
+  },
+  {
+   "id": "sb-211",
+   "q": "A school bus endorsement knowledge test covers what about evacuation?",
+   "choices": [
+    "Only the way to lock the doors, once the children have left",
+    "Only the way to call the school, once a delay has occurred",
+    "Only the way to fill out a report, once the trip has ended",
+    "Emergency exits and procedures for safely evacuating passengers"
+   ],
+   "answer": 3,
+   "explanation": "Know exits and evacuation procedures.",
+   "source": "49 CFR §383.123(a)(2)(ii)",
+   "qAr": "يغطي اختبار معرفة اعتماد الحافلة المدرسية ماذا عن الإخلاء؟",
+   "choicesAr": [
+    "فقط طريقة قفل الأبواب، بعد مغادرة الأطفال",
+    "فقط طريقة الاتصال بالمدرسة، بعد حدوث تأخير",
+    "فقط طريقة تعبئة تقرير، بعد انتهاء الرحلة",
+    "مخارج الطوارئ وإجراءات إخلاء الركاب بأمان"
+   ]
+  },
+  {
+   "id": "sb-212",
+   "q": "Which laws must a school bus applicant know about railroad-highway grade crossings?",
+   "choices": [
+    "State and Federal laws and regulations on safely crossing them",
+    "Only the laws of the home town where the school is located",
+    "Only the laws of other countries, for the sake of comparison",
+    "None, since crossings are not part of the school bus test"
+   ],
+   "answer": 0,
+   "explanation": "Know State and Federal grade crossing laws.",
+   "source": "49 CFR §383.123(a)(2)(iii)",
+   "qAr": "أي القوانين يجب أن يعرفها مقدم طلب الحافلة المدرسية عن معابر السكك الحديدية-الطرق على المستوى؟",
+   "choicesAr": [
+    "قوانين ولوائح الولاية والفيدرالية عن عبورها بأمان",
+    "فقط قوانين مسقط الرأس حيث تقع المدرسة",
+    "فقط قوانين الدول الأخرى، لغرض المقارنة",
+    "لا شيء، لأن المعابر ليست جزءًا من اختبار الحافلة المدرسية"
+   ]
+  }
+ ]
 }

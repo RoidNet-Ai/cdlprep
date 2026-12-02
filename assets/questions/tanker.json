@@ -1,545 +1,525 @@
 {
-  "category": "tanker",
-  "questions": [
-    {
-      "id": "tk-009",
-      "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
-      "choices": [
-        "1,000 gallons",
-        "119 gallons",
-        "500 gallons",
-        "5,000 gallons"
-      ],
-      "answer": 0,
-      "explanation": "A tank vehicle has individual tanks over 119 gallons and an aggregate rated capacity of 1,000 gallons or more.",
-      "source": "49 CFR §383.5",
-      "qAr": "لأغراض CDL، مركبة الصهريج لها صهاريج بسعة إجمالية مُقيَّمة لا تقل عن:",
-      "choicesAr": [
-        "1,000 غالون",
-        "119 غالونًا",
-        "500 غالون",
-        "5,000 غالون"
-      ]
-    },
-    {
-      "id": "tk-010",
-      "q": "A person who operates a tank vehicle with an aggregate rated capacity of 1,000 gallons or more must also hold:",
-      "choices": [
-        "No extra credential beyond a Group B license",
-        "A tank vehicle endorsement on the CDL",
-        "A passenger endorsement issued by the State",
-        "A hazmat permit issued by the carrier only"
-      ],
-      "answer": 1,
-      "explanation": "Tank vehicles are one of the vehicle types that need a State-issued endorsement in addition to the CDL.",
-      "source": "49 CFR §383.93(b)(3)",
-      "qAr": "يجب أن يحمل مشغل مركبة صهريج بسعة إجمالية مُقيَّمة 1,000 غالون أو أكثر أيضًا:",
-      "choicesAr": [
-        "لا وثيقة إضافية تتجاوز رخصة المجموعة B",
-        "تصريح مركبة صهريج على CDL",
-        "تصريح ركاب صادر عن الولاية",
-        "تصريح مواد خطرة صادر عن الناقل فقط"
-      ]
-    },
-    {
-      "id": "tk-101",
-      "q": "A cargo tank motor vehicle used to carry hazardous materials must stop at railroad crossings when?",
-      "choices": [
-        "Only when it is loaded with product",
-        "Only when it is carrying an empty residue",
-        "Whether it is loaded or empty",
-        "Only at night or when visibility is poor"
-      ],
-      "answer": 2,
-      "explanation": "Loaded or empty, a cargo tank motor vehicle used for hazardous materials must stop at the crossing.",
-      "source": "49 CFR §392.10(a)(4)",
-      "qAr": "متى يجب أن تتوقف مركبة صهريج شحن تُستعمل لنقل مواد خطرة عند معابر السكك الحديد؟",
-      "choicesAr": [
-        "فقط عندما تكون محملة بالمنتج",
-        "فقط عندما تحمل بقايا فارغة",
-        "سواء كانت محملة أو فارغة",
-        "فقط ليلًا أو عند ضعف الرؤية"
-      ]
-    },
-    {
-      "id": "tk-102",
-      "q": "A cargo tank carrying a load above its flashpoint at loading must do what at railroad crossings?",
-      "choices": [
-        "Cross without slowing if the gates are up",
-        "Sound the horn once and then cross",
-        "Use low gear and cross without stopping",
-        "Stop, look and listen before crossing"
-      ],
-      "answer": 3,
-      "explanation": "A cargo tank motor vehicle transporting a commodity above its flashpoint at the time of loading must stop at crossings.",
-      "source": "49 CFR §392.10(a)(5)",
-      "qAr": "ماذا يجب أن يفعل صهريج شحن يحمل حمولة فوق نقطة اشتعالها عند التحميل عند معابر السكك الحديد؟",
-      "choicesAr": [
-        "العبور دون تباطؤ إذا كانت البوابات مرفوعة",
-        "إطلاق البوق مرة ثم العبور",
-        "استعمال الترس المنخفض والعبور دون توقف",
-        "التوقف والنظر والإصغاء قبل العبور"
-      ]
-    },
-    {
-      "id": "tk-103",
-      "q": "A crossing marked with an \"Exempt\" sign needs no stop. Who may erect such signs?",
-      "choices": [
-        "Only or with consent of the appropriate State or local authority",
-        "Any driver who crosses the track often enough to know it",
-        "Any trucking company that regularly uses the rail line",
-        "Any railroad worker acting on his or her own authority"
-      ],
-      "answer": 0,
-      "explanation": "Such signs are erected only by or with the consent of the appropriate State or local authority and apply to industrial or spur line crossings.",
-      "source": "49 CFR §392.10(b)(5)",
-      "qAr": "المعبر المُعلَّم بلافتة \"معفى\" لا يحتاج توقفًا. من يجوز له نصب مثل هذه اللافتات؟",
-      "choicesAr": [
-        "السلطة المختصة للولاية أو المحلية فقط أو بموافقتها",
-        "أي سائق يعبر القضبان بما يكفي ليعرفها",
-        "أي شركة شحن تستعمل خط السكة بانتظام",
-        "أي عامل سكة حديد يتصرف بسلطته الخاصة"
-      ]
-    },
-    {
-      "id": "tk-104",
-      "q": "Which crossing needs no stop for a cargo tank vehicle?",
-      "choices": [
-        "A main line crossing with working gates and flashing lights",
-        "A crossing on a rural road that has only a single track",
-        "Tracks used only for industrial switching within a business district",
-        "A crossing where only freight trains operate each day"
-      ],
-      "answer": 2,
-      "explanation": "Streetcar crossings and tracks used exclusively for industrial switching within a business district are exempt.",
-      "source": "49 CFR §392.10(b)(1)",
-      "qAr": "أي معبر لا يحتاج توقفًا لمركبة صهريج شحن؟",
-      "choicesAr": [
-        "معبر خط رئيسي ببوابات عاملة وأضواء وامضة",
-        "معبر على طريق ريفي به مسار واحد فقط",
-        "قضبان تُستعمل فقط للتبديل الصناعي داخل منطقة أعمال",
-        "معبر تعمل فيه قطارات شحن فقط يوميًا"
-      ]
-    },
-    {
-      "id": "tk-201",
-      "q": "Which handling topic must a tank vehicle endorsement applicant know?",
-      "choices": [
-        "Trip route planning, fuel tax filing and tire rotation",
-        "Causes, prevention and effects of cargo surge",
-        "Brake lining wear, wiper blade care and horn checks",
-        "Cab interior cleaning, seat adjustment and mirror setup"
-      ],
-      "answer": 1,
-      "explanation": "Surge is the movement of liquid inside a partly filled tank.",
-      "source": "49 CFR §383.119(a)",
-      "qAr": "أي موضوع تحكم يجب أن يعرفه المتقدم لتصريح مركبة الصهريج؟",
-      "choicesAr": [
-        "تخطيط مسار الرحلة وإيداع ضريبة الوقود وتدوير الإطارات",
-        "أسباب ومنع وتأثيرات اندفاع الشحن",
-        "تآكل بطانة الفرامل وعناية شفرات المساحات وفحوص البوق",
-        "تنظيف مقصورة القيادة وضبط المقعد وإعداد المرايا"
-      ]
-    },
-    {
-      "id": "tk-202",
-      "q": "Which braking knowledge is required for a tank endorsement?",
-      "choices": [
-        "Braking only when the tank has been completely emptied",
-        "Braking only on dry roads when the tank is lightly loaded",
-        "Braking only when the trailer is attached to a tractor",
-        "Proper braking when the tank is empty, full and partially full"
-      ],
-      "answer": 3,
-      "explanation": "Load level changes how the vehicle stops.",
-      "source": "49 CFR §383.119(b)",
-      "qAr": "أي معرفة فرملة مطلوبة لتصريح الصهريج؟",
-      "choicesAr": [
-        "الفرملة فقط عندما يُفرغ الصهريج تمامًا",
-        "الفرملة فقط على الطرق الجافة عندما يكون الصهريج خفيف الحمولة",
-        "الفرملة فقط عندما تكون المقطورة موصولة بجرار",
-        "الفرملة الصحيحة عندما يكون الصهريج فارغًا وممتلئًا وجزئي الامتلاء"
-      ]
-    },
-    {
-      "id": "tk-203",
-      "q": "Which comparison must a tank endorsement applicant understand?",
-      "choices": [
-        "Baffled or compartmented tank interiors versus non-baffled tanks",
-        "Paint colors, decals and lettering used on the tank shell",
-        "Tank brand logos, owner markings and plate positions",
-        "Hose lengths, coupling thread types and gasket sizes"
-      ],
-      "answer": 0,
-      "explanation": "Baffles and compartments reduce how far the liquid can surge.",
-      "source": "49 CFR §383.119(c)",
-      "qAr": "أي مقارنة يجب أن يفهمها المتقدم لتصريح الصهريج؟",
-      "choicesAr": [
-        "داخليات الصهاريج المقسَّمة بحواجز أو حجرات مقابل غير المقسَّمة",
-        "ألوان الطلاء والملصقات والحروف المستعملة على هيكل الصهريج",
-        "شعارات ماركات الصهاريج وعلامات المالك ومواضع اللوحات",
-        "أطوال الخراطيم وأنواع خيوط الوصلات وأحجام الحلقات"
-      ]
-    },
-    {
-      "id": "tk-204",
-      "q": "Surge differs for liquids of varying what?",
-      "choices": [
-        "Label colors of the product placards",
-        "Product densities",
-        "Hose diameters on the discharge side",
-        "Shipping dates on the load paperwork"
-      ],
-      "answer": 1,
-      "explanation": "Density changes how the liquid moves and how its weight shifts.",
-      "source": "49 CFR §383.119(e)",
-      "qAr": "يختلف الاندفاع للسوائل ذات اختلاف أي خاصية؟",
-      "choicesAr": [
-        "ألوان ملصقات بطاقات المنتج",
-        "كثافات المنتج",
-        "أقطار الخراطيم في جانب التفريغ",
-        "تواريخ الشحن على أوراق الحمولة"
-      ]
-    },
-    {
-      "id": "tk-205",
-      "q": "Which road conditions must a tank applicant know about for filled, half-filled and empty tanks?",
-      "choices": [
-        "Radio reception along the planned route",
-        "Parking lot sizes at the delivery site",
-        "Road grade and curvature",
-        "Toll rates on the intended highway"
-      ],
-      "answer": 2,
-      "explanation": "Grades and curves change how the liquid shifts.",
-      "source": "49 CFR §383.119(f)",
-      "qAr": "أي ظروف طريق يجب أن يعرفها متقدم الصهريج للصهاريج الممتلئة ونصف الممتلئة والفارغة؟",
-      "choicesAr": [
-        "استقبال الراديو على طول المسار المخطط",
-        "أحجام مواقف السيارات في موقع التسليم",
-        "ميل الطريق وانحناؤه",
-        "أسعار الرسوم على الطريق السريع المقصود"
-      ]
-    },
-    {
-      "id": "tk-206",
-      "q": "Drivers of DOT specification tank vehicles must know what additional topic?",
-      "choices": [
-        "Tire brand rankings and tread patterns",
-        "Radio call signs used by dispatch",
-        "Menu planning for long trips",
-        "Retest and marking requirements"
-      ],
-      "answer": 3,
-      "explanation": "The topic applies to DOT specification tank vehicles specifically.",
-      "source": "49 CFR §383.119(h)",
-      "qAr": "ما الموضوع الإضافي الذي يجب أن يعرفه سائقو مركبات صهاريج مواصفات DOT؟",
-      "choicesAr": [
-        "تصنيفات ماركات الإطارات وأنماط النقش",
-        "إشارات نداء الراديو المستعملة من الإرسال",
-        "تخطيط قوائم الطعام للرحلات الطويلة",
-        "متطلبات إعادة الاختبار ووضع العلامات"
-      ]
-    },
-    {
-      "id": "tk-207",
-      "q": "When must a cargo tank be attended by a qualified person during loading?",
-      "choices": [
-        "At all times",
-        "Only at the start",
-        "Only at the end",
-        "Only at night"
-      ],
-      "answer": 0,
-      "explanation": "The person responsible for loading must ensure that it is attended.",
-      "source": "49 CFR §177.834(i)(1)",
-      "qAr": "متى يجب أن يحضر شخص مؤهل صهريج الشحن أثناء التحميل؟",
-      "choicesAr": [
-        "في جميع الأوقات",
-        "في البداية فقط",
-        "في النهاية فقط",
-        "ليلًا فقط"
-      ]
-    },
-    {
-      "id": "tk-208",
-      "q": "A qualified person attending loading or unloading of a cargo tank must usually be within how far?",
-      "choices": [
-        "1 mile from the cargo tank at all times",
-        "300 feet from the cargo tank on the ground",
-        "Inside the cab with the engine running",
-        "7.62 m (25 feet) of the cargo tank"
-      ],
-      "answer": 3,
-      "explanation": "Some unloading operations follow a different distance in other sections.",
-      "source": "49 CFR §177.834(i)(3)(i)",
-      "qAr": "ضمن أي مسافة يجب أن يبقى عادة الشخص المؤهل الحاضر لتحميل أو تفريغ صهريج شحن؟",
-      "choicesAr": [
-        "ميل واحد من صهريج الشحن في جميع الأوقات",
-        "300 قدم من صهريج الشحن على الأرض",
-        "داخل المقصورة والمحرك دائر",
-        "7.62 م (25 قدمًا) من صهريج الشحن"
-      ]
-    },
-    {
-      "id": "tk-209",
-      "q": "Which cargo tank handling characteristic must tank drivers be trained about?",
-      "choices": [
-        "Only the radio and the dashboard layout",
-        "High center of gravity and liquid surge",
-        "Only the paint color and tire brand",
-        "Only the fuel cap type and bumper height"
-      ],
-      "answer": 1,
-      "explanation": "It includes the effects of surge on braking.",
-      "source": "49 CFR §177.816(b)(2)",
-      "qAr": "أي خاصية تعامل مع صهريج الشحن يجب تدريب سائقي الصهاريج عليها؟",
-      "choicesAr": [
-        "الراديو وتخطيط لوحة القيادة فقط",
-        "مركز الجاذبية المرتفع واندفاع السائل",
-        "لون الطلاء وماركة الإطارات فقط",
-        "نوع غطاء الوقود وارتفاع المصد فقط"
-      ]
-    },
-    {
-      "id": "tk-210",
-      "q": "Which tank types differ in stability, according to the training rule?",
-      "choices": [
-        "Only newly built tanks that were just delivered",
-        "Only tanks used on short local delivery routes",
-        "Baffled, unbaffled and multi-compartmented tanks",
-        "Only small tanks under 500 gallons and steel tanks"
-      ],
-      "answer": 2,
-      "explanation": "Partial loads also affect stability.",
-      "source": "49 CFR §177.816(b)(2)",
-      "qAr": "أي أنواع صهاريج تختلف في الثبات، وفق قاعدة التدريب؟",
-      "choicesAr": [
-        "الصهاريج المبنية حديثًا المسلَّمة للتو فقط",
-        "الصهاريج المستعملة في مسارات توصيل محلية قصيرة فقط",
-        "الصهاريج المقسَّمة وغير المقسَّمة ومتعددة الحجرات",
-        "الصهاريج الصغيرة تحت 500 غالون والصهاريج الفولاذية فقط"
-      ]
-    },
-    {
-      "id": "tk-211",
-      "q": "Cargo tank driver training applies to portable tanks of what capacity?",
-      "choices": [
-        "1,000 gallons or more",
-        "10 gallons or more of capacity",
-        "100 gallons or more of capacity",
-        "50 gallons or more of capacity"
-      ],
-      "answer": 0,
-      "explanation": "It also applies to cargo tanks.",
-      "source": "49 CFR §177.816(b)",
-      "qAr": "ينطبق تدريب سائقي صهاريج الشحن على الصهاريج المحمولة بأي سعة؟",
-      "choicesAr": [
-        "1,000 غالون أو أكثر",
-        "10 غالونات أو أكثر من السعة",
-        "100 غالون أو أكثر من السعة",
-        "50 غالونًا أو أكثر من السعة"
-      ]
-    },
-    {
-      "id": "tk-212",
-      "q": "What must tank drivers know how to operate?",
-      "choices": [
-        "Only the radio, the cab heater and the CB antenna",
-        "Emergency control features of the cargo tank",
-        "Only the windshield wipers, washers and defroster",
-        "Only the horn, the dome light and the cup holders"
-      ],
-      "answer": 1,
-      "explanation": "They must also know loading and unloading procedures.",
-      "source": "49 CFR §177.816(b)(1)",
-      "qAr": "ماذا يجب أن يعرف سائقو الصهاريج كيفية تشغيله؟",
-      "choicesAr": [
-        "الراديو وسخان المقصورة وهوائي CB فقط",
-        "ميزات التحكم الطارئة في صهريج الشحن",
-        "مساحات الزجاج والغسالات ومزيل الصقيع فقط",
-        "البوق وضوء السقف وحاملات الأكواب فقط"
-      ]
-    },
-    {
-      "id": "tk-213",
-      "q": "Which CDL endorsement can satisfy the cargo tank driver training requirement?",
-      "choices": [
-        "A school bus endorsement issued by the State",
-        "A passenger endorsement issued by the State",
-        "A tank vehicle or hazardous materials endorsement",
-        "No endorsement; training alone is never recognized"
-      ],
-      "answer": 2,
-      "explanation": "Compliance with current CDL requirements may satisfy it.",
-      "source": "49 CFR §177.816(c)",
-      "qAr": "أي تصريح CDL يمكن أن يفي بمتطلب تدريب سائقي صهاريج الشحن؟",
-      "choicesAr": [
-        "تصريح حافلة مدرسية صادر عن الولاية",
-        "تصريح ركاب صادر عن الولاية",
-        "تصريح مركبة صهريج أو مواد خطرة",
-        "لا تصريح؛ التدريب وحده غير معترف به أبدًا"
-      ]
-    },
-    {
-      "id": "tk-214",
-      "q": "If a cargo tank leaks and further transport is unsafe, where should the vehicle go?",
-      "choices": [
-        "Keep driving to the destination at a reduced slow speed",
-        "Park in a city center until the leak stops by itself",
-        "Return to the depot at highway speed to unload the product",
-        "Off the traveled part of the highway, with the contents safely disposed of"
-      ],
-      "answer": 3,
-      "explanation": "Every available means must be used to dispose of the contents safely.",
-      "source": "49 CFR §177.823(b)",
-      "qAr": "إذا تسرب صهريج شحن وأصبح النقل الإضافي غير آمن، إلى أين يجب أن تذهب المركبة؟",
-      "choicesAr": [
-        "الاستمرار في القيادة إلى الوجهة بسرعة منخفضة مخفضة",
-        "الوقوف في وسط المدينة حتى يتوقف التسرب من تلقاء نفسه",
-        "العودة إلى المستودع بسرعة الطريق السريع لتفريغ المنتج",
-        "خارج الجزء المسافر من الطريق السريع، مع التخلص من المحتويات بأمان"
-      ]
-    },
-    {
-      "id": "tk-215",
-      "q": "How far may a leaking cargo tank be moved?",
-      "choices": [
-        "The minimum distance to reach a place where contents can be safely disposed",
-        "Any distance that the driver personally considers safe",
-        "To the planned destination of the load so it can be unloaded",
-        "To the carrier's home terminal regardless of distance"
-      ],
-      "answer": 0,
-      "explanation": "Leakage onto the highway must be prevented by every available means.",
-      "source": "49 CFR §177.823(c)",
-      "qAr": "كم المسافة التي يجوز نقل صهريج شحن متسرب خلالها؟",
-      "choicesAr": [
-        "الحد الأدنى من المسافة للوصول إلى مكان يمكن التخلص من المحتويات فيه بأمان",
-        "أي مسافة يعتبرها السائق آمنة شخصيًا",
-        "إلى الوجهة المخططة للحمولة لتفريغها",
-        "إلى محطة الناقل الرئيسية مهما كانت المسافة"
-      ]
-    },
-    {
-      "id": "tk-216",
-      "q": "Which cargo effect must tank vehicle endorsement applicants understand?",
-      "choices": [
-        "Only the color of the tank and the paint on its barrel",
-        "Only the price of the liquid and the cost to pump it out",
-        "Only the name of the plant where the tank was filled",
-        "Causes, prevention and effects of cargo surge on vehicle handling"
-      ],
-      "answer": 3,
-      "explanation": "Know cargo surge causes and effects.",
-      "source": "49 CFR §383.119(a)",
-      "qAr": "أي تأثير شحنة يجب أن يفهمه مقدمو طلب اعتماد مركبة الصهريج؟",
-      "choicesAr": [
-        "فقط لون الصهريج والطلاء على برميله",
-        "فقط سعر السائل وتكلفة ضخه خارجًا",
-        "فقط اسم المصنع حيث مُلئ الصهريج",
-        "أسباب اندفاع الشحنة ومنعها وتأثيراتها على مناولة المركبة"
-      ]
-    },
-    {
-      "id": "tk-217",
-      "q": "For which tank conditions must a tank driver know proper braking procedures?",
-      "choices": [
-        "Empty, full and partially full",
-        "Partially full only, since it is the rarest condition",
-        "Full only, since an empty tank needs no special care",
-        "Empty only, since a full tank is slow and steady"
-      ],
-      "answer": 0,
-      "explanation": "Know braking when empty, full and partly full.",
-      "source": "49 CFR §383.119(b)",
-      "qAr": "لأي ظروف صهريج يجب أن يعرف سائق الصهريج إجراءات الفرملة الصحيحة؟",
-      "choicesAr": [
-        "فارغ ومليء ومليء جزئيًا",
-        "مليء جزئيًا فقط، لأنه أندر حالة",
-        "مليء فقط، لأن الصهريج الفارغ لا يحتاج عناية خاصة",
-        "فارغ فقط، لأن الصهريج المليء بطيء وثابت"
-      ]
-    },
-    {
-      "id": "tk-218",
-      "q": "What handling difference must a tank driver know between tank interiors?",
-      "choices": [
-        "Old versus new, as seen on the date of build",
-        "Baffled or compartmented versus non-baffled",
-        "Round versus square, as seen from the front",
-        "Painted versus unpainted, as seen from the outside"
-      ],
-      "answer": 1,
-      "explanation": "Know baffled vs non-baffled handling.",
-      "source": "49 CFR §383.119(c)",
-      "qAr": "ما فرق المناولة الذي يجب أن يعرفه سائق الصهريج بين داخليات الصهاريج؟",
-      "choicesAr": [
-        "قديم مقابل جديد، كما يظهر في تاريخ الصنع",
-        "ذو حواجز أو مقصورات مقابل غير ذي حواجز",
-        "دائري مقابل مربع، كما يُرى من الأمام",
-        "مطلي مقابل غير مطلي، كما يُرى من الخارج"
-      ]
-    },
-    {
-      "id": "tk-219",
-      "q": "Which other difference in cargo surge must a tank driver understand?",
-      "choices": [
-        "Surge for solids that are packed in boxes and crates",
-        "Surge for gases that are held in small cylinders",
-        "Surge for liquids of varying product densities",
-        "Surge for dry bags that are stacked on pallets"
-      ],
-      "answer": 2,
-      "explanation": "Know surge for different liquid densities.",
-      "source": "49 CFR §383.119(e)",
-      "qAr": "أي فرق آخر في اندفاع الشحنة يجب أن يفهمه سائق الصهريج؟",
-      "choicesAr": [
-        "اندفاع المواد الصلبة المعبأة في صناديق وكراتين",
-        "اندفاع الغازات المحفوظة في أسطوانات صغيرة",
-        "اندفاع السوائل بكثافات منتجات متفاوتة",
-        "اندفاع الأكياس الجافة المكدسة على منصات"
-      ]
-    },
-    {
-      "id": "tk-220",
-      "q": "What must a tank driver know about road grade and curves?",
-      "choices": [
-        "Only their effect on the radio, as the signal fades out",
-        "Only their effect on tire color, as dirt builds up on it",
-        "Only their effect on the paint, as dust builds up on it",
-        "Their effects on handling with filled, half-filled and empty tanks"
-      ],
-      "answer": 3,
-      "explanation": "Know grade and curve effects by tank level.",
-      "source": "49 CFR §383.119(f)",
-      "qAr": "ماذا يجب أن يعرف سائق الصهريج عن منحدر الطريق والمنحنيات؟",
-      "choicesAr": [
-        "فقط تأثيرهما على الراديو، مع خفوت الإشارة",
-        "فقط تأثيرهما على لون الإطار، مع تراكم الأوساخ عليه",
-        "فقط تأثيرهما على الطلاء، مع تراكم الغبار عليه",
-        "تأثيراتهما على المناولة مع صهاريج مملوءة ونصف مملوءة وفارغة"
-      ]
-    },
-    {
-      "id": "tk-221",
-      "q": "What must drivers of DOT specification tank vehicles know in addition?",
-      "choices": [
-        "Retest and marking requirements",
-        "Only the color of the stripe along the side of it",
-        "Only the date of the next scheduled oil change",
-        "Only the name of the maker of the tank on its plate"
-      ],
-      "answer": 0,
-      "explanation": "Know retest and marking for DOT spec tanks.",
-      "source": "49 CFR §383.119(h)",
-      "qAr": "ماذا يجب أن يعرف سائقو مركبات الصهاريج بمواصفات DOT إضافةً؟",
-      "choicesAr": [
-        "متطلبات إعادة الاختبار والوسم",
-        "فقط لون الشريط على طول جانبه",
-        "فقط تاريخ تغيير الزيت المجدول التالي",
-        "فقط اسم صانع الصهريج على لوحته"
-      ]
-    }
-  ]
+ "category": "tanker",
+ "questions": [
+  {
+   "id": "tk-009",
+   "q": "For CDL purposes, a tank vehicle has tanks with an aggregate rated capacity of at least:",
+   "choices": [
+    "1,000 gallons",
+    "119 gallons",
+    "500 gallons",
+    "5,000 gallons"
+   ],
+   "answer": 0,
+   "explanation": "A tank vehicle has individual tanks over 119 gallons and an aggregate rated capacity of 1,000 gallons or more.",
+   "source": "49 CFR §383.5",
+   "qAr": "لأغراض CDL، مركبة الصهريج لها صهاريج بسعة إجمالية مُقيَّمة لا تقل عن:",
+   "choicesAr": [
+    "1,000 غالون",
+    "119 غالونًا",
+    "500 غالون",
+    "5,000 غالون"
+   ]
+  },
+  {
+   "id": "tk-010",
+   "q": "A person who operates a tank vehicle with an aggregate rated capacity of 1,000 gallons or more must also hold:",
+   "choices": [
+    "No extra credential beyond a Group B license",
+    "A tank vehicle endorsement on the CDL",
+    "A passenger endorsement issued by the State",
+    "A hazmat permit issued by the carrier only"
+   ],
+   "answer": 1,
+   "explanation": "Tank vehicles are one of the vehicle types that need a State-issued endorsement in addition to the CDL.",
+   "source": "49 CFR §383.93(b)(3)",
+   "qAr": "يجب أن يحمل مشغل مركبة صهريج بسعة إجمالية مُقيَّمة 1,000 غالون أو أكثر أيضًا:",
+   "choicesAr": [
+    "لا وثيقة إضافية تتجاوز رخصة المجموعة B",
+    "تصريح مركبة صهريج على CDL",
+    "تصريح ركاب صادر عن الولاية",
+    "تصريح مواد خطرة صادر عن الناقل فقط"
+   ]
+  },
+  {
+   "id": "tk-101",
+   "q": "A cargo tank motor vehicle used to carry hazardous materials must stop at railroad crossings when?",
+   "choices": [
+    "Only when it is loaded with product",
+    "Only when it is carrying an empty residue",
+    "Whether it is loaded or empty",
+    "Only at night or when visibility is poor"
+   ],
+   "answer": 2,
+   "explanation": "Loaded or empty, a cargo tank motor vehicle used for hazardous materials must stop at the crossing.",
+   "source": "49 CFR §392.10(a)(4)",
+   "qAr": "متى يجب أن تتوقف مركبة صهريج شحن تُستعمل لنقل مواد خطرة عند معابر السكك الحديد؟",
+   "choicesAr": [
+    "فقط عندما تكون محملة بالمنتج",
+    "فقط عندما تحمل بقايا فارغة",
+    "سواء كانت محملة أو فارغة",
+    "فقط ليلًا أو عند ضعف الرؤية"
+   ]
+  },
+  {
+   "id": "tk-102",
+   "q": "A cargo tank carrying a load above its flashpoint at loading must do what at railroad crossings?",
+   "choices": [
+    "Cross without slowing if the gates are up",
+    "Sound the horn once and then cross",
+    "Use low gear and cross without stopping",
+    "Stop, look and listen before crossing"
+   ],
+   "answer": 3,
+   "explanation": "A cargo tank motor vehicle transporting a commodity above its flashpoint at the time of loading must stop at crossings.",
+   "source": "49 CFR §392.10(a)(5)",
+   "qAr": "ماذا يجب أن يفعل صهريج شحن يحمل حمولة فوق نقطة اشتعالها عند التحميل عند معابر السكك الحديد؟",
+   "choicesAr": [
+    "العبور دون تباطؤ إذا كانت البوابات مرفوعة",
+    "إطلاق البوق مرة ثم العبور",
+    "استعمال الترس المنخفض والعبور دون توقف",
+    "التوقف والنظر والإصغاء قبل العبور"
+   ]
+  },
+  {
+   "id": "tk-103",
+   "q": "A crossing marked with an \"Exempt\" sign needs no stop. Who may erect such signs?",
+   "choices": [
+    "Only or with consent of the appropriate State or local authority",
+    "Any driver who crosses the track often enough to know it",
+    "Any trucking company that regularly uses the rail line",
+    "Any railroad worker acting on his or her own authority"
+   ],
+   "answer": 0,
+   "explanation": "Such signs are erected only by or with the consent of the appropriate State or local authority and apply to industrial or spur line crossings.",
+   "source": "49 CFR §392.10(b)(5)",
+   "qAr": "المعبر المُعلَّم بلافتة \"معفى\" لا يحتاج توقفًا. من يجوز له نصب مثل هذه اللافتات؟",
+   "choicesAr": [
+    "السلطة المختصة للولاية أو المحلية فقط أو بموافقتها",
+    "أي سائق يعبر القضبان بما يكفي ليعرفها",
+    "أي شركة شحن تستعمل خط السكة بانتظام",
+    "أي عامل سكة حديد يتصرف بسلطته الخاصة"
+   ]
+  },
+  {
+   "id": "tk-104",
+   "q": "Which crossing needs no stop for a cargo tank vehicle?",
+   "choices": [
+    "A main line crossing with working gates and flashing lights",
+    "A crossing on a rural road that has only a single track",
+    "Tracks used only for industrial switching within a business district",
+    "A crossing where only freight trains operate each day"
+   ],
+   "answer": 2,
+   "explanation": "Streetcar crossings and tracks used exclusively for industrial switching within a business district are exempt.",
+   "source": "49 CFR §392.10(b)(1)",
+   "qAr": "أي معبر لا يحتاج توقفًا لمركبة صهريج شحن؟",
+   "choicesAr": [
+    "معبر خط رئيسي ببوابات عاملة وأضواء وامضة",
+    "معبر على طريق ريفي به مسار واحد فقط",
+    "قضبان تُستعمل فقط للتبديل الصناعي داخل منطقة أعمال",
+    "معبر تعمل فيه قطارات شحن فقط يوميًا"
+   ]
+  },
+  {
+   "id": "tk-201",
+   "q": "Which handling topic must a tank vehicle endorsement applicant know?",
+   "choices": [
+    "Trip route planning, fuel tax filing and tire rotation",
+    "Causes, prevention and effects of cargo surge",
+    "Brake lining wear, wiper blade care and horn checks",
+    "Cab interior cleaning, seat adjustment and mirror setup"
+   ],
+   "answer": 1,
+   "explanation": "Surge is the movement of liquid inside a partly filled tank.",
+   "source": "49 CFR §383.119(a)",
+   "qAr": "أي موضوع تحكم يجب أن يعرفه المتقدم لتصريح مركبة الصهريج؟",
+   "choicesAr": [
+    "تخطيط مسار الرحلة وإيداع ضريبة الوقود وتدوير الإطارات",
+    "أسباب ومنع وتأثيرات اندفاع الشحن",
+    "تآكل بطانة الفرامل وعناية شفرات المساحات وفحوص البوق",
+    "تنظيف مقصورة القيادة وضبط المقعد وإعداد المرايا"
+   ]
+  },
+  {
+   "id": "tk-202",
+   "q": "Which braking knowledge is required for a tank endorsement?",
+   "choices": [
+    "Braking only when the tank has been completely emptied",
+    "Braking only on dry roads when the tank is lightly loaded",
+    "Braking only when the trailer is attached to a tractor",
+    "Proper braking when the tank is empty, full and partially full"
+   ],
+   "answer": 3,
+   "explanation": "Load level changes how the vehicle stops.",
+   "source": "49 CFR §383.119(b)",
+   "qAr": "أي معرفة فرملة مطلوبة لتصريح الصهريج؟",
+   "choicesAr": [
+    "الفرملة فقط عندما يُفرغ الصهريج تمامًا",
+    "الفرملة فقط على الطرق الجافة عندما يكون الصهريج خفيف الحمولة",
+    "الفرملة فقط عندما تكون المقطورة موصولة بجرار",
+    "الفرملة الصحيحة عندما يكون الصهريج فارغًا وممتلئًا وجزئي الامتلاء"
+   ]
+  },
+  {
+   "id": "tk-203",
+   "q": "Which comparison must a tank endorsement applicant understand?",
+   "choices": [
+    "Baffled or compartmented tank interiors versus non-baffled tanks",
+    "Paint colors, decals and lettering used on the tank shell",
+    "Tank brand logos, owner markings and plate positions",
+    "Hose lengths, coupling thread types and gasket sizes"
+   ],
+   "answer": 0,
+   "explanation": "Baffles and compartments reduce how far the liquid can surge.",
+   "source": "49 CFR §383.119(c)",
+   "qAr": "أي مقارنة يجب أن يفهمها المتقدم لتصريح الصهريج؟",
+   "choicesAr": [
+    "داخليات الصهاريج المقسَّمة بحواجز أو حجرات مقابل غير المقسَّمة",
+    "ألوان الطلاء والملصقات والحروف المستعملة على هيكل الصهريج",
+    "شعارات ماركات الصهاريج وعلامات المالك ومواضع اللوحات",
+    "أطوال الخراطيم وأنواع خيوط الوصلات وأحجام الحلقات"
+   ]
+  },
+  {
+   "id": "tk-204",
+   "q": "Surge differs for liquids of varying what?",
+   "choices": [
+    "Label colors of the product placards",
+    "Product densities",
+    "Hose diameters on the discharge side",
+    "Shipping dates on the load paperwork"
+   ],
+   "answer": 1,
+   "explanation": "Density changes how the liquid moves and how its weight shifts.",
+   "source": "49 CFR §383.119(e)",
+   "qAr": "يختلف الاندفاع للسوائل ذات اختلاف أي خاصية؟",
+   "choicesAr": [
+    "ألوان ملصقات بطاقات المنتج",
+    "كثافات المنتج",
+    "أقطار الخراطيم في جانب التفريغ",
+    "تواريخ الشحن على أوراق الحمولة"
+   ]
+  },
+  {
+   "id": "tk-205",
+   "q": "Which road conditions must a tank applicant know about for filled, half-filled and empty tanks?",
+   "choices": [
+    "Radio reception along the planned route",
+    "Parking lot sizes at the delivery site",
+    "Road grade and curvature",
+    "Toll rates on the intended highway"
+   ],
+   "answer": 2,
+   "explanation": "Grades and curves change how the liquid shifts.",
+   "source": "49 CFR §383.119(f)",
+   "qAr": "أي ظروف طريق يجب أن يعرفها متقدم الصهريج للصهاريج الممتلئة ونصف الممتلئة والفارغة؟",
+   "choicesAr": [
+    "استقبال الراديو على طول المسار المخطط",
+    "أحجام مواقف السيارات في موقع التسليم",
+    "ميل الطريق وانحناؤه",
+    "أسعار الرسوم على الطريق السريع المقصود"
+   ]
+  },
+  {
+   "id": "tk-206",
+   "q": "Drivers of DOT specification tank vehicles must know what additional topic?",
+   "choices": [
+    "Tire brand rankings and tread patterns",
+    "Radio call signs used by dispatch",
+    "Menu planning for long trips",
+    "Retest and marking requirements"
+   ],
+   "answer": 3,
+   "explanation": "The topic applies to DOT specification tank vehicles specifically.",
+   "source": "49 CFR §383.119(h)",
+   "qAr": "ما الموضوع الإضافي الذي يجب أن يعرفه سائقو مركبات صهاريج مواصفات DOT؟",
+   "choicesAr": [
+    "تصنيفات ماركات الإطارات وأنماط النقش",
+    "إشارات نداء الراديو المستعملة من الإرسال",
+    "تخطيط قوائم الطعام للرحلات الطويلة",
+    "متطلبات إعادة الاختبار ووضع العلامات"
+   ]
+  },
+  {
+   "id": "tk-207",
+   "q": "When must a cargo tank be attended by a qualified person during loading?",
+   "choices": [
+    "At all times",
+    "Only at the start",
+    "Only at the end",
+    "Only at night"
+   ],
+   "answer": 0,
+   "explanation": "The person responsible for loading must ensure that it is attended.",
+   "source": "49 CFR §177.834(i)(1)",
+   "qAr": "متى يجب أن يحضر شخص مؤهل صهريج الشحن أثناء التحميل؟",
+   "choicesAr": [
+    "في جميع الأوقات",
+    "في البداية فقط",
+    "في النهاية فقط",
+    "ليلًا فقط"
+   ]
+  },
+  {
+   "id": "tk-208",
+   "q": "A qualified person attending loading or unloading of a cargo tank must usually be within how far?",
+   "choices": [
+    "1 mile from the cargo tank at all times",
+    "300 feet from the cargo tank on the ground",
+    "Inside the cab with the engine running",
+    "7.62 m (25 feet) of the cargo tank"
+   ],
+   "answer": 3,
+   "explanation": "Some unloading operations follow a different distance in other sections.",
+   "source": "49 CFR §177.834(i)(3)(i)",
+   "qAr": "ضمن أي مسافة يجب أن يبقى عادة الشخص المؤهل الحاضر لتحميل أو تفريغ صهريج شحن؟",
+   "choicesAr": [
+    "ميل واحد من صهريج الشحن في جميع الأوقات",
+    "300 قدم من صهريج الشحن على الأرض",
+    "داخل المقصورة والمحرك دائر",
+    "7.62 م (25 قدمًا) من صهريج الشحن"
+   ]
+  },
+  {
+   "id": "tk-209",
+   "q": "Which cargo tank handling characteristic must tank drivers be trained about?",
+   "choices": [
+    "Only the radio and the dashboard layout",
+    "High center of gravity and liquid surge",
+    "Only the paint color and tire brand",
+    "Only the fuel cap type and bumper height"
+   ],
+   "answer": 1,
+   "explanation": "It includes the effects of surge on braking.",
+   "source": "49 CFR §177.816(b)(2)",
+   "qAr": "أي خاصية تعامل مع صهريج الشحن يجب تدريب سائقي الصهاريج عليها؟",
+   "choicesAr": [
+    "الراديو وتخطيط لوحة القيادة فقط",
+    "مركز الجاذبية المرتفع واندفاع السائل",
+    "لون الطلاء وماركة الإطارات فقط",
+    "نوع غطاء الوقود وارتفاع المصد فقط"
+   ]
+  },
+  {
+   "id": "tk-210",
+   "q": "Which tank types differ in stability, according to the training rule?",
+   "choices": [
+    "Only newly built tanks that were just delivered",
+    "Only tanks used on short local delivery routes",
+    "Baffled, unbaffled and multi-compartmented tanks",
+    "Only small tanks under 500 gallons and steel tanks"
+   ],
+   "answer": 2,
+   "explanation": "Partial loads also affect stability.",
+   "source": "49 CFR §177.816(b)(2)",
+   "qAr": "أي أنواع صهاريج تختلف في الثبات، وفق قاعدة التدريب؟",
+   "choicesAr": [
+    "الصهاريج المبنية حديثًا المسلَّمة للتو فقط",
+    "الصهاريج المستعملة في مسارات توصيل محلية قصيرة فقط",
+    "الصهاريج المقسَّمة وغير المقسَّمة ومتعددة الحجرات",
+    "الصهاريج الصغيرة تحت 500 غالون والصهاريج الفولاذية فقط"
+   ]
+  },
+  {
+   "id": "tk-211",
+   "q": "Cargo tank driver training applies to portable tanks of what capacity?",
+   "choices": [
+    "1,000 gallons or more",
+    "10 gallons or more of capacity",
+    "100 gallons or more of capacity",
+    "50 gallons or more of capacity"
+   ],
+   "answer": 0,
+   "explanation": "It also applies to cargo tanks.",
+   "source": "49 CFR §177.816(b)",
+   "qAr": "ينطبق تدريب سائقي صهاريج الشحن على الصهاريج المحمولة بأي سعة؟",
+   "choicesAr": [
+    "1,000 غالون أو أكثر",
+    "10 غالونات أو أكثر من السعة",
+    "100 غالون أو أكثر من السعة",
+    "50 غالونًا أو أكثر من السعة"
+   ]
+  },
+  {
+   "id": "tk-212",
+   "q": "What must tank drivers know how to operate?",
+   "choices": [
+    "Only the radio, the cab heater and the CB antenna",
+    "Emergency control features of the cargo tank",
+    "Only the windshield wipers, washers and defroster",
+    "Only the horn, the dome light and the cup holders"
+   ],
+   "answer": 1,
+   "explanation": "They must also know loading and unloading procedures.",
+   "source": "49 CFR §177.816(b)(1)",
+   "qAr": "ماذا يجب أن يعرف سائقو الصهاريج كيفية تشغيله؟",
+   "choicesAr": [
+    "الراديو وسخان المقصورة وهوائي CB فقط",
+    "ميزات التحكم الطارئة في صهريج الشحن",
+    "مساحات الزجاج والغسالات ومزيل الصقيع فقط",
+    "البوق وضوء السقف وحاملات الأكواب فقط"
+   ]
+  },
+  {
+   "id": "tk-213",
+   "q": "Which CDL endorsement can satisfy the cargo tank driver training requirement?",
+   "choices": [
+    "A school bus endorsement issued by the State",
+    "A passenger endorsement issued by the State",
+    "A tank vehicle or hazardous materials endorsement",
+    "No endorsement; training alone is never recognized"
+   ],
+   "answer": 2,
+   "explanation": "Compliance with current CDL requirements may satisfy it.",
+   "source": "49 CFR §177.816(c)",
+   "qAr": "أي تصريح CDL يمكن أن يفي بمتطلب تدريب سائقي صهاريج الشحن؟",
+   "choicesAr": [
+    "تصريح حافلة مدرسية صادر عن الولاية",
+    "تصريح ركاب صادر عن الولاية",
+    "تصريح مركبة صهريج أو مواد خطرة",
+    "لا تصريح؛ التدريب وحده غير معترف به أبدًا"
+   ]
+  },
+  {
+   "id": "tk-214",
+   "q": "If a cargo tank leaks and further transport is unsafe, where should the vehicle go?",
+   "choices": [
+    "Keep driving to the destination at a reduced slow speed",
+    "Park in a city center until the leak stops by itself",
+    "Return to the depot at highway speed to unload the product",
+    "Off the traveled part of the highway, with the contents safely disposed of"
+   ],
+   "answer": 3,
+   "explanation": "Every available means must be used to dispose of the contents safely.",
+   "source": "49 CFR §177.823(b)",
+   "qAr": "إذا تسرب صهريج شحن وأصبح النقل الإضافي غير آمن، إلى أين يجب أن تذهب المركبة؟",
+   "choicesAr": [
+    "الاستمرار في القيادة إلى الوجهة بسرعة منخفضة مخفضة",
+    "الوقوف في وسط المدينة حتى يتوقف التسرب من تلقاء نفسه",
+    "العودة إلى المستودع بسرعة الطريق السريع لتفريغ المنتج",
+    "خارج الجزء المسافر من الطريق السريع، مع التخلص من المحتويات بأمان"
+   ]
+  },
+  {
+   "id": "tk-215",
+   "q": "How far may a leaking cargo tank be moved?",
+   "choices": [
+    "The minimum distance to reach a place where contents can be safely disposed",
+    "Any distance that the driver personally considers safe",
+    "To the planned destination of the load so it can be unloaded",
+    "To the carrier's home terminal regardless of distance"
+   ],
+   "answer": 0,
+   "explanation": "Leakage onto the highway must be prevented by every available means.",
+   "source": "49 CFR §177.823(c)",
+   "qAr": "كم المسافة التي يجوز نقل صهريج شحن متسرب خلالها؟",
+   "choicesAr": [
+    "الحد الأدنى من المسافة للوصول إلى مكان يمكن التخلص من المحتويات فيه بأمان",
+    "أي مسافة يعتبرها السائق آمنة شخصيًا",
+    "إلى الوجهة المخططة للحمولة لتفريغها",
+    "إلى محطة الناقل الرئيسية مهما كانت المسافة"
+   ]
+  },
+  {
+   "id": "tk-216",
+   "q": "Which cargo effect must tank vehicle endorsement applicants understand?",
+   "choices": [
+    "Only the color of the tank and the paint on its barrel",
+    "Only the price of the liquid and the cost to pump it out",
+    "Only the name of the plant where the tank was filled",
+    "Causes, prevention and effects of cargo surge on vehicle handling"
+   ],
+   "answer": 3,
+   "explanation": "Know cargo surge causes and effects.",
+   "source": "49 CFR §383.119(a)",
+   "qAr": "أي تأثير شحنة يجب أن يفهمه مقدمو طلب اعتماد مركبة الصهريج؟",
+   "choicesAr": [
+    "فقط لون الصهريج والطلاء على برميله",
+    "فقط سعر السائل وتكلفة ضخه خارجًا",
+    "فقط اسم المصنع حيث مُلئ الصهريج",
+    "أسباب اندفاع الشحنة ومنعها وتأثيراتها على مناولة المركبة"
+   ]
+  },
+  {
+   "id": "tk-217",
+   "q": "For which tank conditions must a tank driver know proper braking procedures?",
+   "choices": [
+    "Empty, full and partially full",
+    "Partially full only, since it is the rarest condition",
+    "Full only, since an empty tank needs no special care",
+    "Empty only, since a full tank is slow and steady"
+   ],
+   "answer": 0,
+   "explanation": "Know braking when empty, full and partly full.",
+   "source": "49 CFR §383.119(b)",
+   "qAr": "لأي ظروف صهريج يجب أن يعرف سائق الصهريج إجراءات الفرملة الصحيحة؟",
+   "choicesAr": [
+    "فارغ ومليء ومليء جزئيًا",
+    "مليء جزئيًا فقط، لأنه أندر حالة",
+    "مليء فقط، لأن الصهريج الفارغ لا يحتاج عناية خاصة",
+    "فارغ فقط، لأن الصهريج المليء بطيء وثابت"
+   ]
+  },
+  {
+   "id": "tk-218",
+   "q": "What handling difference must a tank driver know between tank interiors?",
+   "choices": [
+    "Old versus new, as seen on the date of build",
+    "Baffled or compartmented versus non-baffled",
+    "Round versus square, as seen from the front",
+    "Painted versus unpainted, as seen from the outside"
+   ],
+   "answer": 1,
+   "explanation": "Know baffled vs non-baffled handling.",
+   "source": "49 CFR §383.119(c)",
+   "qAr": "ما فرق المناولة الذي يجب أن يعرفه سائق الصهريج بين داخليات الصهاريج؟",
+   "choicesAr": [
+    "قديم مقابل جديد، كما يظهر في تاريخ الصنع",
+    "ذو حواجز أو مقصورات مقابل غير ذي حواجز",
+    "دائري مقابل مربع، كما يُرى من الأمام",
+    "مطلي مقابل غير مطلي، كما يُرى من الخارج"
+   ]
+  },
+  {
+   "id": "tk-219",
+   "q": "Which other difference in cargo surge must a tank driver understand?",
+   "choices": [
+    "Surge for solids that are packed in boxes and crates",
+    "Surge for gases that are held in small cylinders",
+    "Surge for liquids of varying product densities",
+    "Surge for dry bags that are stacked on pallets"
+   ],
+   "answer": 2,
+   "explanation": "Know surge for different liquid densities.",
+   "source": "49 CFR §383.119(e)",
+   "qAr": "أي فرق آخر في اندفاع الشحنة يجب أن يفهمه سائق الصهريج؟",
+   "choicesAr": [
+    "اندفاع المواد الصلبة المعبأة في صناديق وكراتين",
+    "اندفاع الغازات المحفوظة في أسطوانات صغيرة",
+    "اندفاع السوائل بكثافات منتجات متفاوتة",
+    "اندفاع الأكياس الجافة المكدسة على منصات"
+   ]
+  },
+  {
+   "id": "tk-220",
+   "q": "What must a tank driver know about road grade and curves?",
+   "choices": [
+    "Only their effect on the radio, as the signal fades out",
+    "Only their effect on tire color, as dirt builds up on it",
+    "Only their effect on the paint, as dust builds up on it",
+    "Their effects on handling with filled, half-filled and empty tanks"
+   ],
+   "answer": 3,
+   "explanation": "Know grade and curve effects by tank level.",
+   "source": "49 CFR §383.119(f)",
+   "qAr": "ماذا يجب أن يعرف سائق الصهريج عن منحدر الطريق والمنحنيات؟",
+   "choicesAr": [
+    "فقط تأثيرهما على الراديو، مع خفوت الإشارة",
+    "فقط تأثيرهما على لون الإطار، مع تراكم الأوساخ عليه",
+    "فقط تأثيرهما على الطلاء، مع تراكم الغبار عليه",
+    "تأثيراتهما على المناولة مع صهاريج مملوءة ونصف مملوءة وفارغة"
+   ]
+  }
+ ]
 }

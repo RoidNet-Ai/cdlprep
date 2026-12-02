@@ -1,265 +1,245 @@
 {
-  "category": "doubles",
-  "questions": [
-    {
-      "id": "dt-001",
-      "q": "The doubles/triples (T) endorsement allows a driver to:",
-      "choices": [
-        "Carry 16 or more passengers",
-        "Pull more than one trailer",
-        "Haul hazardous materials in bulk",
-        "Drive tank vehicles over 1,000 gallons"
-      ],
-      "answer": 1,
-      "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
-      "source": "49 CFR §383.93(b)(1)",
-      "qAr": "يسمح تصريح المقطورات المزدوجة/الثلاثية (T) للسائق بـ:",
-      "choicesAr": [
-        "نقل 16 راكبًا أو أكثر",
-        "جر أكثر من مقطورة واحدة",
-        "نقل مواد خطرة بالجملة",
-        "قيادة مركبات صهاريج فوق 1,000 غالون"
-      ]
-    },
-    {
-      "id": "dt-101",
-      "q": "In a driveaway-towaway operation, how many saddle-mounts may be used in any combination?",
-      "choices": [
-        "No more than ten",
-        "No more than one hundred",
-        "None may be used",
-        "No more than three"
-      ],
-      "answer": 3,
-      "explanation": "No more than one tow-bar or ball-and-socket type coupling device may be used in any combination.",
-      "source": "49 CFR §393.71(a)(1)",
-      "qAr": "في عملية النقل بالسحب، كم نقطة تثبيت سرجية يجوز استعمالها في أي مجموعة؟",
-      "choicesAr": [
-        "لا أكثر من عشر",
-        "لا أكثر من مئة",
-        "لا يجوز استعمال أي منها",
-        "لا أكثر من ثلاث"
-      ]
-    },
-    {
-      "id": "dt-102",
-      "q": "When vehicles are towed by triple saddle-mounts, which towed vehicles must have brakes acting on all wheels in contact with the roadway?",
-      "choices": [
-        "All but the final towed vehicle",
-        "Only the final towed vehicle",
-        "None of the towed vehicles",
-        "Only the first towed vehicle"
-      ],
-      "answer": 0,
-      "explanation": "This is part of the driveaway-towaway rules.",
-      "source": "49 CFR §393.71(a)(3)",
-      "qAr": "عند جر المركبات بنقاط تثبيت سرجية ثلاثية، أي المركبات المقطورة يجب أن تملك فرامل تؤثر على كل العجلات الملامسة للطريق؟",
-      "choicesAr": [
-        "جميعها عدا المركبة المقطورة الأخيرة",
-        "المركبة المقطورة الأخيرة فقط",
-        "لا شيء من المركبات المقطورة",
-        "المركبة المقطورة الأولى فقط"
-      ]
-    },
-    {
-      "id": "dt-201",
-      "q": "In a driveaway-towaway operation, what is the most tow-bar or ball-and-socket coupling devices allowed in any combination?",
-      "choices": [
-        "Two",
-        "Three",
-        "One",
-        "Four"
-      ],
-      "answer": 2,
-      "explanation": "Up to three saddle-mounts may be used.",
-      "source": "49 CFR §393.71(a)(2)",
-      "qAr": "في عملية النقل بالسحب، ما الحد الأقصى لوصلات قضيب الجر أو الوصلات الكروية المسموحة في أي مجموعة؟",
-      "choicesAr": [
-        "اثنتان",
-        "ثلاث",
-        "واحدة",
-        "أربع"
-      ]
-    },
-    {
-      "id": "dt-202",
-      "q": "What is the heaviest vehicle a bumper-type tow-bar may tow in a driveaway-towaway operation?",
-      "choices": [
-        "1,000 pounds",
-        "5,000 pounds",
-        "10,000 pounds",
-        "26,001 pounds"
-      ],
-      "answer": 1,
-      "explanation": "Bumper tow-bars must not tow heavier vehicles.",
-      "source": "49 CFR §393.71(d)",
-      "qAr": "ما أثقل مركبة يجوز لقضيب جر من نوع المصد جرها في عملية النقل بالسحب؟",
-      "choicesAr": [
-        "1,000 رطل",
-        "5,000 رطل",
-        "10,000 رطل",
-        "26,001 رطل"
-      ]
-    },
-    {
-      "id": "dt-203",
-      "q": "Unless steering is locked straight, a saddle-mounted towed vehicle must be towed how?",
-      "choices": [
-        "With its rear end mounted on the tow vehicle",
-        "On its own front wheels with the steering locked",
-        "Backward on the road with the front lifted",
-        "With its front end mounted on the towing vehicle"
-      ],
-      "answer": 3,
-      "explanation": "Front wheels also must be restrained if they could project beyond the vehicle width.",
-      "source": "49 CFR §393.71(f)",
-      "qAr": "ما لم يكن التوجيه مقفلًا مستقيمًا، كيف يجب جر مركبة مقطورة مثبتة سرجيًا؟",
-      "choicesAr": [
-        "ومؤخرتها مثبتة على المركبة الجارة",
-        "على عجلاتها الأمامية مع قفل التوجيه",
-        "للخلف على الطريق مع رفع المقدمة",
-        "ومقدمتها مثبتة على المركبة الجارة"
-      ]
-    },
-    {
-      "id": "dt-204",
-      "q": "Which topic must a doubles/triples endorsement applicant know?",
-      "choices": [
-        "Proper placement of the heaviest trailer",
-        "Billing methods for freight charges",
-        "Recipes for meals during long trips",
-        "Tire brand ratings and tread depth tables"
-      ],
-      "answer": 0,
-      "explanation": "Others include assembly and hookup, off-tracking, rollover and sway.",
-      "source": "49 CFR §383.115(b)",
-      "qAr": "أي موضوع يجب أن يعرفه المتقدم لتصريح المقطورات المزدوجة/الثلاثية؟",
-      "choicesAr": [
-        "الموضع الصحيح لأثقل مقطورة",
-        "طرق إصدار فواتير رسوم الشحن",
-        "وصفات وجبات الرحلات الطويلة",
-        "تقييمات ماركات الإطارات وجداول عمق النقش"
-      ]
-    },
-    {
-      "id": "dt-205",
-      "q": "Which topic is on the knowledge list for the doubles/triples endorsement?",
-      "choices": [
-        "Cargo billing rules and invoice formats",
-        "Public speaking and logbook neatness",
-        "Rollover and oscillatory sway in handling and stability",
-        "Fuel brand ratings and pump prices"
-      ],
-      "answer": 2,
-      "explanation": "The list also covers braking and yaw stability in steady turns.",
-      "source": "49 CFR §383.115(c)",
-      "qAr": "أي موضوع على قائمة المعرفة لتصريح المقطورات المزدوجة/الثلاثية؟",
-      "choicesAr": [
-        "قواعد فوترة الشحن وتنسيقات الفواتير",
-        "التحدث العام وترتيب السجل",
-        "الانقلاب والتمايل التذبذبي في التحكم والثبات",
-        "تقييمات ماركات الوقود وأسعار المضخات"
-      ]
-    },
-    {
-      "id": "dt-206",
-      "q": "Which hookup topic must double/triple trailer applicants know?",
-      "choices": [
-        "Only the way to price a load that is carried by the units",
-        "Procedures for assembly and hookup of the units",
-        "Only the way to wash the trailers once they are unhooked",
-        "Only the way to paint the lines on the trailer doors"
-      ],
-      "answer": 1,
-      "explanation": "Know assembly and hookup of units.",
-      "source": "49 CFR §383.115(a)",
-      "qAr": "أي موضوع ربط يجب أن يعرفه مقدمو طلب المقطورات المزدوجة/الثلاثية؟",
-      "choicesAr": [
-        "فقط طريقة تسعير حمولة تنقلها الوحدات",
-        "إجراءات تجميع وربط الوحدات",
-        "فقط طريقة غسل المقطورات بعد فك ربطها",
-        "فقط طريقة رسم الخطوط على أبواب المقطورة"
-      ]
-    },
-    {
-      "id": "dt-207",
-      "q": "What must double/triple applicants know about trailer placement?",
-      "choices": [
-        "Placement of trailers by age, from oldest to newest",
-        "Placement of trailers by color, from dark to light",
-        "Proper placement of the heaviest trailer",
-        "Placement of the lightest trailer, always at the very back"
-      ],
-      "answer": 2,
-      "explanation": "Know where the heaviest trailer goes.",
-      "source": "49 CFR §383.115(b)",
-      "qAr": "ماذا يجب أن يعرف مقدمو طلب المزدوجات/الثلاثيات عن وضع المقطورات؟",
-      "choicesAr": [
-        "وضع المقطورات حسب العمر، من الأقدم إلى الأحدث",
-        "وضع المقطورات حسب اللون، من الغامق إلى الفاتح",
-        "الوضع الصحيح للمقطورة الأثقل",
-        "وضع المقطورة الأخف، دائمًا في المؤخرة"
-      ]
-    },
-    {
-      "id": "dt-208",
-      "q": "Which handling characteristics must double/triple applicants know?",
-      "choices": [
-        "Only the shine of the paint under sun and under rain",
-        "Only the sound of the engine at idle and in neutral gear",
-        "Only the width of the mirror glass on each side",
-        "Off-tracking, oscillatory sway, rollover and yaw stability in turns"
-      ],
-      "answer": 3,
-      "explanation": "Know off-tracking, sway, rollover, yaw.",
-      "source": "49 CFR §383.115(c)",
-      "qAr": "أي خصائص مناولة يجب أن يعرفها مقدمو طلب المزدوجات/الثلاثيات؟",
-      "choicesAr": [
-        "فقط لمعان الطلاء تحت الشمس وتحت المطر",
-        "فقط صوت المحرك في الخمول والترس المحايد",
-        "فقط عرض زجاج المرآة على كل جانب",
-        "الانحراف عن المسار والتمايل التذبذبي والانقلاب وثبات الانعراج في المنعطفات"
-      ]
-    },
-    {
-      "id": "dt-209",
-      "q": "Which traffic problems must double/triple applicants know about?",
-      "choices": [
-        "Slower speeds on grades, longer passing times, splash and spray, and view blockage",
-        "Only the price of tolls and the fees at the border",
-        "Only the hours of the rest areas and their location",
-        "Only the names of the roads and the exit numbers"
-      ],
-      "answer": 0,
-      "explanation": "Know traffic problems doubles cause others.",
-      "source": "49 CFR §383.115(d)",
-      "qAr": "أي مشاكل مرورية يجب أن يعرف عنها مقدمو طلب المزدوجات/الثلاثيات؟",
-      "choicesAr": [
-        "السرعات الأبطأ على المنحدرات وأوقات التجاوز الأطول ورذاذ الماء ورذائه وحجب الرؤية",
-        "فقط أسعار الرسوم والأجور عند الحدود",
-        "فقط ساعات مناطق الراحة وموقعها",
-        "فقط أسماء الطرق وأرقام المخارج"
-      ]
-    },
-    {
-      "id": "dt-210",
-      "q": "What kind of test is required for the double/triple trailers endorsement?",
-      "choices": [
-        "A skills test only, taken at a testing yard",
-        "A knowledge test",
-        "No test at all, since a hookup record is enough",
-        "A knowledge and a skills test, taken in the same trailer"
-      ],
-      "answer": 1,
-      "explanation": "Doubles/triples need a knowledge test.",
-      "source": "49 CFR §383.93(c)(1)",
-      "qAr": "أي نوع اختبار مطلوب لاعتماد المقطورات المزدوجة/الثلاثية؟",
-      "choicesAr": [
-        "اختبار مهارات فقط، يُجرى في ساحة اختبار",
-        "اختبار معرفة",
-        "لا اختبار إطلاقًا، لأن سجل ربط كافٍ",
-        "اختبار معرفة ومهارات، يُجريان في نفس المقطورة"
-      ]
-    }
-  ]
+ "category": "doubles",
+ "questions": [
+  {
+   "id": "dt-001",
+   "q": "The doubles/triples (T) endorsement allows a driver to:",
+   "choices": [
+    "Carry 16 or more passengers",
+    "Pull more than one trailer",
+    "Haul hazardous materials in bulk",
+    "Drive tank vehicles over 1,000 gallons"
+   ],
+   "answer": 1,
+   "explanation": "The doubles/triples endorsement is required to operate double or triple trailer combinations.",
+   "source": "49 CFR §383.93(b)(1)",
+   "qAr": "يسمح تصريح المقطورات المزدوجة/الثلاثية (T) للسائق بـ:",
+   "choicesAr": [
+    "نقل 16 راكبًا أو أكثر",
+    "جر أكثر من مقطورة واحدة",
+    "نقل مواد خطرة بالجملة",
+    "قيادة مركبات صهاريج فوق 1,000 غالون"
+   ]
+  },
+  {
+   "id": "dt-101",
+   "q": "In a driveaway-towaway operation, how many saddle-mounts may be used in any combination?",
+   "choices": [
+    "No more than ten",
+    "No more than one hundred",
+    "None may be used",
+    "No more than three"
+   ],
+   "answer": 3,
+   "explanation": "No more than one tow-bar or ball-and-socket type coupling device may be used in any combination.",
+   "source": "49 CFR §393.71(a)(1)",
+   "qAr": "في عملية النقل بالسحب، كم نقطة تثبيت سرجية يجوز استعمالها في أي مجموعة؟",
+   "choicesAr": [
+    "لا أكثر من عشر",
+    "لا أكثر من مئة",
+    "لا يجوز استعمال أي منها",
+    "لا أكثر من ثلاث"
+   ]
+  },
+  {
+   "id": "dt-201",
+   "q": "In a driveaway-towaway operation, what is the most tow-bar or ball-and-socket coupling devices allowed in any combination?",
+   "choices": [
+    "Two",
+    "Three",
+    "One",
+    "Four"
+   ],
+   "answer": 2,
+   "explanation": "Up to three saddle-mounts may be used.",
+   "source": "49 CFR §393.71(a)(2)",
+   "qAr": "في عملية النقل بالسحب، ما الحد الأقصى لوصلات قضيب الجر أو الوصلات الكروية المسموحة في أي مجموعة؟",
+   "choicesAr": [
+    "اثنتان",
+    "ثلاث",
+    "واحدة",
+    "أربع"
+   ]
+  },
+  {
+   "id": "dt-202",
+   "q": "What is the heaviest vehicle a bumper-type tow-bar may tow in a driveaway-towaway operation?",
+   "choices": [
+    "1,000 pounds",
+    "5,000 pounds",
+    "10,000 pounds",
+    "26,001 pounds"
+   ],
+   "answer": 1,
+   "explanation": "Bumper tow-bars must not tow heavier vehicles.",
+   "source": "49 CFR §393.71(d)",
+   "qAr": "ما أثقل مركبة يجوز لقضيب جر من نوع المصد جرها في عملية النقل بالسحب؟",
+   "choicesAr": [
+    "1,000 رطل",
+    "5,000 رطل",
+    "10,000 رطل",
+    "26,001 رطل"
+   ]
+  },
+  {
+   "id": "dt-203",
+   "q": "Unless steering is locked straight, a saddle-mounted towed vehicle must be towed how?",
+   "choices": [
+    "With its rear end mounted on the tow vehicle",
+    "On its own front wheels with the steering locked",
+    "Backward on the road with the front lifted",
+    "With its front end mounted on the towing vehicle"
+   ],
+   "answer": 3,
+   "explanation": "Front wheels also must be restrained if they could project beyond the vehicle width.",
+   "source": "49 CFR §393.71(f)",
+   "qAr": "ما لم يكن التوجيه مقفلًا مستقيمًا، كيف يجب جر مركبة مقطورة مثبتة سرجيًا؟",
+   "choicesAr": [
+    "ومؤخرتها مثبتة على المركبة الجارة",
+    "على عجلاتها الأمامية مع قفل التوجيه",
+    "للخلف على الطريق مع رفع المقدمة",
+    "ومقدمتها مثبتة على المركبة الجارة"
+   ]
+  },
+  {
+   "id": "dt-204",
+   "q": "Which topic must a doubles/triples endorsement applicant know?",
+   "choices": [
+    "Proper placement of the heaviest trailer",
+    "Billing methods for freight charges",
+    "Recipes for meals during long trips",
+    "Tire brand ratings and tread depth tables"
+   ],
+   "answer": 0,
+   "explanation": "Others include assembly and hookup, off-tracking, rollover and sway.",
+   "source": "49 CFR §383.115(b)",
+   "qAr": "أي موضوع يجب أن يعرفه المتقدم لتصريح المقطورات المزدوجة/الثلاثية؟",
+   "choicesAr": [
+    "الموضع الصحيح لأثقل مقطورة",
+    "طرق إصدار فواتير رسوم الشحن",
+    "وصفات وجبات الرحلات الطويلة",
+    "تقييمات ماركات الإطارات وجداول عمق النقش"
+   ]
+  },
+  {
+   "id": "dt-205",
+   "q": "Which topic is on the knowledge list for the doubles/triples endorsement?",
+   "choices": [
+    "Cargo billing rules and invoice formats",
+    "Public speaking and logbook neatness",
+    "Rollover and oscillatory sway in handling and stability",
+    "Fuel brand ratings and pump prices"
+   ],
+   "answer": 2,
+   "explanation": "The list also covers braking and yaw stability in steady turns.",
+   "source": "49 CFR §383.115(c)",
+   "qAr": "أي موضوع على قائمة المعرفة لتصريح المقطورات المزدوجة/الثلاثية؟",
+   "choicesAr": [
+    "قواعد فوترة الشحن وتنسيقات الفواتير",
+    "التحدث العام وترتيب السجل",
+    "الانقلاب والتمايل التذبذبي في التحكم والثبات",
+    "تقييمات ماركات الوقود وأسعار المضخات"
+   ]
+  },
+  {
+   "id": "dt-206",
+   "q": "Which hookup topic must double/triple trailer applicants know?",
+   "choices": [
+    "Only the way to price a load that is carried by the units",
+    "Procedures for assembly and hookup of the units",
+    "Only the way to wash the trailers once they are unhooked",
+    "Only the way to paint the lines on the trailer doors"
+   ],
+   "answer": 1,
+   "explanation": "Know assembly and hookup of units.",
+   "source": "49 CFR §383.115(a)",
+   "qAr": "أي موضوع ربط يجب أن يعرفه مقدمو طلب المقطورات المزدوجة/الثلاثية؟",
+   "choicesAr": [
+    "فقط طريقة تسعير حمولة تنقلها الوحدات",
+    "إجراءات تجميع وربط الوحدات",
+    "فقط طريقة غسل المقطورات بعد فك ربطها",
+    "فقط طريقة رسم الخطوط على أبواب المقطورة"
+   ]
+  },
+  {
+   "id": "dt-207",
+   "q": "What must double/triple applicants know about trailer placement?",
+   "choices": [
+    "Placement of trailers by age, from oldest to newest",
+    "Placement of trailers by color, from dark to light",
+    "Proper placement of the heaviest trailer",
+    "Placement of the lightest trailer, always at the very back"
+   ],
+   "answer": 2,
+   "explanation": "Know where the heaviest trailer goes.",
+   "source": "49 CFR §383.115(b)",
+   "qAr": "ماذا يجب أن يعرف مقدمو طلب المزدوجات/الثلاثيات عن وضع المقطورات؟",
+   "choicesAr": [
+    "وضع المقطورات حسب العمر، من الأقدم إلى الأحدث",
+    "وضع المقطورات حسب اللون، من الغامق إلى الفاتح",
+    "الوضع الصحيح للمقطورة الأثقل",
+    "وضع المقطورة الأخف، دائمًا في المؤخرة"
+   ]
+  },
+  {
+   "id": "dt-208",
+   "q": "Which handling characteristics must double/triple applicants know?",
+   "choices": [
+    "Only the shine of the paint under sun and under rain",
+    "Only the sound of the engine at idle and in neutral gear",
+    "Only the width of the mirror glass on each side",
+    "Off-tracking, oscillatory sway, rollover and yaw stability in turns"
+   ],
+   "answer": 3,
+   "explanation": "Know off-tracking, sway, rollover, yaw.",
+   "source": "49 CFR §383.115(c)",
+   "qAr": "أي خصائص مناولة يجب أن يعرفها مقدمو طلب المزدوجات/الثلاثيات؟",
+   "choicesAr": [
+    "فقط لمعان الطلاء تحت الشمس وتحت المطر",
+    "فقط صوت المحرك في الخمول والترس المحايد",
+    "فقط عرض زجاج المرآة على كل جانب",
+    "الانحراف عن المسار والتمايل التذبذبي والانقلاب وثبات الانعراج في المنعطفات"
+   ]
+  },
+  {
+   "id": "dt-209",
+   "q": "Which traffic problems must double/triple applicants know about?",
+   "choices": [
+    "Slower speeds on grades, longer passing times, splash and spray, and view blockage",
+    "Only the price of tolls and the fees at the border",
+    "Only the hours of the rest areas and their location",
+    "Only the names of the roads and the exit numbers"
+   ],
+   "answer": 0,
+   "explanation": "Know traffic problems doubles cause others.",
+   "source": "49 CFR §383.115(d)",
+   "qAr": "أي مشاكل مرورية يجب أن يعرف عنها مقدمو طلب المزدوجات/الثلاثيات؟",
+   "choicesAr": [
+    "السرعات الأبطأ على المنحدرات وأوقات التجاوز الأطول ورذاذ الماء ورذائه وحجب الرؤية",
+    "فقط أسعار الرسوم والأجور عند الحدود",
+    "فقط ساعات مناطق الراحة وموقعها",
+    "فقط أسماء الطرق وأرقام المخارج"
+   ]
+  },
+  {
+   "id": "dt-210",
+   "q": "What kind of test is required for the double/triple trailers endorsement?",
+   "choices": [
+    "A skills test only, taken at a testing yard",
+    "A knowledge test",
+    "No test at all, since a hookup record is enough",
+    "A knowledge and a skills test, taken in the same trailer"
+   ],
+   "answer": 1,
+   "explanation": "Doubles/triples need a knowledge test.",
+   "source": "49 CFR §383.93(c)(1)",
+   "qAr": "أي نوع اختبار مطلوب لاعتماد المقطورات المزدوجة/الثلاثية؟",
+   "choicesAr": [
+    "اختبار مهارات فقط، يُجرى في ساحة اختبار",
+    "اختبار معرفة",
+    "لا اختبار إطلاقًا، لأن سجل ربط كافٍ",
+    "اختبار معرفة ومهارات، يُجريان في نفس المقطورة"
+   ]
+  }
+ ]
 }
