@@ -4323,7 +4323,7 @@
   },
   {
    "id": "hz-404",
-   "q": "What size is the orange panel area holding an identification number?",
+   "q": "An identification number displayed on a placard must appear on a white background of what size?",
    "choices": [
     "10 mm by 20 mm",
     "100 mm by 215 mm (3.9 by 8.5 inches)",
@@ -4331,9 +4331,9 @@
     "2 inches by 2 inches"
    ],
    "answer": 1,
-   "explanation": "It may also be on a white square-on-point display.",
-   "source": "49 CFR §172.336(b)(1)",
-   "qAr": "ما حجم مساحة اللوحة البرتقالية الحاملة لرقم تعريف؟",
+   "explanation": "On a placard, the ID number is displayed across the center area on a white background 100 mm (3.9 inches) high and approximately 215 mm (8.5 inches) wide.",
+   "source": "49 CFR §172.332(c)(1)",
+   "qAr": "ما حجم الخلفية البيضاء التي يجب أن يظهر عليها رقم التعريف المعروض على اللوحة؟",
    "choicesAr": [
     "10 ملم في 20 ملم",
     "100 ملم في 215 ملم (3.9 في 8.5 بوصة)",
