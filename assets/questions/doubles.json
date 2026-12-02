@@ -43,7 +43,7 @@
   },
   {
    "id": "dt-201",
-   "q": "In a driveaway-towaway operation, what is the most tow-bar or ball-and-socket coupling devices allowed in any combination?",
+   "q": "In a driveaway-towaway operation, what is the maximum number of tow-bar or ball-and-socket coupling devices allowed in any combination?",
    "choices": [
     "Two",
     "Three",
@@ -51,7 +51,7 @@
     "Four"
    ],
    "answer": 2,
-   "explanation": "Up to three saddle-mounts may be used.",
+   "explanation": "No more than one tow-bar or ball-and-socket coupling device may be used in any combination (49 CFR 393.71(a)(2)). Up to three saddle-mounts may be used.",
    "source": "49 CFR §393.71(a)(2)",
    "qAr": "في عملية النقل بالسحب، ما الحد الأقصى لوصلات قضيب الجر أو الوصلات الكروية المسموحة في أي مجموعة؟",
    "choicesAr": [
