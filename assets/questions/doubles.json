@@ -240,6 +240,406 @@
     "لا اختبار إطلاقًا، لأن سجل ربط كافٍ",
     "اختبار معرفة ومهارات، يُجريان في نفس المقطورة"
    ]
+  },
+  {
+   "id": "dt-301",
+   "q": "With doubles or triples, which trailer is most likely to turn over after a sudden steering move?",
+   "choices": [
+    "The first trailer behind the tractor",
+    "The last trailer in the combination",
+    "The tractor",
+    "All units are equally likely to tip"
+   ],
+   "answer": 1,
+   "explanation": "Because of the crack-the-whip effect, the last trailer of a double or triple is the most likely to turn over. Steer gently.",
+   "source": "CDL Manual (AAMVA model) §7.1.2",
+   "qAr": "في المقطورات المزدوجة أو الثلاثية، أي مقطورة هي الأكثر عرضة للانقلاب بعد حركة توجيه مفاجئة؟",
+   "choicesAr": [
+    "المقطورة الأولى خلف الرأس القاطر",
+    "المقطورة الأخيرة في التركيبة",
+    "الرأس القاطر",
+    "كل الوحدات متساوية في احتمال الانقلاب"
+   ]
+  },
+  {
+   "id": "dt-302",
+   "q": "In which position behind the tractor should the more heavily loaded semitrailer be placed?",
+   "choices": [
+    "Last position",
+    "Between the two lightest trailers",
+    "Position does not matter",
+    "First position, right behind the tractor"
+   ],
+   "answer": 3,
+   "explanation": "For the safest handling, the heavier semitrailer goes in first position and the lighter trailer goes in the rear.",
+   "source": "CDL Manual (AAMVA model) §7.2.1",
+   "qAr": "أين يجب وضع نصف المقطورة الأثقل حمولة خلف الرأس القاطر؟",
+   "choicesAr": [
+    "في الموضع الأخير",
+    "بين أخف مقطورتين",
+    "الموضع لا يهم",
+    "في الموضع الأول خلف الرأس القاطر مباشرة"
+   ]
+  },
+  {
+   "id": "dt-303",
+   "q": "What causes the crack-the-whip effect in a combination vehicle?",
+   "choices": [
+    "Rearward amplification of sudden steering movements",
+    "Worn tires on the tractor",
+    "Overinflated trailer tires",
+    "Excessive engine braking"
+   ],
+   "answer": 0,
+   "explanation": "Rearward amplification makes each trailer swing more than the one ahead during a quick lane change, which can tip the rear trailer.",
+   "source": "CDL Manual (AAMVA model) §6.1.2",
+   "qAr": "ما سبب تأثير السوط في المركبة المركبة؟",
+   "choicesAr": [
+    "التضخيم الخلفي لحركات التوجيه المفاجئة",
+    "تآكل إطارات الرأس القاطر",
+    "زيادة ضغط إطارات المقطورة",
+    "الإفراط في استخدام فرامل المحرك"
+   ]
+  },
+  {
+   "id": "dt-304",
+   "q": "In the manual's rearward amplification chart, how easily can the last trailer of triples roll compared with a five-axle tractor-semitrailer?",
+   "choices": [
+    "About the same",
+    "About 1.5 times as easily",
+    "About 3.5 times as easily",
+    "About 10 times as easily"
+   ],
+   "answer": 2,
+   "explanation": "The chart gives triples a rearward amplification of 3.5, so the last trailer rolls 3.5 times as easily as a five-axle tractor-semitrailer.",
+   "source": "CDL Manual (AAMVA model) §6.1.2",
+   "qAr": "وفق مخطط التضخيم الخلفي في الدليل، ما مدى سهولة انقلاب المقطورة الأخيرة في الثلاثي مقارنة بقاطرة بخمسة محاور ونصف مقطورة؟",
+   "choicesAr": [
+    "بالسهولة نفسها تقريبًا",
+    "حوالي 1.5 ضعف",
+    "حوالي 3.5 أضعاف",
+    "حوالي 10 أضعاف"
+   ]
+  },
+  {
+   "id": "dt-305",
+   "q": "During inspection, what position should the shut-off valves at the rear of the LAST trailer be in?",
+   "choices": [
+    "Open",
+    "Closed",
+    "Open for service only",
+    "Removed from the line"
+   ],
+   "answer": 1,
+   "explanation": "Shut-off valves at the rear of the last trailer must be closed so air does not escape from the lines.",
+   "source": "CDL Manual (AAMVA model) §7.3.1",
+   "qAr": "أثناء الفحص، ما وضع صمامات الإغلاق في مؤخرة المقطورة الأخيرة؟",
+   "choicesAr": [
+    "مفتوحة",
+    "مغلقة",
+    "مفتوحة لخط الخدمة فقط",
+    "مزالة من الخط"
+   ]
+  },
+  {
+   "id": "dt-306",
+   "q": "During inspection, what position should the shut-off valves at the rear of the FRONT trailers (the ones that tow another trailer) be in?",
+   "choices": [
+    "Closed",
+    "Half open",
+    "Closed on the service line only",
+    "Open"
+   ],
+   "answer": 3,
+   "explanation": "Valves at the rear of front trailers and dollies must be open so air reaches the trailers behind them.",
+   "source": "CDL Manual (AAMVA model) §7.3.1",
+   "qAr": "أثناء الفحص، ما وضع صمامات الإغلاق في مؤخرة المقطورات الأمامية (التي تجر مقطورة أخرى)؟",
+   "choicesAr": [
+    "مغلقة",
+    "مفتوحة جزئيًا",
+    "مغلقة على خط الخدمة فقط",
+    "مفتوحة"
+   ]
+  },
+  {
+   "id": "dt-307",
+   "q": "In the inspection of a double-trailer rig, the air tank drain valve on the converter dolly should be:",
+   "choices": [
+    "Closed",
+    "Open",
+    "Removed",
+    "Left half open"
+   ],
+   "answer": 0,
+   "explanation": "Close the converter dolly air tank drain valve (petcock) so the dolly tank can hold air.",
+   "source": "CDL Manual (AAMVA model) §7.3.1",
+   "qAr": "عند فحص مجموعة مقطورتين، يجب أن يكون صمام تصريف خزان الهواء في الدولي (محوّل المقطورة):",
+   "choicesAr": [
+    "مغلقًا",
+    "مفتوحًا",
+    "مزالًا",
+    "نصف مفتوح"
+   ]
+  },
+  {
+   "id": "dt-308",
+   "q": "Before backing a converter dolly under the rear trailer, what must you make sure of about that trailer?",
+   "choices": [
+    "Its landing gear is fully raised",
+    "Its air tank is drained",
+    "Its brakes are locked and/or its wheels are chocked",
+    "Its lights are on"
+   ],
+   "answer": 2,
+   "explanation": "Make sure the rear trailer cannot roll: brakes locked and/or wheels chocked before the dolly is pushed under it.",
+   "source": "CDL Manual (AAMVA model) §7.2.1",
+   "qAr": "قبل إرجاع الدولي أسفل المقطورة الخلفية، ما الذي يجب التأكد منه بشأن تلك المقطورة؟",
+   "choicesAr": [
+    "أن دعامات الهبوط مرفوعة بالكامل",
+    "أن خزان الهواء مفرغ",
+    "أن فراملها مقفلة و/أو عجلاتها مثبتة بالأوتاد",
+    "أن أضواءها مضاءة"
+   ]
+  },
+  {
+   "id": "dt-309",
+   "q": "A rear trailer has no spring brakes. How can you set its emergency brakes before coupling the dolly?",
+   "choices": [
+    "Open the tank drain valve",
+    "Connect the emergency line, charge the trailer air tank, then disconnect the line",
+    "Pull the trailer hand valve",
+    "Lower the landing gear"
+   ],
+   "answer": 1,
+   "explanation": "Charging the trailer tank through the emergency line and then disconnecting it sets the trailer emergency brakes (if slack adjusters are correct). Chock the wheels if in any doubt.",
+   "source": "CDL Manual (AAMVA model) §7.2.1",
+   "qAr": "مقطورة خلفية بلا فرامل زنبركية. كيف تفعّل فرامل الطوارئ فيها قبل ربط الدولي؟",
+   "choicesAr": [
+    "تفتح صمام تصريف الخزان",
+    "توصل خط الطوارئ وتشحن خزان هواء المقطورة ثم تفصل الخط",
+    "تسحب صمام اليد الخاص بالمقطورة",
+    "تخفض دعامات الهبوط"
+   ]
+  },
+  {
+   "id": "dt-310",
+   "q": "Why should you never unlock the pintle hook while the dolly is still under the rear trailer?",
+   "choices": [
+    "The trailer air tank would drain",
+    "The ABS lamp would turn on",
+    "The kingpin would bend",
+    "The dolly tow bar may fly up, causing injury and making re-coupling hard"
+   ],
+   "answer": 3,
+   "explanation": "Never unlock the pintle hook with the dolly under the rear trailer. The tow bar may fly up, which can injure you and makes re-coupling very difficult.",
+   "source": "CDL Manual (AAMVA model) §7.2.2",
+   "qAr": "لماذا لا يجوز أبدًا فتح خطاف الجر (بنتل) والدولي ما زال تحت المقطورة الخلفية؟",
+   "choicesAr": [
+    "لأن خزان هواء المقطورة سيفرغ",
+    "لأن لمبة ABS ستضيء",
+    "لأن مسمار الارتكاز سينثني",
+    "قد ترتفع ذراع جر الدولي فجأة فتسبب إصابة وتصعّب إعادة الربط"
+   ]
+  },
+  {
+   "id": "dt-311",
+   "q": "What is required on converter dollies built on or after March 1, 1998?",
+   "choices": [
+    "Antilock brakes, with a yellow malfunction lamp on the left side",
+    "Spring brakes on every axle",
+    "A second fifth wheel",
+    "A hydraulic brake backup"
+   ],
+   "answer": 0,
+   "explanation": "Dollies built on or after March 1, 1998 must have ABS and a yellow ABS lamp on the left side of the dolly.",
+   "source": "49 CFR §393.55; CDL Manual (AAMVA model) §7.1.8",
+   "qAr": "ما المطلوب في الدولي (محوّل المقطورة) المصنوع في أو بعد 1 مارس 1998؟",
+   "choicesAr": [
+    "فرامل مانعة للانغلاق ABS مع لمبة عطل صفراء على الجانب الأيسر",
+    "فرامل زنبركية على كل محور",
+    "عجلة خامسة ثانية",
+    "نظام فرامل هيدروليكي احتياطي"
+   ]
+  },
+  {
+   "id": "dt-312",
+   "q": "How do you check that air flows to all trailers of a double or triple?",
+   "choices": [
+    "Check only the tractor air gauge",
+    "Open the drain valve on the first trailer",
+    "Open the emergency line shut-off at the rear of the last trailer and listen for air escaping",
+    "Press the trailer hand valve and watch the lights"
+   ],
+   "answer": 2,
+   "explanation": "With the air supply knob pushed in, open the emergency line shut-off at the rear of the last trailer. Air escaping shows the whole system is charged.",
+   "source": "CDL Manual (AAMVA model) §7.4.1",
+   "qAr": "كيف تتحقق من وصول الهواء إلى كل المقطورات في المزدوج أو الثلاثي؟",
+   "choicesAr": [
+    "تنظر إلى مقياس هواء الرأس القاطر فقط",
+    "تفتح صمام التصريف في المقطورة الأولى",
+    "تفتح صمام خط الطوارئ في مؤخرة المقطورة الأخيرة وتستمع لتسرب الهواء",
+    "تضغط صمام اليد وتراقب الأضواء"
+   ]
+  },
+  {
+   "id": "dt-313",
+   "q": "In the tractor protection valve test, the trailer air supply control should pop out within what pressure range?",
+   "choices": [
+    "5 to 15 psi",
+    "20 to 45 psi",
+    "60 to 80 psi",
+    "100 to 120 psi"
+   ],
+   "answer": 1,
+   "explanation": "With the engine off, pump the brake pedal to lower the pressure. The control should pop out (close the valve) in the manufacturer's range, usually between 20 and 45 psi.",
+   "source": "CDL Manual (AAMVA model) §7.4.1; §6.2.3",
+   "qAr": "في اختبار صمام حماية الرأس القاطر، ضمن أي نطاق ضغط يجب أن ينبثق مقبض إمداد هواء المقطورة؟",
+   "choicesAr": [
+    "من 5 إلى 15 رطل/بوصة²",
+    "من 20 إلى 45 رطل/بوصة²",
+    "من 60 إلى 80 رطل/بوصة²",
+    "من 100 إلى 120 رطل/بوصة²"
+   ]
+  },
+  {
+   "id": "dt-314",
+   "q": "When backing a converter dolly under the rear trailer, the trailer height should be:",
+   "choices": [
+    "Well above the fifth wheel",
+    "Exactly level with the dolly plate",
+    "Resting on the landing gear only",
+    "Slightly lower than the center of the fifth wheel, so the trailer is raised a little"
+   ],
+   "answer": 3,
+   "explanation": "The trailer must be slightly lower than the fifth wheel center so it is raised slightly when the dolly is pushed under.",
+   "source": "CDL Manual (AAMVA model) §7.2.1",
+   "qAr": "عند إرجاع الدولي أسفل المقطورة الخلفية، يجب أن يكون ارتفاع المقطورة:",
+   "choicesAr": [
+    "أعلى بكثير من العجلة الخامسة",
+    "مستويًا تمامًا مع صفيحة الدولي",
+    "مستندًا على دعامات الهبوط فقط",
+    "أقل قليلًا من مركز العجلة الخامسة بحيث ترتفع المقطورة قليلًا"
+   ]
+  },
+  {
+   "id": "dt-315",
+   "q": "A curve speed that is safe for a straight truck or a single-trailer combination may be:",
+   "choices": [
+    "Too fast for doubles or triples",
+    "Too slow for doubles or triples",
+    "Exactly right for doubles or triples",
+    "Only unsafe when the trailers are empty"
+   ],
+   "answer": 0,
+   "explanation": "Doubles and triples are less stable. Steer gently and go slowly around corners, ramps and curves.",
+   "source": "CDL Manual (AAMVA model) §7.1.1",
+   "qAr": "السرعة الآمنة في منعطف لشاحنة مفردة أو مركبة بمقطورة واحدة قد تكون:",
+   "choicesAr": [
+    "عالية جدًا للمزدوج أو الثلاثي",
+    "بطيئة جدًا للمزدوج أو الثلاثي",
+    "مناسبة تمامًا للمزدوج أو الثلاثي",
+    "غير آمنة فقط عندما تكون المقطورات فارغة"
+   ]
+  },
+  {
+   "id": "dt-316",
+   "q": "Why is there more chance of skids and lost traction with double or triple bottoms in bad weather?",
+   "choices": [
+    "They have fewer tires",
+    "They have no brakes on the rear trailer",
+    "More length and more dead axles must be pulled by the drive axles",
+    "Their trailers are always empty"
+   ],
+   "answer": 2,
+   "explanation": "Doubles and triples have greater length and more dead axles to pull with the drive axles, so skids and loss of traction are more likely.",
+   "source": "CDL Manual (AAMVA model) §7.1.6",
+   "qAr": "لماذا يزيد احتمال الانزلاق وفقدان الجر في المزدوج والثلاثي في الطقس السيئ؟",
+   "choicesAr": [
+    "لأن إطاراتها أقل",
+    "لأن المقطورة الخلفية بلا فرامل",
+    "لأن محاور القيادة تجر طولًا أكبر ومحاور ميتة أكثر",
+    "لأن مقطوراتها فارغة دائمًا"
+   ]
+  },
+  {
+   "id": "dt-317",
+   "q": "When parking a double or triple, you should avoid a spot where:",
+   "choices": [
+    "There is a streetlight",
+    "You cannot pull straight through",
+    "The ground is level",
+    "Other trucks are nearby"
+   ],
+   "answer": 1,
+   "explanation": "Do not get into a spot you cannot pull straight through. Learn how the lot is arranged so you avoid a long, difficult escape.",
+   "source": "CDL Manual (AAMVA model) §7.1.7",
+   "qAr": "عند ركن مركبة مزدوجة أو ثلاثية، يجب تجنب موقف:",
+   "choicesAr": [
+    "يوجد فيه عمود إنارة",
+    "لا يمكنك الخروج منه بالسير للأمام مباشرة",
+    "أرضه مستوية",
+    "توجد بقربه شاحنات أخرى"
+   ]
+  },
+  {
+   "id": "dt-318",
+   "q": "When uncoupling the rear trailer of a double, which step comes before disconnecting the dolly air and electric lines?",
+   "choices": [
+    "Release the converter dolly fifth wheel latch",
+    "Pull the tractor forward",
+    "Raise the landing gear fully",
+    "Close the air shut-offs at the rear of the first semitrailer (and on the dolly if equipped)"
+   ],
+   "answer": 3,
+   "explanation": "After lowering the second trailer's landing gear, close the shut-offs at the rear of the first semitrailer and dolly, then disconnect all dolly air and electric lines.",
+   "source": "CDL Manual (AAMVA model) §7.2.2",
+   "qAr": "عند فصل المقطورة الخلفية في المزدوج، أي خطوة تأتي قبل فصل خطوط الهواء والكهرباء عن الدولي؟",
+   "choicesAr": [
+    "تحرير مزلاج العجلة الخامسة للدولي",
+    "سحب الرأس القاطر للأمام",
+    "رفع دعامات الهبوط بالكامل",
+    "إغلاق صمامات الهواء في مؤخرة نصف المقطورة الأولى (وعلى الدولي إن وُجدت)"
+   ]
+  },
+  {
+   "id": "dt-319",
+   "q": "What is a converter dolly (converter gear)?",
+   "choices": [
+    "A one- or two-axle coupling device with a fifth wheel that lets a semitrailer be coupled behind another trailer",
+    "A tow bar used only in driveaway operations",
+    "A device that charges the trailer air tanks",
+    "A spare axle carried under the cab"
+   ],
+   "answer": 0,
+   "explanation": "A converter dolly has one or two axles and a fifth wheel. It lets a semitrailer be coupled to the rear of a tractor-trailer to form a double.",
+   "source": "CDL Manual (AAMVA model) §7.2.1",
+   "qAr": "ما هو الدولي (محوّل المقطورة)؟",
+   "choicesAr": [
+    "جهاز ربط بمحور أو محورين وعجلة خامسة يتيح ربط نصف مقطورة خلف مقطورة أخرى",
+    "ذراع سحب يُستخدم فقط في عمليات النقل بالقيادة",
+    "جهاز يشحن خزانات هواء المقطورات",
+    "محور احتياطي يُحمل تحت الكابينة"
+   ]
+  },
+  {
+   "id": "dt-320",
+   "q": "After backing the dolly under the rear trailer, how do you test the coupling?",
+   "choices": [
+    "Spray water on the kingpin",
+    "Open the tank drain valve",
+    "Pull against the pin of the second semitrailer, then check there is no gap at the fifth wheel",
+    "Release the trailer brakes and roll back"
+   ],
+   "answer": 2,
+   "explanation": "Test the coupling by pulling against the pin, then check visually: no space between upper and lower fifth wheel and the locking jaws closed on the kingpin.",
+   "source": "CDL Manual (AAMVA model) §7.2.1",
+   "qAr": "بعد إرجاع الدولي أسفل المقطورة الخلفية، كيف تختبر الربط؟",
+   "choicesAr": [
+    "ترش الماء على مسمار الارتكاز",
+    "تفتح صمام تصريف الخزان",
+    "تسحب ضد مسمار نصف المقطورة الثانية ثم تتأكد من عدم وجود فراغ في العجلة الخامسة",
+    "تحرر الفرامل وتتراجع للخلف"
+   ]
   }
  ]
 }

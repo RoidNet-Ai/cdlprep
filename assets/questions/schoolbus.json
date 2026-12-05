@@ -260,6 +260,426 @@
     "فقط قوانين الدول الأخرى، لغرض المقارنة",
     "لا شيء، لأن المعابر ليست جزءًا من اختبار الحافلة المدرسية"
    ]
+  },
+  {
+   "id": "sb-301",
+   "q": "How far can the school bus danger zones extend in front of the bus?",
+   "choices": [
+    "Only 3 feet",
+    "Up to 30 feet, with the first 10 feet the most dangerous",
+    "Up to 100 feet",
+    "Only along the sides"
+   ],
+   "answer": 1,
+   "explanation": "Danger zones may extend as much as 30 feet from the front bumper, the first 10 feet being the most dangerous. They also include 10 feet on each side and 10 feet behind the rear bumper.",
+   "source": "CDL Manual (AAMVA model) §10.1.1",
+   "qAr": "إلى أي مدى قد تمتد مناطق الخطر أمام الحافلة المدرسية؟",
+   "choicesAr": [
+    "3 أقدام فقط",
+    "حتى 30 قدمًا، وأول 10 أقدام هي الأخطر",
+    "حتى 100 قدم",
+    "على الجانبين فقط"
+   ]
+  },
+  {
+   "id": "sb-302",
+   "q": "When approaching a bus stop, when do you activate the alternating flashing amber lights?",
+   "choices": [
+    "Only after the bus stops",
+    "Only when children are on the road",
+    "At 20 feet before the stop",
+    "At least 200 feet (about 5 to 10 seconds) before the stop, or as state law requires"
+   ],
+   "answer": 3,
+   "explanation": "If equipped, activate the alternating flashing amber warning lights at least 200 feet, about 5 to 10 seconds, before the stop, or following state law.",
+   "source": "CDL Manual (AAMVA model) §10.2.1",
+   "qAr": "عند الاقتراب من محطة توقف، متى تشغّل الأضواء الكهرمانية المتناوبة الوامضة؟",
+   "choicesAr": [
+    "بعد توقف الحافلة فقط",
+    "فقط عندما يكون الأطفال على الطريق",
+    "قبل المحطة بـ 20 قدمًا",
+    "قبل المحطة بـ 200 قدم على الأقل (نحو 5 إلى 10 ثوانٍ) أو وفق قانون الولاية"
+   ]
+  },
+  {
+   "id": "sb-303",
+   "q": "How far from waiting students should the front bumper be when you stop at a designated stop?",
+   "choices": [
+    "At least 10 feet",
+    "At least 2 feet",
+    "Right next to them",
+    "At least 50 feet"
+   ],
+   "answer": 0,
+   "explanation": "Stop with the front bumper at least 10 feet away from students. This forces students to walk to the bus so you can see their movements.",
+   "source": "CDL Manual (AAMVA model) §10.2.1",
+   "qAr": "على أي بُعد من الطلاب المنتظرين يجب أن يكون المصد الأمامي عند التوقف في محطة مخصصة؟",
+   "choicesAr": [
+    "10 أقدام على الأقل",
+    "قدمان على الأقل",
+    "بجانبهم مباشرة",
+    "50 قدمًا على الأقل"
+   ]
+  },
+  {
+   "id": "sb-304",
+   "q": "When should you activate the alternating red lights and extend the stop arm?",
+   "choices": [
+    "While still moving",
+    "After the students are across the road",
+    "When traffic is a safe distance from the bus, before opening the door",
+    "Only at night"
+   ],
+   "answer": 2,
+   "explanation": "Activate the alternating red lights when traffic is a safe distance from the bus, ensure the stop arm is extended, and make a final check that all traffic has stopped before opening the door.",
+   "source": "CDL Manual (AAMVA model) §10.2.1",
+   "qAr": "متى تشغّل الأضواء الحمراء المتناوبة وتمد ذراع التوقف؟",
+   "choicesAr": [
+    "أثناء السير",
+    "بعد عبور الطلاب الطريق",
+    "عندما تكون حركة المرور على مسافة آمنة من الحافلة وقبل فتح الباب",
+    "ليلًا فقط"
+   ]
+  },
+  {
+   "id": "sb-305",
+   "q": "After unloading, how far from the side of the bus should students walk?",
+   "choices": [
+    "1 foot",
+    "At least 10 feet, to a spot where the driver can see them",
+    "As far as the sidewalk, out of sight",
+    "Under the bus mirrors"
+   ],
+   "answer": 1,
+   "explanation": "Tell students to exit and walk at least 10 feet away from the side of the bus to a position where the driver can plainly see all students.",
+   "source": "CDL Manual (AAMVA model) §10.2.3",
+   "qAr": "بعد النزول، إلى أي مسافة عن جانب الحافلة يجب أن يمشي الطلاب؟",
+   "choicesAr": [
+    "قدم واحدة",
+    "10 أقدام على الأقل إلى مكان يراهم فيه السائق",
+    "حتى الرصيف بعيدًا عن النظر",
+    "تحت مرايا الحافلة"
+   ]
+  },
+  {
+   "id": "sb-306",
+   "q": "You cannot account for a student outside the bus. What do you do?",
+   "choices": [
+    "Drive away slowly",
+    "Honk and wait inside",
+    "Ask other students to look and leave",
+    "Secure the bus, take the key, and check around and underneath the bus"
+   ],
+   "answer": 3,
+   "explanation": "If you cannot account for a student, secure the bus, take the key, and check around and underneath the bus.",
+   "source": "CDL Manual (AAMVA model) §10.2.2, §10.2.3",
+   "qAr": "لا تجد طالبًا خارج الحافلة. ماذا تفعل؟",
+   "choicesAr": [
+    "تتحرك ببطء",
+    "تطلق البوق وتنتظر داخلها",
+    "تطلب من الطلاب البحث ثم تغادر",
+    "تؤمّن الحافلة وتأخذ المفتاح وتتفقد حولها وتحتها"
+   ]
+  },
+  {
+   "id": "sb-307",
+   "q": "You missed a student's unloading stop. What should you do?",
+   "choices": [
+    "Do not back up; follow local procedures",
+    "Back up to the stop",
+    "Let the student walk back alone along the road",
+    "Skip the student's stop permanently"
+   ],
+   "answer": 0,
+   "explanation": "If you have missed a student's unloading stop, do not back up. Follow local procedures.",
+   "source": "CDL Manual (AAMVA model) §10.2.3",
+   "qAr": "فاتتك محطة نزول أحد الطلاب. ماذا تفعل؟",
+   "choicesAr": [
+    "لا ترجع للخلف؛ اتبع الإجراءات المحلية",
+    "ترجع إلى المحطة",
+    "تترك الطالب يعود وحده على الطريق",
+    "تتخطى محطة الطالب نهائيًا"
+   ]
+  },
+  {
+   "id": "sb-308",
+   "q": "Which is true about students getting on and off a school bus?",
+   "choices": [
+    "It is safer outside the bus than inside",
+    "Loading and unloading are minor risks",
+    "More students are killed getting on or off than as passengers inside the bus",
+    "Only older students are at risk"
+   ],
+   "answer": 2,
+   "explanation": "Each year more students are killed while getting on or off a school bus than are killed as passengers inside it.",
+   "source": "CDL Manual (AAMVA model) §10.2",
+   "qAr": "ما الصحيح بشأن صعود الطلاب ونزولهم من الحافلة المدرسية؟",
+   "choicesAr": [
+    "الأمان خارج الحافلة أكبر من داخلها",
+    "التحميل والتفريغ مخاطرهما بسيطة",
+    "يُقتل طلاب أكثر أثناء الصعود أو النزول مما يُقتل كركاب داخل الحافلة",
+    "الطلاب الأكبر سنًا فقط معرضون للخطر"
+   ]
+  },
+  {
+   "id": "sb-309",
+   "q": "In which situation must you evacuate a school bus?",
+   "choices": [
+    "When a student is talking loudly",
+    "When the bus is stalled on or next to a railroad-highway crossing",
+    "When it starts to rain",
+    "When you are running late"
+   ],
+   "answer": 1,
+   "explanation": "You must evacuate when the bus is on fire or threatened by fire, stalled on or adjacent to a railroad crossing, in a position that may change and increase the danger, in imminent danger of collision, or at a hazardous materials spill.",
+   "source": "CDL Manual (AAMVA model) §10.3.1",
+   "qAr": "في أي حالة يجب إخلاء الحافلة المدرسية؟",
+   "choicesAr": [
+    "عندما يتحدث طالب بصوت مرتفع",
+    "عندما تتعطل الحافلة على معبر سكة حديد أو بجانبه",
+    "عندما يبدأ المطر",
+    "عندما تتأخر عن الموعد"
+   ]
+  },
+  {
+   "id": "sb-310",
+   "q": "After an evacuation, how far should you lead students from the road?",
+   "choices": [
+    "10 feet behind the bus",
+    "Only to the bus shoulder",
+    "Back inside after 5 minutes",
+    "At least 100 feet off the road in the direction of oncoming traffic"
+   ],
+   "answer": 3,
+   "explanation": "A safe place will be at least 100 feet off the road in the direction of oncoming traffic, so students are not hit by debris if another vehicle collides with the bus.",
+   "source": "CDL Manual (AAMVA model) §10.3.2",
+   "qAr": "بعد الإخلاء، إلى أي مسافة تقود الطلاب بعيدًا عن الطريق؟",
+   "choicesAr": [
+    "10 أقدام خلف الحافلة",
+    "حتى كتف الطريق فقط",
+    "العودة للداخل بعد 5 دقائق",
+    "100 قدم على الأقل بعيدًا عن الطريق باتجاه المرور القادم"
+   ]
+  },
+  {
+   "id": "sb-311",
+   "q": "If there is a risk from a hazardous materials spill, how far upwind should you lead students?",
+   "choices": [
+    "At least 300 feet upwind",
+    "At least 30 feet downwind",
+    "At least 100 feet downwind",
+    "No distance is needed"
+   ],
+   "answer": 0,
+   "explanation": "Lead students upwind of the bus at least 300 feet if there is a risk from spilled hazardous materials.",
+   "source": "CDL Manual (AAMVA model) §10.3.2",
+   "qAr": "إذا كان هناك خطر من انسكاب مواد خطرة، إلى أي مسافة عكس اتجاه الريح تقود الطلاب؟",
+   "choicesAr": [
+    "300 قدم على الأقل عكس اتجاه الريح",
+    "30 قدمًا مع اتجاه الريح",
+    "100 قدم مع اتجاه الريح",
+    "لا حاجة لمسافة"
+   ]
+  },
+  {
+   "id": "sb-312",
+   "q": "When may you move a student you believe has a neck or spinal injury?",
+   "choices": [
+    "Always, to evacuate quickly",
+    "When the student asks",
+    "Only if the student's life is in immediate danger",
+    "Never under any condition"
+   ],
+   "answer": 2,
+   "explanation": "Do not move a student you believe may have suffered a neck or spinal injury unless his or her life is in immediate danger.",
+   "source": "CDL Manual (AAMVA model) §10.3.2",
+   "qAr": "متى يجوز لك تحريك طالب تعتقد أنه أصيب في الرقبة أو العمود الفقري؟",
+   "choicesAr": [
+    "دائمًا لإخلائه بسرعة",
+    "عندما يطلب الطالب ذلك",
+    "فقط إذا كانت حياته في خطر مباشر",
+    "لا يجوز تحت أي ظرف"
+   ]
+  },
+  {
+   "id": "sb-313",
+   "q": "Where must a school bus stop at a railroad crossing?",
+   "choices": [
+    "On the tracks",
+    "No closer than 15 feet and no farther than 50 feet from the nearest rail",
+    "Within 5 feet of the rail",
+    "100 feet from the crossing"
+   ],
+   "answer": 1,
+   "explanation": "Stop no closer than 15 feet and no farther than 50 feet from the nearest rail, where you have the best view of the tracks.",
+   "source": "49 CFR §392.10; CDL Manual (AAMVA model) §10.4.3",
+   "qAr": "أين يجب أن تتوقف الحافلة المدرسية عند معبر سكة حديد؟",
+   "choicesAr": [
+    "على القضبان",
+    "ليس أقرب من 15 قدمًا ولا أبعد من 50 قدمًا عن أقرب قضيب",
+    "ضمن 5 أقدام من القضيب",
+    "على بعد 100 قدم من المعبر"
+   ]
+  },
+  {
+   "id": "sb-314",
+   "q": "At a crossing with several tracks, how should you cross?",
+   "choices": [
+    "Stop before each set of tracks",
+    "Cross in high gear to clear quickly",
+    "Change gears on the tracks if needed",
+    "Stop only before the first set of tracks, then cross all of them in low gear without changing gears"
+   ],
+   "answer": 3,
+   "explanation": "At a multiple-track crossing, stop only before the first set. When you are sure no train is approaching on any track, continue across in a low gear and do not change gears while crossing.",
+   "source": "CDL Manual (AAMVA model) §10.4.3",
+   "qAr": "عند معبر فيه عدة مسارات سكة، كيف تعبر؟",
+   "choicesAr": [
+    "تتوقف قبل كل مسار",
+    "تعبر بترس عالٍ لتخلي المكان بسرعة",
+    "تغيّر الترس فوق القضبان إذا لزم",
+    "تتوقف قبل المسار الأول فقط ثم تعبر كل المسارات بترس منخفض دون تغيير الترس"
+   ]
+  },
+  {
+   "id": "sb-315",
+   "q": "A railroad gate comes down after you have started across. What should you do?",
+   "choices": [
+    "Drive through it, even if you break the gate",
+    "Stop on the tracks",
+    "Back up",
+    "Wait for it to rise"
+   ],
+   "answer": 0,
+   "explanation": "If the gate comes down after you have started across, drive through it even if it means you will break the gate.",
+   "source": "CDL Manual (AAMVA model) §10.4.3",
+   "qAr": "نزل حاجز معبر السكة بعد أن بدأت العبور. ماذا تفعل؟",
+   "choicesAr": [
+    "تتابع وتمر عبره حتى لو كسرته",
+    "تتوقف فوق القضبان",
+    "ترجع للخلف",
+    "تنتظر ارتفاعه"
+   ]
+  },
+  {
+   "id": "sb-316",
+   "q": "The gate stays down after the train has passed. What should you do?",
+   "choices": [
+    "Drive around the gate",
+    "Honk until it rises",
+    "Do not drive around it; call your dispatcher",
+    "Back across and take another route immediately"
+   ],
+   "answer": 2,
+   "explanation": "If the gate stays down after the train passes, do not drive around the gate. Call your dispatcher.",
+   "source": "CDL Manual (AAMVA model) §10.4.2",
+   "qAr": "بقي الحاجز منخفضًا بعد مرور القطار. ماذا تفعل؟",
+   "choicesAr": [
+    "تلتف حول الحاجز",
+    "تطلق البوق حتى يرتفع",
+    "لا تلتف حوله؛ اتصل بالمرسل (Dispatcher)",
+    "ترجع فورًا وتسلك طريقًا آخر"
+   ]
+  },
+  {
+   "id": "sb-317",
+   "q": "Your bus stalls on the tracks. Where do you lead everyone?",
+   "choices": [
+    "Back inside the bus",
+    "Away from the tracks at an angle, toward the direction the train is coming from",
+    "Along the tracks",
+    "Away from the tracks in the direction the train is going"
+   ],
+   "answer": 1,
+   "explanation": "Get everyone out and off the tracks immediately. Move far from the bus at an angle that is both away from the tracks and toward the train's approach.",
+   "source": "CDL Manual (AAMVA model) §10.4.4",
+   "qAr": "تعطلت حافلتك على السكة. إلى أين تقود الجميع؟",
+   "choicesAr": [
+    "العودة إلى داخل الحافلة",
+    "بعيدًا عن السكة بزاوية وفي الاتجاه الذي يأتي منه القطار",
+    "على طول السكة",
+    "بعيدًا عن السكة في اتجاه سير القطار"
+   ]
+  },
+  {
+   "id": "sb-318",
+   "q": "How much room should you have on the far side of a crossing before you drive onto it?",
+   "choices": [
+    "Room for half the bus",
+    "No extra room is needed",
+    "Add 100 feet to the bus length",
+    "Enough to completely clear the tracks: add about 15 feet to the bus length"
+   ],
+   "answer": 3,
+   "explanation": "If it won't fit, don't commit. Generally add 15 feet to the length of the school bus to find an acceptable containment area that completely clears the tracks.",
+   "source": "CDL Manual (AAMVA model) §10.4.4",
+   "qAr": "كم من المساحة يجب أن تتوفر على الجانب الآخر من المعبر قبل أن تصعد عليه؟",
+   "choicesAr": [
+    "مساحة لنصف الحافلة",
+    "لا حاجة لمساحة إضافية",
+    "أضف 100 قدم إلى طول الحافلة",
+    "مساحة تكفي لإخلاء القضبان تمامًا: أضف نحو 15 قدمًا إلى طول الحافلة"
+   ]
+  },
+  {
+   "id": "sb-319",
+   "q": "A student misbehaves. When may you put the student off the bus?",
+   "choices": [
+    "Only at school or the student's designated bus stop",
+    "Anywhere safe",
+    "At the next intersection",
+    "Right away on the road"
+   ],
+   "answer": 0,
+   "explanation": "Never put a student off the bus except at school or at the designated school bus stop. If it is too serious to drive, call a school administrator or the police.",
+   "source": "CDL Manual (AAMVA model) §10.5.2",
+   "qAr": "طالب يسيء التصرف. متى يجوز إنزاله من الحافلة؟",
+   "choicesAr": [
+    "فقط عند المدرسة أو في محطته المخصصة",
+    "في أي مكان آمن",
+    "عند التقاطع التالي",
+    "فورًا على الطريق"
+   ]
+  },
+  {
+   "id": "sb-320",
+   "q": "Which vehicles are required to have ABS under DOT rules?",
+   "choices": [
+    "All vehicles built before 1990",
+    "Only school buses built after 2010",
+    "Air-brake vehicles built on or after March 1, 1998, and hydraulic-brake trucks and buses of 10,000 lbs GVWR or more built on or after March 1, 1999",
+    "Only vehicles over 26,001 lbs"
+   ],
+   "answer": 2,
+   "explanation": "DOT requires ABS on air-brake vehicles built on or after March 1, 1998, and hydraulic-brake trucks and buses with GVWR of 10,000 lbs or more built on or after March 1, 1999. A yellow ABS lamp is on the instrument panel.",
+   "source": "49 CFR §393.55; CDL Manual (AAMVA model) §10.6.1",
+   "qAr": "أي المركبات يشترط عليها نظام ABS وفق قواعد وزارة النقل؟",
+   "choicesAr": [
+    "كل المركبات المصنوعة قبل 1990",
+    "الحافلات المدرسية المصنوعة بعد 2010 فقط",
+    "مركبات فرامل الهواء المصنوعة في أو بعد 1 مارس 1998، والشاحنات والحافلات ذات الفرامل الهيدروليكية بوزن إجمالي 10,000 رطل فأكثر المصنوعة في أو بعد 1 مارس 1999",
+    "المركبات التي تزيد على 26,001 رطلًا فقط"
+   ]
+  },
+  {
+   "id": "sb-321",
+   "q": "When you finish a route, what should a post-trip inspection of the bus include?",
+   "choices": [
+    "Only the fuel level",
+    "Check for sleeping students, left articles, open windows and doors, damage, and school-bus equipment like mirrors and stop arms",
+    "Only the tires",
+    "Nothing if the route was short"
+   ],
+   "answer": 1,
+   "explanation": "Walk through and around the bus looking for left articles and sleeping students, open windows and doors, mechanical problems (especially mirrors, flashing lamps and stop signal arms), and damage or vandalism. Report problems at once.",
+   "source": "CDL Manual (AAMVA model) §10.2.6",
+   "qAr": "عند إنهاء المسار، ماذا يشمل فحص الحافلة بعد الرحلة؟",
+   "choicesAr": [
+    "مستوى الوقود فقط",
+    "التحقق من الطلاب النائمين والأغراض المنسية والنوافذ والأبواب المفتوحة والأضرار ومعدات الحافلة المدرسية كالمرايا وأذرع التوقف",
+    "الإطارات فقط",
+    "لا شيء إذا كان المسار قصيرًا"
+   ]
   }
  ]
 }

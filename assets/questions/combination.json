@@ -440,6 +440,426 @@
     "بأي ترتيب، ما دامت المركبات مربوطة",
     "موزعًا بشكل صحيح حتى لا يتداخل بإفراط مع التوجيه أو الفرملة أو المناورة"
    ]
+  },
+  {
+   "id": "cv-301",
+   "q": "How much more likely is a fully loaded rig to roll over in a crash than an empty rig?",
+   "choices": [
+    "About the same",
+    "About ten times more likely",
+    "About twice as likely",
+    "Less likely"
+   ],
+   "answer": 1,
+   "explanation": "Fully loaded rigs are ten times more likely to roll over in a crash than empty rigs, because the higher cargo raises the center of gravity.",
+   "source": "CDL Manual (AAMVA model) §6.1.1",
+   "qAr": "ما مدى احتمال انقلاب مركبة محمّلة بالكامل في حادث مقارنة بمركبة فارغة؟",
+   "choicesAr": [
+    "الاحتمال نفسه تقريبًا",
+    "أكثر احتمالًا بنحو عشر مرات",
+    "أكثر احتمالًا بمرتين",
+    "أقل احتمالًا"
+   ]
+  },
+  {
+   "id": "cv-302",
+   "q": "Which two things help prevent a combination vehicle from rolling over?",
+   "choices": [
+    "Keep the load to one side and drive fast",
+    "Use only the trailer brakes and avoid steering",
+    "Pile cargo high and keep it centered",
+    "Keep cargo as close to the ground as possible and drive slowly around turns"
+   ],
+   "answer": 3,
+   "explanation": "Keep the cargo low and the load centered, and slow down for corners, ramps and curves. Avoid quick lane changes, especially when loaded.",
+   "source": "CDL Manual (AAMVA model) §6.1.1",
+   "qAr": "أي أمرين يساعدان على منع انقلاب المركبة المركبة؟",
+   "choicesAr": [
+    "وضع الحمولة على جانب واحد والسير بسرعة",
+    "استخدام فرامل المقطورة فقط وتجنب التوجيه",
+    "رفع الحمولة عاليًا مع إبقائها في المنتصف",
+    "إبقاء الحمولة قريبة من الأرض قدر الإمكان والسير ببطء في المنعطفات"
+   ]
+  },
+  {
+   "id": "cv-303",
+   "q": "What is the minimum following distance for a 60-foot combination at 50 mph?",
+   "choices": [
+    "7 seconds",
+    "3 seconds",
+    "5 seconds",
+    "10 seconds"
+   ],
+   "answer": 0,
+   "explanation": "Allow at least 1 second for each 10 feet of vehicle length, plus 1 more second above 40 mph. For 60 feet that is 6 seconds, plus 1 second at 50 mph, so 7 seconds.",
+   "source": "CDL Manual (AAMVA model) §6.1.2",
+   "qAr": "ما الحد الأدنى لمسافة التتبع لمركبة طولها 60 قدمًا عند سرعة 50 ميلًا في الساعة؟",
+   "choicesAr": [
+    "7 ثوانٍ",
+    "3 ثوانٍ",
+    "5 ثوانٍ",
+    "10 ثوانٍ"
+   ]
+  },
+  {
+   "id": "cv-304",
+   "q": "Which usually takes longer to stop?",
+   "choices": [
+    "A combination vehicle loaded to maximum weight",
+    "They stop in the same distance",
+    "A large combination vehicle that is empty",
+    "A loaded vehicle with ABS"
+   ],
+   "answer": 2,
+   "explanation": "Large combination vehicles take longer to stop when empty than when fully loaded. Stiff suspension and strong brakes give poor traction.",
+   "source": "CDL Manual (AAMVA model) §6.1.3",
+   "qAr": "أيهما يحتاج عادةً مسافة توقف أطول؟",
+   "choicesAr": [
+    "مركبة مركبة محمّلة بالحد الأقصى للوزن",
+    "كلاهما يتوقف بالمسافة نفسها",
+    "مركبة مركبة كبيرة وهي فارغة",
+    "مركبة محمّلة مزودة بنظام ABS"
+   ]
+  },
+  {
+   "id": "cv-305",
+   "q": "Your trailer wheels lock and the trailer starts to swing out. What should you do?",
+   "choices": [
+    "Apply the trailer hand brake to straighten the rig",
+    "Release the service brakes to regain traction",
+    "Brake harder",
+    "Accelerate hard and steer away"
+   ],
+   "answer": 1,
+   "explanation": "Release the brakes to get traction back. Do not use the trailer hand brake to straighten the rig, because trailer brakes caused the skid.",
+   "source": "CDL Manual (AAMVA model) §6.1.5",
+   "qAr": "قفلت عجلات المقطورة وبدأت المقطورة تنحرف للخارج. ماذا تفعل؟",
+   "choicesAr": [
+    "تضغط فرامل اليد للمقطورة لتعديل المسار",
+    "تحرر فرامل الخدمة لاستعادة التماسك",
+    "تضغط الفرامل بقوة أكبر",
+    "تسرّع بقوة وتوجّه بعيدًا"
+   ]
+  },
+  {
+   "id": "cv-306",
+   "q": "What is off tracking?",
+   "choices": [
+    "Losing traction on wet pavement",
+    "A trailer drifting while driving straight",
+    "Brakes pulling to one side",
+    "The rear wheels follow a different, inside path than the front wheels in a turn"
+   ],
+   "answer": 3,
+   "explanation": "In a turn the rear wheels follow a different path than the front wheels. The longer the vehicle, the more it off tracks, and the last trailer off tracks the most.",
+   "source": "CDL Manual (AAMVA model) §6.1.6",
+   "qAr": "ما المقصود بانحراف المسار الخلفي (Off tracking)؟",
+   "choicesAr": [
+    "فقدان التماسك على الطريق المبلل",
+    "انجراف المقطورة أثناء السير المستقيم",
+    "انحراف الفرامل إلى جانب واحد",
+    "أن العجلات الخلفية تسلك مسارًا داخليًا مختلفًا عن العجلات الأمامية في المنعطف"
+   ]
+  },
+  {
+   "id": "cv-307",
+   "q": "If you must back a trailer on a curved path, which way should you back?",
+   "choices": [
+    "Toward the driver's side so you can see",
+    "Toward the passenger side",
+    "Whichever side is easier to steer",
+    "Never on a curved path"
+   ],
+   "answer": 0,
+   "explanation": "When backing a trailer, turn the steering wheel opposite to the direction you want to go. If you must back on a curve, back to the driver's side so you can see.",
+   "source": "CDL Manual (AAMVA model) §6.1.7",
+   "qAr": "إذا اضطررت إلى الرجوع بمقطورة في مسار منحنٍ، فإلى أي جهة يجب أن ترجع؟",
+   "choicesAr": [
+    "نحو جهة السائق لتتمكن من الرؤية",
+    "نحو جهة الراكب",
+    "إلى الجهة الأسهل في التوجيه",
+    "لا يجوز الرجوع في مسار منحنٍ"
+   ]
+  },
+  {
+   "id": "cv-308",
+   "q": "What should the trailer hand valve be used for?",
+   "choices": [
+    "Normal braking in traffic",
+    "Parking the trailer",
+    "Only to test the trailer brakes",
+    "Straightening a jackknife"
+   ],
+   "answer": 2,
+   "explanation": "Use the trailer hand valve only to test trailer brakes. Never use it for parking, because the air may leak out and release the brakes.",
+   "source": "CDL Manual (AAMVA model) §6.2.1",
+   "qAr": "فيمَ يُستخدم صمام اليد الخاص بفرامل المقطورة؟",
+   "choicesAr": [
+    "للفرملة العادية في الزحام",
+    "لركن المقطورة",
+    "لاختبار فرامل المقطورة فقط",
+    "لتعديل مسار مقطورة منزلقة"
+   ]
+  },
+  {
+   "id": "cv-309",
+   "q": "What does the tractor protection valve do?",
+   "choices": [
+    "Charges the trailer air tanks faster",
+    "Keeps air in the tractor brake system if the trailer breaks away or leaks badly",
+    "Applies the trailer parking brake automatically",
+    "Reduces front-wheel braking"
+   ],
+   "answer": 1,
+   "explanation": "The tractor protection valve keeps air in the tractor or truck system if the trailer breaks away or develops a bad leak.",
+   "source": "CDL Manual (AAMVA model) §6.2.2",
+   "qAr": "ما وظيفة صمام حماية الرأس القاطر؟",
+   "choicesAr": [
+    "يشحن خزانات هواء المقطورة بسرعة أكبر",
+    "يحافظ على الهواء في نظام فرامل الرأس القاطر إذا انفصلت المقطورة أو حدث تسرب كبير",
+    "يفعّل فرامل ركن المقطورة تلقائيًا",
+    "يقلل الفرملة في العجلات الأمامية"
+   ]
+  },
+  {
+   "id": "cv-310",
+   "q": "On newer vehicles, how do you work the trailer air supply control?",
+   "choices": [
+    "Pull it out to supply air; push it in to apply brakes",
+    "Turn it clockwise to charge the trailer",
+    "It only works with the engine off",
+    "Push the red eight-sided knob in to supply air; pull it out to shut off air and apply trailer emergency brakes"
+   ],
+   "answer": 3,
+   "explanation": "The trailer air supply control is a red eight-sided knob. Push in to supply the trailer with air, pull out to shut the air off and put on the trailer emergency brakes.",
+   "source": "CDL Manual (AAMVA model) §6.2.3",
+   "qAr": "في المركبات الأحدث، كيف تشغّل مقبض إمداد هواء المقطورة؟",
+   "choicesAr": [
+    "تسحبه للخارج لإمداد الهواء وتدفعه للداخل لتفعيل الفرامل",
+    "تديره باتجاه عقارب الساعة لشحن المقطورة",
+    "يعمل فقط والمحرك مطفأ",
+    "تدفع المقبض الأحمر ذي الثمانية أضلاع للداخل لإمداد الهواء وتسحبه للخارج لقطع الهواء وتفعيل فرامل طوارئ المقطورة"
+   ]
+  },
+  {
+   "id": "cv-311",
+   "q": "Which air line color is the emergency (supply) line, and which is the service line?",
+   "choices": [
+    "Red is emergency (supply); blue is service (control)",
+    "Blue is emergency; red is service",
+    "Both lines are red",
+    "Yellow is emergency; green is service"
+   ],
+   "answer": 0,
+   "explanation": "Red is commonly used for the emergency (supply) line and blue for the service (control) line. Tags marked service and emergency are also used.",
+   "source": "CDL Manual (AAMVA model) §6.2.4, §6.2.5",
+   "qAr": "أي لون يرمز لخط الطوارئ (الإمداد) وأيهما لخط الخدمة؟",
+   "choicesAr": [
+    "الأحمر للطوارئ (الإمداد) والأزرق للخدمة (التحكم)",
+    "الأزرق للطوارئ والأحمر للخدمة",
+    "الخطان أحمران",
+    "الأصفر للطوارئ والأخضر للخدمة"
+   ]
+  },
+  {
+   "id": "cv-312",
+   "q": "What happens if you cross the service and emergency air lines when coupling?",
+   "choices": [
+    "The trailer brakes lock but release normally",
+    "The tractor protection valve opens wider",
+    "Supply air goes to the service line, so the trailer tanks are not charged and the spring brakes will not release",
+    "Nothing happens"
+   ],
+   "answer": 2,
+   "explanation": "Crossed lines send supply air to the service line instead of charging the trailer tanks. The trailer spring brakes will not release, so check the connections.",
+   "source": "CDL Manual (AAMVA model) §6.2.5",
+   "qAr": "ماذا يحدث إذا بدّلت خطي الخدمة والطوارئ عند الربط؟",
+   "choicesAr": [
+    "تُقفل فرامل المقطورة لكنها تنفك بشكل طبيعي",
+    "يفتح صمام حماية الرأس القاطر أكثر",
+    "يذهب هواء الإمداد إلى خط الخدمة فلا تُشحن خزانات المقطورة ولا تنفك الفرامل الزنبركية",
+    "لا يحدث شيء"
+   ]
+  },
+  {
+   "id": "cv-313",
+   "q": "What happens when the emergency line loses pressure?",
+   "choices": [
+    "The service brakes release",
+    "The trailer emergency brakes come on and the tractor protection valve closes",
+    "The trailer lights turn off",
+    "Nothing, until the tanks are empty"
+   ],
+   "answer": 1,
+   "explanation": "Loss of pressure in the emergency line applies the trailer emergency brakes and closes the tractor protection valve (the air supply knob pops out).",
+   "source": "CDL Manual (AAMVA model) §6.2.4",
+   "qAr": "ماذا يحدث عندما يفقد خط الطوارئ ضغطه؟",
+   "choicesAr": [
+    "تنفك فرامل الخدمة",
+    "تعمل فرامل طوارئ المقطورة ويُغلق صمام حماية الرأس القاطر",
+    "تنطفئ أضواء المقطورة",
+    "لا شيء حتى تفرغ الخزانات"
+   ]
+  },
+  {
+   "id": "cv-314",
+   "q": "Why should you use wheel chocks when parking a trailer without spring brakes?",
+   "choices": [
+    "Chocks keep the landing gear from sinking",
+    "Chocks are required only on hills",
+    "The brakes lock for good when disconnected",
+    "Its emergency brakes hold only as long as air remains in the trailer tank, and the air can leak away"
+   ],
+   "answer": 3,
+   "explanation": "Trailers without spring brakes have no parking brake. Their emergency brakes hold only while there is air in the tank, so always chock the wheels.",
+   "source": "CDL Manual (AAMVA model) §6.2.8",
+   "qAr": "لماذا يجب استخدام أوتاد العجلات عند ركن مقطورة بدون فرامل زنبركية؟",
+   "choicesAr": [
+    "لأن الأوتاد تمنع غوص دعامات الهبوط",
+    "لأن الأوتاد مطلوبة على المنحدرات فقط",
+    "لأن الفرامل تبقى مقفلة نهائيًا عند الفصل",
+    "لأن فرامل طوارئها تثبت فقط ما دام الهواء في الخزان، وقد يتسرب الهواء"
+   ]
+  },
+  {
+   "id": "cv-315",
+   "q": "Which trailers must have ABS?",
+   "choices": [
+    "Trailers and converter dollies built on or after March 1, 1998",
+    "Only trailers built after 2010",
+    "Only trailers over 45 feet",
+    "Every trailer ever built"
+   ],
+   "answer": 0,
+   "explanation": "ABS is required on trailers and converter dollies built on or after March 1, 1998. Trailers show a yellow malfunction lamp on the left side.",
+   "source": "49 CFR §393.55; CDL Manual (AAMVA model) §6.3.1",
+   "qAr": "أي المقطورات يجب أن تكون مزودة بنظام ABS؟",
+   "choicesAr": [
+    "المقطورات والدولي المصنوعة في أو بعد 1 مارس 1998",
+    "المقطورات المصنوعة بعد 2010 فقط",
+    "المقطورات التي يزيد طولها على 45 قدمًا فقط",
+    "كل مقطورة صُنعت على الإطلاق"
+   ]
+  },
+  {
+   "id": "cv-316",
+   "q": "How do you check that a tractor-trailer is securely coupled?",
+   "choices": [
+    "Spin the trailer wheels by hand",
+    "Release the brakes and roll backward",
+    "Raise the landing gear slightly and pull the tractor gently forward with the trailer brakes locked",
+    "Look only at the air gauge"
+   ],
+   "answer": 2,
+   "explanation": "After backing under, raise the landing gear slightly and pull gently forward while the trailer brakes are still locked to confirm the trailer is locked on.",
+   "source": "CDL Manual (AAMVA model) §6.4.1",
+   "qAr": "كيف تتأكد أن الرأس القاطر مربوط بإحكام مع المقطورة؟",
+   "choicesAr": [
+    "تدير عجلات المقطورة باليد",
+    "تحرر الفرامل وتتراجع للخلف",
+    "ترفع دعامات الهبوط قليلًا وتسحب الرأس القاطر برفق للأمام والفرامل مقفلة",
+    "تنظر إلى مقياس الهواء فقط"
+   ]
+  },
+  {
+   "id": "cv-317",
+   "q": "When coupling, how should you back the tractor under the trailer?",
+   "choices": [
+    "Quickly, to seat the kingpin hard",
+    "Slowly, in the lowest reverse gear, straight in line, never at an angle",
+    "At an angle, to line up the jaws",
+    "In neutral, rolling"
+   ],
+   "answer": 1,
+   "explanation": "Back under in the lowest reverse gear to avoid hitting the kingpin too hard. Never back under at an angle, which can push the trailer sideways and break the landing gear.",
+   "source": "CDL Manual (AAMVA model) §6.4.1",
+   "qAr": "عند الربط، كيف ترجع بالرأس القاطر أسفل المقطورة؟",
+   "choicesAr": [
+    "بسرعة لتثبيت مسمار الارتكاز بقوة",
+    "ببطء وبأقل ترس رجوع وفي خط مستقيم، وليس بزاوية أبدًا",
+    "بزاوية لمحاذاة الفكوك",
+    "على وضع الحياد وبالانسياب"
+   ]
+  },
+  {
+   "id": "cv-318",
+   "q": "What must you see when you inspect the fifth wheel coupling?",
+   "choices": [
+    "A small gap so the trailer can pivot",
+    "Jaws resting on top of the kingpin head",
+    "The locking lever in the open position",
+    "No space between upper and lower fifth wheel, and jaws closed around the kingpin shank"
+   ],
+   "answer": 3,
+   "explanation": "A gap means something is wrong, possibly the kingpin on top of the closed jaws. The jaws must close around the shank, with the locking lever in lock and the safety latch in place.",
+   "source": "CDL Manual (AAMVA model) §6.4.1",
+   "qAr": "ماذا يجب أن تشاهد عند فحص ربط العجلة الخامسة؟",
+   "choicesAr": [
+    "فراغ صغير ليتمكن الدوران",
+    "الفكوك فوق رأس مسمار الارتكاز",
+    "ذراع القفل في وضع الفتح",
+    "لا فراغ بين العجلة الخامسة العلوية والسفلية، والفكوك مغلقة حول ساق مسمار الارتكاز"
+   ]
+  },
+  {
+   "id": "cv-319",
+   "q": "When uncoupling, how do you ease the pressure on the fifth wheel locking jaws?",
+   "choices": [
+    "With trailer brakes locked, back up gently, then set the parking brake while pushing against the kingpin",
+    "Pull forward hard against the trailer",
+    "Raise the landing gear fully first",
+    "Release the trailer brakes and coast"
+   ],
+   "answer": 0,
+   "explanation": "Shut off trailer air to lock its brakes, ease pressure on the jaws by backing gently, and set the parking brakes while still pushing against the kingpin. This makes the release handle easier to pull.",
+   "source": "CDL Manual (AAMVA model) §6.4.2",
+   "qAr": "عند فصل المقطورة، كيف تخفف الضغط عن فكوك العجلة الخامسة؟",
+   "choicesAr": [
+    "والفرامل مقفلة ترجع برفق ثم تضع فرامل الركن وأنت تدفع ضد مسمار الارتكاز",
+    "تسحب للأمام بقوة ضد المقطورة",
+    "ترفع دعامات الهبوط بالكامل أولًا",
+    "تحرر فرامل المقطورة وتنساب"
+   ]
+  },
+  {
+   "id": "cv-320",
+   "q": "Before driving a coupled combination, the trailer landing gear should be:",
+   "choices": [
+    "Left halfway up",
+    "Lowered to the ground",
+    "Raised all the way up, with the crank handle secured",
+    "Raised only on loaded trailers"
+   ],
+   "answer": 2,
+   "explanation": "Never drive with the landing gear only part way up, because it may catch on railroad tracks or other objects. Secure the crank handle in its bracket.",
+   "source": "CDL Manual (AAMVA model) §6.4.1",
+   "qAr": "قبل قيادة مركبة مركبة مربوطة، يجب أن تكون دعامات هبوط المقطورة:",
+   "choicesAr": [
+    "مرفوعة إلى النصف",
+    "منخفضة حتى الأرض",
+    "مرفوعة بالكامل مع تثبيت ذراع التدوير",
+    "مرفوعة فقط في المقطورات المحمّلة"
+   ]
+  },
+  {
+   "id": "cv-321",
+   "q": "A low-slung trailer gets stuck on a railroad crossing. What should you do first?",
+   "choices": [
+    "Stay in the cab and try to rock free",
+    "Get everyone out and away from the tracks, then call 911 or the number posted at the crossing",
+    "Disconnect the trailer and wait inside",
+    "Walk along the tracks to look for the train"
+   ],
+   "answer": 1,
+   "explanation": "If you are stuck on the tracks, get out of the vehicle and away from the tracks. Check the signpost or signal housing for the emergency number, call 911, and give the location and DOT number if posted.",
+   "source": "CDL Manual (AAMVA model) §6.1.4",
+   "qAr": "علقت مقطورة منخفضة على معبر سكة حديد. ماذا تفعل أولًا؟",
+   "choicesAr": [
+    "تبقى في الكابينة وتحاول التحرر بالاهتزاز",
+    "تُخرج الجميع وتبتعد عن السكة ثم تتصل بـ 911 أو بالرقم المعلّق عند المعبر",
+    "تفصل المقطورة وتنتظر داخل المركبة",
+    "تمشي على طول السكة بحثًا عن القطار"
+   ]
   }
  ]
 }

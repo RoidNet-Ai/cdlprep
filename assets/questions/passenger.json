@@ -560,6 +560,426 @@
     "فقط مناطق المدارس في بلدة وحد السرعة في كل منها",
     "معابر السكك الحديدية-الطرق على المستوى والجسور المتحركة"
    ]
+  },
+  {
+   "id": "ps-301",
+   "q": "A driver needs a CDL to drive a bus designed to carry how many people?",
+   "choices": [
+    "9 or more, not counting the driver",
+    "16 or more, including the driver",
+    "30 or more passengers",
+    "Any bus on a public road"
+   ],
+   "answer": 1,
+   "explanation": "A passenger vehicle designed to transport 16 or more people, including the driver, is a commercial motor vehicle, so its driver needs a CDL with a passenger (P) endorsement.",
+   "source": "49 CFR §383.5, §383.91(a)(3); CDL Manual (AAMVA model) §4",
+   "qAr": "كم شخصًا تتسع له الحافلة حتى يحتاج سائقها إلى رخصة CDL؟",
+   "choicesAr": [
+    "9 أشخاص أو أكثر دون احتساب السائق",
+    "16 شخصًا أو أكثر بما في ذلك السائق",
+    "30 راكبًا أو أكثر",
+    "أي حافلة على طريق عام"
+   ]
+  },
+  {
+   "id": "ps-302",
+   "q": "Which tires must not be recapped or regrooved on a bus?",
+   "choices": [
+    "Rear tires only",
+    "Spare tires only",
+    "Any tire after 10,000 miles",
+    "Front wheel tires"
+   ],
+   "answer": 3,
+   "explanation": "The bus pre-trip lists tires and notes that front wheels must not have recapped or regrooved tires.",
+   "source": "49 CFR §393.75; CDL Manual (AAMVA model) §4.1.1",
+   "qAr": "أي إطارات لا يجوز أن تكون معاد تغطيتها أو معاد حفرها في الحافلة؟",
+   "choicesAr": [
+    "الإطارات الخلفية فقط",
+    "إطارات الاحتياط فقط",
+    "أي إطار بعد 10,000 ميل",
+    "إطارات العجلات الأمامية"
+   ]
+  },
+  {
+   "id": "ps-303",
+   "q": "Before driving a bus, when should you sign the previous driver's inspection report?",
+   "choices": [
+    "Only if reported defects have been certified repaired or do not need repair",
+    "Always, as a routine",
+    "Never",
+    "Only after a road test"
+   ],
+   "answer": 0,
+   "explanation": "Review the previous driver's report. Sign it only if earlier defects have been certified as repaired or not needed to be repaired. Your signature certifies that.",
+   "source": "CDL Manual (AAMVA model) §4.1",
+   "qAr": "قبل قيادة الحافلة، متى توقّع على تقرير الفحص الخاص بالسائق السابق؟",
+   "choicesAr": [
+    "فقط إذا كانت العيوب المبلغ عنها قد صُدّق على إصلاحها أو عدم الحاجة لإصلاحها",
+    "دائمًا كإجراء روتيني",
+    "أبدًا",
+    "فقط بعد تجربة على الطريق"
+   ]
+  },
+  {
+   "id": "ps-304",
+   "q": "Which emergency items must a bus carry?",
+   "choices": [
+    "Only a first aid kit",
+    "Two flares and a flashlight",
+    "A fire extinguisher and emergency reflectors (3 triangles, 6 fuses or 3 liquid flares)",
+    "A spare tire and a jack only"
+   ],
+   "answer": 2,
+   "explanation": "Make sure the bus has the fire extinguisher and emergency reflectors: 3 reflective triangles, at least 6 fuses or 3 liquid burning flares.",
+   "source": "49 CFR §393.95; CDL Manual (AAMVA model) §4.1.1",
+   "qAr": "ما عناصر الطوارئ التي يجب أن تحملها الحافلة؟",
+   "choicesAr": [
+    "حقيبة إسعافات أولية فقط",
+    "مشعلان ومصباح يدوي",
+    "مطفأة حريق وعاكسات طوارئ (3 مثلثات أو 6 فتائل أو 3 مشاعل سائلة)",
+    "إطار احتياطي ورافعة فقط"
+   ]
+  },
+  {
+   "id": "ps-305",
+   "q": "What is true about emergency exits on a bus you are driving?",
+   "choices": [
+    "Exits may stay open on hot days",
+    "Never drive with an open emergency exit door or window; the exit sign must be visible and the red door light must work",
+    "The exit sign is optional",
+    "Only the rear exit must be closed"
+   ],
+   "answer": 1,
+   "explanation": "Close any open emergency exits. The Emergency Exit sign must be clearly visible, and a red emergency door light must work. Turn it on at night.",
+   "source": "CDL Manual (AAMVA model) §4.1.2, §4.1.3",
+   "qAr": "ما الصحيح بشأن مخارج الطوارئ في الحافلة التي تقودها؟",
+   "choicesAr": [
+    "يجوز ترك المخارج مفتوحة في الأيام الحارة",
+    "لا تقد أبدًا ومخرج طوارئ أو نافذة مفتوحة؛ يجب أن تكون لافتة المخرج ظاهرة ولمبة الباب الحمراء تعمل",
+    "لافتة المخرج اختيارية",
+    "يجب إغلاق المخرج الخلفي فقط"
+   ]
+  },
+  {
+   "id": "ps-306",
+   "q": "Emergency roof hatches on a bus:",
+   "choices": [
+    "Must always be fully open",
+    "Must be welded shut",
+    "May be open at any speed with no concern",
+    "May be locked partly open for fresh air, but not left open as regular practice; remember the higher clearance"
+   ],
+   "answer": 3,
+   "explanation": "You may lock some emergency roof hatches partly open for fresh air. Do not leave them open as a regular practice and remember the bus's higher clearance.",
+   "source": "CDL Manual (AAMVA model) §4.1.4",
+   "qAr": "فتحات سقف الطوارئ في الحافلة:",
+   "choicesAr": [
+    "يجب أن تكون مفتوحة بالكامل دائمًا",
+    "يجب لحامها مغلقة",
+    "يجوز فتحها بأي سرعة دون اكتراث",
+    "يجوز تثبيتها مفتوحة جزئيًا للتهوية لكن لا تُترك مفتوحة كعادة، مع تذكر الارتفاع الأكبر للحافلة"
+   ]
+  },
+  {
+   "id": "ps-307",
+   "q": "How must carry-on baggage and freight be handled on a bus?",
+   "choices": [
+    "Keep aisles and doorways clear, let the driver move freely and let riders exit by any door or window",
+    "Stack it in the front doorway",
+    "Leave it in the aisle for easy access",
+    "Block rear exits to keep it safe"
+   ],
+   "answer": 0,
+   "explanation": "Do not let riders leave baggage in a doorway or aisle. Secure baggage so the driver can move freely, riders can exit by any window or door, and riders are protected if items fall or shift.",
+   "source": "49 CFR §392.62; CDL Manual (AAMVA model) §4.2",
+   "qAr": "كيف يجب التعامل مع الأمتعة المحمولة والبضائع في الحافلة؟",
+   "choicesAr": [
+    "إبقاء الممرات والأبواب خالية والسماح للسائق بالحركة بحرية وللركاب بالخروج من أي باب أو نافذة",
+    "تكديسها في الباب الأمامي",
+    "تركها في الممر لسهولة الوصول",
+    "سد المخارج الخلفية لحمايتها"
+   ]
+  },
+  {
+   "id": "ps-308",
+   "q": "What is the standee line on a bus?",
+   "choices": [
+    "A line marking where baggage is stored",
+    "A line for emergency exits",
+    "A two-inch line forward of the rear of the driver's seat; no rider may stand in front of it",
+    "A line that allows standing anywhere"
+   ],
+   "answer": 2,
+   "explanation": "Buses designed to allow standing must have a two-inch line on the floor, forward of the rear of the driver's seat. All standing riders must stay behind it.",
+   "source": "49 CFR §392.62, §393.90; CDL Manual (AAMVA model) §4.2.4",
+   "qAr": "ما هو خط الوقوف (Standee line) في الحافلة؟",
+   "choicesAr": [
+    "خط يحدد مكان تخزين الأمتعة",
+    "خط لمخارج الطوارئ",
+    "خط بعرض بوصتين أمام مؤخرة مقعد السائق، ولا يجوز لأي راكب الوقوف أمامه",
+    "خط يسمح بالوقوف في أي مكان"
+   ]
+  },
+  {
+   "id": "ps-309",
+   "q": "Which hazardous materials may a bus NEVER carry?",
+   "choices": [
+    "Any liquid in a sealed bottle",
+    "Division 2.3 poison gas, liquid Class 6 poison, tear gas and irritating materials",
+    "Small sealed batteries",
+    "Any material marked with a diamond label"
+   ],
+   "answer": 1,
+   "explanation": "Buses must never carry poison gas, liquid poison, tear gas or irritating material, explosives in the space occupied by people (except small arms ammunition), or labeled radioactive materials in that space. Most other hazmat is restricted.",
+   "source": "49 CFR §177.870; CDL Manual (AAMVA model) §4.2.3",
+   "qAr": "أي المواد الخطرة لا يجوز للحافلة نقلها أبدًا؟",
+   "choicesAr": [
+    "أي سائل في زجاجة محكمة",
+    "الغاز السام (القسم 2.3) والسموم السائلة من الفئة 6 والغاز المسيل للدموع والمواد المهيجة",
+    "بطاريات صغيرة مغلقة",
+    "أي مادة عليها ملصق ماسي"
+   ]
+  },
+  {
+   "id": "ps-310",
+   "q": "At a destination or intermediate stop, what should you announce?",
+   "choices": [
+    "Only the next departure time",
+    "The driver's name only",
+    "Nothing; it is not required",
+    "The location, reason for stopping, next departure time and bus number"
+   ],
+   "answer": 3,
+   "explanation": "Announce the location, the reason for stopping, the next departure time and the bus number. Remind riders to take carry-ons and warn of any step-down.",
+   "source": "CDL Manual (AAMVA model) §4.2.5",
+   "qAr": "عند الوجهة أو محطة وسيطة، ماذا يجب أن تعلن؟",
+   "choicesAr": [
+    "موعد الانطلاق التالي فقط",
+    "اسم السائق فقط",
+    "لا شيء؛ ليس مطلوبًا",
+    "الموقع وسبب التوقف وموعد الانطلاق التالي ورقم الحافلة"
+   ]
+  },
+  {
+   "id": "ps-311",
+   "q": "Why should charter bus drivers not let riders on the bus until departure time?",
+   "choices": [
+    "To help prevent theft or vandalism",
+    "To save fuel",
+    "To keep the doors cold",
+    "Because the law forbids early boarding"
+   ],
+   "answer": 0,
+   "explanation": "Charter bus drivers should not allow riders on the bus until departure time. This helps prevent theft or vandalism of the bus.",
+   "source": "CDL Manual (AAMVA model) §4.2.5",
+   "qAr": "لماذا لا يجب على سائقي الحافلات المستأجرة السماح بصعود الركاب قبل موعد الانطلاق؟",
+   "choicesAr": [
+    "للمساعدة في منع السرقة أو التخريب",
+    "لتوفير الوقود",
+    "لإبقاء الأبواب باردة",
+    "لأن القانون يمنع الصعود المبكر"
+   ]
+  },
+  {
+   "id": "ps-312",
+   "q": "A rider is drunk or disruptive. Where should you let that rider off?",
+   "choices": [
+    "Immediately on the highway shoulder",
+    "In a remote area to teach a lesson",
+    "At the next scheduled stop or a well-lighted place with other people, not where it is unsafe",
+    "At any place you choose"
+   ],
+   "answer": 2,
+   "explanation": "Ensure the rider's safety as well as that of others. Do not discharge them where it would be unsafe; the next scheduled stop or a well-lighted area with other people may be safer.",
+   "source": "CDL Manual (AAMVA model) §4.3.2",
+   "qAr": "راكب سكران أو مثير للمشاكل. أين تُنزله؟",
+   "choicesAr": [
+    "فورًا على كتف الطريق السريع",
+    "في منطقة نائية ليتعلم درسًا",
+    "عند المحطة التالية المقررة أو مكان جيد الإضاءة فيه أشخاص آخرون، وليس في مكان غير آمن",
+    "في أي مكان تختاره"
+   ]
+  },
+  {
+   "id": "ps-313",
+   "q": "Where do bus accidents most commonly happen?",
+   "choices": [
+    "On straight highways at night",
+    "At intersections",
+    "In parking garages",
+    "In bus depots only"
+   ],
+   "answer": 1,
+   "explanation": "Bus accidents often happen at intersections. Use caution even if a signal or stop sign controls other traffic. Buses also scrape mirrors or hit passing vehicles pulling out from stops.",
+   "source": "CDL Manual (AAMVA model) §4.3.3",
+   "qAr": "أين تحدث حوادث الحافلات في الغالب؟",
+   "choicesAr": [
+    "على الطرق السريعة المستقيمة ليلًا",
+    "عند التقاطعات",
+    "في مواقف السيارات متعددة الطوابق",
+    "في مستودعات الحافلات فقط"
+   ]
+  },
+  {
+   "id": "ps-314",
+   "q": "On a banked curve your bus leans toward the outside. What does that mean?",
+   "choices": [
+    "The curve is safe",
+    "The tires are overinflated",
+    "You should accelerate",
+    "You are driving too fast"
+   ],
+   "answer": 3,
+   "explanation": "If your bus leans toward the outside on a banked curve, you are driving too fast. Slow before entering a curve, then accelerate slightly through it.",
+   "source": "CDL Manual (AAMVA model) §4.3.4",
+   "qAr": "ميلت حافلتك نحو الخارج في منعطف مائل. ماذا يعني ذلك؟",
+   "choicesAr": [
+    "أن المنعطف آمن",
+    "أن الإطارات منفوخة أكثر من اللازم",
+    "أن عليك التسريع",
+    "أنك تقود بسرعة زائدة"
+   ]
+  },
+  {
+   "id": "ps-315",
+   "q": "What steps are required at a railroad crossing where a bus must stop?",
+   "choices": [
+    "Use four-way flashers, stop 15 to 50 feet from the nearest rail, open the door and driver's window, and listen and look",
+    "Slow down and honk",
+    "Stop on the tracks to look",
+    "Change gears while crossing"
+   ],
+   "answer": 0,
+   "explanation": "Activate the four-way flashers, stop between 15 and 50 feet before the nearest rail, open the forward door and driver's window, turn off noisy devices, and look and listen both ways. Never change gears while crossing.",
+   "source": "49 CFR §392.10; CDL Manual (AAMVA model) §4.3.5",
+   "qAr": "ما الخطوات المطلوبة عند معبر سكة حديد تلزم الحافلة بالتوقف عنده؟",
+   "choicesAr": [
+    "تشغيل الإشارات الرباعية والتوقف من 15 إلى 50 قدمًا قبل أقرب قضيب وفتح الباب ونافذة السائق والاستماع والنظر",
+    "الإبطاء وإطلاق البوق",
+    "التوقف على القضبان للنظر",
+    "تغيير الترس أثناء العبور"
+   ]
+  },
+  {
+   "id": "ps-316",
+   "q": "At a drawbridge with no signal light or traffic attendant, what must a bus do?",
+   "choices": [
+    "Slow to 10 mph and cross",
+    "Stop on the bridge",
+    "Stop 50 feet before the draw and make sure it is completely closed before crossing",
+    "Honk and proceed"
+   ],
+   "answer": 2,
+   "explanation": "Stop at drawbridges that have no signal light or attendant, 50 feet before the draw, and look to make sure the draw is completely closed.",
+   "source": "CDL Manual (AAMVA model) §4.3.6",
+   "qAr": "عند جسر متحرك بدون إشارة ضوئية أو مراقب، ماذا يجب أن تفعل الحافلة؟",
+   "choicesAr": [
+    "تبطئ إلى 10 أميال/ساعة وتعبر",
+    "تتوقف فوق الجسر",
+    "تتوقف قبل الجزء المتحرك بـ 50 قدمًا وتتأكد أنه مغلق تمامًا قبل العبور",
+    "تطلق البوق وتتابع"
+   ]
+  },
+  {
+   "id": "ps-317",
+   "q": "When should you refuel a bus with riders on board?",
+   "choices": [
+    "Always, to save time",
+    "Avoid it unless absolutely necessary, and never inside a closed building",
+    "Only inside a closed garage",
+    "Only if the engine is running"
+   ],
+   "answer": 1,
+   "explanation": "Avoid fueling the bus with riders on board unless absolutely necessary. Never refuel in a closed building with riders on board.",
+   "source": "CDL Manual (AAMVA model) §4.5",
+   "qAr": "متى يجوز تزويد الحافلة بالوقود وعليها ركاب؟",
+   "choicesAr": [
+    "دائمًا لتوفير الوقت",
+    "تجنب ذلك إلا للضرورة القصوى، وليس داخل مبنى مغلق أبدًا",
+    "فقط داخل مرآب مغلق",
+    "فقط والمحرك يعمل"
+   ]
+  },
+  {
+   "id": "ps-318",
+   "q": "A brake-door interlock on a transit coach does what?",
+   "choices": [
+    "Locks the doors at speed",
+    "Replaces the parking brake",
+    "Applies the parking brake when the engine stops",
+    "Applies the service brakes and holds the throttle at idle while the rear door is open"
+   ],
+   "answer": 3,
+   "explanation": "The interlock applies the service brakes and holds the throttle in idle when the rear door is open, and releases when it closes. Do not use it in place of the parking brake.",
+   "source": "CDL Manual (AAMVA model) §4.6",
+   "qAr": "ماذا يفعل قفل الفرامل والباب (Brake-door interlock) في حافلة النقل العام؟",
+   "choicesAr": [
+    "يقفل الأبواب عند السرعة",
+    "يحل محل فرامل الركن",
+    "يفعّل فرامل الركن عند توقف المحرك",
+    "يفعّل فرامل الخدمة ويبقي دواسة الوقود في وضع الخمول أثناء فتح الباب الخلفي"
+   ]
+  },
+  {
+   "id": "ps-319",
+   "q": "At the end of each shift, what must an interstate bus driver complete?",
+   "choices": [
+    "A written inspection report for each bus driven, listing any defects or saying there are none",
+    "No report is needed",
+    "A report only if the bus broke down",
+    "A report only for the engine"
+   ],
+   "answer": 0,
+   "explanation": "Inspect the bus after each shift. Interstate carriers must have a written report for each bus that lists any defect affecting safety or causing a breakdown, or says there are none.",
+   "source": "49 CFR §396.11; CDL Manual (AAMVA model) §4.4",
+   "qAr": "في نهاية كل مناوبة، ماذا يجب أن يُكمل سائق الحافلة بين الولايات؟",
+   "choicesAr": [
+    "تقرير فحص كتابيًا لكل حافلة قادها يسرد العيوب أو يذكر عدم وجودها",
+    "لا يلزم تقرير",
+    "تقرير فقط إذا تعطلت الحافلة",
+    "تقرير للمحرك فقط"
+   ]
+  },
+  {
+   "id": "ps-320",
+   "q": "Which law protects people with disabilities from discrimination in transportation?",
+   "choices": [
+    "The Clean Air Act",
+    "The Hazardous Materials Transportation Act",
+    "The Americans with Disabilities Act (ADA), 1990",
+    "The Motor Carrier Safety Act"
+   ],
+   "answer": 2,
+   "explanation": "The ADA is a civil rights law passed in 1990. It prohibits discrimination against people with disabilities in public life, including transportation.",
+   "source": "CDL Manual (AAMVA model) §4.2.1",
+   "qAr": "أي قانون يحمي ذوي الإعاقة من التمييز في وسائل النقل؟",
+   "choicesAr": [
+    "قانون الهواء النظيف",
+    "قانون نقل المواد الخطرة",
+    "قانون الأمريكيين ذوي الإعاقة (ADA) لعام 1990",
+    "قانون سلامة الناقلين"
+   ]
+  },
+  {
+   "id": "ps-321",
+   "q": "Which is true about talking with riders while driving?",
+   "choices": [
+    "Chat freely on straight roads",
+    "Do not talk with riders or do any other distracting activity while driving",
+    "Talk only at red lights",
+    "Talk only with the front-row riders"
+   ],
+   "answer": 1,
+   "explanation": "Do not talk with riders, or engage in any other distracting activity, while driving.",
+   "source": "CDL Manual (AAMVA model) §4.5",
+   "qAr": "ما الصحيح بشأن التحدث مع الركاب أثناء القيادة؟",
+   "choicesAr": [
+    "تحدث بحرية على الطرق المستقيمة",
+    "لا تتحدث مع الركاب ولا تقم بأي نشاط مشتت أثناء القيادة",
+    "تحدث فقط عند الإشارات الحمراء",
+    "تحدث فقط مع ركاب الصف الأول"
+   ]
   }
  ]
 }

@@ -520,6 +520,406 @@
     "فقط تأثيرهما على الطلاء، مع تراكم الغبار عليه",
     "تأثيراتهما على المناولة مع صهاريج مملوءة ونصف مملوءة وفارغة"
    ]
+  },
+  {
+   "id": "tk-301",
+   "q": "What is the most important item to check on a tank vehicle during inspection?",
+   "choices": [
+    "Mirror tint",
+    "Leaks",
+    "Cab seat position",
+    "Horn pitch"
+   ],
+   "answer": 1,
+   "explanation": "On all tank vehicles the most important check is for leaks. Carrying liquids or gases in a leaking tank is a crime.",
+   "source": "CDL Manual (AAMVA model) §8.1.1",
+   "qAr": "ما أهم شيء يجب فحصه في مركبة الصهريج أثناء الفحص؟",
+   "choicesAr": [
+    "لون المرايا",
+    "التسرب",
+    "وضع مقعد الكابينة",
+    "نغمة البوق"
+   ]
+  },
+  {
+   "id": "tk-302",
+   "q": "Is a tank vehicle endorsement needed only when the liquid is a hazardous material?",
+   "choices": [
+    "Yes, only for hazardous materials",
+    "Yes, only for gases",
+    "No, it is never needed for food liquids",
+    "No, it is needed for qualifying tanks even if the liquid is not hazardous"
+   ],
+   "answer": 3,
+   "explanation": "The liquid or gas does not have to be a hazardous material. The endorsement is needed for tanks over 119 gallons individually and 1,000 gallons aggregate.",
+   "source": "CDL Manual (AAMVA model) §8; 49 CFR §383.93(b)(3)",
+   "qAr": "هل يلزم تصريح الصهاريج فقط عندما تكون السوائل مواد خطرة؟",
+   "choicesAr": [
+    "نعم، للمواد الخطرة فقط",
+    "نعم، للغازات فقط",
+    "لا، لا يلزم أبدًا لسوائل الأغذية",
+    "لا، يلزم للخزانات المؤهلة حتى لو لم تكن المادة خطرة"
+   ]
+  },
+  {
+   "id": "tk-303",
+   "q": "Which statement about open valves and manhole covers is correct?",
+   "choices": [
+    "Never drive a tank vehicle with open valves or manhole covers",
+    "They may be open if the tank is empty",
+    "Only the vents must be closed",
+    "Open covers are allowed on short trips"
+   ],
+   "answer": 0,
+   "explanation": "Make sure valves are in the right position before loading, unloading or moving. Never drive with open valves or manhole covers.",
+   "source": "CDL Manual (AAMVA model) §8.1.1",
+   "qAr": "أي عبارة عن الصمامات المفتوحة وأغطية الفتحات صحيحة؟",
+   "choicesAr": [
+    "لا تقد مركبة صهريج وصماماتها أو أغطية فتحاتها مفتوحة أبدًا",
+    "يجوز أن تكون مفتوحة إذا كان الصهريج فارغًا",
+    "يجب إغلاق فتحات التهوية فقط",
+    "يسمح بالأغطية المفتوحة في الرحلات القصيرة"
+   ]
+  },
+  {
+   "id": "tk-304",
+   "q": "What must manhole covers and vents be like before you drive?",
+   "choices": [
+    "Covers are loose to release pressure; vents are sealed",
+    "Covers removed; vents closed",
+    "Covers have gaskets and close correctly; vents are clear",
+    "Covers painted; vents covered"
+   ],
+   "answer": 2,
+   "explanation": "Check that manhole covers have gaskets and close correctly, and keep the vents clear so they work.",
+   "source": "CDL Manual (AAMVA model) §8.1.1",
+   "qAr": "كيف يجب أن تكون أغطية الفتحات وفتحات التهوية قبل القيادة؟",
+   "choicesAr": [
+    "الأغطية مرخية لتفريغ الضغط والفتحات مسدودة",
+    "الأغطية منزوعة والفتحات مغلقة",
+    "الأغطية بها حشوات وتغلق جيدًا، وفتحات التهوية غير مسدودة",
+    "الأغطية مطلية والفتحات مغطاة"
+   ]
+  },
+  {
+   "id": "tk-305",
+   "q": "Why can tankers roll over even at the posted speed for a curve?",
+   "choices": [
+    "Their tires are smaller",
+    "They have a high center of gravity, and liquid tankers are especially easy to roll",
+    "Their brakes are weaker",
+    "Posted speeds do not apply to tankers"
+   ],
+   "answer": 1,
+   "explanation": "Tests show tankers can turn over at posted curve speeds. Take highway, on-ramp and off-ramp curves well below the posted speed.",
+   "source": "CDL Manual (AAMVA model) §8.2.1",
+   "qAr": "لماذا قد تنقلب الصهاريج حتى عند السرعة المسموح بها للمنعطف؟",
+   "choicesAr": [
+    "لأن إطاراتها أصغر",
+    "لأن مركز ثقلها مرتفع، وصهاريج السوائل سهلة الانقلاب خاصة",
+    "لأن فراملها أضعف",
+    "لأن السرعات المعلنة لا تنطبق عليها"
+   ]
+  },
+  {
+   "id": "tk-306",
+   "q": "What is liquid surge?",
+   "choices": [
+    "A pressure spike in the air brakes",
+    "Overfilling of the tank",
+    "A leak at the discharge valve",
+    "Movement of liquid in a partially filled tank that affects handling"
+   ],
+   "answer": 3,
+   "explanation": "Surge is the movement of liquid in partly filled tanks. When stopping, the wave hits the end of the tank and pushes the truck in the direction it is moving.",
+   "source": "CDL Manual (AAMVA model) §8.2.2",
+   "qAr": "ما المقصود بتموج السائل (Surge)؟",
+   "choicesAr": [
+    "ارتفاع مفاجئ في ضغط فرامل الهواء",
+    "ملء الصهريج أكثر من اللازم",
+    "تسرب عند صمام التفريغ",
+    "حركة السائل في صهريج غير ممتلئ بما يؤثر على التحكم"
+   ]
+  },
+  {
+   "id": "tk-307",
+   "q": "What do the baffles in a baffled tank do?",
+   "choices": [
+    "Reduce front-to-back surge, though side-to-side surge can still cause rollover",
+    "Eliminate all surge",
+    "Increase front-to-back surge",
+    "Make the tank easier to clean"
+   ],
+   "answer": 0,
+   "explanation": "Baffles are bulkheads with holes. They control forward and backward surge, but side-to-side surge can still occur and can cause a rollover.",
+   "source": "CDL Manual (AAMVA model) §8.2.4",
+   "qAr": "ماذا تفعل الحواجز (Baffles) داخل الصهريج المزود بها؟",
+   "choicesAr": [
+    "تقلل التموج الأمامي الخلفي، لكن التموج الجانبي قد يسبب الانقلاب",
+    "تلغي كل التموج",
+    "تزيد التموج الأمامي الخلفي",
+    "تجعل تنظيف الصهريج أسهل"
+   ]
+  },
+  {
+   "id": "tk-308",
+   "q": "Which tanks are called smooth bore, and how do they behave?",
+   "choices": [
+    "Baffled tanks, with very little surge",
+    "Tanks for hazardous gases only, with no surge",
+    "Un-baffled tanks, often used for food like milk, with very strong front-to-back surge",
+    "Compartment tanks with several bulkheads"
+   ],
+   "answer": 2,
+   "explanation": "Un-baffled (smooth bore) tanks have nothing inside to slow the liquid, so surge is very strong. Sanitation rules forbid baffles in food tanks. Be extremely cautious when starting and stopping.",
+   "source": "CDL Manual (AAMVA model) §8.2.5",
+   "qAr": "أي الصهاريج يُسمى أملس الجدار (Smooth bore) وكيف يتصرف؟",
+   "choicesAr": [
+    "صهاريج بحواجز وتموجها قليل جدًا",
+    "صهاريج للغازات الخطرة فقط بلا تموج",
+    "صهاريج بلا حواجز، تُستخدم غالبًا للأغذية كالحليب، وتموجها الأمامي الخلفي قوي جدًا",
+    "صهاريج مقسّمة بعدة فواصل"
+   ]
+  },
+  {
+   "id": "tk-309",
+   "q": "What is outage in tank hauling?",
+   "choices": [
+    "The weight of the empty tank",
+    "Room left in the tank for the liquid to expand",
+    "The liquid lost through the vent",
+    "The time needed to unload"
+   ],
+   "answer": 1,
+   "explanation": "Never load a cargo tank totally full. Liquids expand as they warm, and different liquids expand by different amounts, so you must know the outage requirement.",
+   "source": "CDL Manual (AAMVA model) §8.2.6",
+   "qAr": "ما المقصود بالفراغ الاحتياطي (Outage) في نقل السوائل؟",
+   "choicesAr": [
+    "وزن الصهريج الفارغ",
+    "المساحة التي تُترك في الصهريج لتمدد السائل",
+    "السائل المفقود عبر فتحة التهوية",
+    "الوقت اللازم للتفريغ"
+   ]
+  },
+  {
+   "id": "tk-310",
+   "q": "What decides how much liquid to load into a tank?",
+   "choices": [
+    "The color of the liquid",
+    "Only the driver's preference",
+    "The length of the trip alone",
+    "How much the liquid expands, its weight, and legal weight limits"
+   ],
+   "answer": 3,
+   "explanation": "A full tank of dense liquid may exceed legal weight limits, so you may only partly fill it. The amount depends on expansion, liquid weight and legal limits.",
+   "source": "CDL Manual (AAMVA model) §8.2.7",
+   "qAr": "ما الذي يحدد كمية السائل التي تُحمَّل في الصهريج؟",
+   "choicesAr": [
+    "لون السائل",
+    "رغبة السائق فقط",
+    "طول الرحلة وحده",
+    "مقدار تمدد السائل ووزنه والحدود القانونية للوزن"
+   ]
+  },
+  {
+   "id": "tk-311",
+   "q": "When loading or unloading a tank divided by bulkheads, what must you pay attention to?",
+   "choices": [
+    "Weight distribution: fill the compartments evenly",
+    "Fill the front compartment first",
+    "Fill only the rear compartment",
+    "Weight distribution does not matter"
+   ],
+   "answer": 0,
+   "explanation": "With bulkheads dividing the tank, pay attention to weight distribution. Fill evenly and do not put too much weight on the front or rear.",
+   "source": "CDL Manual (AAMVA model) §8.2.3",
+   "qAr": "عند تحميل أو تفريغ صهريج مقسّم بفواصل، ما الذي يجب الانتباه إليه؟",
+   "choicesAr": [
+    "توزيع الوزن: املأ الحجرات بالتساوي",
+    "املأ الحجرة الأمامية أولًا",
+    "املأ الحجرة الخلفية فقط",
+    "توزيع الوزن لا يهم"
+   ]
+  },
+  {
+   "id": "tk-312",
+   "q": "How should you brake a loaded tank vehicle to control surge?",
+   "choices": [
+    "Brake hard at the last moment",
+    "Pump the pedal rapidly",
+    "Brake far in advance with steady pressure, and do not release too soon at the stop",
+    "Release the brakes just before stopping"
+   ],
+   "answer": 2,
+   "explanation": "Keep steady pressure on the brakes, do not release too soon when coming to a stop, brake far in advance and increase following distance.",
+   "source": "CDL Manual (AAMVA model) §8.3.2",
+   "qAr": "كيف تفرمل مركبة صهريج محمّلة للتحكم في التموج؟",
+   "choicesAr": [
+    "تفرمل بقوة في اللحظة الأخيرة",
+    "تضغط الدواسة بسرعة متكررة",
+    "تفرمل مبكرًا بضغط ثابت ولا تحرر الفرامل مبكرًا عند التوقف",
+    "تحرر الفرامل قبل التوقف مباشرة"
+   ]
+  },
+  {
+   "id": "tk-313",
+   "q": "How should you take a curve in a tank vehicle?",
+   "choices": [
+    "Brake hard in the middle of the curve",
+    "Slow down before the curve, then accelerate slightly through it",
+    "Enter fast and coast",
+    "Use the posted speed exactly"
+   ],
+   "answer": 1,
+   "explanation": "Slow down before curves, then accelerate slightly through the curve. The posted speed may be too fast for a tank vehicle.",
+   "source": "CDL Manual (AAMVA model) §8.3.3",
+   "qAr": "كيف تدخل منعطفًا بمركبة صهريج؟",
+   "choicesAr": [
+    "تفرمل بقوة في وسط المنعطف",
+    "تبطئ قبل المنعطف ثم تسرّع قليلًا أثناء عبوره",
+    "تدخل بسرعة وتنساب",
+    "تلتزم بالسرعة المعلنة تمامًا"
+   ]
+  },
+  {
+   "id": "tk-314",
+   "q": "What happens to stopping distance on wet roads and with an empty tank vehicle?",
+   "choices": [
+    "Wet roads halve it, and empty tanks stop sooner",
+    "No change in either case",
+    "Only full tanks take longer",
+    "Wet roads double the normal distance, and an empty tank may take longer to stop than a full one"
+   ],
+   "answer": 3,
+   "explanation": "Wet roads double the normal stopping distance, and empty tank vehicles may take longer to stop than full ones.",
+   "source": "CDL Manual (AAMVA model) §8.3.4",
+   "qAr": "ماذا يحدث لمسافة التوقف على الطرق المبللة ومع صهريج فارغ؟",
+   "choicesAr": [
+    "الطريق المبلل يخفضها للنصف والصهريج الفارغ يتوقف أسرع",
+    "لا تغيّر في الحالتين",
+    "الصهاريج الممتلئة فقط تحتاج مسافة أطول",
+    "الطريق المبلل يضاعف المسافة العادية، وقد يحتاج الصهريج الفارغ مسافة أطول من الممتلئ"
+   ]
+  },
+  {
+   "id": "tk-315",
+   "q": "What can happen if the drive or trailer wheels of a tank trailer skid?",
+   "choices": [
+    "The vehicle may jackknife",
+    "Surge stops",
+    "The tank empties",
+    "The brakes lock permanently"
+   ],
+   "answer": 0,
+   "explanation": "On tank trailers, a skid of the drive or trailer wheels may cause the vehicle to jackknife. Do not over steer, over accelerate or over brake.",
+   "source": "CDL Manual (AAMVA model) §8.3.5",
+   "qAr": "ماذا قد يحدث إذا انزلقت عجلات القيادة أو عجلات مقطورة الصهريج؟",
+   "choicesAr": [
+    "قد تنثني المركبة (Jackknife)",
+    "يتوقف التموج",
+    "يفرغ الصهريج",
+    "تقفل الفرامل نهائيًا"
+   ]
+  },
+  {
+   "id": "tk-316",
+   "q": "Which special equipment should you check on a tank vehicle if it is fitted?",
+   "choices": [
+    "The radio and cup holders",
+    "Seat covers and floor mats",
+    "Vapor recovery kits, grounding and bonding cables, emergency shut-offs and the built-in fire extinguisher",
+    "Only the horn"
+   ],
+   "answer": 2,
+   "explanation": "If the vehicle has them, make sure vapor recovery kits, grounding and bonding cables, emergency shut-off systems and the built-in fire extinguisher work.",
+   "source": "CDL Manual (AAMVA model) §8.1.2",
+   "qAr": "ما المعدات الخاصة التي يجب فحصها في مركبة الصهريج إن كانت مركّبة؟",
+   "choicesAr": [
+    "المذياع وحوامل الأكواب",
+    "أغطية المقاعد وسجاد الأرضية",
+    "أطقم استرجاع البخار وكابلات التأريض والربط وأنظمة الإغلاق الطارئ ومطفأة الحريق المدمجة",
+    "البوق فقط"
+   ]
+  },
+  {
+   "id": "tk-317",
+   "q": "If you must make a quick stop in a tank vehicle, what should you remember?",
+   "choices": [
+    "Lock the wheels and steer sharply",
+    "Use controlled or stab braking, and avoid quick steering while braking because the vehicle may roll over",
+    "Steer quickly while braking hard",
+    "Release the brakes and coast"
+   ],
+   "answer": 1,
+   "explanation": "For a quick stop use controlled or stab braking. If you steer quickly while braking, your vehicle may roll over.",
+   "source": "CDL Manual (AAMVA model) §8.3.2",
+   "qAr": "إذا اضطررت إلى التوقف سريعًا بمركبة صهريج، فماذا يجب أن تتذكر؟",
+   "choicesAr": [
+    "اقفل العجلات ووجّه بحدة",
+    "استخدم الفرملة المتحكم بها أو المتقطعة وتجنب التوجيه السريع أثناء الفرملة لأن المركبة قد تنقلب",
+    "وجّه بسرعة أثناء الفرملة القوية",
+    "حرر الفرامل وانساب"
+   ]
+  },
+  {
+   "id": "tk-318",
+   "q": "Because of the high center of gravity and surge, how should you start, stop and turn?",
+   "choices": [
+    "Quickly, to keep the liquid moving",
+    "Hard, then ease off",
+    "Only when the tank is full",
+    "Very smoothly, including lane changes"
+   ],
+   "answer": 3,
+   "explanation": "Start, slow down and stop very smoothly, and make smooth turns and lane changes.",
+   "source": "CDL Manual (AAMVA model) §8.3.1",
+   "qAr": "بسبب ارتفاع مركز الثقل والتموج، كيف يجب أن تنطلق وتتوقف وتنعطف؟",
+   "choicesAr": [
+    "بسرعة ليبقى السائل متحركًا",
+    "بقوة ثم تخفف",
+    "فقط عندما يكون الصهريج ممتلئًا",
+    "بسلاسة تامة، بما في ذلك تغيير المسارات"
+   ]
+  },
+  {
+   "id": "tk-319",
+   "q": "When does a Class C vehicle need the tank endorsement?",
+   "choices": [
+    "When it carries hazardous materials in liquid or gas form in qualifying tanks",
+    "Whenever it carries water",
+    "Never",
+    "Whenever it has any tank"
+   ],
+   "answer": 0,
+   "explanation": "A tank endorsement is required for Class C vehicles used to transport hazardous materials in liquid or gas form in tanks of the qualifying rated capacity.",
+   "source": "CDL Manual (AAMVA model) §8; 49 CFR §383.93(b)(3)",
+   "qAr": "متى تحتاج مركبة من الفئة C إلى تصريح الصهاريج؟",
+   "choicesAr": [
+    "عندما تنقل مواد خطرة سائلة أو غازية في خزانات مؤهلة السعة",
+    "كلما نقلت ماءً",
+    "أبدًا",
+    "كلما كان فيها أي خزان"
+   ]
+  },
+  {
+   "id": "tk-320",
+   "q": "Before loading, unloading or driving a tanker, what should you do?",
+   "choices": [
+    "Fill the tank halfway",
+    "Skip the inspection if empty",
+    "Inspect the vehicle",
+    "Remove the baffles"
+   ],
+   "answer": 2,
+   "explanation": "Inspect the vehicle before loading, unloading or driving. This makes sure it is safe to carry the liquid or gas and safe to drive.",
+   "source": "CDL Manual (AAMVA model) §8",
+   "qAr": "قبل تحميل أو تفريغ أو قيادة ناقلة صهريج، ماذا يجب أن تفعل؟",
+   "choicesAr": [
+    "تملأ الصهريج إلى النصف",
+    "تتخطى الفحص إذا كانت فارغة",
+    "تفحص المركبة",
+    "تزيل الحواجز"
+   ]
   }
  ]
 }
