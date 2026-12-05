@@ -6,6 +6,7 @@ import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/l10n/explanation_text.dart';
 import '../../core/theme/app_theme.dart';
+import '../../core/review_prompt.dart';
 import '../paywall/paywall_page.dart';
 import 'session.dart';
 
@@ -32,6 +33,7 @@ class ResultsPage extends ConsumerWidget {
         padding: const EdgeInsets.all(16),
         children: [
           const FirstResultPaywallTrigger(),
+          ReviewPromptTrigger(eligible: passed || pct >= 80),
           Card(
             child: Padding(
               padding: const EdgeInsets.all(20),
