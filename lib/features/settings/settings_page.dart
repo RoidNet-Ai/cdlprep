@@ -68,32 +68,36 @@ class SettingsPage extends ConsumerWidget {
                 ListTile(
                   leading: const Icon(Icons.language),
                   title: Text(context.tr('settingsLanguage')),
-                  trailing: DropdownButton<String>(
-                    value: progress.localeCode,
-                    underline: const SizedBox.shrink(),
-                    items: [
-                      DropdownMenuItem(
-                        value: 'system',
-                        child: Text(context.tr('langSystem')),
-                      ),
-                      const DropdownMenuItem(
-                        value: 'en',
-                        child: Text('English'),
-                      ),
-                      const DropdownMenuItem(
-                        value: 'es',
-                        child: Text('Español'),
-                      ),
-                      const DropdownMenuItem(
-                        value: 'ar',
-                        child: Text('العربية'),
-                      ),
-                    ],
-                    onChanged: (v) {
-                      if (v != null) {
-                        ref.read(progressProvider.notifier).setLocale(v);
-                      }
-                    },
+                  trailing: SizedBox(
+                    width: 140,
+                    child: DropdownButton<String>(
+                      isExpanded: true,
+                      value: progress.localeCode,
+                      underline: const SizedBox.shrink(),
+                      items: [
+                        DropdownMenuItem(
+                          value: 'system',
+                          child: Text(context.tr('langSystem')),
+                        ),
+                        const DropdownMenuItem(
+                          value: 'en',
+                          child: Text('English'),
+                        ),
+                        const DropdownMenuItem(
+                          value: 'es',
+                          child: Text('Español'),
+                        ),
+                        const DropdownMenuItem(
+                          value: 'ar',
+                          child: Text('العربية'),
+                        ),
+                      ],
+                      onChanged: (v) {
+                        if (v != null) {
+                          ref.read(progressProvider.notifier).setLocale(v);
+                        }
+                      },
+                    ),
                   ),
                 ),
                 ListTile(
@@ -104,18 +108,22 @@ class SettingsPage extends ConsumerWidget {
                       'n': '${progress.dailyGoal}',
                     }),
                   ),
-                  trailing: DropdownButton<int>(
-                    value: progress.dailyGoal,
-                    underline: const SizedBox.shrink(),
-                    items: [
-                      for (final n in AppConfig.dailyGoalOptions)
-                        DropdownMenuItem(value: n, child: Text('$n')),
-                    ],
-                    onChanged: (v) {
-                      if (v != null) {
-                        ref.read(progressProvider.notifier).setDailyGoal(v);
-                      }
-                    },
+                  trailing: SizedBox(
+                    width: 72,
+                    child: DropdownButton<int>(
+                      isExpanded: true,
+                      value: progress.dailyGoal,
+                      underline: const SizedBox.shrink(),
+                      items: [
+                        for (final n in AppConfig.dailyGoalOptions)
+                          DropdownMenuItem(value: n, child: Text('$n')),
+                      ],
+                      onChanged: (v) {
+                        if (v != null) {
+                          ref.read(progressProvider.notifier).setDailyGoal(v);
+                        }
+                      },
+                    ),
                   ),
                 ),
                 const ReminderTile(),
