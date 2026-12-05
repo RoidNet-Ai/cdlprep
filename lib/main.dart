@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'app.dart';
 import 'core/ads/ad_config.dart';
+import 'core/billing/billing.dart';
 import 'core/config/app_config.dart';
 import 'core/reminders/reminders.dart';
 import 'core/state/app_state.dart';
@@ -20,7 +21,8 @@ Future<void> main() async {
     await Reminders.refresh(prefs);
   } catch (_) {}
 
-  if (AppConfig.adsEnabled && !kIsWeb) {
+  // Pro users: skip the consent flow and the ads SDK entirely.
+  if (AppConfig.adsEnabled && !kIsWeb && !BillingNotifier.cachedPro(prefs)) {
     // Ask for consent where required (EEA/UK), then start the ads SDK.
     // Never block app start on it.
     ConsentInformation.instance.requestConsentInfoUpdate(

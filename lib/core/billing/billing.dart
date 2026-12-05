@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 import '../state/app_state.dart';
 
@@ -132,6 +133,14 @@ class BillingNotifier extends Notifier<BillingState> {
   }
 
   static const _passStartKey = 'pass_start_ms';
+
+  /// Cached Pro state for code that runs before Riverpod is ready (the ads
+  /// init in main, the banner widget). Mirrors the pass-lapse rule.
+  static bool cachedPro(SharedPreferences prefs) {
+    final start = prefs.getInt(_passStartKey) ?? 0;
+    final cached = prefs.getBool(_proKey) ?? false;
+    return start > 0 && !_passActive(start) ? false : cached;
+  }
 
   /// The 90-day pass is a one-time product: neither store nor RevenueCat
   /// expires it, so access is enforced here as purchase date + 90 days.

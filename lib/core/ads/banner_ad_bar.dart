@@ -55,6 +55,8 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
   }
 
   Future<void> _load() async {
+    // Never fetch an ad for a Pro user (Pro can start after adsReady fired).
+    if (ref.read(billingProvider).pro) return;
     final width = MediaQuery.of(context).size.width.truncate();
     final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
     if (size == null || !mounted) return;
