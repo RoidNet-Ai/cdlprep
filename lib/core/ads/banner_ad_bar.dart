@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
@@ -21,6 +23,16 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
   BannerAd? _ad;
   bool _loaded = false;
   bool _requested = false;
+  // Retry a failed banner: 30 s, 60 s, then every 5 min, five retries max.
+  static const _backoff = [
+    Duration(seconds: 30),
+    Duration(seconds: 60),
+    Duration(minutes: 5),
+    Duration(minutes: 5),
+    Duration(minutes: 5),
+  ];
+  int _attempts = 0;
+  Timer? _retryTimer;
 
   @override
   void didChangeDependencies() {
@@ -44,8 +56,7 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
 
   Future<void> _load() async {
     final width = MediaQuery.of(context).size.width.truncate();
-    final size =
-        await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
+    final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
     if (size == null || !mounted) return;
     final ad = BannerAd(
       adUnitId: AdConfig.bannerUnitId,
@@ -55,7 +66,17 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
         onAdLoaded: (_) {
           if (mounted) setState(() => _loaded = true);
         },
-        onAdFailedToLoad: (ad, _) => ad.dispose(),
+        onAdFailedToLoad: (ad, error) {
+          debugPrint('Banner failed ({error.code}): {error.message}');
+          ad.dispose();
+          if (mounted) setState(() => _ad = null);
+          if (mounted && _attempts < _backoff.length) {
+            _retryTimer?.cancel();
+            _retryTimer = Timer(_backoff[_attempts++], () {
+              if (mounted) _load();
+            });
+          }
+        },
       ),
     );
     _ad = ad;
@@ -64,6 +85,7 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
 
   @override
   void dispose() {
+    _retryTimer?.cancel();
     AdConfig.adsReady.removeListener(_onReady);
     _ad?.dispose();
     super.dispose();

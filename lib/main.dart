@@ -47,12 +47,29 @@ Future<void> main() async {
           AdConfig.adsReady.value = true;
         }
       },
-      (_) {},
+      (error) async {
+        // A failed consent refresh must not silently kill ads: earlier
+        // consent state may already allow requests.
+        debugPrint('UMP update failed (${error.errorCode}): ${error.message}');
+        try {
+          if (await ConsentInformation.instance.canRequestAds()) {
+            if (defaultTargetPlatform == TargetPlatform.iOS) {
+              AdConfig.nonPersonalized = true;
+            }
+            await MobileAds.instance.initialize();
+            AdConfig.adsReady.value = true;
+          }
+        } catch (e) {
+          debugPrint('Ads fallback init failed: $e');
+        }
+      },
     );
   }
 
-  runApp(ProviderScope(
-    overrides: [prefsProvider.overrideWithValue(prefs)],
-    child: const CdlPrepApp(),
-  ));
+  runApp(
+    ProviderScope(
+      overrides: [prefsProvider.overrideWithValue(prefs)],
+      child: const CdlPrepApp(),
+    ),
+  );
 }

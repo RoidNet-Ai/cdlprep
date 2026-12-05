@@ -10,7 +10,8 @@ class Strings {
       Strings(Localizations.localeOf(context).languageCode);
 
   String t(String key, [Map<String, String> args = const {}]) {
-    var value = (_table[code] ?? _table['en']!)[key] ?? _table['en']![key] ?? key;
+    var value =
+        (_table[code] ?? _table['en']!)[key] ?? _table['en']![key] ?? key;
     args.forEach((k, v) => value = value.replaceAll('{$k}', v));
     return value;
   }
@@ -28,8 +29,7 @@ class Strings {
 
       // Onboarding
       'onboardingTitle': 'What are you preparing for?',
-      'onboardingSubtitle':
-          'Pick your target license class and endorsements. We will order your study plan around them.',
+      'onboardingSubtitle': 'Pick your target license class and endorsements. We will order your study plan around them.',
       'onboardingClass': 'License class',
       'classA': 'Class A',
       'classADesc': 'Combination vehicles, 26,001+ lbs GCWR',
@@ -80,7 +80,8 @@ class Strings {
       'smartSaved': 'Saved questions',
       'smartSavedSub': 'Your bookmarks',
       'smartDiagnostic': 'Diagnostic test',
-      'smartDiagnosticSub': '30 mixed questions, timed, no feedback until the end',
+      'smartDiagnosticSub':
+          '30 mixed questions, timed, no feedback until the end',
       'smartEmpty': 'Nothing here yet. Answer some questions first.',
       'homeAccuracy': 'Practice accuracy',
       'homeAccuracyNeed': 'Answer a question to see your practice accuracy',
@@ -109,8 +110,7 @@ class Strings {
 
       // Exam
       'examTitle': 'Exam simulator',
-      'examSubtitle':
-          'Timed, no feedback until the end. Passing score: {pct}%, like the real thing.',
+      'examSubtitle': 'Timed, no feedback until the end. Passing score: {pct}%, like the real thing.',
       'examQuestions': '{n} questions',
       'examMinutes': '~{n} min',
       'examStart': 'Start exam',
@@ -131,7 +131,8 @@ class Strings {
       'reviewMissed': 'Missed questions',
       'reviewBookmarks': 'Bookmarked',
       'reviewEmptyMissed': 'No missed questions. Nice work.',
-      'reviewEmptyBookmarks': 'No bookmarks yet. Tap the bookmark icon on any question.',
+      'reviewEmptyBookmarks':
+          'No bookmarks yet. Tap the bookmark icon on any question.',
       'reviewCleared': 'Removed from missed after two correct answers in a row',
 
       // Search
@@ -159,15 +160,15 @@ class Strings {
       'settingsDailyGoal': 'Daily goal',
       'settingsDailyGoalSub': '{n} questions per day',
       'settingsReset': 'Reset all progress',
-      'settingsResetConfirm': 'This deletes every answer, streak and exam result. Sure?',
+      'settingsResetConfirm':
+          'This deletes every answer, streak and exam result. Sure?',
       'settingsResetYes': 'Reset everything',
       'cancel': 'Cancel',
       'settingsShare': 'Share this app',
       'settingsRate': 'Rate the app',
       'settingsAbout': 'About & disclaimer',
       'settingsPrivacy': 'Privacy',
-      'settingsPrivacyBody':
-          'Questions, answers and progress are stored on your phone and are not uploaded. No account is needed. The app shows ads through Google AdMob, which may use device identifiers and, where you allow it, personalized ads. In some regions you can change your ad choices when asked. Purchases are handled by the app store and RevenueCat; we do not see your payment details.',
+      'settingsPrivacyBody': 'Questions, answers and progress are stored on your phone and are not uploaded. No account is needed. The app shows ads through Google AdMob, which may use device identifiers and, where you allow it, personalized ads. In some regions you can change your ad choices when asked. Purchases are handled by the app store and RevenueCat; we do not see your payment details.',
       'developedBy': 'Developed by RoidNet',
       'customAppPitch': 'Request a custom mobile app for your business',
       'contactWhatsapp': 'WhatsApp',
@@ -223,7 +224,8 @@ class Strings {
       'paywallB2': 'Weak-area drills built from your mistakes',
       'paywallB3': 'Every practice section, 90 days of access',
       'paywallB4': 'Everything works offline',
-      'plansUnavailable': 'Plans could not be loaded. Check your connection and try again.',
+      'plansUnavailable':
+          'Plans could not be loaded. Check your connection and try again.',
       'perWeek': '{price} per week',
       'perMonth': '{price} per month',
       'plan_pro_weekly': 'Weekly',
@@ -239,12 +241,14 @@ class Strings {
       'planRecommended': 'Recommended',
       'ctaTrial': 'Start free trial',
       'ctaContinue': 'Continue',
-      'purchaseFailed': 'The purchase did not go through. You have not been charged.',
+      'purchaseFailed':
+          'The purchase did not go through. You have not been charged.',
       'restorePurchases': 'Restore purchases',
       'restoreOk': 'Purchases restored',
       'restoreNone': 'No purchases found to restore',
       'legalSub': 'Weekly, monthly and yearly plans renew automatically at the price shown until you cancel. Payment is charged to your store account. If it includes a free trial, you are charged when the trial ends unless you cancel before. The store shows the trial length and the charge date before you confirm. Manage or cancel any time in your store account settings.',
-      'legalOneOff': 'One-time payment charged to your store account. It does not renew.',
+      'legalOneOff':
+          'One-time payment charged to your store account. It does not renew.',
       'welcomeOffer': 'One-time welcome offer',
       'proUpgrade': 'Upgrade to Pro',
       'proActive': 'Pro is active',
@@ -320,10 +324,13 @@ class Strings {
       'smartSaved': 'Preguntas guardadas',
       'smartSavedSub': 'Tus marcadores',
       'smartDiagnostic': 'Prueba diagnóstica',
-      'smartDiagnosticSub': '30 preguntas mezcladas, con tiempo, sin respuestas hasta el final',
-      'smartEmpty': 'Todavía no hay nada aquí. Responde algunas preguntas primero.',
+      'smartDiagnosticSub':
+          '30 preguntas mezcladas, con tiempo, sin respuestas hasta el final',
+      'smartEmpty':
+          'Todavía no hay nada aquí. Responde algunas preguntas primero.',
       'homeAccuracy': 'Precisión en la práctica',
-      'homeAccuracyNeed': 'Responde una pregunta para ver tu precisión en la práctica',
+      'homeAccuracyNeed':
+          'Responde una pregunta para ver tu precisión en la práctica',
       'homeAccuracyNote': '{c} correctas de {n} respuestas. Solo resultados de práctica, no una predicción de aprobar.',
       'practiceStart': 'Empezar práctica',
       'practiceAll': 'Todas las preguntas',
@@ -363,7 +370,8 @@ class Strings {
       'reviewBookmarks': 'Guardadas',
       'reviewEmptyMissed': 'No hay preguntas falladas. Buen trabajo.',
       'reviewEmptyBookmarks': 'Aún no hay guardadas. Toca el icono de marcador en cualquier pregunta.',
-      'reviewCleared': 'Se quita de falladas tras dos respuestas correctas seguidas',
+      'reviewCleared':
+          'Se quita de falladas tras dos respuestas correctas seguidas',
       'searchHint': 'Busca preguntas, temas, reglas...',
       'searchEmpty': 'Sin resultados. Prueba con otra palabra.',
       'statsTitle': 'Tus datos',
@@ -411,7 +419,8 @@ class Strings {
       'welcomeTitle': 'Aprueba tu examen de conocimientos CDL',
       'welcomeSub': 'Práctica que sigue tu progreso, con cada respuesta explicada y con su fuente.',
       'welcomeB1': 'Preguntas originales verificadas con la normativa federal',
-      'welcomeB2': 'Exámenes de práctica con tiempo y el puntaje real para aprobar',
+      'welcomeB2':
+          'Exámenes de práctica con tiempo y el puntaje real para aprobar',
       'welcomeB3': 'Mira tu precisión en la práctica y tus temas débiles',
       'settingsLanguage': 'Idioma',
       'langSystem': 'Idioma del dispositivo',
@@ -423,7 +432,8 @@ class Strings {
       'date_later': 'En 1 a 3 meses',
       'date_none': 'Aún sin fecha',
       'goalTitle': 'Elige una meta diaria',
-      'goalSub': 'Un hábito pequeño cada día vale más que estudiar a última hora.',
+      'goalSub':
+          'Un hábito pequeño cada día vale más que estudiar a última hora.',
       'goalPlan': 'Con {n} preguntas al día cubres las {total} preguntas en unos {days} días.',
       'paywallTitle': 'Desbloquea todo para tu examen',
       'paywallLimitTitle': 'Alcanzaste el límite de práctica gratis',
@@ -454,7 +464,8 @@ class Strings {
       'restoreOk': 'Compras restauradas',
       'restoreNone': 'No hay compras para restaurar',
       'legalSub': 'Los planes semanal, mensual y anual se renuevan automáticamente al precio indicado hasta que los canceles. El pago se carga a tu cuenta de la tienda. Si incluye prueba gratis, se te cobra cuando termina la prueba, salvo que canceles antes. La tienda muestra la duración de la prueba y la fecha del cobro antes de que confirmes. Gestiona o cancela cuando quieras en los ajustes de tu cuenta de la tienda.',
-      'legalOneOff': 'Pago único cargado a tu cuenta de la tienda. No se renueva.',
+      'legalOneOff':
+          'Pago único cargado a tu cuenta de la tienda. No se renueva.',
       'welcomeOffer': 'Oferta de bienvenida, una sola vez',
       'proUpgrade': 'Pasar a Pro',
       'proActive': 'Pro activo',
@@ -483,7 +494,8 @@ class Strings {
       'tabSettings': 'الإعدادات',
       'pressBackAgain': 'اضغط رجوع مرة أخرى للخروج',
       'onboardingTitle': 'لأي رخصة تستعد؟',
-      'onboardingSubtitle': 'اختر فئة رخصتك وشهاداتك الإضافية. سنرتب خطة دراستك حولها.',
+      'onboardingSubtitle':
+          'اختر فئة رخصتك وشهاداتك الإضافية. سنرتب خطة دراستك حولها.',
       'onboardingClass': 'فئة الرخصة',
       'classA': 'الفئة A',
       'classADesc': 'مركبات مركّبة، وزن إجمالي مركّب 26,001+ رطل',
@@ -515,7 +527,8 @@ class Strings {
       'reminderAt': 'كل يوم الساعة {t}',
       'reminderTitle': 'حان وقت الدراسة',
       'reminderBody': 'بضعة أسئلة CDL اليوم تحافظ على سلسلة أيامك.',
-      'reminderDenied': 'الإشعارات محظورة. اسمح بها من إعدادات النظام لاستخدام التذكيرات.',
+      'reminderDenied':
+          'الإشعارات محظورة. اسمح بها من إعدادات النظام لاستخدام التذكيرات.',
       'homeQuickBookmarks': 'المحفوظة',
       'homeQuickSearch': 'بحث',
       'comingSoon': 'قريباً',
@@ -530,11 +543,13 @@ class Strings {
       'smartSaved': 'الأسئلة المحفوظة',
       'smartSavedSub': 'إشاراتك المرجعية',
       'smartDiagnostic': 'اختبار تشخيصي',
-      'smartDiagnosticSub': '30 سؤالاً متنوعاً بوقت محدد ودون عرض الإجابات حتى النهاية',
+      'smartDiagnosticSub':
+          '30 سؤالاً متنوعاً بوقت محدد ودون عرض الإجابات حتى النهاية',
       'smartEmpty': 'لا شيء هنا بعد. أجب عن بعض الأسئلة أولاً.',
       'homeAccuracy': 'دقة التدريب',
       'homeAccuracyNeed': 'أجب عن سؤال لترى دقتك في التدريب',
-      'homeAccuracyNote': '{c} صحيحة من {n} إجابة. نتائج التدريب فقط وليست توقعاً للنجاح.',
+      'homeAccuracyNote':
+          '{c} صحيحة من {n} إجابة. نتائج التدريب فقط وليست توقعاً للنجاح.',
       'practiceStart': 'ابدأ التدريب',
       'practiceAll': 'كل الأسئلة',
       'practiceUnseen': 'غير المعروضة فقط',
@@ -572,7 +587,8 @@ class Strings {
       'reviewMissed': 'الأسئلة الخاطئة',
       'reviewBookmarks': 'المحفوظة',
       'reviewEmptyMissed': 'لا توجد أسئلة خاطئة. عمل ممتاز.',
-      'reviewEmptyBookmarks': 'لا توجد أسئلة محفوظة بعد. اضغط على أيقونة الحفظ في أي سؤال.',
+      'reviewEmptyBookmarks':
+          'لا توجد أسئلة محفوظة بعد. اضغط على أيقونة الحفظ في أي سؤال.',
       'reviewCleared': 'يُزال من الخاطئة بعد إجابتين صحيحتين متتاليتين',
       'searchHint': 'ابحث في الأسئلة والمواضيع والقواعد...',
       'searchEmpty': 'لا نتائج. جرّب كلمة أخرى.',
@@ -594,7 +610,8 @@ class Strings {
       'settingsDailyGoal': 'الهدف اليومي',
       'settingsDailyGoalSub': '{n} سؤالاً يومياً',
       'settingsReset': 'مسح كل التقدم',
-      'settingsResetConfirm': 'سيحذف هذا كل الإجابات والسلسلة ونتائج الاختبارات. هل أنت متأكد؟',
+      'settingsResetConfirm':
+          'سيحذف هذا كل الإجابات والسلسلة ونتائج الاختبارات. هل أنت متأكد؟',
       'settingsResetYes': 'امسح كل شيء',
       'cancel': 'إلغاء',
       'settingsShare': 'شارك التطبيق',
@@ -692,7 +709,6 @@ extension Tr on BuildContext {
     final v = Strings.of(this).t('cat_$id');
     return v == 'cat_$id' ? fallback : v;
   }
-
 
   String tr(String key, [Map<String, String> args = const {}]) =>
       Strings.of(this).t(key, args);

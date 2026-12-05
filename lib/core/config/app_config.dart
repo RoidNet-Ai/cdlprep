@@ -11,7 +11,8 @@ class AppConfig {
   static const String developerName = 'RoidNet';
 
   // Monetization: AdMob banner on Home and Practice; one 90-day pass.
-  static const bool adsEnabled = true; // banner only; IDs in core/ads/ad_config.dart
+  static const bool adsEnabled =
+      true; // banner only; IDs in core/ads/ad_config.dart
   static const bool iapEnabled = true;
 
   // Links (all external links carry UTM tracking).

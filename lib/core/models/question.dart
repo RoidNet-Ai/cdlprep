@@ -44,8 +44,10 @@ class Question {
   /// Questions whose choices refer to each other ("all of the above",
   /// "both", "none of these") keep their authored order.
   Question shuffled(Random rnd) {
-    final linked = RegExp(r'\b(above|both|none of|all of|neither)\b',
-        caseSensitive: false);
+    final linked = RegExp(
+      r'\b(above|both|none of|all of|neither)\b',
+      caseSensitive: false,
+    );
     if (choices.any((c) => linked.hasMatch(c))) return this;
     final order = List<int>.generate(choices.length, (i) => i)..shuffle(rnd);
     return Question(
@@ -58,8 +60,9 @@ class Question {
       source: source,
       sample: sample,
       questionAr: questionAr,
-      choicesAr:
-          choicesAr == null ? null : [for (final i in order) choicesAr![i]],
+      choicesAr: choicesAr == null
+          ? null
+          : [for (final i in order) choicesAr![i]],
     );
   }
 

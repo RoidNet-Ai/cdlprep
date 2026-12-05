@@ -12,16 +12,17 @@ class AdConfig {
       'ca-app-pub-3940256099942544/6300978111';
   static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
 
-  static const String _definedBannerAndroid =
-      String.fromEnvironment('ADMOB_BANNER_ANDROID');
-  static const String _definedBannerIos =
-      String.fromEnvironment('ADMOB_BANNER_IOS');
+  static const String _definedBannerAndroid = String.fromEnvironment(
+    'ADMOB_BANNER_ANDROID',
+  );
+  static const String _definedBannerIos = String.fromEnvironment(
+    'ADMOB_BANNER_IOS',
+  );
 
   // Owner's real AdMob banner unit IDs (release builds).
   static const String _realBannerAndroid =
       'ca-app-pub-1953373847953177/1207136733';
-  static const String _realBannerIos =
-      'ca-app-pub-1953373847953177/4703058806';
+  static const String _realBannerIos = 'ca-app-pub-1953373847953177/4703058806';
 
   /// True on iOS when tracking permission was not granted: request
   /// non-personalized ads only.

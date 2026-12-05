@@ -11,7 +11,10 @@ import '../../core/state/app_state.dart';
 enum PaywallSource { onboarding, result, limit, settings }
 
 class PaywallArgs {
-  const PaywallArgs({this.source = PaywallSource.settings, this.welcome = false});
+  const PaywallArgs({
+    this.source = PaywallSource.settings,
+    this.welcome = false,
+  });
   final PaywallSource source;
   final bool welcome;
 }
@@ -107,8 +110,11 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   padding: const EdgeInsets.symmetric(vertical: 4),
                   child: Row(
                     children: [
-                      Icon(Icons.check_circle,
-                          color: theme.colorScheme.primary, size: 20),
+                      Icon(
+                        Icons.check_circle,
+                        color: theme.colorScheme.primary,
+                        size: 20,
+                      ),
                       const SizedBox(width: 10),
                       Expanded(child: Text(context.tr(k))),
                     ],
@@ -123,8 +129,10 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                         ? const CircularProgressIndicator()
                         : Column(
                             children: [
-                              Text(context.tr('plansUnavailable'),
-                                  textAlign: TextAlign.center),
+                              Text(
+                                context.tr('plansUnavailable'),
+                                textAlign: TextAlign.center,
+                              ),
                               const SizedBox(height: 8),
                               OutlinedButton(
                                 onPressed: () => ref
@@ -152,17 +160,21 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                   onPressed: billing.loading
                       ? null
                       : () async {
-                          final ok =
-                              await ref.read(billingProvider.notifier).buy(sel);
-                          if (ok && context.mounted && context.canPop()) context.pop();
+                          final ok = await ref
+                              .read(billingProvider.notifier)
+                              .buy(sel);
+                          if (ok && context.mounted && context.canPop())
+                            context.pop();
                         },
                   child: Text(context.tr('ctaContinue')),
                 ),
               if (billing.error == 'purchase' || billing.error == 'restore')
                 Padding(
                   padding: const EdgeInsets.only(top: 8),
-                  child: Text(context.tr('purchaseFailed'),
-                      style: TextStyle(color: theme.colorScheme.error)),
+                  child: Text(
+                    context.tr('purchaseFailed'),
+                    style: TextStyle(color: theme.colorScheme.error),
+                  ),
                 ),
               TextButton(
                 onPressed: billing.loading
@@ -170,10 +182,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                     : () => ref.read(billingProvider.notifier).restore(),
                 child: Text(context.tr('restorePurchases')),
               ),
-              Text(
-                context.tr('legalPass'),
-                style: theme.textTheme.bodySmall,
-              ),
+              Text(context.tr('legalPass'), style: theme.textTheme.bodySmall),
             ],
           ),
         ),
@@ -206,7 +215,9 @@ class _PlanCard extends StatelessWidget {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(14),
           side: BorderSide(
-              color: selected ? cs.primary : Colors.transparent, width: 2),
+            color: selected ? cs.primary : Colors.transparent,
+            width: 2,
+          ),
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(14),
@@ -215,18 +226,27 @@ class _PlanCard extends StatelessWidget {
             padding: const EdgeInsets.all(14),
             child: Row(
               children: [
-                Icon(selected ? Icons.radio_button_checked : Icons.radio_button_off,
-                    color: cs.primary),
+                Icon(
+                  selected
+                      ? Icons.radio_button_checked
+                      : Icons.radio_button_off,
+                  color: cs.primary,
+                ),
                 const SizedBox(width: 12),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Row(children: [
-                        Flexible(
-                            child: Text(title,
-                                style: Theme.of(context).textTheme.titleMedium)),
-                      ]),
+                      Row(
+                        children: [
+                          Flexible(
+                            child: Text(
+                              title,
+                              style: Theme.of(context).textTheme.titleMedium,
+                            ),
+                          ),
+                        ],
+                      ),
                       const SizedBox(height: 2),
                       Text(note, style: Theme.of(context).textTheme.bodySmall),
                     ],
@@ -262,8 +282,10 @@ class _FrtState extends ConsumerState<FirstResultPaywallTrigger> {
       if (!billing.gating || progress.resultPaywallShown) return;
       await ref.read(progressProvider.notifier).markPaywall(result: true);
       if (!mounted) return;
-      context.push('/paywall',
-          extra: const PaywallArgs(source: PaywallSource.result));
+      context.push(
+        '/paywall',
+        extra: const PaywallArgs(source: PaywallSource.result),
+      );
     });
   }
 
