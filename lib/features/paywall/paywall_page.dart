@@ -105,6 +105,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                 'paywallB2',
                 'paywallB3',
                 'paywallB4',
+                'paywallB5',
               ])
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 4),

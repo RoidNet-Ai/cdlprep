@@ -224,6 +224,7 @@ class Strings {
       'paywallB2': 'Weak-area drills built from your mistakes',
       'paywallB3': 'Every practice section, 90 days of access',
       'paywallB4': 'Everything works offline',
+      'paywallB5': 'Remove all ads',
       'plansUnavailable':
           'Plans could not be loaded. Check your connection and try again.',
       'perWeek': '{price} per week',
@@ -438,6 +439,7 @@ class Strings {
       'paywallB2': 'Repasos de zonas débiles según tus errores',
       'paywallB3': 'Todas las secciones de práctica, 90 días de acceso',
       'paywallB4': 'Todo funciona sin conexión',
+      'paywallB5': 'Elimina todos los anuncios',
       'plansUnavailable': 'No se pudieron cargar los planes. Revisa tu conexión e inténtalo de nuevo.',
       'perWeek': '{price} por semana',
       'perMonth': '{price} por mes',
@@ -650,6 +652,7 @@ class Strings {
       'paywallB2': 'تدريب على نقاط الضعف من أخطائك',
       'paywallB3': 'كل أقسام التدريب مع وصول لمدة تسعين يوماً',
       'paywallB4': 'كل شيء يعمل دون اتصال',
+      'paywallB5': 'إزالة كل الإعلانات',
       'plansUnavailable': 'تعذّر تحميل الخطط. تحقق من اتصالك وحاول مرة أخرى.',
       'perWeek': '{price} أسبوعياً',
       'perMonth': '{price} شهرياً',
