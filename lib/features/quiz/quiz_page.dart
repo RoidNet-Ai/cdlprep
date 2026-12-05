@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../core/config/app_config.dart';
+import '../../core/data/question_repository.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
@@ -81,12 +82,18 @@ class _QuizPageState extends ConsumerState<QuizPage> {
         .recordAnswer(q.id, _picked == q.answerIndex);
   }
 
-  /// Free tier: weak-area drills are Pro, and one full mock exam per day.
+  /// Free tier: one practice section (the first category), one mock exam in
+  /// total, and no weak-area drills. The daily question is always free.
   bool _limitHit() {
     if (!ref.read(billingProvider).gating) return false;
     if (config.proOnly) return true;
-    return config.mode == QuizMode.exam &&
-        ref.read(progressProvider).examsToday >= AppConfig.freeMocksPerDay;
+    if (config.mode == QuizMode.exam) {
+      return ref.read(progressProvider).exams.isNotEmpty;
+    }
+    if (config.categoryId == 'daily') return false;
+    final cats = ref.read(categoriesProvider).value;
+    final freeId = (cats == null || cats.isEmpty) ? null : cats.first.id;
+    return freeId != null && config.categoryId != freeId;
   }
 
   void _next() {

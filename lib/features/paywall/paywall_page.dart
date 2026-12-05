@@ -27,17 +27,12 @@ class PaywallPage extends ConsumerStatefulWidget {
 class _PaywallPageState extends ConsumerState<PaywallPage> {
   String? _selected;
 
-  static const _order = [
-    BillingConfig.weekly,
-    BillingConfig.monthly,
-    BillingConfig.yearly,
-    BillingConfig.lifetime,
-  ];
+  static const _order = [BillingConfig.pass];
 
   String? _kind(Package p) {
     final id = p.storeProduct.identifier;
     for (final k in _order) {
-      if (id.contains(k)) return k;
+      if (id.contains(k) || p.identifier.contains(k)) return k;
     }
     return null;
   }
@@ -53,48 +48,17 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
   }
 
   String _defaultKind(Map<String, Package> pk) {
-    final w = ref.read(progressProvider).testWindow;
-    if ((w == 'soon' || w == 'month') && pk.containsKey(BillingConfig.monthly)) {
-      return BillingConfig.monthly;
-    }
-    if (pk.containsKey(BillingConfig.yearly)) return BillingConfig.yearly;
     return pk.keys.isEmpty ? '' : pk.keys.first;
   }
 
   Future<void> _close() async {
-    final billing = ref.read(billingProvider);
-    final progress = ref.read(progressProvider);
-    final notifier = ref.read(progressProvider.notifier);
-    // One-time welcome offer when the first paywall is closed.
-    if (!widget.args.welcome &&
-        !progress.welcomeShown &&
-        billing.welcome != null &&
-        billing.welcome!.availablePackages.isNotEmpty) {
-      await notifier.markPaywall(welcome: true);
-      if (!mounted) return;
-      context.pushReplacement('/paywall',
-          extra: PaywallArgs(source: widget.args.source, welcome: true));
-      return;
-    }
     if (mounted) context.pop();
-  }
-
-  String _perWeek(BuildContext context, Package p) {
-    final sp = p.storeProduct;
-    return context.tr('perWeek',
-        {'price': '${sp.currencyCode} ${(sp.price / 52).toStringAsFixed(2)}'});
-  }
-
-  String _perMonth(BuildContext context, Package p) {
-    final sp = p.storeProduct;
-    return context.tr('perMonth',
-        {'price': '${sp.currencyCode} ${(sp.price / 12).toStringAsFixed(2)}'});
   }
 
   @override
   Widget build(BuildContext context) {
     final billing = ref.watch(billingProvider);
-    final offering = widget.args.welcome ? billing.welcome : billing.current;
+    final offering = billing.current;
     final pk = _packages(offering);
     final theme = Theme.of(context);
     if (billing.pro) {
@@ -129,11 +93,6 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
           child: ListView(
             padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
             children: [
-              if (widget.args.welcome)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 8),
-                  child: Chip(label: Text(context.tr('welcomeOffer'))),
-                ),
               Text(headline, style: theme.textTheme.headlineSmall),
               const SizedBox(height: 6),
               Text(context.tr('paywallSub'), style: theme.textTheme.bodyMedium),
@@ -183,18 +142,9 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                     _PlanCard(
                       selected: _selected == k,
                       onTap: () => setState(() => _selected = k),
-                      title: context.tr('plan_$k'),
+                      title: context.tr('plan_pass'),
                       price: pk[k]!.storeProduct.priceString,
-                      note: switch (k) {
-                        BillingConfig.yearly =>
-                          '${_perWeek(context, pk[k]!)}  ·  ${_perMonth(context, pk[k]!)}',
-                        BillingConfig.lifetime => context.tr('planLifetimeNote'),
-                        BillingConfig.weekly => context.tr('planRenewsWeekly'),
-                        _ => context.tr('planRenewsMonthly'),
-                      },
-                      badge: k == BillingConfig.yearly
-                          ? context.tr('planRecommended')
-                          : null,
+                      note: context.tr('planPassNote'),
                     ),
               const SizedBox(height: 12),
               if (sel != null)
@@ -206,12 +156,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                               await ref.read(billingProvider.notifier).buy(sel);
                           if (ok && context.mounted && context.canPop()) context.pop();
                         },
-                  child: Text(
-                    _kind(sel) == BillingConfig.yearly &&
-                            sel.storeProduct.introductoryPrice != null
-                        ? context.tr('ctaTrial')
-                        : context.tr('ctaContinue'),
-                  ),
+                  child: Text(context.tr('ctaContinue')),
                 ),
               if (billing.error == 'purchase' || billing.error == 'restore')
                 Padding(
@@ -226,9 +171,7 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                 child: Text(context.tr('restorePurchases')),
               ),
               Text(
-                sel != null && _kind(sel) != BillingConfig.lifetime
-                    ? context.tr('legalSub')
-                    : context.tr('legalOneOff'),
+                context.tr('legalPass'),
                 style: theme.textTheme.bodySmall,
               ),
             ],
@@ -246,14 +189,12 @@ class _PlanCard extends StatelessWidget {
     required this.title,
     required this.price,
     required this.note,
-    this.badge,
   });
   final bool selected;
   final VoidCallback onTap;
   final String title;
   final String price;
   final String note;
-  final String? badge;
 
   @override
   Widget build(BuildContext context) {
@@ -285,21 +226,6 @@ class _PlanCard extends StatelessWidget {
                         Flexible(
                             child: Text(title,
                                 style: Theme.of(context).textTheme.titleMedium)),
-                        if (badge != null) ...[
-                          const SizedBox(width: 8),
-                          Container(
-                            padding: const EdgeInsets.symmetric(
-                                horizontal: 8, vertical: 2),
-                            decoration: BoxDecoration(
-                                color: cs.primary,
-                                borderRadius: BorderRadius.circular(8)),
-                            child: Text(badge!,
-                                style: TextStyle(
-                                    color: cs.onPrimary,
-                                    fontSize: 12,
-                                    fontWeight: FontWeight.bold)),
-                          ),
-                        ],
                       ]),
                       const SizedBox(height: 2),
                       Text(note, style: Theme.of(context).textTheme.bodySmall),

@@ -32,6 +32,12 @@ class BillingConfig {
   static const String monthly = 'pro_monthly';
   static const String yearly = 'pro_yearly';
   static const String lifetime = 'pro_lifetime';
+
+  /// The one product sold today: a non-renewing pass. Package lookup key in
+  /// the default offering is `access_90day`; the store product id is
+  /// com.roidnet.cdlprep.access_90day.
+  static const String pass = 'access_90day';
+  static const int passDays = 90;
 }
 
 /// Intended US launch prices (USD) per store product, decided from what the
@@ -58,6 +64,7 @@ class BillingState {
     this.welcome,
     this.loading = false,
     this.error,
+    this.passEnds,
   });
 
   final bool configured;
@@ -66,6 +73,9 @@ class BillingState {
   final Offering? welcome;
   final bool loading;
   final String? error;
+
+  /// When the active 90-day pass ends, if one is active.
+  final DateTime? passEnds;
 
   /// True when free-tier limits and paywalls apply.
   bool get gating => configured && !pro;
@@ -77,6 +87,7 @@ class BillingState {
     Offering? welcome,
     bool? loading,
     String? error,
+    DateTime? passEnds,
     bool clearError = false,
   }) =>
       BillingState(
@@ -86,6 +97,7 @@ class BillingState {
         welcome: welcome ?? this.welcome,
         loading: loading ?? this.loading,
         error: clearError ? null : (error ?? this.error),
+        passEnds: passEnds ?? this.passEnds,
       );
 }
 
@@ -96,7 +108,12 @@ class BillingNotifier extends Notifier<BillingState> {
   BillingState build() {
     final prefs = ref.watch(prefsProvider);
     Future.microtask(_init);
-    return BillingState(pro: prefs.getBool(_proKey) ?? false);
+    final start = prefs.getInt(_passStartKey) ?? 0;
+    final cached = prefs.getBool(_proKey) ?? false;
+    // A cached pro flag that came from the pass lapses when the 90 days end.
+    final pro = start > 0 && !_passActive(start) ? false : cached;
+    return BillingState(
+        pro: pro, passEnds: _passActive(start) ? _passEnd(start) : null);
   }
 
   Future<void> _init() async {
@@ -113,12 +130,42 @@ class BillingNotifier extends Notifier<BillingState> {
     }
   }
 
-  /// Subscriptions and lifetime are decided by the "pro" entitlement, which
-  /// RevenueCat expires for auto-renewing subscriptions.
+  static const _passStartKey = 'pass_start_ms';
+
+  /// The 90-day pass is a one-time product: neither store nor RevenueCat
+  /// expires it, so access is enforced here as purchase date + 90 days.
+  /// Older subscription/lifetime customers keep the "pro" entitlement.
   void _apply(CustomerInfo info) {
-    final pro = info.entitlements.active.containsKey(BillingConfig.entitlement);
-    ref.read(prefsProvider).setBool(_proKey, pro);
-    state = state.copyWith(pro: pro);
+    final prefs = ref.read(prefsProvider);
+    var start = prefs.getInt(_passStartKey) ?? 0;
+    for (final t in info.nonSubscriptionTransactions) {
+      if (!t.productIdentifier.contains(BillingConfig.pass)) continue;
+      final ms = DateTime.tryParse(t.purchaseDate)?.millisecondsSinceEpoch ?? 0;
+      if (ms > start) start = ms;
+    }
+    if (start > 0) prefs.setInt(_passStartKey, start);
+    final passActive = _passActive(start);
+    final entitled =
+        info.entitlements.active.containsKey(BillingConfig.entitlement);
+    // A pass-only customer's entitlement never lapses on its own, so it only
+    // counts when there is no pass on record.
+    final pro = start > 0 ? passActive || _hasOtherEntitlement(info) : entitled;
+    prefs.setBool(_proKey, pro);
+    state = state.copyWith(pro: pro, passEnds: passActive ? _passEnd(start) : null);
+  }
+
+  static DateTime _passEnd(int startMs) => DateTime.fromMillisecondsSinceEpoch(
+          startMs)
+      .add(const Duration(days: BillingConfig.passDays));
+
+  static bool _passActive(int startMs) =>
+      startMs > 0 && DateTime.now().isBefore(_passEnd(startMs));
+
+  /// Active entitlement granted by a product other than the pass
+  /// (legacy subscriptions or lifetime).
+  bool _hasOtherEntitlement(CustomerInfo info) {
+    final e = info.entitlements.active[BillingConfig.entitlement];
+    return e != null && !e.productIdentifier.contains(BillingConfig.pass);
   }
 
   Future<void> refreshOfferings() async {
