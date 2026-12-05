@@ -89,16 +89,15 @@ class BillingState {
     String? error,
     DateTime? passEnds,
     bool clearError = false,
-  }) =>
-      BillingState(
-        configured: configured ?? this.configured,
-        pro: pro ?? this.pro,
-        current: current ?? this.current,
-        welcome: welcome ?? this.welcome,
-        loading: loading ?? this.loading,
-        error: clearError ? null : (error ?? this.error),
-        passEnds: passEnds ?? this.passEnds,
-      );
+  }) => BillingState(
+    configured: configured ?? this.configured,
+    pro: pro ?? this.pro,
+    current: current ?? this.current,
+    welcome: welcome ?? this.welcome,
+    loading: loading ?? this.loading,
+    error: clearError ? null : (error ?? this.error),
+    passEnds: passEnds ?? this.passEnds,
+  );
 }
 
 class BillingNotifier extends Notifier<BillingState> {
@@ -113,7 +112,9 @@ class BillingNotifier extends Notifier<BillingState> {
     // A cached pro flag that came from the pass lapses when the 90 days end.
     final pro = start > 0 && !_passActive(start) ? false : cached;
     return BillingState(
-        pro: pro, passEnds: _passActive(start) ? _passEnd(start) : null);
+      pro: pro,
+      passEnds: _passActive(start) ? _passEnd(start) : null,
+    );
   }
 
   Future<void> _init() async {
@@ -138,25 +139,60 @@ class BillingNotifier extends Notifier<BillingState> {
   void _apply(CustomerInfo info) {
     final prefs = ref.read(prefsProvider);
     var start = prefs.getInt(_passStartKey) ?? 0;
-    for (final t in info.nonSubscriptionTransactions) {
-      if (!t.productIdentifier.contains(BillingConfig.pass)) continue;
-      final ms = DateTime.tryParse(t.purchaseDate)?.millisecondsSinceEpoch ?? 0;
-      if (ms > start) start = ms;
+    final fromStore = passStartFrom(
+      info.nonSubscriptionTransactions.map(
+        (t) => (t.productIdentifier, t.purchaseDate),
+      ),
+    );
+    if (fromStore > start) start = fromStore;
+    // Fallback: the entitlement itself came from the pass product but the
+    // transaction list lacks it. Use the entitlement's purchase date so the
+    // pass can never become lifetime.
+    final ent = info.entitlements.active[BillingConfig.entitlement];
+    if (start == 0 &&
+        ent != null &&
+        ent.productIdentifier.contains(BillingConfig.pass)) {
+      start =
+          DateTime.tryParse(ent.latestPurchaseDate)?.millisecondsSinceEpoch ??
+          0;
     }
     if (start > 0) prefs.setInt(_passStartKey, start);
     final passActive = _passActive(start);
-    final entitled =
-        info.entitlements.active.containsKey(BillingConfig.entitlement);
+    final entitled = info.entitlements.active.containsKey(
+      BillingConfig.entitlement,
+    );
     // A pass-only customer's entitlement never lapses on its own, so it only
     // counts when there is no pass on record.
     final pro = start > 0 ? passActive || _hasOtherEntitlement(info) : entitled;
     prefs.setBool(_proKey, pro);
-    state = state.copyWith(pro: pro, passEnds: passActive ? _passEnd(start) : null);
+    state = state.copyWith(
+      pro: pro,
+      passEnds: passActive ? _passEnd(start) : null,
+    );
   }
 
-  static DateTime _passEnd(int startMs) => DateTime.fromMillisecondsSinceEpoch(
-          startMs)
-      .add(const Duration(days: BillingConfig.passDays));
+  /// Latest purchase date (ms) of the pass among store transactions.
+  @visibleForTesting
+  static int passStartFrom(Iterable<(String, String)> transactions) {
+    var start = 0;
+    for (final (id, date) in transactions) {
+      if (!id.contains(BillingConfig.pass)) continue;
+      final ms = DateTime.tryParse(date)?.millisecondsSinceEpoch ?? 0;
+      if (ms > start) start = ms;
+    }
+    return start;
+  }
+
+  @visibleForTesting
+  static DateTime passEnd(int startMs) => _passEnd(startMs);
+
+  @visibleForTesting
+  static bool passActiveAt(int startMs, DateTime now) =>
+      startMs > 0 && now.isBefore(_passEnd(startMs));
+
+  static DateTime _passEnd(int startMs) =>
+      DateTime.fromMillisecondsSinceEpoch(startMs)
+          .add(const Duration(days: BillingConfig.passDays));
 
   static bool _passActive(int startMs) =>
       startMs > 0 && DateTime.now().isBefore(_passEnd(startMs));
@@ -217,5 +253,6 @@ class BillingNotifier extends Notifier<BillingState> {
   }
 }
 
-final billingProvider =
-    NotifierProvider<BillingNotifier, BillingState>(BillingNotifier.new);
+final billingProvider = NotifierProvider<BillingNotifier, BillingState>(
+  BillingNotifier.new,
+);
