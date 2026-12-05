@@ -16,6 +16,10 @@ US Commercial Driver's License knowledge-test prep. Flutter, offline-first. UI i
 - Monetization intentionally off (`AppConfig.adsEnabled` / `iapEnabled`);
   extension points reserved for a later paywall and ad slots.
 
+## Post-launch
+
+- QA1 F3 (decided 2026-12-06): add `AppUpdateService` + Firestore `config/app_control` once Firebase is in scope; deferred until after first publish so data-safety and privacy forms are settled first (reference: citizenshiptest).
+
 ## Monetization (RevenueCat, entitlement `pro`)
 
 Products (store ids `com.roidnet.cdlprep.<id>`), chosen from what top CDL apps offer (weekly, monthly, yearly, lifetime):
