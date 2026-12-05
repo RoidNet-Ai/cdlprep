@@ -17,6 +17,12 @@ class AdConfig {
   static const String _definedBannerIos =
       String.fromEnvironment('ADMOB_BANNER_IOS');
 
+  // Owner's real AdMob banner unit IDs (release builds).
+  static const String _realBannerAndroid =
+      'ca-app-pub-1953373847953177/1207136733';
+  static const String _realBannerIos =
+      'ca-app-pub-1953373847953177/4703058806';
+
   /// True on iOS when tracking permission was not granted: request
   /// non-personalized ads only.
   static bool nonPersonalized = false;
@@ -28,10 +34,10 @@ class AdConfig {
 
   static String get bannerUnitId {
     if (_ios) {
-      return _definedBannerIos.isNotEmpty ? _definedBannerIos : _testBannerIos;
+      if (_definedBannerIos.isNotEmpty) return _definedBannerIos;
+      return kReleaseMode ? _realBannerIos : _testBannerIos;
     }
-    return _definedBannerAndroid.isNotEmpty
-        ? _definedBannerAndroid
-        : _testBannerAndroid;
+    if (_definedBannerAndroid.isNotEmpty) return _definedBannerAndroid;
+    return kReleaseMode ? _realBannerAndroid : _testBannerAndroid;
   }
 }

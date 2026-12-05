@@ -61,6 +61,7 @@ android {
             manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
         }
         release {
+            manifestPlaceholders["admobAppId"] = "ca-app-pub-1953373847953177~6606482278"
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
