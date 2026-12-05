@@ -38,6 +38,16 @@ flutter:
   assets:
     - assets/questions/
     - assets/questions/i18n/
+  fonts:
+    - family: Almarai
+      fonts:
+        - asset: assets/fonts/almarai/Almarai-Light.ttf
+          weight: 300
+        - asset: assets/fonts/almarai/Almarai-Regular.ttf
+        - asset: assets/fonts/almarai/Almarai-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/almarai/Almarai-ExtraBold.ttf
+          weight: 800
 
 flutter_launcher_icons:
   android: true
