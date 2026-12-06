@@ -9,6 +9,7 @@ import '../../core/models/question.dart';
 import '../../core/state/app_state.dart';
 import '../../core/theme/app_theme.dart';
 import '../quiz/session.dart';
+import 'road_widgets.dart';
 
 class HomePage extends ConsumerWidget {
   const HomePage({super.key});
@@ -70,19 +71,19 @@ class HomePage extends ConsumerWidget {
                           style: Theme.of(context).textTheme.titleMedium,
                         ),
                       ),
-                      Text(
-                        total == 0
+                      ReadinessGauge(
+                        value: total == 0
+                            ? 0
+                            : progress.answeredCount / total,
+                        centerLabel: total == 0
                             ? '0%'
                             : '${(progress.answeredCount / total * 100).round()}%',
-                        style: Theme.of(context).textTheme.headlineSmall,
                       ),
                     ],
                   ),
                   const SizedBox(height: 8),
-                  LinearProgressIndicator(
+                  LaneDashBar(
                     value: total == 0 ? 0 : progress.answeredCount / total,
-                    minHeight: 8,
-                    borderRadius: BorderRadius.circular(4),
                   ),
                   const SizedBox(height: 8),
                   Text(
@@ -226,55 +227,84 @@ class _CategoryTile extends ConsumerWidget {
     final empty = questions.isEmpty;
     final allSample = questions.isNotEmpty && questions.every((q) => q.sample);
 
-    return Card(
-      child: ListTile(
-        leading: Icon(
-          icons[category.icon] ?? Icons.school,
-          color: empty
-              ? Theme.of(context).disabledColor
-              : Theme.of(context).colorScheme.primary,
-        ),
-        title: Row(
-          children: [
-            Flexible(child: Text(context.cat(category.id, category.title))),
-            if (allSample) ...[
-              const SizedBox(width: 6),
-              Chip(
-                label: Text(context.tr('sampleTag')),
-                visualDensity: VisualDensity.compact,
+    final theme = Theme.of(context);
+    final onTap = empty
+        ? () => ScaffoldMessenger.of(context).showSnackBar(
+            SnackBar(content: Text(context.tr('emptyCategoryBody'))),
+          )
+        : () {
+            ref.read(progressProvider.notifier).setLastCategory(category.id);
+            context.push(
+              '/quiz',
+              extra: QuizConfig(
+                title: context.cat(category.id, category.title),
+                questions: List.of(questions)..shuffle(),
+                mode: QuizMode.practice,
+                categoryId: category.id,
               ),
+            );
+          };
+    // Endorsement tile as a road sign: yellow-bordered marker on asphalt.
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: SignShape(
+        borderColor: empty ? theme.disabledColor : AppColors.seed,
+        child: InkWell(
+          onTap: onTap,
+          child: Row(
+            children: [
+              Icon(
+                icons[category.icon] ?? Icons.school,
+                color: empty ? theme.disabledColor : AppColors.seed,
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      children: [
+                        Flexible(
+                          child: Text(
+                            context.cat(category.id, category.title),
+                            style: theme.textTheme.titleMedium?.copyWith(
+                              fontFamily: 'BarlowCondensed',
+                              fontFamilyFallback: const [
+                                'Barlow',
+                                'Almarai',
+                              ],
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ),
+                        if (allSample) ...[
+                          const SizedBox(width: 6),
+                          Chip(
+                            label: Text(context.tr('sampleTag')),
+                            visualDensity: VisualDensity.compact,
+                          ),
+                        ],
+                      ],
+                    ),
+                    Text(
+                      empty
+                          ? context.tr('comingSoon')
+                          : context.tr('questionsCount', {
+                                  'n': '${questions.length}',
+                                }) +
+                                (answered > 0
+                                    ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
+                                    : ''),
+                      style: theme.textTheme.bodySmall,
+                    ),
+                  ],
+                ),
+              ),
+              if (!empty)
+                _AccuracyBadge(questions: questions, progress: progress),
             ],
-          ],
+          ),
         ),
-        subtitle: Text(
-          empty
-              ? context.tr('comingSoon')
-              : context.tr('questionsCount', {'n': '${questions.length}'}) +
-                    (answered > 0
-                        ? '  ·  ${context.tr('doneN', {'n': '$answered'})}'
-                        : ''),
-        ),
-        trailing: empty
-            ? null
-            : _AccuracyBadge(questions: questions, progress: progress),
-        onTap: empty
-            ? () => ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(content: Text(context.tr('emptyCategoryBody'))),
-              )
-            : () {
-                ref
-                    .read(progressProvider.notifier)
-                    .setLastCategory(category.id);
-                context.push(
-                  '/quiz',
-                  extra: QuizConfig(
-                    title: context.cat(category.id, category.title),
-                    questions: List.of(questions)..shuffle(),
-                    mode: QuizMode.practice,
-                    categoryId: category.id,
-                  ),
-                );
-              },
       ),
     );
   }

@@ -35,6 +35,20 @@ Future<void> _loadFonts() async {
   await roboto.load();
   // Theme family is Almarai (bundled asset); without registering it,
   // Latin text renders as boxes in headless captures.
+  for (final spec in {
+    'Barlow': ['Regular', 'Medium', 'SemiBold', 'Bold'],
+    'BarlowCondensed': ['Medium', 'SemiBold', 'Bold'],
+  }.entries) {
+    final l = FontLoader(spec.key);
+    for (final w in spec.value) {
+      l.addFont(
+        b(
+          'assets/fonts/${spec.key == 'Barlow' ? 'barlow' : 'barlow_condensed'}/${spec.key}-$w.ttf',
+        ),
+      );
+    }
+    await l.load();
+  }
   final almarai = FontLoader('Almarai');
   for (final w in ['Light', 'Regular', 'Bold', 'ExtraBold']) {
     almarai.addFont(b('assets/fonts/almarai/Almarai-$w.ttf'));
