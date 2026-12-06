@@ -22,6 +22,11 @@ class AppConfig {
       'https://wa.me/963933025098?utm_source=$packageSuffix';
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
+
+  static const String appStoreId = '';
+  static String get appStoreUrl => appStoreId.isEmpty
+      ? playStoreUrl
+      : 'https://apps.apple.com/app/id$appStoreId?utm_source=$packageSuffix';
   static const String privacyPolicyUrl =
       'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';
   static const String termsOfUseUrl =

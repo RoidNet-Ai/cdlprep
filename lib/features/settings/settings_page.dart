@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
@@ -138,7 +140,7 @@ class SettingsPage extends ConsumerWidget {
                   leading: const Icon(Icons.share_outlined),
                   title: Text(context.tr('settingsShare')),
                   onTap: () => SharePlus.instance.share(
-                    ShareParams(text: AppConfig.playStoreUrl),
+                    ShareParams(text: Platform.isIOS ? AppConfig.appStoreUrl : AppConfig.playStoreUrl),
                   ),
                 ),
                 ListTile(
