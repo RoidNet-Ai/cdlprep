@@ -22,6 +22,10 @@ class AppConfig {
       'https://wa.me/963933025098?utm_source=$packageSuffix';
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
+  static const String privacyPolicyUrl =
+      'https://roidnet.com/links/app-privacy.html?utm_source=$packageSuffix';
+  static const String termsOfUseUrl =
+      'https://roidnet.com/links/app-terms.html?utm_source=$packageSuffix';
 
   // Exam rules
   static const double passScore = 0.8; // 80% like the real CDL knowledge test

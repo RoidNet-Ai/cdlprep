@@ -2,8 +2,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../core/billing/billing.dart';
+import '../../core/config/app_config.dart';
 import '../../core/l10n/strings.dart';
 import '../../core/state/app_state.dart';
 
@@ -184,6 +186,21 @@ class _PaywallPageState extends ConsumerState<PaywallPage> {
                 child: Text(context.tr('restorePurchases')),
               ),
               Text(context.tr('legalPass'), style: theme.textTheme.bodySmall),
+              Wrap(
+                alignment: WrapAlignment.center,
+                children: [
+                  TextButton(
+                    onPressed: () =>
+                        launchUrl(Uri.parse(AppConfig.privacyPolicyUrl)),
+                    child: Text(context.tr('privacyPolicy')),
+                  ),
+                  TextButton(
+                    onPressed: () =>
+                        launchUrl(Uri.parse(AppConfig.termsOfUseUrl)),
+                    child: Text(context.tr('termsOfUse')),
+                  ),
+                ],
+              ),
             ],
           ),
         ),
