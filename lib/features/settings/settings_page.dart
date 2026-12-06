@@ -162,6 +162,16 @@ class SettingsPage extends ConsumerWidget {
                     }
                   },
                 ),
+                ListTile(
+                  leading: const Icon(Icons.privacy_tip_outlined),
+                  title: Text(context.tr('privacyPolicy')),
+                  onTap: () => _openUrl(AppConfig.privacyPolicyUrl),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.description_outlined),
+                  title: Text(context.tr('termsOfUse')),
+                  onTap: () => _openUrl(AppConfig.termsOfUseUrl),
+                ),
                 if (ref.watch(billingProvider).configured) ...[
                   ListTile(
                     leading: const Icon(Icons.workspace_premium_outlined),
