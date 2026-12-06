@@ -11,8 +11,7 @@ US Commercial Driver's License knowledge-test prep. Flutter, offline-first. UI i
   The loader falls back to English for any question without Arabic text.
   Explanations stay in the source language.
 - CI: GitHub Actions. Debug-signed APK on every push; signed release via
-  `android_release.yml` (keystore secrets + optional Telegram delivery, same
-  flow as soft75). Screenshots via `screenshots.yml`.
+  `android_release.yml` (keystore secrets + optional Telegram delivery). Screenshots via `screenshots.yml`.
 - Monetization intentionally off (`AppConfig.adsEnabled` / `iapEnabled`);
   extension points reserved for a later paywall and ad slots.
 
