@@ -33,3 +33,5 @@ Products (store ids `com.roidnet.cdlprep.<id>`), chosen from what top CDL apps o
 | pro_lifetime_welcome | one-time, welcome offering | $34.99 |
 
 Offerings: `default` ($rc_weekly, $rc_monthly, $rc_annual, $rc_lifetime) and `welcome` (lifetime only, shown once when the first paywall is closed). Keys come from `RC_ANDROID_KEY` / `RC_IOS_KEY` via dart-define.
+
+iOS metadata: `fastlane/metadata/ios/<locale>/` is the canonical iOS source; top-level `fastlane/metadata/<locale>/` dirs are synced copies of it.
