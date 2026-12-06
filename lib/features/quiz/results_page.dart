@@ -98,15 +98,20 @@ class ResultsPage extends ConsumerWidget {
                         outcome.config.questions[i].text(
                           Localizations.localeOf(context).languageCode == 'ar',
                         ),
+                        textDirection: dirOf(outcome.config.questions[i].text(
+                          Localizations.localeOf(context).languageCode == 'ar',
+                        )),
                         style: Theme.of(context).textTheme.titleSmall,
                       ),
                       const SizedBox(height: 8),
                       Text(
                         '✗ ${outcome.config.questions[i].choicesFor(Localizations.localeOf(context).languageCode == 'ar')[outcome.answers[i] ?? 0]}',
+                        textDirection: dirOf(outcome.config.questions[i].choicesFor(Localizations.localeOf(context).languageCode == 'ar')[outcome.answers[i] ?? 0]),
                         style: TextStyle(color: AppColors.wrong(context)),
                       ),
                       Text(
                         '✓ ${outcome.config.questions[i].choicesFor(Localizations.localeOf(context).languageCode == 'ar')[outcome.config.questions[i].answerIndex]}',
+                        textDirection: dirOf(outcome.config.questions[i].choicesFor(Localizations.localeOf(context).languageCode == 'ar')[outcome.config.questions[i].answerIndex]),
                         style: TextStyle(color: AppColors.correct(context)),
                       ),
                       const SizedBox(height: 6),

@@ -1,5 +1,19 @@
 import 'package:material_ui/material_ui.dart';
 
+/// Direction follows the first strong-directional character, so English
+/// question text in an Arabic locale keeps LTR punctuation placement.
+TextDirection dirOf(String text) {
+  for (final r in text.runes) {
+    if ((r >= 0x0590 && r <= 0x08FF) || (r >= 0xFB1D && r <= 0xFEFC)) {
+      return TextDirection.rtl;
+    }
+    if ((r >= 0x41 && r <= 0x5A) || (r >= 0x61 && r <= 0x7A)) {
+      return TextDirection.ltr;
+    }
+  }
+  return TextDirection.ltr;
+}
+
 /// String table. All user-facing text goes through here so a locale
 /// (e.g. Spanish) can be added later by adding one more map.
 class Strings {

@@ -78,6 +78,9 @@ class _SearchPageState extends ConsumerState<SearchPage> {
                         q.text(
                           Localizations.localeOf(context).languageCode == 'ar',
                         ),
+                        textDirection: dirOf(q.text(
+                          Localizations.localeOf(context).languageCode == 'ar',
+                        )),
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
                       ),

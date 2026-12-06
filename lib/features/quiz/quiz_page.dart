@@ -231,9 +231,7 @@ class _QuizPageState extends ConsumerState<QuizPage> {
                         child: Text(
                           q.text(_ar),
                           style: Theme.of(context).textTheme.titleLarge,
-                          textDirection: _ar
-                              ? TextDirection.rtl
-                              : TextDirection.ltr,
+                          textDirection: dirOf(q.text(_ar)),
                         ),
                       ),
                       ReadAloudButton(
@@ -369,10 +367,7 @@ class _ChoiceTile extends StatelessWidget {
                 Expanded(
                   child: Text(
                     text,
-                    textDirection:
-                        Localizations.localeOf(context).languageCode == 'ar'
-                        ? TextDirection.rtl
-                        : TextDirection.ltr,
+                    textDirection: dirOf(text),
                   ),
                 ),
                 if (icon != null) ...[

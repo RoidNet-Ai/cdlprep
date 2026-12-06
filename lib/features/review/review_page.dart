@@ -95,6 +95,8 @@ class _QuestionList extends ConsumerWidget {
             child: ListTile(
               title: Text(
                 q.text(Localizations.localeOf(context).languageCode == 'ar'),
+                textDirection: dirOf(
+                    q.text(Localizations.localeOf(context).languageCode == 'ar')),
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
               ),
