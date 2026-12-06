@@ -12,8 +12,9 @@ US Commercial Driver's License knowledge-test prep. Flutter, offline-first. UI i
   Explanations stay in the source language.
 - CI: GitHub Actions. Debug-signed APK on every push; signed release via
   `android_release.yml` (keystore secrets + optional Telegram delivery). Screenshots via `screenshots.yml`.
-- Monetization intentionally off (`AppConfig.adsEnabled` / `iapEnabled`);
-  extension points reserved for a later paywall and ad slots.
+- Monetization is on (`AppConfig.adsEnabled` / `iapEnabled`): AdMob banners
+  on Home and Practice, and one 90-day pass sold through the paywall
+  (RevenueCat) that removes all ads while it lasts.
 
 ## Post-launch
 
