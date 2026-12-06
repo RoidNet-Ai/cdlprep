@@ -1,7 +1,7 @@
 name: cdlprep
 description: "CDL Prep: Practice Test 2027 - US commercial driver license knowledge test prep."
 publish_to: 'none'
-version: 1.0.0+2
+version: 1.0.0+3
 
 environment:
   sdk: ^3.14.0
