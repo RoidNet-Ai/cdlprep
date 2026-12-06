@@ -33,6 +33,13 @@ Future<void> _loadFonts() async {
     ..addFont(b('test/fonts/Roboto-Medium.ttf'))
     ..addFont(b('test/fonts/Roboto-Bold.ttf'));
   await roboto.load();
+  // Theme family is Almarai (bundled asset); without registering it,
+  // Latin text renders as boxes in headless captures.
+  final almarai = FontLoader('Almarai');
+  for (final w in ['Light', 'Regular', 'Bold', 'ExtraBold']) {
+    almarai.addFont(b('assets/fonts/almarai/Almarai-$w.ttf'));
+  }
+  await almarai.load();
   final naskh = FontLoader('NotoNaskh')
     ..addFont(b('test/fonts/NotoNaskhArabic-Regular.ttf'))
     ..addFont(b('test/fonts/NotoNaskhArabic-Bold.ttf'));
