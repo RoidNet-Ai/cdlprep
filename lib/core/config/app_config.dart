@@ -23,7 +23,7 @@ class AppConfig {
   static const String playStoreUrl =
       'https://play.google.com/store/apps/details?id=$packageName&utm_source=$packageSuffix';
 
-  static const String appStoreId = '';
+  static const String appStoreId = '6839986311';
   static String get appStoreUrl => appStoreId.isEmpty
       ? playStoreUrl
       : 'https://apps.apple.com/app/id$appStoreId?utm_source=$packageSuffix';
