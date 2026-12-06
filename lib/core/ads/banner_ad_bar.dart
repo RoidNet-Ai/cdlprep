@@ -98,13 +98,12 @@ class _BannerAdBarState extends ConsumerState<BannerAdBar> {
     if (ref.watch(billingProvider).pro) return const SizedBox.shrink();
     final ad = _ad;
     if (!_loaded || ad == null) return const SizedBox.shrink();
-    return SafeArea(
-      top: false,
-      child: SizedBox(
-        width: ad.size.width.toDouble(),
-        height: ad.size.height.toDouble(),
-        child: AdWidget(ad: ad),
-      ),
+    // No SafeArea here: the shell NavigationBar already clears the system
+    // inset; padding both leaves a dead band between banner and nav bar.
+    return SizedBox(
+      width: double.infinity,
+      height: ad.size.height.toDouble(),
+      child: AdWidget(ad: ad),
     );
   }
 }
