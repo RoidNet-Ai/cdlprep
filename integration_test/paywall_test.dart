@@ -22,7 +22,10 @@ Future<bool> waitFor(WidgetTester t, Finder f, int seconds) async {
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('paywall purchase (Test Store)', (t) async {
-    app.main();
+    await t.runAsync(() async {
+      app.main();
+      await Future<void>.delayed(const Duration(seconds: 8));
+    });
     final up = await waitFor(t, find.byType(Scaffold), 60);
     debugPrint('E2E_APP_STARTED=$up');
     expect(up, true);
