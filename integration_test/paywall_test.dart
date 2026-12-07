@@ -10,12 +10,14 @@ import 'package:cdlprep/core/state/app_state.dart';
 
 Future<void> pumpFor(WidgetTester t, int seconds) async {
   for (var i = 0; i < seconds * 4; i++) {
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 250)));
     await t.pump(const Duration(milliseconds: 250));
   }
 }
 
 Future<bool> waitFor(WidgetTester t, Finder f, int seconds) async {
   for (var i = 0; i < seconds * 4; i++) {
+    await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 250)));
     await t.pump(const Duration(milliseconds: 250));
     if (f.evaluate().isNotEmpty) return true;
   }
@@ -52,6 +54,7 @@ void main() {
     // Test Store dialog is native; the adb helper taps it.
     var closed = false;
     for (var i = 0; i < 90 * 4; i++) {
+      await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 250)));
       await t.pump(const Duration(milliseconds: 250));
       if (find.text('90-day pass').evaluate().isEmpty) {
         closed = true;
