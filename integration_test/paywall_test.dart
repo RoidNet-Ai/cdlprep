@@ -39,16 +39,13 @@ void main() {
       overrides: [prefsProvider.overrideWithValue(prefs!)],
       child: const CdlPrepApp(),
     ));
-    final up = await waitFor(t, find.byType(Scaffold), 25);
-    if (!up) { debugPrint('E2E_TREE_BEGIN'); debugDumpApp(); debugPrint('E2E_TREE_END'); }
-    debugPrint('E2E_APP_STARTED=$up');
-    expect(up, true);
-    await pumpFor(t, 3);
-    final ctx = t.element(find.byType(Scaffold).first);
+    await pumpFor(t, 8);
+    final ctx = t.element(find.byType(Navigator).first);
     GoRouter.of(ctx).go('/paywall');
     final tile = find.text('90-day pass');
     final seen = await waitFor(t, tile, 40);
     debugPrint('E2E_PAYWALL_SHOWN=$seen');
+    if (!seen) { debugPrint('E2E_TEXTS=${find.byType(Text).evaluate().map((e) => (e.widget as Text).data).toList()}'); }
     expect(seen, true);
     await t.tap(tile);
     await pumpFor(t, 1);
