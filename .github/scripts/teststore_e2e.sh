@@ -24,6 +24,7 @@ PY
 HELPER=$!
 flutter test integration_test/paywall_test.dart -d emulator-5554 --dart-define=RC_ANDROID_KEY="$KEY" 2>&1 | tee e2e_log.txt
 RC=${PIPESTATUS[0]}
+adb exec-out screencap -p > e2e_shot_end.png
 kill $HELPER 2>/dev/null
 grep E2E_ e2e_log.txt || true
 exit $RC

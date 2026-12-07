@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:integration_test/integration_test.dart';
@@ -37,7 +39,8 @@ void main() {
       overrides: [prefsProvider.overrideWithValue(prefs!)],
       child: const CdlPrepApp(),
     ));
-    final up = await waitFor(t, find.byType(Scaffold), 60);
+    final up = await waitFor(t, find.byType(Scaffold), 25);
+    if (!up) { debugPrint('E2E_TREE_BEGIN'); debugDumpApp(); debugPrint('E2E_TREE_END'); }
     debugPrint('E2E_APP_STARTED=$up');
     expect(up, true);
     await pumpFor(t, 3);
