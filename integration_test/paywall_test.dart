@@ -42,6 +42,15 @@ void main() {
     await pumpFor(t, 8);
     final ctx = t.element(find.byType(Navigator).first);
     GoRouter.of(ctx).go('/paywall');
+    debugPrint('E2E_KEYLEN=${const String.fromEnvironment('RC_ANDROID_KEY').length}');
+    try {
+      final o = await t.runAsync(() => Purchases.getOfferings());
+      debugPrint('E2E_OFFERINGS=${o!.all.keys.toList()} current=${o.current?.availablePackages.map((p) => p.identifier + '/' + p.storeProduct.identifier).toList()}');
+    } catch (e) {
+      debugPrint('E2E_OFFERINGS_ERR=$e');
+    }
+    final retry = find.text('Try again');
+    if (retry.evaluate().isNotEmpty) { await t.tap(retry); }
     final tile = find.text('90-day pass');
     final seen = await waitFor(t, tile, 40);
     debugPrint('E2E_PAYWALL_SHOWN=$seen');
