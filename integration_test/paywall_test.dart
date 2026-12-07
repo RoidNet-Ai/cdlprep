@@ -22,8 +22,11 @@ Future<bool> waitFor(WidgetTester t, Finder f, int seconds) async {
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('paywall purchase (Test Store)', (t) async {
-    await app.main();
-    await pumpFor(t, 8);
+    app.main();
+    final up = await waitFor(t, find.byType(Scaffold), 60);
+    debugPrint('E2E_APP_STARTED=$up');
+    expect(up, true);
+    await pumpFor(t, 3);
     final ctx = t.element(find.byType(Scaffold).first);
     GoRouter.of(ctx).go('/paywall');
     final tile = find.text('90-day pass');
