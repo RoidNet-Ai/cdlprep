@@ -3,7 +3,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:purchases_flutter/purchases_flutter.dart';
-import 'package:cdlprep/main.dart' as app;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:cdlprep/app.dart';
+import 'package:cdlprep/core/state/app_state.dart';
 
 Future<void> pumpFor(WidgetTester t, int seconds) async {
   for (var i = 0; i < seconds * 4; i++) {
@@ -22,10 +25,16 @@ Future<bool> waitFor(WidgetTester t, Finder f, int seconds) async {
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
   testWidgets('paywall purchase (Test Store)', (t) async {
-    await t.runAsync(() async {
-      app.main();
-      await Future<void>.delayed(const Duration(seconds: 8));
+    SharedPreferences.setMockInitialValues({});
+    final prefs = await t.runAsync(() async {
+      final p = await SharedPreferences.getInstance();
+      await p.setString('progress_v1', '{"onboarded":true,"disclaimerAccepted":true}');
+      return p;
     });
+    await t.pumpWidget(ProviderScope(
+      overrides: [prefsProvider.overrideWithValue(prefs!)],
+      child: const CdlPrepApp(),
+    ));
     final up = await waitFor(t, find.byType(Scaffold), 60);
     debugPrint('E2E_APP_STARTED=$up');
     expect(up, true);
