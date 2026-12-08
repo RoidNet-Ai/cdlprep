@@ -22,7 +22,7 @@ Tu guía de estudio CDL está organizada según los temas del examen CDL. Elige 
 
 ⏱️ Simulador de examen CDL
 
-Entrena bajo la presión del examen CDL real. Cada sesión cronometrada oculta las respuestas hasta el final y luego repasa contigo cada pregunta fallada. Aprueba con 80 %, la misma barra del examen escrito CDL real. Usa el modo de práctica cuando quieras retroalimentación inmediata y una explicación tras cada respuesta.
+Entrena bajo la presión del examen CDL real. Cada sesión cronometrada oculta las respuestas hasta el final y repasa cada pregunta fallada. Aprueba con 80 %, la misma barra del examen real. Usa el modo de práctica para una explicación tras cada respuesta.
 
 ✅ Sesiones de examen cronometradas por categoría
 ✅ Maratón mixto de práctica de 50 preguntas
