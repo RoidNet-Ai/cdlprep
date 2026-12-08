@@ -1,0 +1,43 @@
+name: Upload Play store metadata (listings only)
+
+# Syncs fastlane/metadata/android/<locale>/ to the Play store listing and
+# commits the edit, which re-submits the listing for review. No binary upload.
+# Secret: FIREBASE_SA_JSON is the roidnet-ci service account (shared Firebase+Play,
+# per-app permission granted in Play Console).
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+
+      - name: Install fastlane
+        run: gem install fastlane --no-document
+
+      - name: Upload metadata and commit edit
+        env:
+          PLAY_SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          printf '%s' "$PLAY_SA_JSON" > play-sa.json
+          fastlane supply \
+            --package_name com.roidnet.cdlprep \
+            --json_key play-sa.json \
+            --metadata_path fastlane/metadata/android \
+            --skip_upload_apk true \
+            --skip_upload_aab true \
+            --skip_upload_images true \
+            --skip_upload_screenshots true \
+            --skip_upload_changelogs true
