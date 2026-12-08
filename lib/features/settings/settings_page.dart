@@ -17,6 +17,7 @@ import '../../core/l10n/strings.dart';
 import '../paywall/paywall_page.dart';
 import '../../core/state/app_state.dart';
 
+import '../../core/widgets/roidnet_settings_section.dart';
 class SettingsPage extends ConsumerWidget {
   const SettingsPage({super.key});
 
@@ -300,6 +301,8 @@ class SettingsPage extends ConsumerWidget {
               ),
             ),
           ),
+          const SizedBox(height: 12),
+          RoidnetSettingsSection(skip: {'developer', 'privacy', 'rate', 'share', 'terms'}),
         ],
       ),
     );
