@@ -1,5 +1,7 @@
 🚛 CDL Prep: Class A & B 2027 - CDL Practice Test for Class A and Class B
 
+CDL Prep is an independent study app. It is not affiliated with, endorsed by, or representative of any government entity, including FMCSA, AAMVA, or any state DMV.
+
 Preparing for your CDL exam? CDL Prep is a CDL practice test app with 1,400+ original questions for CDL Class A and CDL Class B drivers. Every CDL practice test question shows a clear explanation and its official federal source, so your CDL prep is verifiable, not guesswork.
 
 ✅ CDL practice test questions for CDL Class A, CDL Class B and every endorsement
@@ -38,9 +40,12 @@ Missed questions come back until you answer them correctly twice, so weak spots 
 
 🔍 Why Drivers Choose CDL Prep
 
-Every CDL practice test question here is original, written from public federal sources such as 49 CFR and FMCSA guidance. Each answer shows where it comes from, so you learn the rule, not just the answer. Your progress is stored on your device.
+Every CDL practice test question here is original, written from public federal sources. Official government sources:
+- FMCSA (Federal Motor Carrier Safety Administration): https://www.fmcsa.dot.gov
+- 49 CFR (FMCSA regulations, official eCFR text): https://www.ecfr.gov/current/title-49
+Each answer shows where it comes from, so you learn the rule, not just the answer. Your progress is stored on your device.
 
-Honest note: these are original practice questions, not the official exam questions. Rules vary by state and change over time. Always confirm details in your state's official CDL manual before your CDL exam. CDL Prep is independent and not affiliated with or endorsed by any government agency, FMCSA, AAMVA or a state DMV.
+Honest note: these are original practice questions, not the official exam questions. Rules vary by state and change over time. Always confirm details in your state's official CDL manual before your CDL exam. CDL Prep is independent and not affiliated with, endorsed by, or representative of any government entity, including FMCSA, AAMVA, or any state DMV.
 
 📲 Start Your CDL Practice Test Today
 
