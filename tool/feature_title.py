@@ -69,13 +69,13 @@ APPS = {
                    draw_rtl=True, size_by_height=True, selftest_fit_font=True,
                    current_lines=('CDL Prep 2027',),
                    new_lines=('تحضير CDL 2027',)),
-              dict(locale='es-US', mode='all', template='en-US',
-                   title_box=(410, 1000, 165, 220),
-                   sub_box=(410, 1000, 250, 300),
-                   current_lines=('CDL Prep: Class A & B 2027',),
-                   new_lines=('CDL Prep: Clase A y B 2027',),
-                   current_sub='CDL knowledge test prep',
-                   new_sub='Examen de práctica CDL')]),
+              dict(locale='es-US', mode='block', template='en-US',
+                   title_box=(40, 630, 230, 315),
+                   sub_box=(40, 630, 320, 375),
+                   box=(40, 660, 225, 425), left=63, top=242,
+                   draw_lines=(('CDL Prep:', 58, 'bold', 0),
+                               ('Clase A y B 2027', 58, 'bold', 66),
+                               ('Preguntas de práctica con fuentes', 34, 'reg', 148)))]),
 }
 
 
@@ -353,7 +353,7 @@ def run(job, cfg, write, selftest):
     plan = {}
     fit_bold = os.path.join(FONTS, job['fit_fonts'][0]) if 'fit_fonts' in job else bold
     fit_rtl = job.get('fit_rtl', rtl)
-    if 'title_box' in job:
+    if 'title_box' in job and job.get('mode') != 'block':
         lines = job['current_lines']
         score, size, ax, top, adv = fit_layout(a, job['title_box'], lines, fit_bold,
                                                fit_rtl)
@@ -363,7 +363,7 @@ def run(job, cfg, write, selftest):
         plan['title'] = (size, ax + job['title_box'][0], top + job['title_box'][2], adv)
         print('   title fit: IoU %.3f  size %d  anchor %d  top %d  advance %d'
               % (score, size, ax, top, adv))
-    if 'sub_box' in job:
+    if 'sub_box' in job and job.get('mode') != 'block':
         score, size, ax, top, adv = fit_layout(a, job['sub_box'], [job['current_sub']],
                                                fit_bold if 'fit_fonts' in job else reg,
                                                fit_rtl)
@@ -373,6 +373,17 @@ def run(job, cfg, write, selftest):
     if not (write or selftest):
         return plan
 
+    if job.get('mode') == 'block':
+        head_fill = text_color(a, job['title_box'])
+        sub_fill = text_color(a, job['sub_box'])
+        a = repaint(a, job['box'])
+        for text, size, kind, dy in job['draw_lines']:
+            f = bold if kind == 'bold' else reg
+            fill = head_fill if kind == 'bold' else sub_fill
+            a = draw(a, job['box'], [text], f, size, job['left'], job['top'] + dy, 0,
+                     fill, rtl)
+            print('   %-34s size %d top %d' % (text, size, job['top'] + dy))
+        return a
     if 'title_box' in job:
         size, ax, top, adv = plan['title']
         fill = text_color(a, job['title_box'])
