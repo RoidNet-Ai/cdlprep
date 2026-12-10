@@ -15,6 +15,7 @@ import 'package:cdlprep/features/practice/practice_page.dart';
 import 'package:cdlprep/features/search/search_page.dart';
 import 'package:cdlprep/features/settings/settings_page.dart';
 import 'package:cdlprep/core/l10n/explanation_text.dart';
+import 'package:cdlprep/core/l10n/strings.dart';
 import 'package:cdlprep/core/models/question.dart';
 import 'package:cdlprep/core/data/question_repository.dart';
 import 'package:cdlprep/core/state/app_state.dart';
@@ -71,6 +72,14 @@ ThemeData _withArabic(ThemeData t) => t.copyWith(
     textTheme: t.textTheme.apply(fontFamilyFallback: const ['NotoNaskh']));
 
 String _lang = 'en';
+
+/// The category name the app itself shows in the language being captured.
+/// Hardcoding it in English put "General Knowledge" over Spanish and Arabic
+/// chrome in the quiz shots.
+String _cat(String id, String fallback) {
+  final v = Strings(_lang).t('cat_$id');
+  return v == 'cat_$id' ? fallback : v;
+}
 Brightness _bright = Brightness.light;
 // Preloaded bank data: provider futures backed by rootBundle never settle
 // in the widget-test environment, so screens are fed through overrides.
@@ -204,7 +213,7 @@ void main() {
 
       final qs = general.take(5).toList();
       final quiz = QuizConfig(
-        title: 'General Knowledge',
+        title: _cat('general', 'General Knowledge'),
         questions: qs,
         mode: QuizMode.practice,
         categoryId: 'general',
@@ -225,7 +234,7 @@ void main() {
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: 'HazMat (H)',
+                  title: _cat('hazmat', 'HazMat (H)'),
                   questions: hq,
                   mode: QuizMode.practice,
                   categoryId: 'hazmat')),
@@ -250,7 +259,7 @@ void main() {
           tester,
           QuizPage(
               config: QuizConfig(
-                  title: 'General Knowledge',
+                  title: Strings(_lang).t('homeQuickDaily'),
                   questions: dq,
                   mode: QuizMode.practice,
                   categoryId: 'daily')),
