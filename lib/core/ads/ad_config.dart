@@ -7,11 +7,6 @@ import 'package:flutter/foundation.dart';
 class AdConfig {
   AdConfig._();
 
-  // Google's public test banner unit IDs.
-  static const String _testBannerAndroid =
-      'ca-app-pub-3940256099942544/6300978111';
-  static const String _testBannerIos = 'ca-app-pub-3940256099942544/2934735716';
-
   static const String _definedBannerAndroid = String.fromEnvironment(
     'ADMOB_BANNER_ANDROID',
   );
@@ -39,7 +34,7 @@ class AdConfig {
 
   /// True on iOS when tracking permission was not granted: request
   /// non-personalized ads only.
-  static bool nonPersonalized = false;
+  static bool nonPersonalized = true;
 
   /// Set once the consent flow allows ads and the SDK is initialised.
   static final ValueNotifier<bool> adsReady = ValueNotifier<bool>(false);
@@ -49,9 +44,14 @@ class AdConfig {
   static String get bannerUnitId {
     if (_ios) {
       if (_definedBannerIos.isNotEmpty) return _definedBannerIos;
-      return kReleaseMode ? _realBannerIos : _testBannerIos;
+      return _realBannerIos;
     }
     if (_definedBannerAndroid.isNotEmpty) return _definedBannerAndroid;
-    return kReleaseMode ? _realBannerAndroid : _testBannerAndroid;
+    return _realBannerAndroid;
   }
+
+  /// True only when a real unit id is configured for this build.
+  /// No test id is ever used as a fallback: without a real unit the app
+  /// shows no ads at all.
+  static bool get isConfigured => bannerUnitId.isNotEmpty;
 }

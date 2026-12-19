@@ -42,7 +42,7 @@ android {
         // AdMob app ID: Google test ID unless ADMOB_APP_ID_ANDROID is set in the build environment.
         manifestPlaceholders["admobAppId"] =
             System.getenv("ADMOB_APP_ID_ANDROID")?.takeIf { it.isNotEmpty() }
-                ?: "ca-app-pub-3940256099942544~3347511713"
+                ?: ""
     }
 
     signingConfigs {
@@ -58,7 +58,7 @@ android {
 
     buildTypes {
         debug {
-            manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
+            manifestPlaceholders["admobAppId"] = ""
         }
         release {
             manifestPlaceholders["admobAppId"] = "ca-app-pub-1953373847953177~6606482278"
