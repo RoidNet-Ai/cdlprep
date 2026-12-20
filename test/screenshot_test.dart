@@ -59,13 +59,22 @@ Future<void> _loadFonts() async {
     ..addFont(b('test/fonts/NotoNaskhArabic-Regular.ttf'))
     ..addFont(b('test/fonts/NotoNaskhArabic-Bold.ttf'));
   await naskh.load();
-  final icons = File(
-      '${Platform.environment['FLUTTER_ROOT']}/bin/cache/artifacts/material_fonts/MaterialIcons-Regular.otf');
-  if (icons.existsSync()) {
-    final l = FontLoader('MaterialIcons')
-      ..addFont(Future.value(icons.readAsBytesSync().buffer.asByteData()));
-    await l.load();
+  // The icon font is bundled with the harness, not read out of the SDK cache.
+  // It used to load from $FLUTTER_ROOT behind existsSync, so a machine without
+  // that file produced a frame with no icons that looked perfectly fine: the
+  // picture is the proof, and the proof would have been lying. A missing file
+  // fails here instead, naming the path.
+  final icons = File('test/fonts/MaterialIcons-Regular.otf');
+  if (!icons.existsSync()) {
+    fail(
+      'Screenshot harness font missing: ${icons.path}. The icon font is '
+      'bundled in test/fonts/ so a run does not depend on the machine; commit '
+      'the file or restore it from git history.',
+    );
   }
+  await (FontLoader(
+    'MaterialIcons',
+  )..addFont(Future.value(icons.readAsBytesSync().buffer.asByteData()))).load();
 }
 
 ThemeData _withArabic(ThemeData t) => t.copyWith(
