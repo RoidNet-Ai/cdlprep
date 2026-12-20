@@ -1,6 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
-import 'package:flutter/foundation.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:integration_test/integration_test.dart';
@@ -45,7 +43,7 @@ void main() {
     debugPrint('E2E_KEYLEN=${const String.fromEnvironment('RC_ANDROID_KEY').length}');
     try {
       final o = await t.runAsync(() => Purchases.getOfferings());
-      debugPrint('E2E_OFFERINGS=${o!.all.keys.toList()} current=${o.current?.availablePackages.map((p) => p.identifier + '/' + p.storeProduct.identifier).toList()}');
+      debugPrint('E2E_OFFERINGS=${o!.all.keys.toList()} current=${o.current?.availablePackages.map((p) => '${p.identifier}/${p.storeProduct.identifier}').toList()}');
     } catch (e) {
       debugPrint('E2E_OFFERINGS_ERR=$e');
     }
