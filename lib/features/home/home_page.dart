@@ -72,9 +72,7 @@ class HomePage extends ConsumerWidget {
                         ),
                       ),
                       ReadinessGauge(
-                        value: total == 0
-                            ? 0
-                            : progress.answeredCount / total,
+                        value: total == 0 ? 0 : progress.answeredCount / total,
                         centerLabel: total == 0
                             ? '0%'
                             : '${(progress.answeredCount / total * 100).round()}%',
@@ -87,10 +85,12 @@ class HomePage extends ConsumerWidget {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    context.tr('homeOfBank', {
-                      'done': '${progress.answeredCount}',
-                      'total': '$total',
-                    }),
+                    progress.answeredCount == 0
+                        ? context.tr('homeOfBankNone')
+                        : context.tr('homeOfBank', {
+                            'done': '${progress.answeredCount}',
+                            'total': '$total',
+                          }),
                   ),
                   const SizedBox(height: 8),
                   _PassChance(progress: progress, total: total),
@@ -104,9 +104,10 @@ class HomePage extends ConsumerWidget {
                           'goal': '${progress.dailyGoal}',
                         }),
                       ),
-                      Text(
-                        context.tr('homeStreak', {'n': '${progress.streak}'}),
-                      ),
+                      if (progress.streak > 0)
+                        Text(
+                          context.tr('homeStreak', {'n': '${progress.streak}'}),
+                        ),
                     ],
                   ),
                 ],
@@ -269,10 +270,7 @@ class _CategoryTile extends ConsumerWidget {
                             context.cat(category.id, category.title),
                             style: theme.textTheme.titleMedium?.copyWith(
                               fontFamily: 'BarlowCondensed',
-                              fontFamilyFallback: const [
-                                'Barlow',
-                                'Almarai',
-                              ],
+                              fontFamilyFallback: const ['Barlow', 'Almarai'],
                               fontWeight: FontWeight.w600,
                             ),
                           ),
