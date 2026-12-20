@@ -21,7 +21,9 @@ jobs:
           cache: true
       - run: flutter pub get
       - run: flutter analyze
-      - run: flutter test test/widget_test.dart
+      # The whole directory, not one file: a named list stops covering every
+      # test added after it was written.
+      - run: flutter test test/
       - run: flutter build apk --release --target-platform android-arm64
       - uses: actions/upload-artifact@v4
         with:
