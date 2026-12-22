@@ -149,12 +149,12 @@ void main() {
     final demoAttempts = <String, int>{
       for (var i = 1; i <= 22; i++)
         'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1, 'ab-003': 1, 'ab-004': 1,
+      'ab-001': 1, 'ab-005': 1, 'ab-006': 1, 'ab-004': 1,
     };
     final demoCorrect = <String, int>{
       for (var i = 1; i <= 18; i++)
         'gk-${i.toString().padLeft(3, '0')}': 1,
-      'ab-001': 1, 'ab-002': 1,
+      'ab-001': 1, 'ab-005': 1,
     };
     SharedPreferences.setMockInitialValues({
       'progress_v1': jsonEncode({
