@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../config/app_config.dart';
+import '../clock.dart';
 
 final prefsProvider = Provider<SharedPreferences>(
   (ref) => throw UnimplementedError('override in main'),
@@ -124,7 +125,7 @@ class ProgressData {
   double get accuracy => totalAttempts == 0 ? 0 : totalCorrect / totalAttempts;
 
   static String _today() {
-    final d = DateTime.now();
+    final d = appClock();
     return '${d.year.toString().padLeft(4, '0')}-'
         '${d.month.toString().padLeft(2, '0')}-'
         '${d.day.toString().padLeft(2, '0')}';
@@ -140,7 +141,7 @@ class ProgressData {
 
   int get streak {
     var n = 0;
-    var day = DateTime.now();
+    var day = appClock();
     if ((daily[_today()] ?? 0) == 0) {
       day = day.subtract(const Duration(days: 1));
     }

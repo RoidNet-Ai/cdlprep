@@ -20,6 +20,7 @@ import 'package:cdlprep/core/models/question.dart';
 import 'package:cdlprep/core/data/question_repository.dart';
 import 'package:cdlprep/core/state/app_state.dart';
 import 'package:cdlprep/core/theme/app_theme.dart';
+import 'package:cdlprep/core/clock.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -142,10 +143,22 @@ Future<void> _pumpScreen(
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
+  // The day the frames are drawn for. The app draws the day into its screens -
+  // the streak, the daily count, the attempt date - so without a pinned day a
+  // capture is a picture of the day it ran, and the goldens it is compared
+  // against were recorded on a different one. That is why this check was red
+  // every day: 01_home moved 0.21% when the day moved four months.
+  setUp(() {
+    appClock = () => DateTime(2026, 12, 18, 12);
+  });
+  tearDown(() {
+    appClock = DateTime.now;
+  });
+
   testWidgets('generate store screenshots', (tester) async {
     await _loadFonts();
     // Seed realistic progress so the home screenshot shows a live app.
-    final today = DateTime.now().toIso8601String().substring(0, 10);
+    final today = appClock().toIso8601String().substring(0, 10);
     final demoAttempts = <String, int>{
       for (var i = 1; i <= 22; i++)
         'gk-${i.toString().padLeft(3, '0')}': 1,
