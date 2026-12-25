@@ -5,6 +5,7 @@ import 'package:purchases_flutter/purchases_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../state/app_state.dart';
+import '../clock.dart';
 
 /// RevenueCat public SDK keys are passed at build time, for example
 /// `--dart-define=RC_ANDROID_KEY=goog_xxx --dart-define=RC_IOS_KEY=appl_xxx`.
@@ -204,7 +205,7 @@ class BillingNotifier extends Notifier<BillingState> {
           .add(const Duration(days: BillingConfig.passDays));
 
   static bool _passActive(int startMs) =>
-      startMs > 0 && DateTime.now().isBefore(_passEnd(startMs));
+      startMs > 0 && appClock().isBefore(_passEnd(startMs));
 
   /// Active entitlement granted by a product other than the pass
   /// (legacy subscriptions or lifetime).
