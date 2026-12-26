@@ -1,5 +1,6 @@
 # Shipping graphics the store uploads, and the sha256 of each.
 # Written by scripts/art_manifest.py --write; checked by --check.
+# writer: scripts/art_manifest.py --write
 # A line that no longer matches is a graphic that changed without the manifest,
 # which is how a stale count or a stale screenshot reaches a store page.
 fastlane/metadata/android/ar/images/featureGraphic.png	57f5d3cb67ebafbb611cf6bbe8f72cbf5da13834a9c42d8ae20c76ec9da5bc94
