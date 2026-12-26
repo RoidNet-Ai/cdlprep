@@ -1,3 +1,8 @@
+// STATUS 26 Dec 2026: these frames were re-cut upstream (4b04145) for a
+// one-line change - the progress line read "106 questions - 2 done" and now
+// reads "4 done". Regenerating them here wrote identical bytes. Note that this
+// test has NO env gate: it runs on every `flutter test`, so when it breaks it
+// is a plain red rather than a gated one.
 // Screenshot generator. Run with:
 //   flutter test test/screenshot_test.dart --update-goldens
 // Goldens land in test/screenshots/*.png and are uploaded by CI.
