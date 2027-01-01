@@ -1,0 +1,38 @@
+name: fb-report-read
+# Read-only probe: whether this repo's Firebase service account can reach
+# per-country user data (BigQuery analytics export). Lists datasets and tables,
+# then runs SELECTs only, capped at 2 GB billed. Nothing is written.
+
+on:
+  push:
+    branches: ["read/play-country-split"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Google client libraries
+        run: python3 -m pip install --quiet --disable-pip-version-check google-auth google-cloud-bigquery
+
+      - name: Write the credential to a private file (value never printed)
+        env:
+          SA_JSON: ${{ secrets.FIREBASE_SA_JSON }}
+        run: |
+          set -euo pipefail
+          if [ -z "${SA_JSON:-}" ]; then
+            echo "NO SECRET: FIREBASE_SA_JSON is empty or unset in this repo"
+            exit 1
+          fi
+          printf '%s' "$SA_JSON" > "$RUNNER_TEMP/sa.json"
+          chmod 600 "$RUNNER_TEMP/sa.json"
+          echo "credential file written: $(wc -c < "$RUNNER_TEMP/sa.json") bytes"
+
+      - name: Probe BigQuery for per-country user data
+        run: python3 .github/scripts/fb_probe.py
